@@ -1,0 +1,47 @@
+ID: 1450
+NOM: Activité pratique pour mesurer et comprendre les rivières
+FICHIER: C:\Users\moina\Dropbox\Animation\Activités v2\Activité pratique pour mesurer et comprendre les rivières\_DESC_Activité pratique pour mesurer et comprendre les rivières.pdf (2 page(s), 1697 caractères extraits)
+SCAN_A_LIRE_VISUELLEMENT: non
+DESCRIPTION_BASE (tronquée, à ne pas utiliser pour classer): Activité de géographie pratique : les enfants dessinent un cours d'eau sinueux sur papier, puis mesurent sa longueur de trois façons différentes (ligne droite source-embouchure, segment par segment, et avec une ficelle épousant les courbes), pour comprendre pourquoi mesurer une rivière réelle est bi
+ANCIEN (comparaison seulement): lieu=None ; mois=1,2,3,4,5,6,7,8,9,10,11,12 ; cycles=C2,C3
+AUTRES FICHIERS DU DOSSIER: 
+===== TEXTE INTÉGRAL DE LA FICHE =====
+geography:
+geography: the features of a place, such as mountains
+and rivers.
+MEASURING A RIVER
+SUPPLIES
+* piece of paper 8½ by 11 inches
+* pens, crayons, or markers
+* ruler
+* science journal and pencil
+* string or twine
+It seems as though measuring a river should be easy. To find
+the width, just measure from one bank to the other. To find
+the length, start at the source and keep measuring until you
+reach the mouth. But it turns out that measuring a river is
+tricky because rivers are always changing their routes,
+carving new channels, taking shortcuts across curves, and
+depositing sediment that they’ve carried for many miles. Any
+measurement you make of a river is the measurement for
+only that moment in time. Try measuring a river to see for
+yourself!
+1 Draw a river as a line on your paper. Make it any shape
+you like, with as many curves and turns as you want. Mark
+where the source is and where the mouth is.
+2 Use the ruler to measure the straight distance from the
+river’s source to the mouth, ignoring the curves. Write down
+your results in your science journal.
+3 Use the ruler to measure the river’s length again, but this
+time measure each segment of the river, from bend to bend. If
+your river has a few curves in it, you will need to take several
+measurements. Add the measurements together. Record it in
+your journal. How does this length compare to the first
+measurement you took?
+TRY THIS! Put the piece of string on the paper and use
+it to “trace” the river you drew, following all the curves.
+On the string, mark where the start and end of the river
+are. Now straighten out the string and measure it with
+the ruler. How does this length compare to your other
+measurements?
+===== FIN DE LA FICHE =====

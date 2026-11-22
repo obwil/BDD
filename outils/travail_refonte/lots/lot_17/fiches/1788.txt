@@ -1,0 +1,16 @@
+ID: 1788
+NOM: jeu du chat avec la main posée sur la blessure
+FICHIER: C:\Users\moina\Dropbox\Animation\Activités v2\jeu du chat avec la main posée sur la blessure\_DESC_jeu du chat avec la main posée sur la blessure.txt (1 page(s), 482 caractères extraits)
+SCAN_A_LIRE_VISUELLEMENT: non
+DESCRIPTION_BASE (tronquée, à ne pas utiliser pour classer): Variante du jeu de chat traditionnel où les joueurs touchés doivent poser progressivement leurs mains sur les zones touchées. Après trois touches successives, le joueur s'immobilise complètement. Le jeu combine course, esquive et tactique.
+ANCIEN (comparaison seulement): lieu=Extérieur ; mois=1,2,3,4,5,6,7,8,9,10,11,12 ; cycles=C1,C2,C3
+AUTRES FICHIERS DU DOSSIER: 
+===== TEXTE INTÉGRAL DE LA FICHE =====
+NOM : L'hôpital
+CATÉGORIE : Jeux dynamiques (variante chat-souris)
+ÂGE : Tout âge
+LIEU : Extérieur
+PARTICIPANTS : 10 à 15
+DÉROULEMENT :
+Un jeu de chat traditionnel, mais lorsqu'un joueur est touché, il peut continuer à se déplacer en posant une main à l'endroit où il a été touché. Lorsque ce joueur est touché une deuxième fois, il pose son autre main à l'endroit touché, ce qui rend les déplacements plus difficiles. La troisième fois, il s'immobilise jusqu'à la fin de la partie.
+===== FIN DE LA FICHE =====

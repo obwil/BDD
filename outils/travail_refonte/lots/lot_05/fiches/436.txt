@@ -1,0 +1,38 @@
+ID: 436
+NOM: Conte sur la haie
+FICHIER: C:\Users\moina\Dropbox\Animation\Activités v2\Conte sur la haie\_DESC_Conte sur la haie.pdf (1 page(s), 2361 caractères extraits)
+SCAN_A_LIRE_VISUELLEMENT: non
+DESCRIPTION_BASE (tronquée, à ne pas utiliser pour classer): Cette activité est un conte qui met en scène un roi breton et trois prétendants devant produire de la farine. Elle illustre comment la haie, en tant qu'élément naturel, peut protéger une récolte des intempéries (vent, pluie, soleil) et des nuisibles, soulignant l'importance de son rôle écologique.
+ANCIEN (comparaison seulement): lieu=Intérieur/Extérieur ; mois=1,2,3,4,5,6,7,8,9,10,11,12 ; cycles=C1,C2,C3
+AUTRES FICHIERS DU DOSSIER: desktop.ini
+===== TEXTE INTÉGRAL DE LA FICHE =====
+Conte
+sur la
+haie
+Il était une fois, un roi breton qui vivait avec sa fille dans un grand château. 
+Sa fille était très belle et suscitait la convoitise de trois prétendants qui ne cessaient 
+de lui tourner autour. Mais trois hommes pour une seule femme, c’est deux de trop. Ne 
+sachant pas lequel choisir, le roi appela les trois jeunes hommes et il les mit à l’épreuve.
+« Voici une poignée de grains de blé pour chacun d’entre-vous. Vous avez un an pour les transformer en 
+farine. Celui qui me ramènera dans un an la plus grande quantité de farine, aura la main de ma fille ».
+Un an passa. Une année pleine de pluie, de tempête et de soleil. Et les prétendants revinrent.
+Le premier n’avait qu’une petite poignée de farine à montrer au roi. Il avait écrasé les quelques grains de l’an 
+passé et bien entendu le roi lui refusa la main de sa fille.
+Le second arriva avec une brouette pleine de farine. Il avait semé les grains de blé dans un champ sur une 
+belle butte et il avait pu récolter de beaux épis, qui auraient pu être bien plus nombreux si le vent, l’orage, 
+les rongeurs et la sécheresse n’étaient pas passés par là. Mais le roi estima qu’une brouette, ce n’était pas 
+suffisant pour mériter la main de sa fille.
+Et puis, le troisième et dernier prétendant arriva. Il franchit la porte du château à la tête d’une charrette 
+pleine de farine. Quand le roi le vit arriver, il n’en crut pas ses yeux.
+« Mais grâce à quel miracle as-tu obtenu autant de farine ? », lui demanda le roi.
+« De miracle je n’ai pas eu besoin, mais d’une haie autour de mon champ assurément. J’ai choisi pour semer 
+mes grains de blé un champ entouré d’une jolie haie. Et c’est grâce à elle que j’ai pu obtenir autant de farine. 
+Lorsque le vent s’est levé, ma haie a protégé mes épis de blé de toutes ces bourrasques. Lorsque la pluie 
+est tombée, ma haie a drainé mon champ et mes épis n’ont pas pourri sur pied. Lorsque le soleil s’est mis à 
+cogner fort, ma haie a fait de l’ombre aux épis comme la casquette sur la tête du paysan. Et enfin, quand les 
+rongeurs ont voulu grignoter ma récolte, les chouettes et les buses qui habitent ma haie les ont dévorés. 
+Grâce à cette haie, j’ai pu produire plus de farine que n’importe quel autre prétendant, et j’ai donc gagné la 
+main de votre fille. »
+2
+© Photographies : A. Riberau Gayon / CPIE Forêt de Brocéliande. Mars 2020.
+===== FIN DE LA FICHE =====

@@ -1,0 +1,24 @@
+ID: 1261
+NOM: Test pratique sur la vision périphérique et les yeux d'abeille
+FICHIER: C:\Users\moina\Dropbox\Animation\Activités v2\Test pratique sur la vision périphérique et les yeux d'abeille\_DESC_Test pratique sur la vision périphérique et les yeux d'abeille.pdf (1 page(s), 1162 caractères extraits)
+SCAN_A_LIRE_VISUELLEMENT: non
+DESCRIPTION_BASE (tronquée, à ne pas utiliser pour classer): Cette activité propose une exploration ludique de la vision périphérique humaine, puis compare cette capacité à la vision particulière des abeilles. Elle explique comment les yeux composés et les ocelles des abeilles leur permettent une perception quasi à 360° et la détection de la lumière, même par
+ANCIEN (comparaison seulement): lieu=Intérieur/Extérieur ; mois=1,2,3,4,5,6,7,8,9,10,11,12 ; cycles=C2,C3
+AUTRES FICHIERS DU DOSSIER: 
+===== TEXTE INTÉGRAL DE LA FICHE =====
+TESTEZ  VOTRE  VISION  PÉRIPHÉRIQUE
+Jusqu'où  pouvez­vous  voir  maintenant ?  Imaginez  tout  ce  que  vous  pourriez  
+voir  si  vos  yeux  étaient  sur  les  côtés  de  votre  tête !
+Tendez  votre  bras  droit  devant  vous  en  levant  un  doigt.  Regardez  droit  devant  
+vous  tout  en  déplaçant  votre  bras  vers  la  droite.
+Les  yeux  des  abeilles  couvrent  la  majeure  partie  de  l'avant  et  des  côtés  de  leur  tête,  
+ce  qui  leur  permet  de  voir  presque  à  360°.  Elles  repèrent  rapidement  le  moindre  
+mouvement,  ce  qui  rend  difficile  de  les  surprendre.
+À  quel  moment  cessez­vous  de  voir  votre  doigt ?  Cela  correspond  à  la  distance  
+maximale  que  votre  vision  périphérique  peut  atteindre  lorsque  vos  yeux  sont  
+immobiles.  Ensuite,  gardez  la  tête  immobile,  mais  suivez  votre  doigt  du  regard.
+Au  sommet  de  la  tête  d'une  abeille,  entre  les  yeux  composés,  se  trouvent  trois  
+petits  yeux  simples.  Appelés  ocelles,  ces  yeux  servent  à  détecter  la  lumière.  
+Même  par  temps  nuageux,  une  abeille  peut  utiliser  ses  ocelles  pour  voir.
+Machine Translated by Google
+===== FIN DE LA FICHE =====

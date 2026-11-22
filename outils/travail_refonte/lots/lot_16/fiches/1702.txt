@@ -1,0 +1,17 @@
+ID: 1702
+NOM: jeu de couper la ligne entre le chat et sa proie
+FICHIER: C:\Users\moina\Dropbox\Animation\Activités v2\jeu de couper la ligne entre le chat et sa proie\_DESC_jeu de couper la ligne entre le chat et sa proie.txt (1 page(s), 708 caractères extraits)
+SCAN_A_LIRE_VISUELLEMENT: non
+DESCRIPTION_BASE (tronquée, à ne pas utiliser pour classer): Variante dynamique du jeu du chat et de la souris où les joueurs doivent couper la ligne imaginaire entre le chat et sa proie pour devenir la nouvelle cible. Le jeu combine poursuite, agilité et coopération entre les participants.
+ANCIEN (comparaison seulement): lieu=Extérieur ; mois=1,2,3,4,5,6,7,8,9,10,11,12 ; cycles=C1,C3
+AUTRES FICHIERS DU DOSSIER: 
+===== TEXTE INTÉGRAL DE LA FICHE =====
+NOM : Chat coupé
+CATÉGORIE : Jeux dynamiques (variante chat-souris)
+ÂGE : Tout âge
+LIEU : Extérieur
+PARTICIPANTS : 10 à 15
+DÉROULEMENT :
+Au début du jeu, le chat dit après qui il va courir : « je cours après Juliette ». Aussitôt que le chat a désigné le poursuivi, les autres joueurs cherchent, en courant, à couper la ligne imaginaire qui va du chat à Juliette. Lorsque la ligne est coupée, par exemple par Jacques, le chat doit essayer de toucher Jacques, et ainsi de suite.
+Les participants peuvent venir en aide au poursuivi en coupant la ligne entre poursuivant et poursuivi. Le chat peut orienter sa trajectoire de manière à ce qu'un joueur placé près de lui coupe accidentellement la ligne imaginaire.
+===== FIN DE LA FICHE =====

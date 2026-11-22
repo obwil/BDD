@@ -1,0 +1,16 @@
+ID: 1673
+NOM: jeu d'associer des mots en chaîne autour du soleil
+FICHIER: C:\Users\moina\Dropbox\Animation\Activités v2\jeu d'associer des mots en chaîne autour du soleil\_DESC_jeu d'associer des mots en chaîne autour du soleil.txt (1 page(s), 609 caractères extraits)
+SCAN_A_LIRE_VISUELLEMENT: non
+DESCRIPTION_BASE (tronquée, à ne pas utiliser pour classer): Jeu d'expression créatif où les participants forment une chaîne de mots associés au soleil. Une personne commence en incarnant le soleil, puis d'autres viennent se placer à ses côtés avec des mots liés (lumière, feu, chaleur, etc.). À chaque tour, la personne du centre choisit l'un de ses deux voisi
+ANCIEN (comparaison seulement): lieu=Intérieur ; mois=1,2,3,4,5,6,7,8,9,10,11,12 ; cycles=C1,C2
+AUTRES FICHIERS DU DOSSIER: 
+===== TEXTE INTÉGRAL DE LA FICHE =====
+NOM : Sun monarch
+CATÉGORIE : Jeux d'expression / créatifs
+ÂGE : Tout âge
+LIEU : Intérieur
+PARTICIPANTS : 10 à 15
+DÉROULEMENT :
+Le groupe se met face à une personne. Cette dernière commence en disant « je suis le soleil ». Une autre personne vient se mettre à sa gauche et dit ce qu'elle est en lien avec le soleil (ex. : « je suis la lumière »), une seconde personne vient à sa droite avec un autre mot (ex. : « je suis le feu »). Celui du milieu choisit l'un des deux et retourne avec le groupe. Celui qui reste garde son mot et deux nouvelles personnes viennent se placer de chaque côté, et ainsi de suite.
+===== FIN DE LA FICHE =====

@@ -1,0 +1,10 @@
+ID: 799
+NOM: Jeu de la pyramide renversée
+FICHIER: C:\Users\moina\Dropbox\Animation\Activités v2\Jeu de la pyramide renversée\_DESC_Jeu de la pyramide renversée.png (0 page(s), 0 caractères extraits)
+SCAN_A_LIRE_VISUELLEMENT: OUI
+DESCRIPTION_BASE (tronquée, à ne pas utiliser pour classer): Cette activité est un jeu collectif en extérieur où deux équipes s'affrontent sur un terrain divisé. Chaque équipe érige et protège une "pyramide" de bâtons tout en essayant de renverser celle de l'adversaire. Les joueurs "capturés" sont libérés si un coéquipier atteint la pyramide adverse.
+ANCIEN (comparaison seulement): lieu=Intérieur/Extérieur ; mois=1,2,3,4,5,6,7,8,9,10,11,12 ; cycles=C1,C2,C3
+AUTRES FICHIERS DU DOSSIER: 
+===== TEXTE INTÉGRAL DE LA FICHE =====
+
+===== FIN DE LA FICHE =====

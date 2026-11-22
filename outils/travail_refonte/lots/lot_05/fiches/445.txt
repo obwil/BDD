@@ -1,0 +1,27 @@
+ID: 445
+NOM: Conte - le tracé de la rivière
+FICHIER: C:\Users\moina\Dropbox\Animation\Activités v2\Conte - le tracé de la rivière\_DESC_A River - Marc Martin.txt (1 page(s), 1764 caractères extraits)
+SCAN_A_LIRE_VISUELLEMENT: non
+DESCRIPTION_BASE (tronquée, à ne pas utiliser pour classer): Cette activité est un conte immersif qui invite les participants à s'imaginer en train de flotter le long d'une rivière, explorant mentalement divers paysages et écosystèmes, de la ville à l'océan. Le récit sensoriel les guide à travers des environnements naturels et anthropiques, stimulant leur ima
+ANCIEN (comparaison seulement): lieu=Intérieur/Extérieur ; mois=1,2,3,4,5,6,7,8,9,10,11,12 ; cycles=C1,C2,C3
+AUTRES FICHIERS DU DOSSIER: f0005-01.jpg; f0007-01.jpg; f0009-01.jpg; f0011-01.jpg; f0013-01.jpg; f0015-01.jpg; f0017-01.jpg; f0019-01.jpg; f0021-01.jpg; f0023-01.jpg; f0025-01.jpg; f0027-01.jpg; f0029-01.jpg; f0031-01.jpg; f0033-01.jpg
+===== TEXTE INTÉGRAL DE LA FICHE =====
+.
+Il y a une rivière devant ma fenêtre. De là où je suis assis, je peux la voir s'étendre au loin dans les deux directions.
+Parfois, je m'imagine en train de flotter le long de la rivière, emportée dans une barque argentée vers l'horizon. Où m'emmènera-t-elle ?
+Il traverse la ville, passe sous les ponts et devant les voitures qui filent à toute allure dans un flot d'activité sans fin.
+Il longe les usines avec leurs machines qui grincent et les panaches de fumée qui s'élèvent dans le ciel.
+Il me porte devant les fermes et les animaux, et au-delà des champs qui ressemblent à de gigantesques patchworks.
+Il glisse dans les collines et les vallées, et j'entends le murmure de l'eau qui coule....
+qui s'amplifie et m'entraîne dans une chute d'eau plus haute que n'importe quel bâtiment.
+La rivière coule dans la jungle et j'entends beaucoup d'animaux - des gibbons, des chauves-souris et toutes sortes d'oiseaux.
+Au fond de la jungle, il fait très sombre. Je sens que beaucoup d'yeux m'observent.
+Alors que je navigue à travers les mangroves, la rivière s'ouvre et m'emmène jusqu'à l'océan.
+Il y a plus de vent maintenant, et l'air sent le sel et les algues.
+Si je jette un coup d'œil par-dessus le bord de mon bateau, je peux voir de nombreux poissons qui nagent dans la lumière.
+Quand je lève les yeux, je vois des nuages se déplacer, et il commence à pleuvoir....
+et j'ai du mal à voir où je suis. Mais j'entends les gouttes de pluie sur une fenêtre et, lorsque les nuages se dissipent, je me retrouve dans ma chambre.
+Je suis de nouveau assis dans ma chambre, je regarde à travers les gouttes de pluie sur la vitre et je contemple la ville endormie.
+Et je crois voir mon bateau argenté, flottant au clair de lune, passer une fois de plus devant ma fenêtre.
+.
+===== FIN DE LA FICHE =====

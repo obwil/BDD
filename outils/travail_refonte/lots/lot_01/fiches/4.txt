@@ -1,0 +1,38 @@
+ID: 4
+NOM: Techniques d'évaluation d'activités
+FICHIER: C:\Users\moina\Dropbox\Animation\Activités v2\Techniques d'évaluation d'activités\_DESC_Techniques d'évaluation d'activités.txt (1 page(s), 2043 caractères extraits)
+SCAN_A_LIRE_VISUELLEMENT: non
+DESCRIPTION_BASE (tronquée, à ne pas utiliser pour classer): Cette activité propose une série de techniques pour évaluer des activités pédagogiques nature, à la fois pendant et après leur déroulement. Elle couvre des approches pour sonder la concentration, les interactions de groupe, l'engagement et les réactions émotionnelles du public. Les méthodes incluent
+ANCIEN (comparaison seulement): lieu=Intérieur/Extérieur ; mois=1,2,3,4,5,6,7,8,9,10,11,12 ; cycles=C1,C2,C3
+AUTRES FICHIERS DU DOSSIER: 
+===== TEXTE INTÉGRAL DE LA FICHE =====
+Evaluation pendant l'activité : cela dépend du type d'activité et les approches utilisées.
+- concentration du public
+- interactions au sein du public pour les séquences de groupe (coopération, partage, échange)
+- participation du public, niveau d'engagement (mise en place de stratégies
+- réactions
+- émotions
+Evaluation après l'activité : 
+- questions simples, ouvertes ou fermées, en grand ou petits groupes, ou en individuel. réponse orales, écrites ou sous formes d'images, de symboles ou de couleurs
+ - Connaissances
+ - Qu'as-tu appris aujourd'hui ?
+ - Qu'est-ce qui t'a le plus surpris ?
+ - Peux-tu m'expliquer comment fonctionne... ?
+ - Emerveillement
+ - Qu'est-ce qui t'a le plus étonné ?
+ - Qu'aimerais-tu découvrir d'autre ?
+- jeu de questions/réponses, quizz
+- carnet de bord, journal, pour écrire ou dessiner son ressenti de l'activité
+- demander si leur perception de la thématique a changé
+- cercle de parole pour exprimer les émotions et écouter celles des autres
+- utiliser l'art pour exprimer les émotions ressenties (dessin, musique, danse, poésie, histoire)
+- créer une maquette
+- échelle de Likert pour évaluer les émotions ressenties (Exemple : J'ai trouvé l'animation : très ennuyeuse / un peu ennuyeuse / ni l'un ni l'autre / un peu amusante / très amusante)
+- jeux de rôle et simulation :
+ - Le tribunal: Un enfant joue le rôle du juge, un autre celui de l'avocat de l'activité et un troisième celui de l'avocat de l'enfant.
+ - L'interview: Un enfant interviewe un autre enfant sur ses ressentis pendant l'activité.
+ - Le conseil de classe: Les enfants se réunissent pour discuter des points positifs et des points à améliorer.
+- La boîte à idées: Un espace où les enfants peuvent déposer des idées pour améliorer les prochaines activités.
+- Le pouce en l'air: Un vote rapide pour évaluer globalement l'activité.
+Adapter les outils d'évaluation à l'âge des enfants: Les plus jeunes pourront s'exprimer davantage à travers le dessin ou le jeu, tandis que les plus grands pourront répondre à des questions plus complexes.
+===== FIN DE LA FICHE =====

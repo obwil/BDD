@@ -1,0 +1,10 @@
+ID: 106
+NOM: Photopiste
+FICHIER: C:\Users\moina\Dropbox\Animation\Activités v2\Photopiste\_DESC_Capture d'écran 2024-03-20 224248.png (0 page(s), 0 caractères extraits)
+SCAN_A_LIRE_VISUELLEMENT: OUI
+DESCRIPTION_BASE (tronquée, à ne pas utiliser pour classer): Le Photopiste est un jeu intergénérationnel où les participants, regroupés en équipes, doivent retrouver des lieux spécifiques (patrimoine, paysages) à l'aide de photos. Une fois le lieu identifié, ils cherchent une mallette contenant un questionnaire sur le patrimoine local. L'activité inclut égale
+ANCIEN (comparaison seulement): lieu=Extérieur ; mois=1,2,3,4,5,6,7,8,9,10,11,12 ; cycles=C2,C3
+AUTRES FICHIERS DU DOSSIER: 
+===== TEXTE INTÉGRAL DE LA FICHE =====
+
+===== FIN DE LA FICHE =====

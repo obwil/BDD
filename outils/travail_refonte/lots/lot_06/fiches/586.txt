@@ -1,0 +1,31 @@
+ID: 586
+NOM: Trouver sa plante dans le calendrier républicain
+FICHIER: C:\Users\moina\Dropbox\Animation\Activités v2\Trouver sa plante dans le calendrier républicain\_DESC_Trouver sa plante dans le calendrier republicain.txt (1 page(s), 2478 caractères extraits)
+SCAN_A_LIRE_VISUELLEMENT: non
+DESCRIPTION_BASE (tronquée, à ne pas utiliser pour classer): Chaque participant convertit sa date de naissance grégorienne en date républicaine et découvre la plante (ou l’être vivant) qui lui correspond. Si la saison le permet, il part observer sa plante en extérieur ; sinon il la cherche dans des planches botaniques. Chacun présente ensuite sa plante au gro
+ANCIEN (comparaison seulement): lieu=Intérieur/Extérieur ; mois=1,2,3,4,5,6,7,8,9,10,11,12 ; cycles=C2,C3
+AUTRES FICHIERS DU DOSSIER: 06a_Republicain.pdf; calendrier republicain.pdf
+===== TEXTE INTÉGRAL DE LA FICHE =====
+Trouver sa plante dans le calendrier républicain
+Chaque participant découvre à quelle plante (ou être vivant) correspond son jour de naissance selon le calendrier républicain, ce calendrier révolutionnaire français (1793–1806) qui attribuait à chaque jour de l'année le nom d'une plante, d'un animal ou d'un outil agricole.
+Déroulement proposé :
+1. Introduction (5 min)
+Présenter brièvement le calendrier républicain : pourquoi il a été créé, comment il fonctionne (12 mois de 30 jours, chaque jour porte un nom de plante, d'animal ou d'outil). Insister sur l'idée poétique : les révolutionnaires ont voulu remplacer les saints par la nature.
+2. Trouver sa date républicaine (10 min)
+À l'aide de la grille de conversion (fournie en document), chaque participant convertit sa date de naissance grégorienne en date républicaine, et identifie ainsi la plante (ou l'être vivant) qui lui correspond.
+Exemples : né le 26 avril → Ancolie (6 floréal) ; né le 3 décembre → Cèdre (13 frimaire).
+3. Partir à la rencontre de sa plante (20-30 min, en extérieur)
+Si la saison et le lieu le permettent, les participants cherchent à observer, toucher ou trouver leur plante dans l'environnement proche. Sinon, ils la cherchent dans des planches botaniques, des herbiers ou des fiches illustrées.
+4. Partage et mise en commun (10 min)
+Chacun présente sa plante au groupe : son nom, une caractéristique qu'il a apprise ou observée. On peut cartographier visuellement le groupe (tableau collectif : prénom → plante).
+5. Prolongements possibles
+- Dessiner ou peindre sa plante
+- Fabriquer une petite carte "identité botanique" (prénom, date grégorienne, date républicaine, plante, dessin)
+- Comparer les plantes du groupe : sont-elles présentes localement ? Comestibles ? Médicinales ?
+- Aborder l'étymologie des mois républicains (Floréal = les fleurs, Fructidor = les fruits, Germinal = la germination...)
+Lieu : intérieur pour la conversion de date + extérieur pour l'observation si possible
+Matériel : grille de conversion du calendrier républicain (fournie), liste des plantes par jour, fiches botaniques ou planches illustrées
+Durée : 45 min à 1h
+Groupe : tout âge (adapter la complexité de la conversion de date selon le niveau)
+Note : certains jours correspondent à des animaux (Cheval, Oie, Lapin...) ou des outils (Charrue, Pressoir...). Dans ce cas, l'animateur peut soit accepter l'animal comme "totem nature", soit proposer à l'enfant de choisir la plante du jour précédent ou suivant.
+===== FIN DE LA FICHE =====

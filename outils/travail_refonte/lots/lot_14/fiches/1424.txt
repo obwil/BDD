@@ -1,0 +1,329 @@
+ID: 1424
+NOM: Se repérer dans l’espace et utiliser la boussole en observation nocturne
+FICHIER: C:\Users\moina\Dropbox\Animation\Activités v2\Se repérer dans l’espace et utiliser la boussole en observation nocturne\_DESC_Se repérer dans l’espace et utiliser la boussole en observation nocturne.pdf (3 page(s), 11344 caractères extraits)
+SCAN_A_LIRE_VISUELLEMENT: non
+DESCRIPTION_BASE (tronquée, à ne pas utiliser pour classer): Cette activité pédagogique guide les participants pour se repérer dans l'espace, de jour comme de nuit. Elle enseigne comment identifier les points cardinaux en observant les astres (le Soleil, l'Étoile Polaire et les constellations) et en utilisant une boussole. L'activité inclut également la fabri
+ANCIEN (comparaison seulement): lieu=Extérieur ; mois=1,2,3,4,5,6,7,8,9,10,11,12 ; cycles=C3
+AUTRES FICHIERS DU DOSSIER: 
+===== TEXTE INTÉGRAL DE LA FICHE =====
+Livret pédagogique Songe d’une Nuit étoilée
+❚ Identifier les points cardinaux
+On ne peut parler de repérage dans le ciel sans 
+évoquer les points cardinaux. Outre l’étoile polaire 
+qui nous aide à identifier la direction du Nord, il 
+est important d’avoir toujours en tête un certain 
+nombre d’autres indicateurs.
+Le Nord : Il existe deux “types” de nord : le nord 
+magnétique et le nord géographique. Le nord géo-
+graphique, sur l’axe de rotation de la Terre est ce que 
+l’on appelle le pôle Nord. Le nord magnétique est un 
+endroit de la Terre, proche du pôle Nord, situé sur 
+l’axe de symétrie du champ magnétique qui nous 
+entoure. La différence entre le nord magnétique 
+et le nord géographique est appelée déclinaison.
+L’Est : Le lever du Soleil se fait dans la direction de 
+l’Est. Cependant vous remarquerez que ce n’est pas 
+exactement l’Est. En été, le Soleil se lève au Nord-Est. 
+Mais il n’y a pas que le Soleil qui se lève de ce côté. En 
+effet, ce mouvement est dû à la rotation de la Terre 
+sur elle-même. De ce fait, tous les astres se trouvant 
+à l’Est se lèvent. Il est très facile de bien observer ce 
+phénomène au cours d’une soirée d’observation.
+Le Sud : Tournons sur nous-mêmes d’un quart de 
+tour vers la droite. A l’opposé de l’étoile polaire, 
+c’est-à-dire dans la direction du Sud, se passent 
+un tas de choses. Les étoiles se trouvant dans 
+cette direction sont au plus haut de leur course 
+dans le ciel. Lorsqu’elles passent précisément au 
+Sud, elles commencent à redescendre pour aller 
+se coucher. C’est aussi dans cette direction, sur 
+une ligne qui traverse le ciel d’Est en Ouest, que 
+nous pourrons identifier les planètes, la Lune, ou 
+encore le Soleil… A vos cartes ! (ceci n’est valable 
+que dans l’hémisphère Nord).
+L’Ouest : Le coucher de Soleil se fait dans la direc-
+tion de l’Ouest. Cependant, vous remarquerez que 
+ce n’est pas exactement l’Ouest. En été, le Soleil se 
+couche au Nord-Ouest. Il est possible de mettre 
+en évidence un décalage quotidien du coucher 
+du Soleil. Pour ce faire, vous devrez prendre des 
+points de repères précis sur l’horizon.
+❚ Explications
+• Le Soleil “se lève” le matin à l’Est 
+(90° sur une boussole).
+• Il est au Sud à midi (180° sur une boussole).
+• Il “se couche” le soir à l’Ouest 
+(270° sur une boussole)
+• Il ne va jamais au Nord 
+(0° ou 360° sur une boussole).
+Se repérer de nuit 
+avec l’étoile polaire
+Matériel :
+- une carte du ciel ;
+- une lampe (rouge de préférence) ;
+- une boussole (au cas où).
+Toute observation doit débuter par 
+l’identification de points de repères. 
+Le plus facile sera bien sûr , 
+pour commencer, de retrouver les points 
+cardinaux. La connaissance de la grande 
+Ourse sera précieuse pour accomplir une 
+telle démarche ! En effet, grâce à elle, 
+nous pourrons retrouver très facilement 
+sa petite sœur : la Petite Ourse. Il suffit pour 
+cela de reporter cinq fois la distance entre 
+les deux étoiles qui se trouvent à l’opposé 
+de la queue de la Grande Ourse 
+(cf. schéma). On tombe alors sur une étoile 
+bien connue des navigateurs : 
+l’Etoile Polaire. Cette étoile se 
+trouve toujours dans la 
+direction du Nord, ce que vous 
+pourrez vérifier à l’aide 
+d’une boussole. 
+Une fois le Nord repéré, il vous 
+est facile de trouver les autres 
+points cardinaux par déduction. 
+Amusez-vous alors à identifier 
+les constellations et les astres 
+sur les différents horizons, 
+à l’aide de la carte du ciel.
+I 10
+Méthodes pour se 
+repérer de jour
+1- Avec la mousse
+Cette méthode ne fonctionne pas 
+toujours mais mérite tout de même 
+d’être connue : 
+On dit souvent que la mousse pousse au 
+Nord, au pied des arbres. En effet, 
+comme le Soleil ne va jamais au nord, 
+la mousse devrait avoir tendance à 
+pousser plus à l’ombre et du côté plus 
+humide, puisse que le Soleil ne va 
+jamais réchauffer ces côtés. A vrai dire, 
+les endroits où elle pousse dépendent 
+surtout du vent et/ou des coins d’ombre 
+et donc de l’environnement (arbres, 
+roches…). En effet, en général, on 
+trouve plus de mousse dans les endroits 
+orientés “Nord” car il n’y a pas de 
+Soleil, mais ce n’est pas tout le temps le 
+cas…
+2- Avec le Soleil
+Comme nous l’avons vu plus haut, le 
+Soleil se lève à l’Est, se couche à 
+l’Ouest et se trouve au Sud à midi.
+3- Avec une montre
+Voir ci-contre
+Boite à outils 
+astronomique
+Se repérer dans l’espace, les points cardinaux
+N
+Association Française d’Astronomie
+Pour se repérer dans l’espace, le plus simple est 
+encore d’utiliser une boussole. Pourquoi ne pas 
+en construire une ? 
+❚ Matériel
+• une épingle ;
+• un aimant ;
+• un bouchon de liège ;
+• une assiette creuse ;
+• de l’eau.
+Une boussole est constituée d’une aiguille 
+aimantée flottant librement, de façon à indiquer 
+constamment l’axe Nord- Sud (le méridien), quelle 
+que soit la position de la boussole. L’aiguille est 
+attirée par le pôle Nord de cet énorme aimant 
+qu’est la Terre. Dans l’hémisphère Sud, c’est le 
+pôle Sud qui attire l’aiguille.
+❚ Déroulement
+1- A l’aide d’un aimant, magnétiser l’épingle en 
+la frottant sur celle-ci un bon nombre de fois, sur 
+toute sa longueur et toujours dans le même sens. 
+Ce dernier point signifie que l’aimant doit être 
+relevé en bout de course pour revenir en début de 
+course, comme on caresse un chat. Sinon, le chat 
+griffe tout comme l’aiguille ne s’aimante pas.
+2- Découper une rondelle d’un bouchon de liège, 
+dans laquelle on pratiquera une rainure sur tout le 
+diamètre. L’épingle aimantée vient naturellement 
+prendre place dans cette rainure.
+3- Remplir une assiette de liquide : eau, huile…
+4- Poser délicatement le bouchon au centre 
+du liquide. Si le bouchon est bien en liège et 
+non en acier, il flotte. Si l’épingle est conve-
+nablement aimantée, le bouchon tourne 
+doucement jusqu’à ce que l’épingle soit sur 
+le méridien. 
+La pointe indique donc, dorénavant, le Nord… 
+ou le Sud ! (Ce dernier point dépend du pôle de 
+l’aimant que vous avez utilisé).
+La boussole a été inventée au XVe siècle, 
+favorisant ainsi notablement la navigation et 
+les grandes découvertes. Elle se base sur une 
+propriété naturelle de certains métaux, le 
+magnétisme, connu depuis l’Antiquité mais 
+utilisé seulement bien des siècles plus tard.
+1- Avec une boussole
+❚ Matériel
+• une montre.
+❚ Déroulement
+1 - Règler sa montre à aiguille à l’heure
+solaire : en été, la retarder de deux heures et en 
+hiver, d’une heure seulement.
+2 - Viser le Soleil avec la petite aiguille.
+3 - Le Sud se trouve toujours exactement entre 
+la petite aiguille et le midi (le 12) de la montre.
+1 - Retarder la montre de 1h00. La 
+petite aiguille se retrouve alors sur 
+le chiffre 2 (correspondant à 14h).
+2 - Tourner la montre de telle sorte que la 
+petite aiguille, qui est sur le chiffre 2 
+maintenant, se retrouve face au Soleil. 
+Le sud se trouve exactement 
+entre la petite aiguille et le midi, 
+comme sur le dessin.
+Exemple : 
+nous sommes en hiver et il est 15h
+2- Avec sa montre
+Dessins © Corinne Chérel - “Ciel, miroir des cultures” (2007)
+Extrait du livret CMC, p 6-7 “Comment s’orienter avec sa montre”
+S’orienter dans l’espace
+I 10
+❚ Astuces
+Aimanter plusieurs épingles avec plusieurs 
+aimants différents : une sur deux environ sera 
+aimantée dans le bon sens.
+La pointe de l’épingle doit indiquer le Nord. 
+Vérifions notre méridien à l’aide d’une vraie 
+boussole, ou … de l’étoile polaire ! Evitons 
+de poser notre boussole sur une table 
+aux pieds métalliques et éloignons-la en 
+général des objets ferreux.
+❚ En savoir plus
+Pourquoi la Terre est-elle une sorte de “gros 
+aimant” ? Parce que ses couches profondes ne 
+tournent pas tout à fait à la même vitesse ; les 
+frottements engendrent un champ magnétique. 
+Ce phénomène est à ne pas confondre avec la 
+gravité. Ce n’est pas parce que la Terre est un 
+aimant qu’elle nous attire ! Pour cela, il faudrait 
+que nous soyons en fer ! Ce qui nous attire est 
+une autre force : la gravité.
+© Eliane Panchetti
+25
+La magnitude 
+des étoiles
+I 11
+❚ Une échelle de luminosité
+En regardant le ciel, par une nuit sans nuages, nous 
+pouvons observer de quelques dizaines à plus d’un 
+millier d’étoiles et l’on a la curieuse impression 
+qu’elles sont toutes différentes. Certaines sont très 
+lumineuses, d’autres sont de faible éclat, certaines 
+clignotent ou sont colorées.
+Les étoiles les plus lumineuses portent des noms 
+comme Sirius, Véga ou Bételgeuse.
+Pour parler d’une étoile ou la montrer à une autre 
+personne, nous indiquons alors sa position dans 
+le ciel (on peut s’aider des constellations) et sa 
+brillance. 
+L’une des cartes de référence de l’Antiquité (1080 
+étoiles) a été tracée par le célèbre Hipparque au 
+IIe siècle avant notre ère. Pour indiquer l’éclat (ou 
+la brillance) des astres, il a alors défini 6 grandeurs : 
+de la première pour les étoiles les plus lumineuses 
+telles Sirius ou Véga, jusqu’à la sixième pour les 
+étoiles les moins lumineuses. 
+• une différence de 1 magnitude c’est équivalent 
+à 2,5 en éclat ;
+• une différence de 10 magnitudes c’est équivalent 
+à 10 000 en éclat.
+❚ Magnitudes des astres proches
+Allons un peu plus loin dans la définition de 
+la magnitude. Vous avez pu remarquer que 
+certains astres comme les planètes sont par-
+fois plus lumineux que les étoiles : leur magni-
+tude est donc inférieure à 1 voire à 0. On 
+obtient ainsi des magnitudes négatives pour 
+Mars, Vénus, Mercure, Jupiter ou Saturne, 
+de 0 à - 4. Mais il y a encore plus lumineux : 
+La Lune et le Soleil ! 
+Ainsi, le Soleil possède une magnitude apparente 
+négative de - 26, c’est l’astre le plus brillant du 
+ciel, la Pleine Lune possèdant quant à elle une 
+magnitude de - 12. 
+La magnitude limite visuelle est de 6 sous un ciel 
+bien noir. Malheureusement, comme vous pouvez 
+vous en douter, les éclairages urbains de plus en 
+plus nombreux nous permettent difficilement 
+de voir autant d’étoiles à l’oeil nu. Il ne faut donc 
+guère espérer apercevoir des étoiles ayant des 
+magnitudes inférieures à 3 ou à 4 en raison de 
+cette pollution lumineuse : la Voie Lactée est alors 
+invisible mais, même en ville, vous pouvez tout de 
+même voir les principales constellations.
+Soleil 
+-26,7
+Pleine Lune 
+-12,7
+Quartier de Lune 
+-10,2
+Jupiter 
+-1,8
+Saturne 
+-0,2
+Vénus 
+-3,9
+Sirius 
+-1,5
+Véga 
+0,0
+Étoile polaire 
+2,0
+Alkaîd 
+1,9
+Limite pour télescope Ilubble : 30
+Voici un tableau qui permet de connaître 
+la magnitude des principaux astres visibles 
+dans le ciel. Il vous permettra 
+de vous rendre compte des différences 
+de magnitude entre les astres :
+Association Française d’Astronomie
+Un oeil photographique
+Pour présenter notre œil, on pourrait le 
+comparer à un appareil photo : 
+- le boîtier serait le globe oculaire ; 
+- l’objectif serait le cristallin ; 
+- le diaphragme (l’ouverture) serait l’iris ; 
+- la sensibilité (notée iso sur les APN) serait 
+la pupille ;
+- la pellicule (ou capteur sur les numériques) 
+serait la rétine. 
+De même, pour voir de près, nous 
+accomodons, ce qui s’apparenterait à faire 
+une mise au point. 
+Lorsque la lumière rentre dans l’appareil 
+et traverse l’objectif, elle vient imprimer 
+la pellicule. De la même manière, 
+dans notre œil, la lumière traverse 
+le cristallin et va “exciter” les cellules 
+du fond de notre œil, avant que l’image 
+ne soit transmise au cerveau.
+Sclérotique
+Cornée
+Cristallin
+Humeur
+Aqueuse
+Iris
+Corps ciliaire
+Corps Vitré
+Membrane opaque
+Milieu Transparent
+Légende
+Choroïde
+Rétine
+Fovéa
+Nerf Optique
+===== FIN DE LA FICHE =====

@@ -1,0 +1,24 @@
+ID: 1944
+NOM: Inventaires amphibiens
+FICHIER: C:\Users\moina\Dropbox\Animation\Activités v2\Inventaires amphibiens\_DESC_Inventaires amphibiens.txt (1 page(s), 1810 caractères extraits)
+SCAN_A_LIRE_VISUELLEMENT: non
+DESCRIPTION_BASE (tronquée, à ne pas utiliser pour classer): Activité d'inventaire des amphibiens régionaux (salamandres, tritons, crapauds, grenouilles) utilisant diverses méthodes d'observation et de capture. Les participants apprennent à identifier les espèces, leurs périodes d'activité et les protocoles de suivi scientifique (POPAmphibien) tout en respect
+ANCIEN (comparaison seulement): lieu=Extérieur ; mois=1,2,3,4,5 ; cycles=C3
+AUTRES FICHIERS DU DOSSIER: 1_Fiche-technique-SHF_protocole-Virkon_VF3.pdf; Activités amphibiens.docx; Amphibiens et reptiles - Isère_chercher.pdf; Amphibiens et reptiles - Isère_compressed.pdf; Amphibiens et reptiles - Isère_espèces.pdf; Amphibiens et reptiles - espèces.pdf; Amphibiens et reptiles - espèces_compressed.pdf; Inventaires amphibiens.docx; POPAmphibien - triton.pdf; Protocole_POPAmphibien-2025_vf_250130.pdf; amphibiens_methodologie (1).pdf; amphibiens_methodologie.pdf
+===== TEXTE INTÉGRAL DE LA FICHE =====
+Inventaires amphibiens
+Objectifs
+• Découvrir les amphibiens de la région (salamandres, tritons, crapauds, grenouilles) et leurs périodes d'activité.
+• Apprendre les méthodes d'inventaire (recherche à vue, écoute des chants, pêche à l'épuisette, nasses) et la déontologie associée.
+• Contribuer à un suivi d'espèces (protocoles POPAmphibien).
+Description
+Les amphibiens ont des périodes d'activité distinctes : hibernation, migration prénuptiale vers les sites de reproduction, reproduction (chants, accouplements, pontes), puis erratisme postnuptial.
+Conditions favorables : température supérieure à 5 °C pour les amphibiens nocturnes (10 °C pour les diurnes), humidité supérieure à 80 % (idéalement après une pluie légère), vent faible. Éviter gel, forte pluie et vent. Les crapauds migrent dès la tombée de la nuit ; l'optimum d'observation est entre 20 h et 2 h du matin.
+Méthodes d'inventaire
+• Recherche visuelle des adultes, larves et pontes : le jour autour des mares ou en soulevant pierres et souches ; la nuit à la lampe (bonne méthode pour les tritons).
+• Détection des chants.
+• Pêche à l'épuisette ou avec des nasses.
+Déontologie : remettre pierres et souches soulevées exactement au même endroit ; ne pas répéter plus d'une fois par mois cette manipulation ; remettre l'animal capturé à sa place. Un protocole d'hygiène (Société herpétologique de France) permet d'éviter de transmettre des maladies d'un site à l'autre.
+Protocole POPAmphibien « Communauté » : trois sites aquatiques proches dans une même aire, trois passages par an (janvier-février, mars-avril, mai-juin) tous les deux ans, saisie des données sur GeoNature.
+Matériel de base : lampe frontale, épuisettes à maille fine, bacs transparents, thermomètres, carnet de terrain étanche, appareil photo, jumelles, guide d'identification.
+===== FIN DE LA FICHE =====

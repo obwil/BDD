@@ -1,0 +1,69 @@
+ID: 1141
+NOM: Activité pratique pour mesurer son pas et calculer des distances comme une abeille
+FICHIER: C:\Users\moina\Dropbox\Animation\Activités v2\Activité pratique pour mesurer son pas et calculer des distances comme une abeille\_DESC_Activité pratique pour mesurer son pas et calculer des distances comme une abeille.pdf (3 page(s), 3047 caractères extraits)
+SCAN_A_LIRE_VISUELLEMENT: non
+DESCRIPTION_BASE (tronquée, à ne pas utiliser pour classer): Cette activité pratique invite les participants à mesurer la longueur de leur propre pas moyen. Ils utilisent ensuite cette mesure pour estimer des distances dans l'environnement, en s'inspirant de la capacité des abeilles à évaluer les distances pour trouver les fleurs. L'activité inclut également 
+ANCIEN (comparaison seulement): lieu=Intérieur/Extérieur ; mois=1,2,3,4,5,6,7,8,9,10,11,12 ; cycles=C3
+AUTRES FICHIERS DU DOSSIER: 
+===== TEXTE INTÉGRAL DE LA FICHE =====
+MESURES
+TEMPS  +  ÉTAPES  3
+FOURNITURES
+TEMPS  +  ÉTAPES  2
+ÉTAPES  1
+TEMPS  =  TOTAL
+NOMBRE  TOTAL  DE  PAS  ÷  3  =  NOMBRE  MOYEN  DE  PAS
+PACES  D'ABEILLE
+1  À  l'extérieur  ou  dans  un  gymnase,  utilisez  le  ruban  adhésif  de  masquage  pour
+ruban  adhésif  de  
+masquage  mètre  ruban
+Les  abeilles  doivent  pouvoir  évaluer  la  distance  qui  sépare  les  fleurs  de  la  ruche.  Êtes­
+vous  doué  pour  estimer  les  distances ?  Vous  pouvez  vous  améliorer  en  apprenant  à  
+connaître  votre  propre  rythme !
+tracez  une  ligne  d'environ  60  cm  de  large.
+3.  Commencez  par  une  bande  de  ruban  adhésif.  Comptez  le  nombre  
+de  pas  normaux  nécessaires  pour  atteindre  l'autre  bande.  Notez  ce  
+nombre  dans  votre  journal.  Répétez  l'opération  deux  fois.
+Crayon  Bee  
+Journal
+Déroulez  le  ruban  à  mesurer  sur  6  mètres  (20  pieds).  Marquez  ce  point  avec  une  
+autre  bande  de  ruban  adhésif  de  masquage.
+2  Placez  une  extrémité  du  ruban  à  mesurer  sur  la  ligne.  Étirez
+4.  Additionnez  le  nombre  de  pas  effectués  à  chaque  fois.  Divisez  ce  nombre  par  trois  
+pour  obtenir  votre  nombre  moyen  de  pas.
+ND
+ST
+RD
+Machine Translated by Google
+10  TRAJETS  PAR  JOUR  ×  2,4  KM  =  LONGUEUR  TOTALE  PAR  JOUR
+20  PIEDS  ÷  NOMBRE  MOYEN  DE  PAS  =  VOTRE  DISTANCE  DE  PAS  EN  PIEDS
+DISTANCE  DE  VOTRE  PAS  ×  50  PAS  =  LONGUEUR  TOTALE  EN  50  PAS
+6  Pour  utiliser  cette  information,  comptez  le  nombre  de  pas  que  
+vous  faites  entre  deux  endroits.  Par  exemple,  50  pas  de  votre  lit  
+à  la  table  de  la  cuisine.  Multipliez  ce  nombre  par  50.
+5  Divisez  20  (la  distance  en  pieds  que  vous  avez  parcourue)  par
+ESSAYEZ  CECI !  À  l'aide  de  vos  pas,  mesurez  la  distance  entre  deux  points,  comme  
+votre  chaise  et  la  porte,  puis  utilisez  le  mètre  ruban  pour  vérifier  la  précision  de  votre  
+estimation.
+Le  nombre  moyen  de  pas.  Votre  réponse  correspondra  à  la  distance  
+que  vous  parcourez  habituellement  à  chaque  pas  normal.
+Voilà  la  distance  entre  votre  lit  et  la  table.
+Chaque  abeille  ouvrière  butineuse  effectue  environ  10  sorties  de  la  
+ruche  par  jour.  Chaque  sortie  représente  en  moyenne  2,4  km  (1,5  
+mile).  Combien  de  kilomètres  une  abeille  parcourt­elle  en  moyenne  
+chaque  jour ?
+MATHÉMATIQUES  DES  ABEILLES !
+Machine Translated by Google
+PIEDS  EN  21  JOURS
+LONGUEUR  TOTALE  EN  21  JOURS  ×  5  280  PIEDS  PAR  MILE  =  TOTAL
+LONGUEUR  TOTALE  PAR  JOUR  ×  21  JOURS  =  LONGUEUR  TOTALE  EN  21  JOURS
+JOURS
+ÉTAPES  TOTALES  POUR  VOUS
+NOMBRE  TOTAL  DE  PIEDS  EN  21  JOURS  ÷  DISTANCE  DE  MARCHE  EN  PIEDS  =
+Combien  de  kilomètres  parcourt­il  s'il  récolte  du  nectar  pendant  21  
+jours ?
+Si  vous  voulez  vraiment  être  « émerveillé »,  utilisez  la  distance  
+moyenne  de  vos  pas  lors  de  l’activité  Bee  Paces  pour  calculer  
+combien  de  pas  cela  représenterait  pour  vous !
+Machine Translated by Google
+===== FIN DE LA FICHE =====

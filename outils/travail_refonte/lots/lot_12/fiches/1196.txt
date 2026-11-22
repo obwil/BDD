@@ -1,0 +1,57 @@
+ID: 1196
+NOM: Fabriquer une flèche polynésienne
+FICHIER: C:\Users\moina\Dropbox\Animation\Activités v2\Fabriquer une flèche polynésienne\_DESC_Fabriquer une flèche polynésienne.txt (1 page(s), 4917 caractères extraits)
+SCAN_A_LIRE_VISUELLEMENT: non
+DESCRIPTION_BASE (tronquée, à ne pas utiliser pour classer): Les participants fabriquent une flèche en bambou ou noisetier : ils taillent une pointe, réalisent des ailettes en fente et une encoche pour la ficelle du propulseur. La flèche est ensuite lancée à l’aide d’un propulseur à ficelle, technique polynésienne ancestrale.
+ANCIEN (comparaison seulement): lieu=Extérieur ; mois=1,2,3,4,5,6,7,8,9,10,11,12 ; cycles=C2,C3
+AUTRES FICHIERS DU DOSSIER: Fabriquer une flèche polynésienne.mp4
+===== TEXTE INTÉGRAL DE LA FICHE =====
+Voici la description de l'activité pédagogique tirée de la vidéo :
+---
+**Activité : Fabrication d'une flèche polynésienne et initiation au lancer propulsé**
+**Description synthétique :**
+Cette activité propose la fabrication d'une flèche simple à l'aide d'éléments naturels et recyclés. Elle permet de découvrir le principe du propulseur à ficelle, une technique ancienne qui augmente considérablement la portée du projectile. L'activité combine le travail du bois, le découpage et l'assemblage pour créer un objet fonctionnel et ludique.
+**Déroulement étape par étape :**
+1. **Préparation du fût de la flèche :**
+ * Sélectionner une branche droite et robuste (bambou, noisetier, etc.) d'environ 80 cm de long et 1 à 2 cm de diamètre.
+ * À une extrémité, tailler la branche en pointe à l'aide d'un cutter, idéalement du côté du diamètre le plus important pour une meilleure pénétration et stabilité en vol.
+ * À l'autre extrémité (le côté le plus fin), réaliser deux entailles longitudinales parallèles sur environ 15-20 cm avec un cutter, afin de créer une fente où insérer les ailettes. Manipuler le cutter avec la plus grande précaution.
+ * À quelques centimètres des entailles des ailettes, créer une petite encoche en biseau avec une petite scie ou le cutter. Cette encoche servira à loger le nœud de la ficelle du propulseur.
+2. **Fabrication des ailettes :**
+ * Ouvrir une brique de lait vide et propre, ou utiliser une autre matière souple mais rigide (plastique fin, carton glacé).
+ * Découper deux triangles de taille similaire (environ 15-20 cm de base et de hauteur). Un gabarit peut être utilisé pour assurer l'uniformité si plusieurs flèches sont fabriquées.
+ * Sur le premier triangle, faire une fente verticale partant du sommet et allant jusqu'à la moitié.
+ * Sur le second triangle, faire une fente verticale partant de la base et allant jusqu'à la moitié.
+ * Emboîter les deux triangles par leurs fentes pour former une croix.
+3. **Assemblage de la flèche :**
+ * Insérer les ailettes croisées dans la fente préparée sur le fût de la flèche.
+ * Fixer solidement les ailettes au fût avec du scotch transparent ou du ruban adhésif. S'assurer que les ailettes sont bien droites et alignées.
+4. **Préparation du propulseur (la ficelle) :**
+ * Faire un nœud épais à une extrémité d'une ficelle dont la longueur est légèrement inférieure à celle de la flèche. Le nœud doit être suffisamment gros pour ne pas glisser dans l'encoche.
+5. **Lancement de la flèche :**
+ * Positionner le nœud de la ficelle dans l'encoche du fût.
+ * Passer l'autre extrémité de la ficelle autour des doigts (généralement index, majeur et annulaire) de la main qui va propulser la flèche.
+ * Tenir la flèche par son extrémité pointue avec l'autre main, en veillant à ce que la ficelle soit bien tendue.
+ * Tirer la flèche vers l'arrière, puis relâcher brusquement les doigts tenant la ficelle pour projeter la flèche.
+**Matériel nécessaire :**
+* Une branche droite (bambou, noisetier, etc.) d'environ 80 cm.
+* Une ficelle (légèrement plus courte que la branche).
+* Une brique de lait (vide et propre) ou autre matière pour les ailettes.
+* Du scotch transparent.
+* Un cutter (à manipuler par un adulte ou avec une surveillance et des instructions strictes).
+* Un ciseau.
+* Une petite scie (facultatif, un cutter peut suffire pour les branches plus fines).
+**Lieu conseillé :**
+* **Fabrication :** Intérieur ou extérieur abrité.
+* **Lancer :** Extérieur dégagé et sécurisé (grand espace vert, champ, sans présence de personnes ou d'animaux dans la trajectoire de tir).
+**Durée estimée :**
+* **Fabrication :** 45 minutes à 1 heure 30 (variable selon la complexité des coupes et la dextérité).
+* **Pratique des lancers :** 30 minutes et plus.
+**Prolongements ou variantes :**
+* **Exploration des matériaux naturels :** Proposer de trouver la branche idéale dans la nature, en observant les différentes essences d'arbres et leurs propriétés (flexibilité, densité, droit fil).
+* **Création artistique :** Décorer le fût de la flèche et les ailettes avec des motifs, des couleurs ou des éléments naturels (plumes ramassées, feuilles séchées).
+* **Expérimentation scientifique :** Varier la longueur de la flèche, la taille/forme des ailettes ou la tension de la ficelle pour observer et analyser l'impact sur la distance et la précision du lancer. Cela permet d'aborder des notions de physique (aérodynamisme, force, trajectoire).
+* **Jeux et défis :** Organiser des concours de lancer (distance, précision sur une cible au sol ou verticale) dans un espace sécurisé.
+* **Dimension culturelle :** Rechercher l'origine et les usages des flèches polynésiennes ou d'autres types de propulseurs traditionnels (atlatl, lance-pierre) à travers le monde.
+* **Sécurité renforcée :** Insister sur les règles de sécurité, notamment ne jamais viser une personne, un animal ou un objet fragile, et toujours s'assurer que la zone de lancer est libre.
+===== FIN DE LA FICHE =====

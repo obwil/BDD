@@ -1,0 +1,10 @@
+ID: 545
+NOM: Collectionner des turricules
+FICHIER: C:\Users\moina\Dropbox\Animation\Activités v2\Collectionner des turricules\_DESC_Collectionner des turricules.png (0 page(s), 0 caractères extraits)
+SCAN_A_LIRE_VISUELLEMENT: OUI
+DESCRIPTION_BASE (tronquée, à ne pas utiliser pour classer): Cette activité invite à partir à la recherche de turricules, les petites déjections des vers de terre, visibles à la surface du sol. Les participants apprennent à les repérer, à les observer et éventuellement à les photographier ou les collecter pour une exposition. L'activité inclut une étape de cl
+ANCIEN (comparaison seulement): lieu=Extérieur ; mois=3,4,5,6,7,8,9,10,11 ; cycles=C1,C2,C3
+AUTRES FICHIERS DU DOSSIER: 
+===== TEXTE INTÉGRAL DE LA FICHE =====
+
+===== FIN DE LA FICHE =====

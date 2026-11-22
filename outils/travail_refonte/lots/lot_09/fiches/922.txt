@@ -1,0 +1,40 @@
+ID: 922
+NOM: Blind test des animaux
+FICHIER: C:\Users\moina\Dropbox\Animation\Activités v2\Blind test des animaux\_DESC_Blind test des animaux.txt (1 page(s), 1061 caractères extraits)
+SCAN_A_LIRE_VISUELLEMENT: non
+DESCRIPTION_BASE (tronquée, à ne pas utiliser pour classer): Cette activité propose un blind test où les participants doivent identifier différents animaux par leurs cris et chants. Des variantes sont possibles, incluant l'utilisation de photos d'animaux ou un format de jeu de bingo par équipes. L'activité peut être adaptée pour différents cycles scolaires.
+ANCIEN (comparaison seulement): lieu=Intérieur/Extérieur ; mois=1,2,3,4,5,6,7,8,9,10,11,12 ; cycles=C1,C2,C3
+AUTRES FICHIERS DU DOSSIER: Adobe Premiere Pro Auto-Save; Blind test animaux.prproj; Cycle 1; Présentation1.pptx; alouette des champs.jpg; alouette_des_champs.mp3; belette d'europe.jpg; belette_deurope.mp3; bison d'europe.jpg; bison_deurope.mp3; blaireau européen.jpg; blaireau_europeen.mp3; bouvreuil pivoine.jpg; bouvreuil_pivoine.mp3; canard colvert.jpg
+===== TEXTE INTÉGRAL DE LA FICHE =====
+On présente les cris des différents animaux du jeu.
+Possibilité de faire individuel ou en équipe.
+Cycle 2 : On affiche les photos des animaux au tableau (vidéo projecteur), chaque enfant a un aimant différent, et doit placer son aimant au tableau .
+Cycle 3 : On fait juste écouter le chant et c'est à celui qui trouve le plus vite.
+On peut aussi avoir des équipes et donner à chaque équipe les photos des animaux, et ils doivent brandir la bonne image.
+Possibilité de transformer ça sous la forme d'un bingo, quand une équipe a bon elle coche la case de l'espèce et quand elle a complété une ligne ou une colonne elle a gagné. Les enfants placent eux-même les cartes au début pour faire la grille.
+alouette des champs
+canard colvert
+chevreuil
+blaireau
+gelinotte des bois
+tourterelle des bois
+renard roux
+chat sauvage
+cerf élaphe
+mésange charbonnière
+merle noir
+hérisson commun
+hibou grand duc
+loriot d'europe
+coucou gris
+geai des chênes
+héron cendré
+cygne tuberculé
+belette
+écureuil roux
+lièvre d'europe
+castor d'europe
+faucon pélerin
+bouvreuil pivoine
+sanglier
+===== FIN DE LA FICHE =====

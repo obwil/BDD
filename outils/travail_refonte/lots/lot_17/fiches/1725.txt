@@ -1,0 +1,18 @@
+ID: 1725
+NOM: jeu de la traversée de rivière avec la pieuvre
+FICHIER: C:\Users\moina\Dropbox\Animation\Activités v2\jeu de la traversée de rivière avec la pieuvre\_DESC_jeu de la traversée de rivière avec la pieuvre.txt (1 page(s), 670 caractères extraits)
+SCAN_A_LIRE_VISUELLEMENT: non
+DESCRIPTION_BASE (tronquée, à ne pas utiliser pour classer): Jeu dynamique collectif où une pieuvre (joueur avec ballon) doit toucher les baigneurs qui traversent une rivière imaginaire. Les joueurs touchés deviennent des bras immobiles de la pieuvre et l'aident à attraper les autres. Le jeu continue jusqu'à ce que tous les joueurs soient capturés.
+ANCIEN (comparaison seulement): lieu=Extérieur ; mois=1,2,3,4,5,6,7,8,9,10,11,12 ; cycles=C1,C2,C3
+AUTRES FICHIERS DU DOSSIER: 
+===== TEXTE INTÉGRAL DE LA FICHE =====
+NOM : Octopus
+CATÉGORIE : Jeux dynamiques
+ÂGE : Tout âge
+LIEU : Extérieur
+PARTICIPANTS : 10 à 15
+MATÉRIEL : Un ballon
+DÉROULEMENT :
+Le terrain est divisé en deux comme une rivière. Sur la berge, les baigneurs attendent. Dans « l'eau », la pieuvre munie d'un ballon se prépare. Sa mission est de toucher les baigneurs qui vont rejoindre l'autre rive avec le ballon. Une fois touchés, les baigneurs restent où ils sont, deviennent les bras de la pieuvre et, sans possibilité de se déplacer, peuvent toucher de leurs bras les autres baigneurs qui traversent.
+À chaque traversée, c'est la pieuvre qui annonce le départ des baigneurs en disant : « tout le monde dans l'eau ».
+===== FIN DE LA FICHE =====

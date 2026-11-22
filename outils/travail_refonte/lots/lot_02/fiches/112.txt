@@ -1,0 +1,93 @@
+ID: 112
+NOM: Mon ami l'arbre - retrouver un arbre sans le voir
+FICHIER: C:\Users\moina\Dropbox\Animation\Activités v2\Mon ami l'arbre - retrouver un arbre sans le voir\_DESC_Choisir son arbre les yeux fermés pour le découvrir par le toucher.pdf (2 page(s), 2538 caractères extraits)
+SCAN_A_LIRE_VISUELLEMENT: non
+DESCRIPTION_BASE (tronquée, à ne pas utiliser pour classer): Cette activité invite les participants à former des binômes, où l'un des partenaires a les yeux bandés et est guidé vers un arbre. La personne aux yeux bandés explore l'arbre par le toucher et les autres sens, percevant ses caractéristiques uniques (écorce, mousse, racines). Elle est ensuite ramenée
+ANCIEN (comparaison seulement): lieu=Extérieur ; mois=1,2,3,4,5,6,7,8,9,10,11,12 ; cycles=C1,C2,C3
+AUTRES FICHIERS DU DOSSIER: Guide animateur - Mon ami l'arbre - retrouver un arbre sans le voir.pdf
+===== TEXTE INTÉGRAL DE LA FICHE =====
+MATÉRIEL
+DÉCOUVRIR L’ARBRE PAR LE TOUCHER
+« DÉNICHER SON ARBRE »
+30 min
+- Cache Yeux 
+INTRODUCTION: 
+Demander aux enfants « À quoi servent vos mains ?". Les réponses les plus probables 
+vont être « prendre des objets », « mettre des chaussures » « dire au revoir », ... Le 
+toucher ne sera pas évoqué. Commencer à parler du toucher et des arbres, puis créer le 
+lien entre les deux. 
+DÉROULEMENT DE L'ACTIVITÉ: 
+- Mettre les enfants deux par deux et leur donner un cache yeux. 
+- Masquer les yeux d'un des enfants, l'autre le guide et l'emmène toucher un arbre. 
+- L'enfant aux yeux bandés dispose d'un moment pour explorer et « rencontrer » l'arbre 
+(l'écorce est-elle lisse ou rugueuse, avec de la mousse, du lichen, les branches sont-elles 
+basses, avec des feuilles ou des aiguilles? ... ). 
+- L'autre enfant le ramene au point de départ, le désoriente un peu. 
+- L'enfant enlève le cache yeux et doit retrouver son arbre. 
+- Inverser les rôles. 
+POUR ALLER PLUS LOIN: 
+Le jeu peut être transformé en fil d'Ariane. Un parcours est alors mis en place à l'aide 
+d'une corde entre différents arbres. L'enfant est seul et s'aide de la corde pour découvrir 
+les arbres. 
+aO 
+aO cO 
+oO 
+E:J> 
+TOUCHER 
+> 
+DÉCOUVRIR FAGÈRE PAR LE 
+« DÉNICHER SON 
+ARBRE 
+ARDR 
+MATÉRIEL 
+- Cache Yeux 
+INTRODUCTION : 
+Demander aux enfants « À quoi servent vos mains ?". Les réponses les plus probables 
+vont être « prendre des objets », « mettre des chaussures » « dire au revoir »,.… Le 
+toucher ne sera pas évoqué. Commencer à parler du toucher et des arbres, puis créer le 
+lien entre les deux. 
+DÉROULEMENT DE L'ACTIVITÉ : 
+- Mettre les enfants deux par deux et leur donner un cache yeux. 
+- Masquer les yeux d’un des enfants, l’autre le guide et l'emmène toucher un arbre. 
+- L'enfant aux yeux bandés dispose d’un moment pour explorer et « rencontrer » l’arbre 
+(l'écorce est-elle lisse ou rugueuse, avec de la mousse, du lichen, les branches sont-elles 
+basses, avec des feuilles ou des aiguilles ?...). 
+- l’autre enfant le ramene au point de départ, le désoriente un peu. 
+- L'enfant enlève le cache yeux et doit retrouver son arbre. 
+- Inverser les rôles. 
+POUR ALLER PLUS LOIN : 
+Le jeu peut être transformé en fil d'Ariane. Un parcours est alors mis en place à l’aide 
+d’une corde entre différents arbres. L'enfant est seul et s’aide de la corde pour découvrir 
+les arbres. 
+DÉCOUVERTE SENSORIELLE
+,0 
+,,,, 
+,o 
+,c-, ,,,, -
+-
+'I;;, 
+0 ,,,,, 
+39 
+[Ldbl] 
+c=dl 
+c=dl 
+[Ldbl] 
+= 
+~ 
+g 
+~ 
+~ 
+[Ldbl] 
+~ 
+[Ldbl] 
+~ 
+~ 
+[Ldbl] 
+~ 
+~ 
+g 
+~ 
+'[Ldbl] 
+~ 
+39
+===== FIN DE LA FICHE =====

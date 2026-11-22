@@ -1,0 +1,51 @@
+ID: 968
+NOM: Fabriquer un moulin à vent
+FICHIER: C:\Users\moina\Dropbox\Animation\Activités v2\Fabriquer un moulin à vent\_DESC_Fabriquer un moulin à vent.txt (1 page(s), 5126 caractères extraits)
+SCAN_A_LIRE_VISUELLEMENT: non
+DESCRIPTION_BASE (tronquée, à ne pas utiliser pour classer): Les participants fabriquent un moulin à vent durable à partir de rhodoïd ou plastique recyclé découpé en carré, monti sur un axe en bambou avec un roulement en bouchon. Le moulin tourne au vent et peut être décoré.
+ANCIEN (comparaison seulement): lieu=Intérieur/Extérieur ; mois=1,2,3,4,5,6,7,8,9,10,11,12 ; cycles=C2,C3
+AUTRES FICHIERS DU DOSSIER: Fabriquer un moulin à vent.mp4
+===== TEXTE INTÉGRAL DE LA FICHE =====
+Voici une description de l'activité pédagogique "Fabriquer un moulin à vent" basée sur la vidéo :
+---
+**Description synthétique de l'activité**
+Cette activité propose la fabrication d'un moulin à vent durable à partir de matériaux résistants et recyclés. Elle permet aux participants de développer leurs compétences manuelles, de comprendre les principes simples de l'énergie éolienne et d'explorer la décoration artistique. Le produit final est un objet solide et esthétique, valorisant le travail réalisé.
+**Déroulement étape par étape**
+**Préparation (par l'animateur, en amont de l'atelier) :**
+1. **Création du gabarit :** Réaliser un gabarit carré (par exemple, 21x21 cm) dans un matériau rigide (isorel, carton épais). Tracer les diagonales et marquer les points de coupe à environ 1/5ème de la distance du centre à chaque coin. Marquer également le point central pour le perçage et les quatre points aux coins (un sur deux) pour le poinçonnage.
+2. **Pré-découpe des matériaux :** Découper des carrés (par exemple, 21x21 cm) de rhodoïd (ou de couvertures de dossiers en plastique épais) pour chaque participant.
+3. **Préparation des axes :** Couper des tuteurs en bambou (ou des bâtons robustes) à la longueur souhaitée. Couper des morceaux de fil de métal (type fil d'étendoir ou fil de fer fin) et plier une extrémité à 90 degrés.
+4. **Préparation des "roulements" :** Percer le centre de bouchons en plastique ou de perles en bois.
+**Étapes de fabrication (avec les participants) :**
+1. **Découpe et traçage :** Utiliser le gabarit pour découper les carrés de rhodoïd et tracer les diagonales sur le matériau.
+2. **Coupes des diagonales :** Couper le long des diagonales tracées depuis les coins, en s'arrêtant aux marques de coupe pré-établies (laissant une petite zone centrale intacte).
+3. **Perçage et poinçonnage :** Percer un trou au centre de la feuille de rhodoïd (avec une perceuse manuelle ou électrique pour l'animateur, ou un poinçon et marteau sur une planche en bois). Poinçonner un trou sur l'un des angles de chaque pale (un angle sur deux, par exemple un sur deux depuis le centre si on regarde les 4 pâles du futur moulin).
+4. **Assemblage de l'axe et des butées :** Coller un bouchon en plastique ou une perle en bois sur l'extrémité pliée à 90° du fil de métal, en utilisant un pistolet à colle chaude.
+5. **Montage des pales :** Passer l'extrémité non pliée du fil de métal à travers le trou central du carré de rhodoïd, puis à travers les quatre trous poinçonnés sur les pales (en les ramenant vers le centre). Laisser un léger jeu pour que les pales puissent tourner librement.
+6. **Fixation des pales :** Placer une deuxième perle en bois ou bouchon en plastique sur le fil après les pales, puis insérer l'extrémité du fil dans l'axe en bambou. Fixer solidement le fil à l'intérieur du bambou, par exemple en le coudant ou en le collant.
+7. **Décoration :** Décorer les pales du moulin à vent avec des marqueurs permanents (Posca, etc.). Les participants peuvent expérimenter avec les couleurs, les motifs ou les effets d'optique (par exemple, dessiner en jaune sur une face et en bleu sur l'autre pour obtenir du vert en rotation).
+**Matériel nécessaire**
+* Plaques de rhodoïd ou couvertures de dossiers en plastique (format A4 ou 21x21 cm).
+* Tuteurs en bambou (environ 30-50 cm par moulin).
+* Fil de métal fin (type fil d'étendoir).
+* Perles en bois ou bouchons de bouteilles en plastique (2 par moulin).
+* **Outils (principalement pour l'animateur ou avec supervision)** :
+ * Cutter ou ciseaux robustes.
+ * Gabarit de découpe (isorel ou carton épais avec marquages).
+ * Perceuse avec foret fin (pour le centre) et/ou poinçon à cuir et marteau (pour les trous des pales).
+ * Pince coupante.
+ * Pince plate.
+ * Pistolet à colle chaude et recharges.
+ * Mètre ou règle.
+ * Marqueurs permanents (Posca ou similaires) de différentes couleurs.
+ * Planche de protection pour la découpe et le poinçonnage.
+**Lieu conseillé**
+Cette activité peut être réalisée **en intérieur** pour la découpe, l'assemblage et la décoration, et **en extérieur** pour tester les moulins à vent et observer leur fonctionnement.
+**Durée estimée**
+Environ 1h30 à 2h, en fonction du niveau d'autonomie des participants et du degré de préparation des matériaux en amont par l'animateur. La partie décoration peut être étendue.
+**Prolongements ou variantes**
+* **Exploration des couleurs :** Discuter de la façon dont les couleurs se mélangent lors de la rotation rapide (par exemple, le jaune et le bleu donnent du vert).
+* **Observation du vent :** Placer les moulins à différents endroits pour observer comment la force et la direction du vent les affectent. Introduire des notions simples de météorologie.
+* **Créativité :** Encourager les participants à créer des motifs originaux, des effets de spirale, ou à ajouter d'autres éléments décoratifs (rubans, plumes, etc.) pour personnaliser leur moulin.
+* **Matériaux naturels :** Expérimenter avec des matériaux plus naturels pour les pales (feuilles rigides, écorce fine) ou l'axe (branche fine), pour une version plus "nature" si la durabilité n'est pas la priorité.
+===== FIN DE LA FICHE =====

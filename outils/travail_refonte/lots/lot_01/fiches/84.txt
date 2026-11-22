@@ -1,0 +1,13 @@
+ID: 84
+NOM: Jeu coopératif de l’oiseau silencieux enchanteur
+FICHIER: C:\Users\moina\Dropbox\Animation\Activités v2\Jeu coopératif de l’oiseau silencieux enchanteur\_DESC_infos.txt (1 page(s), 964 caractères extraits)
+SCAN_A_LIRE_VISUELLEMENT: non
+DESCRIPTION_BASE (tronquée, à ne pas utiliser pour classer): Les participants, les yeux fermés et sans parler, se déplacent dans un espace limité pour trouver un "oiseau silencieux" (une personne désignée par l'animateur qui reste muette). Lorsqu'un participant le trouve, il le prend par la main et rejoint l'équipe des "oiseaux silencieux", ouvrant les yeux à
+ANCIEN (comparaison seulement): lieu=Intérieur/Extérieur ; mois=1,2,3,4,5,6,7,8,9,10,11,12 ; cycles=C1,C2,C3
+AUTRES FICHIERS DU DOSSIER: 
+===== TEXTE INTÉGRAL DE LA FICHE =====
+L’oiseau silencieux enchanteur / cui-cui 
+Tout âge / extérieur ou intérieur / 8-20 participants 
+Déroulement: 
+Ce jeu se déroule sans paroles. Tous les participants ont les yeux fermés. Ils se déplacent seuls dans un espace limité à la recherche d’un oiseau extraordinaire. Quand ils rencontrent quelqu’un, ils disent «cui-cui». Si celui-ci répond «cui-cui», ils continuent leur recherche, car cet oiseau extraordinaire est silencieux. En fait, il s’agit d’une personne désignée par l’animateur, elle restera les yeux ouverts et muette devant toute interpellation. Lorsque quelqu’un a rencontré «l’oiseau qui ne répond pas», il le prend par la main, ouvre les yeux et devient lui aussi un mystérieux et merveilleux oiseau silencieux. Le jeu se termine lorsque tout le groupe forme une grande chaîne dans un silence total. Consignes particulières: Le terrain est bien limité et sécurisant. Une musique classique à bas volume peut rendre le jeu encore plus poétique.
+===== FIN DE LA FICHE =====

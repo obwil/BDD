@@ -1,0 +1,10 @@
+ID: 238
+NOM: Nommer les plantes et animaux observés (ou leur traces)
+FICHIER: C:\Users\moina\Dropbox\Animation\Activités v2\Nommer les plantes et animaux observés (ou leur traces)\_DESC_Capture d'écran 2025-04-25 201925.png (0 page(s), 0 caractères extraits)
+SCAN_A_LIRE_VISUELLEMENT: OUI
+DESCRIPTION_BASE (tronquée, à ne pas utiliser pour classer): Les participants choisissent un lieu où deux environnements se rejoignent (un écotone) pour trouver une grande variété de plantes et d'animaux. Ils marquent des stations numérotées le long d'un sentier et attribuent des noms créatifs aux êtres vivants ou à leurs traces, en se basant sur leurs caract
+ANCIEN (comparaison seulement): lieu=Extérieur ; mois=1,2,3,4,5,6,7,8,9,10,11,12 ; cycles=C1,C2,C3
+AUTRES FICHIERS DU DOSSIER: 
+===== TEXTE INTÉGRAL DE LA FICHE =====
+
+===== FIN DE LA FICHE =====

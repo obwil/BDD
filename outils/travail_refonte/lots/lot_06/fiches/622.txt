@@ -1,0 +1,59 @@
+ID: 622
+NOM: Mélanges dans l'eau
+FICHIER: C:\Users\moina\Dropbox\Animation\Activités v2\Mélanges dans l'eau\_DESC_Le cycle de l_eau - séance 2.pdf (1 page(s), 1591 caractères extraits)
+SCAN_A_LIRE_VISUELLEMENT: non
+DESCRIPTION_BASE (tronquée, à ne pas utiliser pour classer): Les participants testent le comportement de diverses matières (solides et liquides) dans l'eau afin d'observer les phénomènes de dissolution, de miscibilité ou de décantation. Ils enregistrent leurs observations pour comprendre les propriétés des mélanges. L'activité est complétée par des exercices 
+ANCIEN (comparaison seulement): lieu=Intérieur ; mois=1,2,3,4,5,6,7,8,9,10,11,12 ; cycles=C2,C3
+AUTRES FICHIERS DU DOSSIER: 
+===== TEXTE INTÉGRAL DE LA FICHE =====
+FICHE SEANCE ANIMATION 
+Centre de Plein Air de Villeurbanne/Chamagnieu
+Intitulé de la séance : comprendre les propriétés relatives aux mélanges des matières
+Niveau/Age
+cycle 3
+Effectif par séance
+classe entière
+Lieu
+Durée de la séance
+1 H
+Objectifs de la séance
+-
+apprendre à distinguer une saleté soluble, insoluble, un liquide miscible, non miscible
+-
+enrichir le vocabulaire scientifique
+Déroulement
+Le médiateur propose de tester différentes matières dans l’eau pour voir 
+comment elles se comportent. 
+Chaque groupe d’élèves reçoit 8 petits pots en verre qu’ils remplissent 
+d’eau du robinet. Ils peuvent alors ajouter à l’eau différentes matières 
+(apporter par le médiateur et mis au centre pour que chaque groupe 
+puisse se servir). 
+Les élèves veuillent à écrire ce qu’ils mélangent à l’eau et le 
+comportement de chaque mélange ( si cela colore l’eau..) sur le 
+document élève salir l’eau. 
+Enfin vient la mise en commun. Chaque groupe explique ce qu’il a 
+remarqué. Le médiateur peut alors ajouter les notions suivantes : 
+• les saletés qui colorent l’eau ou qu’on ne voit plus sont DISSOUTES, on 
+dit qu’elles sont SOLUBLES.
+• les saletés qui ne se mélangent pas sont INSOLUBLES.
+• les saletés qui tombent au fond se DECANTENT
+• les liquides qui se mélangent à l’eau sont MISCIBLES.
+• ceux qui ne se mélangent pas, comme l’huile, sont non miscibles. 
+Matériel 
+• 8 petits pots en verre par 
+groupe 
+• sel
+• terre
+• cailloux
+• huile
+• sirop
+• savon
+• bois
+• café
+• vinaigre blanc
+Encadrement requis
+Aménagement 
+(espace-installation)
+• les enfants sont répartis 
+en petits groupes
+===== FIN DE LA FICHE =====

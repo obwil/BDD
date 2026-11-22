@@ -1,0 +1,29 @@
+ID: 105
+NOM: Jeu surprise  les chaises
+FICHIER: C:\Users\moina\Dropbox\Animation\Activités v2\Jeu surprise  les chaises\_DESC_Jeu surprise  les chaises.txt (1 page(s), 795 caractères extraits)
+SCAN_A_LIRE_VISUELLEMENT: non
+DESCRIPTION_BASE (tronquée, à ne pas utiliser pour classer): Cette activité est un jeu de groupe stimulant la coopération où 3 à 5 sous-groupes de 4 personnes reçoivent chacun une instruction secrète concernant la disposition de chaises. Les groupes doivent exécuter leurs consignes simultanément, ce qui entraîne des interactions et des situations imprévues. U
+ANCIEN (comparaison seulement): lieu=Intérieur ; mois=1,2,3,4,5,6,7,8,9,10,11,12 ; cycles=C3
+AUTRES FICHIERS DU DOSSIER: 
+===== TEXTE INTÉGRAL DE LA FICHE =====
+L e s c h a i s e s
+12-25 pax > 15-30 min. > Débriefing !!!
+Placez 4 chaises au milieu de la pièce et séparez
+les joueurs en 3 à 5 groupes de 4 personnes, selon
+le nombre de participants. Chaque groupe reçoit
+une feuille avec une instruction qu’ils doivent
+suivre, sans la montrer aux autres groupes. Voici
+un exemple d’instructions :
+• Placez les chaises en cercle
+• Déplacez les chaises dans une autre pièce (ou
+simplement hors de la pièce)
+• Chaque membre de votre groupe doit s’asseoir
+sur une chaise
+• Faites en sorte que les chaises ne soient jamais
+en face les unes des autres
+Sur ordre de l’animateur, tous les groupes
+commencent en même temps. Référez-vous au
+paragraphe principal à la fin du chapitre pour
+plus d’informations concernant la logique et le
+déroulement de ce type de jeu !
+===== FIN DE LA FICHE =====

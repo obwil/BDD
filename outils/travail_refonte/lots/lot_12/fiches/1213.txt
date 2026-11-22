@@ -1,0 +1,30 @@
+ID: 1213
+NOM: Faire une arche de pierre
+FICHIER: C:\Users\moina\Dropbox\Animation\Activités v2\Faire une arche de pierre\_DESC_Faire une arche de pierre.txt (1 page(s), 3170 caractères extraits)
+SCAN_A_LIRE_VISUELLEMENT: non
+DESCRIPTION_BASE (tronquée, à ne pas utiliser pour classer): Les participants construisent une arche de pierre en équilibre sans liant : ils sélectionnent des pierres trapézoïdales, érigent deux piliers puis courbent progressivement les rangées vers le centre jusqu’à la pose de la clé de voûte. L’activité développe la patience et la compréhension de la statiq
+ANCIEN (comparaison seulement): lieu=Extérieur ; mois=1,2,3,4,5,6,7,8,9,10,11,12 ; cycles=C2,C3
+AUTRES FICHIERS DU DOSSIER: Faire une arche de pierre.mp4
+===== TEXTE INTÉGRAL DE LA FICHE =====
+Voici une description de l'activité pédagogique "Faire une arche de pierre" :
+**Description de l'activité :**
+Cette activité invite à construire une arche de pierre en équilibre, sans aucun liant. Elle permet d'explorer les principes de la statique, de l'équilibre et de la résistance des matériaux naturels. L'assemblage minutieux des pierres développe la patience, la concentration et la dextérité.
+**Déroulement étape par étape :**
+1. **Recherche des pierres :** Rechercher des pierres de formes variées, en privilégiant celles dont la forme s'apparente à un trapèze ou une "clé de voûte", c'est-à-dire plus larges à une extrémité et plus fines à l'autre. Il est essentiel de prendre le temps de bien choisir les pierres adaptées.
+2. **Mise en place des piliers :** Identifier deux supports stables (rochers, grosses pierres) qui serviront de base aux extrémités de l'arche. Commencer à ériger une colonne de pierres sur chaque support, en veillant à ce que la base soit bien stable et que chaque pierre soit solidement posée sans bouger.
+3. **Construction de la courbe :** En utilisant les pierres de forme trapézoïdale, les placer en les inclinant progressivement vers le centre de l'espace à franchir. Chaque pierre doit s'appuyer sur la précédente, créant ainsi une courbe stable. Ajuster délicatement la position de chaque pierre jusqu'à trouver le point d'équilibre maximal.
+4. **Pose de la clé de voûte :** Lorsque les deux côtés de l'arche se rejoignent, insérer une ou plusieurs pierres au sommet pour verrouiller la structure et répartir les forces de compression, rendant l'arche autonome. Cette étape demande une grande précision et patience.
+5. **Vérification de la stabilité :** Retirer les mains avec précaution pour vérifier que l'arche tient seule en équilibre.
+**Matériel nécessaire :**
+* Des pierres de formes variées, de préférence de taille moyenne et avec des faces biseautées ou trapézoïdales.
+* (Optionnel pour une variante) : De la terre ou du sable pour créer un support temporaire.
+**Lieu conseillé :**
+Extérieur, dans un environnement minéral riche en pierres de différentes tailles et formes, comme un lit de rivière asséché, une carrière, une zone rocailleuse ou un chemin caillouteux.
+**Durée estimée :**
+Environ 1h à 2h, variable selon la complexité de l'arche souhaitée et la disponibilité des pierres.
+**Prolongements ou variantes :**
+* **Travail collaboratif :** L'activité est idéale pour le travail en équipe. Une ou plusieurs personnes peuvent tenir les pierres tandis que d'autres positionnent les suivantes, favorisant la communication et la résolution de problèmes en groupe.
+* **Support de terre :** Pour les débuts ou des structures plus ambitieuses, construire l'arche sur un monticule de terre ou de sable. Une fois toutes les pierres en place, retirer délicatement la terre sous l'arche pour voir si elle tient seule.
+* **Création artistique :** Utiliser les arches comme éléments de "land art" en les intégrant dans le paysage ou en créant plusieurs arches de tailles et formes différentes.
+* **Défis de complexité :** Expérimenter avec des arches plus grandes, plus hautes ou des formes plus complexes (tunnels, ponts).
+===== FIN DE LA FICHE =====

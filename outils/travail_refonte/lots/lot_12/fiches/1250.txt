@@ -1,0 +1,58 @@
+ID: 1250
+NOM: Porte plat - savon en vannerie
+FICHIER: C:\Users\moina\Dropbox\Animation\Activités v2\Porte plat - savon en vannerie\_DESC_Porte plat - savon en vannerie.txt (1 page(s), 4607 caractères extraits)
+SCAN_A_LIRE_VISUELLEMENT: non
+DESCRIPTION_BASE (tronquée, à ne pas utiliser pour classer): Les participants fabriquent un support circulaire en osier (porte-savon ou dessous-de-plat) selon la technique du fond catalan : formation d’un cercle de base en osier, insertion de baguettes radiales et tressage de tiges de remplissage jusqu’à couvrir l’intérieur.
+ANCIEN (comparaison seulement): lieu=Intérieur/Extérieur ; mois=1,2,3,4,5,6,7,8,9,10,11,12 ; cycles=C2,C3
+AUTRES FICHIERS DU DOSSIER: Porte plat - savon en vannerie.mp4
+===== TEXTE INTÉGRAL DE LA FICHE =====
+Voici la description de l'activité pédagogique nature "Tressage d'un support en osier (porte-savon ou dessous-de-plat)" :
+**Description synthétique de l'activité :**
+Cette activité propose une initiation à la vannerie en osier. Elle permet de fabriquer un objet utilitaire circulaire, comme un porte-savon ou un dessous-de-plat, en utilisant la technique du fond catalan. Les participants apprendront à préparer et manipuler l'osier pour créer une structure tressée à partir de matériaux naturels.
+**Déroulement étape par étape :**
+1. **Préparation de l'osier :**
+ * Utiliser de l'osier brut ou blanc, préalablement séché, trempé (pour le rendre souple) et essuyé.
+2. **Formation du cercle de base :**
+ * Prendre deux tiges d'osier de 5 mm de diamètre et d'environ 1 mètre de long.
+ * À l'aide d'un bol, donner une forme arrondie aux tiges pour faciliter leur courbure et éviter qu'elles ne se cassent ou se plient de manière anguleuse.
+ * Enrouler les deux tiges l'une sur l'autre pour former un cercle de 14 cm de diamètre (ou la taille souhaitée). Faire plusieurs tours pour solidifier.
+ * Tailler les extrémités qui dépassent pour obtenir un cercle propre.
+3. **Installation de la structure centrale :**
+ * Insérer quatre bâtons d'osier de 5 mm de diamètre et d'environ 18 cm de long à l'intérieur du cercle de base. Les disposer de manière à former un croisement (deux bâtons parallèles, deux autres perpendiculaires aux premiers), assurant ainsi une bonne tenue.
+4. **Tressage de remplissage :**
+ * Prendre les tiges d'osier de remplissage (environ 26 tiges de 4/5 mm de diamètre et 80 cm de long).
+ * Commencer le tressage en faisant glisser la première tige sous et sur les bâtons centraux et le cercle de base, en allant du centre vers l'extérieur. Utiliser les bases des tiges (la partie la plus épaisse) pour augmenter la solidité.
+ * Continuer l'opération avec les autres tiges, en tressant alternativement sous et sur les éléments existants, jusqu'à remplir l'espace à l'intérieur du cercle.
+ * Tasser régulièrement le tressage et redresser les tiges si besoin pour maintenir la forme et la compacité de l'ouvrage.
+5. **Finitions :**
+ * Tailler les extrémités des tiges de remplissage le long du bord extérieur du cercle de base.
+ * Tailler également les extrémités des bâtons centraux qui dépassent du tressage.
+6. **Ajouts post-séchage (optionnel) :**
+ * Après quelques jours de séchage, si l'osier se rétracte et que le tressage prend du jeu, il est possible de rajouter 4 à 6 petites tiges d'osier (4/5 mm de diamètre, 20 cm de long) au centre pour le densifier.
+7. **Solidification (optionnel) :**
+ * Pour une meilleure tenue de l'ouvrage, appliquer quelques gouttes de colle à bois aux quatre endroits où les bâtons centraux se croisent et sont liés par le tressage.
+**Matériel nécessaire :**
+* **Osier :**
+ * Pour le cercle de base : 2 tiges Ø 5 mm, 1 m de long chacune.
+ * Pour la structure centrale : 4 bâtons Ø 5 mm, 18 cm de long chacun.
+ * Pour le remplissage : environ 26 tiges Ø 4/5 mm, 80 cm de long chacune.
+ * (Optionnel) Pour ajustement après séchage : 4 à 6 tiges Ø 4/5 mm, 20 cm de long.
+* **Outils :**
+ * Un bol (pour aider à arrondir l'osier).
+ * Un sécateur (pour tailler l'osier).
+ * (Optionnel) Colle à bois.
+* **Autre :**
+ * Une bassine d'eau pour le trempage de l'osier.
+ * Des chiffons pour essuyer l'osier.
+**Lieu conseillé :**
+Les deux : la récolte et le trempage de l'osier peuvent se faire en extérieur, tandis que le tressage peut être réalisé confortablement en intérieur.
+**Durée estimée :**
+* **Préparation de l'osier (trempage) :** Au moins 24 heures (variable selon l'osier).
+* **Fabrication de l'objet :** 2 à 4 heures, selon la dextérité et la complexité souhaitée.
+**Prolongements ou variantes :**
+* **Dessous-de-plat :** Adapter les dimensions du cercle de base et des tiges pour créer un dessous-de-plat plus grand et plus épais, adapté aux casseroles et plats chauds.
+* **Variété des matériaux :** Explorer d'autres matériaux naturels locaux et souples pour le tressage, comme le rotin, le raphia ou des branches de différentes essences d'arbres.
+* **Vannerie créative :** Expérimenter d'autres motifs de tressage ou des formes différentes (ovales, carrées) pour diversifier les objets créés.
+* **Décoration :** Une fois l'objet sec, le décorer avec des teintures végétales naturelles, des éléments ramassés en nature (feuilles, petites fleurs séchées) ou en le peignant.
+* **Sensibilisation :** Aborder les propriétés physiques de l'osier, son cycle de vie, les techniques de récolte durable et l'importance de la vannerie dans différentes cultures.
+===== FIN DE LA FICHE =====

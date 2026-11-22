@@ -1,0 +1,10 @@
+ID: 388
+NOM: Recette de la tire à l'érable
+FICHIER: C:\Users\moina\Dropbox\Animation\Activités v2\Recette de la tire à l'érable\_DESC_Recette de la tire à l'érable.png (0 page(s), 0 caractères extraits)
+SCAN_A_LIRE_VISUELLEMENT: OUI
+DESCRIPTION_BASE (tronquée, à ne pas utiliser pour classer): Cette activité propose de découvrir une tradition québécoise consistant à préparer de la tire à l'érable. Elle implique de faire bouillir du sirop d'érable jusqu'à une température précise, puis de le verser sur de la neige ou de la glace pilée pour le faire figer. Le sirop solidifié peut ensuite êtr
+ANCIEN (comparaison seulement): lieu=Extérieur ; mois=1,2,3,12 ; cycles=C2,C3
+AUTRES FICHIERS DU DOSSIER: 
+===== TEXTE INTÉGRAL DE LA FICHE =====
+
+===== FIN DE LA FICHE =====

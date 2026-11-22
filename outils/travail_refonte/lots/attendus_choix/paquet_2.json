@@ -1,0 +1,179 @@
+[
+ {
+  "id": 356,
+  "nom": "Fabriquer un mikado géant",
+  "fiche": "C:\\Users\\moina\\Dropbox\\Outils\\BDD activités\\_OUTIL\\outils\\travail_refonte\\lots\\lot_04\\fiches\\356.txt",
+  "cycles_a_completer": [
+   "C1"
+  ],
+  "attendus_deja_attribues": [
+   "[617] C2 Realiser et donner a voir, individuellement ou collectivement, des productions p",
+   "[638] C2 Respecter autrui : accepter et respecter les differences ; respecter les engagem",
+   "[640] C2 Respecter les regles de la vie collective.",
+   "[643] C2 Participer et prendre sa place dans un groupe.",
+   "[635] C2 Controler son engagement moteur et affectif pour reussir des actions simples.",
+   "[636] C2 Connaitre le but du jeu.",
+   "[661] C2 Comprendre et utiliser des nombres entiers pour denombrrer, ordonner, reperer, c",
+   "[664] C2 Calculer avec des nombres entiers.",
+   "[665] C2 Comparer, estimer, mesurer des longueurs, des masses, des contenances, des duree",
+   "[650] C2 Comprendre la fonction et le fonctionnement d'objets fabriques.",
+   "[758] C3 Realiser des productions plastiques en deux et trois dimensions en mobilisant de",
+   "[762] C3 Mettre en oeuvre un projet artistique individuel ou collectif en prenant en comp",
+   "[749] C3 Respecter autrui : accepter et respecter les differences dans son rapport a l'al",
+   "[757] C3 Ecouter autrui et justifier un point de vue au cours d'une conversation, d'un de",
+   "[744] C3 S'organiser tactiquement pour gagner le duel ou le match en identifiant les situ",
+   "[792] C3 Distinguer un objet technique d'un objet naturel.",
+   "[797] C3 Decrire et pratiquer la demarche technologique dans le cadre d'un projet.",
+   "[798] C3 Participer a un travail collectif.",
+   "[810] C3 Calculer avec des nombres entiers et des nombres decimaux.",
+   "[812] C3 Comparer, estimer, mesurer des grandeurs geometriques avec des nombres entiers e"
+  ],
+  "dossier": "file:///C:/Users/moina/Dropbox/Animation/Activités v2/Fabriquer un mikado géant"
+ },
+ {
+  "id": 671,
+  "nom": "Histoire sur le lapin de garenne",
+  "fiche": null,
+  "cycles_a_completer": [
+   "C1",
+   "C2"
+  ],
+  "attendus_deja_attribues": [],
+  "dossier": "file:///C:/Users/moina/Dropbox/Animation/Activités v2/Histoire sur le lapin de garenne"
+ },
+ {
+  "id": 1025,
+  "nom": "Explorer la notion de loi par le brainstorming et l'auto-évaluation",
+  "fiche": null,
+  "cycles_a_completer": [
+   "C3"
+  ],
+  "attendus_deja_attribues": [],
+  "dossier": "file:///C:/Users/moina/Dropbox/Animation/Activités v2/Explorer la notion de loi par le brainstorming et l'auto-évaluation"
+ },
+ {
+  "id": 1082,
+  "nom": "Jeu_de_mesure_Visualiser_le_recul_des_glaciers",
+  "fiche": "C:\\Users\\moina\\Dropbox\\Outils\\BDD activités\\_OUTIL\\outils\\travail_refonte\\lots\\lot_11\\fiches\\1082.txt",
+  "cycles_a_completer": [
+   "C1"
+  ],
+  "attendus_deja_attribues": [
+   "[586] C2 Identifier et nommer differents reservoirs d'eau de son environnement (lac, rivi",
+   "[665] C2 Comparer, estimer, mesurer des longueurs, des masses, des contenances, des duree",
+   "[666] C2 Utiliser le lexique, les unites, les instruments de mesures specifiques de ces g",
+   "[667] C2 Resoudre des problemes impliquant des longueurs, des masses, des contenances, de",
+   "[607] C2 Participer avec pertinence a un echange (questionner, repondre a une interpellat",
+   "[812] C3 Comparer, estimer, mesurer des grandeurs geometriques avec des nombres entiers e",
+   "[813] C3 Utiliser le lexique, les unites, les instruments de mesures specifiques de ces g",
+   "[814] C3 Resoudre des problemes impliquant des grandeurs (geometriques, physiques, econom",
+   "[810] C3 Calculer avec des nombres entiers et des nombres decimaux.",
+   "[755] C3 Prendre en charge des aspects de la vie collective et de l'environnement et deve"
+  ],
+  "dossier": "file:///C:/Users/moina/Dropbox/Animation/Activités v2/Jeu_de_mesure_Visualiser_le_recul_des_glaciers"
+ },
+ {
+  "id": 1265,
+  "nom": "Utiliser des outils coupants",
+  "fiche": "C:\\Users\\moina\\Dropbox\\Outils\\BDD activités\\_OUTIL\\outils\\travail_refonte\\lots\\lot_12\\fiches\\1265.txt",
+  "cycles_a_completer": [
+   "C2"
+  ],
+  "attendus_deja_attribues": [
+   "[751] C3 Comprendre les notions de droits, de devoirs et de regles, pour les appliquer et",
+   "[739] C3 Connaitre et respecter les regles de securite qui s'appliquent a chaque environn",
+   "[740] C3 Identifier la personne responsable a alerter ou la procedure en cas de probleme.",
+   "[797] C3 Decrire et pratiquer la demarche technologique dans le cadre d'un projet."
+  ],
+  "dossier": "file:///C:/Users/moina/Dropbox/Animation/Activités v2/Utiliser des outils coupants"
+ },
+ {
+  "id": 1595,
+  "nom": "Exercice de classification de la diversité végétale et animale",
+  "fiche": "C:\\Users\\moina\\Dropbox\\Outils\\BDD activités\\_OUTIL\\outils\\travail_refonte\\lots\\lot_15\\fiches\\1595.txt",
+  "cycles_a_completer": [
+   "C1"
+  ],
+  "attendus_deja_attribues": [
+   "[648] C2 Connaitre des caracteristiques du monde vivant, ses interactions, sa diversite.",
+   "[605] C2 Dans les differentes situations de communication, produire des enonces clairs en",
+   "[606] C2 Pratiquer les formes de discours attendues -- notamment raconter, decrire, expli",
+   "[784] C3 Caracteriser la richesse, l'unite et la diversite actuelle et passee du vivant.",
+   "[785] C3 Classer les organismes et etablir les liens de parente."
+  ],
+  "dossier": "C:\\Users\\moina\\Dropbox\\Animation\\Activités v2\\Exercice de classification de la diversité végétale et animale"
+ },
+ {
+  "id": 1685,
+  "nom": "jeu d'improvisation dans des lieux fictifs avec un événement perturbateur",
+  "fiche": "C:\\Users\\moina\\Dropbox\\Outils\\BDD activités\\_OUTIL\\outils\\travail_refonte\\lots\\lot_16\\fiches\\1685.txt",
+  "cycles_a_completer": [
+   "C3"
+  ],
+  "attendus_deja_attribues": [],
+  "dossier": "C:\\Users\\moina\\Dropbox\\Animation\\Activités v2\\jeu d'improvisation dans des lieux fictifs avec un événement perturbateur"
+ },
+ {
+  "id": 1731,
+  "nom": "jeu de mime individuel d un métier ou d un mot à deviner",
+  "fiche": "C:\\Users\\moina\\Dropbox\\Outils\\BDD activités\\_OUTIL\\outils\\travail_refonte\\lots\\lot_17\\fiches\\1731.txt",
+  "cycles_a_completer": [
+   "C1"
+  ],
+  "attendus_deja_attribues": [
+   "[632] C2 Mobiliser le pouvoir expressif du corps, en reproduisant une sequence simple d'a",
+   "[605] C2 Dans les differentes situations de communication, produire des enonces clairs en",
+   "[607] C2 Participer avec pertinence a un echange (questionner, repondre a une interpellat",
+   "[638] C2 Respecter autrui : accepter et respecter les differences ; respecter les engagem",
+   "[643] C2 Participer et prendre sa place dans un groupe.",
+   "[741] C3 Realiser en petits groupes deux sequences : une a visee acrobatique destinee a e",
+   "[743] C3 Respecter les prestations des autres et accepter de se produire devant les autre",
+   "[717] C3 Participer de facon constructive aux echanges avec d'autres eleves dans un group",
+   "[749] C3 Respecter autrui : accepter et respecter les differences dans son rapport a l'al"
+  ],
+  "dossier": "C:\\Users\\moina\\Dropbox\\Animation\\Activités v2\\jeu de mime individuel d un métier ou d un mot à deviner"
+ },
+ {
+  "id": 1838,
+  "nom": "Observation de la communaute et presentation creative",
+  "fiche": "C:\\Users\\moina\\Dropbox\\Outils\\BDD activités\\_OUTIL\\outils\\travail_refonte\\lots\\lot_18\\fiches\\1838.txt",
+  "cycles_a_completer": [
+   "C1"
+  ],
+  "attendus_deja_attribues": [
+   "[605] C2 Dans les differentes situations de communication, produire des enonces clairs en",
+   "[606] C2 Pratiquer les formes de discours attendues -- notamment raconter, decrire, expli",
+   "[617] C2 Realiser et donner a voir, individuellement ou collectivement, des productions p",
+   "[618] C2 Proposer des reponses inventives dans un projet individuel ou collectif.",
+   "[659] C2 Comprendre qu'un espace est organise.",
+   "[702] C3 Representer des possibles pour la ville de demain par la realisation de maquette",
+   "[767] C3 Realiser ou completer des productions graphiques (croquis, frise, carte simple).",
+   "[759] C3 Justifier ses choix plastiques et rendre compte, a l'oral ou a l'ecrit, du chemi",
+   "[716] C3 Realiser une courte presentation orale en prenant appui sur des notes ou sur dia",
+   "[764] C3 Se reperer dans l'espace en localisant et decrivant des lieux et des territoires",
+   "[766] C3 Raconter ou decrire un fait historique, un espace ou un phenomene geographique e"
+  ],
+  "dossier": "C:\\Users\\moina\\Dropbox\\Animation\\Activités v2\\Observation de la communaute et presentation creative"
+ },
+ {
+  "id": 1893,
+  "nom": "Simulation de l'efficacité énergétique des véhicules",
+  "fiche": "C:\\Users\\moina\\Dropbox\\Outils\\BDD activités\\_OUTIL\\outils\\travail_refonte\\lots\\lot_18\\fiches\\1893.txt",
+  "cycles_a_completer": [
+   "C3"
+  ],
+  "attendus_deja_attribues": [],
+  "dossier": "C:\\Users\\moina\\Dropbox\\Animation\\Activités v2\\Simulation de l'efficacité énergétique des véhicules"
+ },
+ {
+  "id": 2012,
+  "nom": "Rendez-vous - Fête de la science",
+  "fiche": "C:\\Users\\moina\\Dropbox\\Outils\\BDD activités\\_OUTIL\\outils\\travail_refonte\\lots\\lot_19\\fiches\\2012.txt",
+  "cycles_a_completer": [
+   "C2",
+   "C3"
+  ],
+  "attendus_deja_attribues": [],
+  "dossier": "C:\\Users\\moina\\Dropbox\\Animation\\Activités v2\\Rendez-vous - Fête de la science"
+ }
+]

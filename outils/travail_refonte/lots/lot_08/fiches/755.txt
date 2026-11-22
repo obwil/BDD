@@ -1,0 +1,14 @@
+ID: 755
+NOM: Mémory petite faune
+FICHIER: C:\Users\moina\Dropbox\Animation\Activités v2\Mémory petite faune\_DESC_Mémory petite faune.txt (1 page(s), 840 caractères extraits)
+SCAN_A_LIRE_VISUELLEMENT: non
+DESCRIPTION_BASE (tronquée, à ne pas utiliser pour classer): Jeu de mémory avec des cartes représentant la petite faune du quotidien (insectes, araignées, mollusques, myriapodes). Chaque paire associe deux illustrations identiques. L’activité peut s’enrichir d’une phase d’identification et de discussion sur chaque animal découvert.
+ANCIEN (comparaison seulement): lieu=Intérieur ; mois=1,2,3,4,5,6,7,8,9,10,11,12 ; cycles=C1,C2,C3
+AUTRES FICHIERS DU DOSSIER: Memory - petite faune BD.pdf; Memory - petite fauneOK.pdf
+===== TEXTE INTÉGRAL DE LA FICHE =====
+Mémory petite faune
+Jeu de mémory avec des cartes représentant la petite faune du quotidien (insectes, araignées, mollusques, myriapodes, etc.). Chaque paire est composée d'une carte avec l'animal et une carte miroir. Une version haute définition (BD) est disponible pour une impression de qualité. Les participants retournent les cartes face cachée et tentent de trouver les paires. Le jeu peut être enrichi d'une phase d'identification et de discussion sur chaque animal découvert.
+Objectif : Apprendre à reconnaître la petite faune locale souvent méconnue, développer la mémoire visuelle, favoriser un regard bienveillant envers les invertébrés.
+Matériel : Cartes mémory imprimées et plastifiées (fichiers fournis dans le dossier).
+Conditions : Activité réalisable toutes saisons, en intérieur. Adaptée à tous les âges. De 2 à 6 joueurs.
+===== FIN DE LA FICHE =====

@@ -1,0 +1,101 @@
+ID: 1415
+NOM: Apprentissage boussole - système D
+FICHIER: C:\Users\moina\Dropbox\Animation\Activités v2\Apprentissage boussole - système D\_DESC_Apprentissage boussole - système D.pdf (1 page(s), 3494 caractères extraits)
+SCAN_A_LIRE_VISUELLEMENT: non
+DESCRIPTION_BASE (tronquée, à ne pas utiliser pour classer): Cette activité propose deux méthodes pour s'orienter dans la nature. La première consiste à fabriquer une boussole simple à l'aide d'une aiguille aimantée, d'un bouchon de liège et d'eau. La seconde enseigne comment utiliser une montre à aiguilles et la position du soleil pour déterminer le Sud, en 
+ANCIEN (comparaison seulement): lieu=Extérieur ; mois=1,2,3,4,5,6,7,8,9,10,11,12 ; cycles=C3
+AUTRES FICHIERS DU DOSSIER: 
+===== TEXTE INTÉGRAL DE LA FICHE =====
+Pour se repérer dans l’espace, le plus simple est 
+encore d’utiliser une boussole. Pourquoi ne pas 
+en construire une ? 
+❚ Matériel
+• une épingle ;
+• un aimant ;
+• un bouchon de liège ;
+• une assiette creuse ;
+• de l’eau.
+Une boussole est constituée d’une aiguille 
+aimantée flottant librement, de façon à indiquer 
+constamment l’axe Nord- Sud (le méridien), quelle 
+que soit la position de la boussole. L’aiguille est 
+attirée par le pôle Nord de cet énorme aimant 
+qu’est la Terre. Dans l’hémisphère Sud, c’est le 
+pôle Sud qui attire l’aiguille.
+❚ Déroulement
+1- A l’aide d’un aimant, magnétiser l’épingle en 
+la frottant sur celle-ci un bon nombre de fois, sur 
+toute sa longueur et toujours dans le même sens. 
+Ce dernier point signifie que l’aimant doit être 
+relevé en bout de course pour revenir en début de 
+course, comme on caresse un chat. Sinon, le chat 
+griffe tout comme l’aiguille ne s’aimante pas.
+2- Découper une rondelle d’un bouchon de liège, 
+dans laquelle on pratiquera une rainure sur tout le 
+diamètre. L’épingle aimantée vient naturellement 
+prendre place dans cette rainure.
+3- Remplir une assiette de liquide : eau, huile…
+4- Poser délicatement le bouchon au centre 
+du liquide. Si le bouchon est bien en liège et 
+non en acier, il flotte. Si l’épingle est conve-
+nablement aimantée, le bouchon tourne 
+doucement jusqu’à ce que l’épingle soit sur 
+le méridien. 
+La pointe indique donc, dorénavant, le Nord… 
+ou le Sud ! (Ce dernier point dépend du pôle de 
+l’aimant que vous avez utilisé).
+La boussole a été inventée au XVe siècle, 
+favorisant ainsi notablement la navigation et 
+les grandes découvertes. Elle se base sur une 
+propriété naturelle de certains métaux, le 
+magnétisme, connu depuis l’Antiquité mais 
+utilisé seulement bien des siècles plus tard.
+1- Avec une boussole
+❚ Matériel
+• une montre.
+❚ Déroulement
+1 - Règler sa montre à aiguille à l’heure
+solaire : en été, la retarder de deux heures et en 
+hiver, d’une heure seulement.
+2 - Viser le Soleil avec la petite aiguille.
+3 - Le Sud se trouve toujours exactement entre 
+la petite aiguille et le midi (le 12) de la montre.
+1 - Retarder la montre de 1h00. La 
+petite aiguille se retrouve alors sur 
+le chiffre 2 (correspondant à 14h).
+2 - Tourner la montre de telle sorte que la 
+petite aiguille, qui est sur le chiffre 2 
+maintenant, se retrouve face au Soleil. 
+Le sud se trouve exactement 
+entre la petite aiguille et le midi, 
+comme sur le dessin.
+Exemple : 
+nous sommes en hiver et il est 15h
+2- Avec sa montre
+Dessins © Corinne Chérel - “Ciel, miroir des cultures” (2007)
+Extrait du livret CMC, p 6-7 “Comment s’orienter avec sa montre”
+S’orienter dans l’espace
+I 10
+❚ Astuces
+Aimanter plusieurs épingles avec plusieurs 
+aimants différents : une sur deux environ sera 
+aimantée dans le bon sens.
+La pointe de l’épingle doit indiquer le Nord. 
+Vérifions notre méridien à l’aide d’une vraie 
+boussole, ou … de l’étoile polaire ! Evitons 
+de poser notre boussole sur une table 
+aux pieds métalliques et éloignons-la en 
+général des objets ferreux.
+❚ En savoir plus
+Pourquoi la Terre est-elle une sorte de “gros 
+aimant” ? Parce que ses couches profondes ne 
+tournent pas tout à fait à la même vitesse ; les 
+frottements engendrent un champ magnétique. 
+Ce phénomène est à ne pas confondre avec la 
+gravité. Ce n’est pas parce que la Terre est un 
+aimant qu’elle nous attire ! Pour cela, il faudrait 
+que nous soyons en fer ! Ce qui nous attire est 
+une autre force : la gravité.
+© Eliane Panchetti
+25
+===== FIN DE LA FICHE =====

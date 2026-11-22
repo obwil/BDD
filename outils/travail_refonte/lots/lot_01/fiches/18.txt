@@ -1,0 +1,27 @@
+ID: 18
+NOM: Créer l'alphabet avec des éléments de la nature (acrostiche, initiales,..)
+FICHIER: C:\Users\moina\Dropbox\Animation\Activités v2\Créer l'alphabet avec des éléments de la nature (acrostiche, initiales,..)\_DESC_Créer l'alphabet avec des éléments de la nature (acrostiche, initiales,..).txt (1 page(s), 981 caractères extraits)
+SCAN_A_LIRE_VISUELLEMENT: non
+DESCRIPTION_BASE (tronquée, à ne pas utiliser pour classer): Cette activité invite les participants à collecter des éléments naturels qui évoquent les formes des lettres de l'alphabet. Elle propose ensuite de compléter cet alphabet et d'explorer les jeux de langage en créant des acrostiches à partir des noms ou des concepts liés aux éléments trouvés.
+ANCIEN (comparaison seulement): lieu=Extérieur ; mois=1,2,3,4,5,6,7,8,9,10,11,12 ; cycles=C1,C2,C3
+AUTRES FICHIERS DU DOSSIER: 
+===== TEXTE INTÉGRAL DE LA FICHE =====
+Aller ramasser des éléments de la nature qui ressemblent aux lettre de l'alphabet.
+On peut demander de ramener tout ce qui leur fait penser à une lettre de l'alphabet, et compléter l'alphabet au fur et à mesure, ou leur imposer de trouver toutes les lettres
+Jeux de langue 
+Les acrostiches
+Jeune
+Etourdissant
+Ambitieux
+Nerveux
+est un acrostiche de Jean.
+Son caractère est traduit en utilisant des mots dont les premières lettres reproduisent son
+prénom dans l'ordre vertical.
+Les acrostiches sont très anciens. On en trouve déjà dans la Bible. Ils permettent de "faire
+voir" un mot, une phrase, sans la dire vraiment. Les résistants les employaient durant la guerre
+pour faire passer des messages.
+S’il s’agit d’une petite histoire, elle va faire comprendre autre chose par la lecture verticale de
+la première lettre de chaque ligne.
+Ainsi ce chevalier amoureux, s'adressant à sa belle en ces termes, et qui ne se rend pas compte
+que la réponse de la dame se trouve en acrostiche :
+===== FIN DE LA FICHE =====

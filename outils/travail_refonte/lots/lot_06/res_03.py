@@ -1,0 +1,73 @@
+R=[]
+def r(id,th,thj,ty,ty2,tyj,fa,faj,mi,mij,mois,moisj,lieu,lieuj,cyc,cycj,ver):
+    R.append(dict(id=id,th=th,thj=thj,ty=ty,ty2=ty2,tyj=tyj,fa=fa,faj=faj,mi=mi,mij=mij,mois=mois,moisj=moisj,lieu=lieu,lieuj=lieuj,cyc=cyc,cycj=cycj,ver=ver))
+r(569,"T076","Les enfants nomment et utilisent des objets de l'arbre et de la forêt (feuille, branche, cône, caillou) ; la diversité végétale forestière est le fond, aucune thématique plus fine n'existe.",
+  "TY03","TY10","Jeu d'équipes où chaque groupe forme un mot que les autres devinent, avec une part de collecte d'objets pour chaque lettre.",
+  "FA2","L'objectif d'apprentissage de la fiche est de nommer les objets de l'arbre ou de la forêt et de reconnaître des sonorités : on peut poser une question de contrôle.",
+  "MI01","La fiche demande de chercher « un objet de la forêt » pour chaque lettre.",
+  "","Besoin : objets de la forêt (feuilles, branches, cailloux, cônes) disponibles à toute saison ; aucune saison exigée par la fiche (l'écureuil qui fait des réserves n'est qu'un décor du récit).",
+  "","Lieu actuel Extérieur cohérent : on cherche les objets dans la forêt.",
+  "","Fiche pour enfants qui ne savent pas encore écrire jusqu'aux plus âgés : C1 à C3 cohérent.","")
+r(570,"T076","Le jeu repose sur les chatons du saule (inflorescences) utilisés comme projectiles ; seul lien végétal possible, pas de thématique plus précise.",
+  "TY04","TY05","Le support principal est un plateau numéroté sur lequel on fait sauter les chatons ; le plateau est d'abord découpé dans du carton (fabrication).",
+  "FA1","Jeu d'adresse pour s'amuser et rire avec un élément de la nature ; la fiche ne vise aucun fait à retenir.",
+  "MI00","Le plateau se pose sur une pierre dehors ou une table, aucun milieu précis n'est cité.",
+  "2-4","Besoin : chatons de saule ; ils sortent au début du printemps (« les chattes sont sorties », preuve que le printemps est arrivé) ; en été/automne/hiver profond ils n'existent pas ; retenu février à avril.",
+  "","Lieu actuel Intérieur/Extérieur cohérent : « sur une pierre à l'extérieur... et une table, si dans la maison ».",
+  "","Aucun public précisé ; C2-C3 plausible pour un jeu d'adresse.","")
+r(571,"T100","Les participants déposent et échangent des cailloux sur l'étagère (« Take a rock, leave a rock ») ; les roches sont l'objet central.",
+  "TY05","TY12","Ils fabriquent une étagère en bois, puis l'installent sur un arbre, ce qui change l'espace de rue.",
+  "FA5","Les participants repartent avec une production (étagère fabriquée et installée).",
+  "MI09","La photo de la fiche montre l'étagère fixée à un arbre d'un trottoir, en pleine rue.",
+  "","Besoin : bois, cailloux, un arbre : disponibles à toute saison.",
+  "","Lieu actuel Intérieur/Extérieur cohérent : fabrication possible à l'intérieur, installation dehors.",
+  "","Public non indiqué ; C1-C3 acceptable pour un bricolage simple.","La fiche est une simple photo avec texte anglais ; le descriptif (fabrication, échange) vient de la base, non de la fiche.")
+r(572,"T076","Les participants explorent les propriétés sonores des bois morts (longueur, densité, essence) ; thématique végétale la plus proche, aucune feuille liée au son.",
+  "TY05","TY08","Ils fabriquent un instrument collectif à partir de bois collectés, puis jouent ensemble (musique en part substantielle).",
+  "FA5","Ils créent un instrument collectif : production finale (objectif « créer un instrument collectif »).",
+  "MI01","La fiche parle de « matériaux de la forêt » collectés sur place.",
+  "","Conditions de la fiche : « réalisable toutes saisons dès qu'il y a du bois sec disponible » ; le bois mort existe toute l'année.",
+  "","Lieu actuel Extérieur conforme à « Activité en extérieur ».",
+  "","Fiche : « adaptée à tous les âges », C2-C3 de la base compatible.","")
+r(573,"T076","Les enfants cherchent et s'approprient des bâtons de bois (taille, écorce de saule, longueur, épaisseur) pour jouer ; le végétal est le matériau, aucune thématique plus fine.",
+  "TY03","","Jeux variés avec bâtons : duo les yeux fermés reliés par un bâton, tirer le bâton, javelot, danse des limbes.",
+  "FA1","Jeux libres et d'écoute de l'autre (« être à l'écoute de l'autre », gestes lents pour plus de ressenti) sans fait à retenir.",
+  "MI00","Seuls des arbres sont cités pour le jeu de tirer le bâton ; aucun milieu précis requis.",
+  "","Besoin : bâtons (bois mort ou rameaux), disponibles toute l'année ; la mention des bâtonnets de saule n'est qu'une option.",
+  "","Lieu actuel Extérieur cohérent (« emportez les bâtons en voyage », entre deux arbres).",
+  "","Fiche : très jeunes enfants et jeux « 9 ans et + » ; C1-C3 cohérent.","")
+r(574,"T077","Les enfants comparent des feuilles d'arbres et apprennent le vocabulaire de leurs caractéristiques (formes, bords) ; c'est l'anatomie de la feuille.",
+  "TY03","TY10","Jeu collectif de domino où les enfants apparient les feuilles, après avoir collecté deux feuilles chacun.",
+  "FA2","Attendu : comparer le végétal observé à un autre (mêmes caractéristiques ou non) et connaître les termes de caractéristiques des végétaux : question de contrôle possible.",
+  "MI00","Les feuilles sont ramassées « dans la nature » ; aucun milieu précis.",
+  "4-10","Besoin : feuilles d'arbres variées (« veiller à diversifier les arbres ») ; de novembre à mars les feuillus sont nus et seuls persistants ou feuilles mortes se trouvent, la diversité exigée manque ; retenu avril à octobre (repère feuillus en feuilles).",
+  "","Lieu actuel Extérieur cohérent : récolte dans la nature (le jeu peut se faire dehors).",
+  "","Fiche : « cycle 1 (M2) / cycle 2 (M3) » ; C1,C2 cohérent.","")
+r(575,"T005,T089","Les participants comprennent comment les choix de mobilité (tram, voiture, vélo) ont modifié le paysage urbain de Dijon depuis le 19e siècle : impacts humains sur le milieu urbain et histoire du lieu.",
+  "TY04","TY11","Jeu de cartes-photos à remettre dans l'ordre chronologique (support principal), suivi d'un temps de questionnement sur la mobilité.",
+  "FA2","Objectifs : « comprendre l'évolution de nos paysages urbains, découvrir un peu d'histoire dijonnaise » : question de contrôle possible.",
+  "","Lieu Intérieur : aucun milieu.",
+  "","Besoin : cartes imprimées, aucun phénomène saisonnier.",
+  "","Ancien lieu Intérieur cohérent : jeu de cartes de 30 minutes sans sortie.",
+  "","Aucun public indiqué ; C2-C3 plausible.","Thématique de repli (mobilité et histoire urbaine) : lien avec la nature ténu, à valider.")
+r(576,"T082","Les participants regroupent des objets selon des critères de ressemblance pour comprendre que les systèmes de classification varient, comme celle des organismes : taxonomie.",
+  "TY10","","Ils trient, regroupent et reclassent des objets selon différents critères.",
+  "FA2","La fiche cherche à faire découvrir que les scientifiques classent les organismes de façons différentes : notion à retenir.",
+  "MI00","Lieu actuel Intérieur/Extérieur ; aucun milieu cité, matériel de quincaillerie.",
+  "","Besoin : pièces de quincaillerie ; aucune saison.",
+  "","Lieu actuel Intérieur/Extérieur plausible : objets sur table, faisable dehors.",
+  "","Aucun public précisé ; C2-C3 acceptable pour un tri par critères.","")
+r(577,"T012","Les participants jugent l'impact de produits forestiers (bois, papier, charbon, bois de chauffage, plantes médicinales) sur la forêt : usages et pression sur les ressources naturelles.",
+  "TY11","TY04","Les cartes de produits sont discutées en groupes et placées sur un continuum d'acceptabilité (débat) ; support de cartes en partie substantielle.",
+  "FA2","Chaque carte décrit des impacts (déforestation, pollution, surexploitation) à comprendre et à discuter : notion à retenir.",
+  "MI00","Lieu Intérieur/Extérieur ; la forêt est le sujet des cartes mais l'activité se joue autour des cartes, sans milieu requis.",
+  "","Besoin : cartes ; aucune saison.",
+  "","Lieu actuel Intérieur/Extérieur cohérent : discussion autour de cartes.",
+  "","Contenu technique (impacts, statistiques) : C3 cohérent.","Fiche en anglais limitée aux cartes (contexte américain) : le déroulé et la liste des participants n'y figurent pas.")
+r(578,"T063,T041","Les enfants reconstituent le cycle saisonnier de sept animaux (hirondelle, hérisson...) et leurs stratégies de déplacement, migration et hibernation ; rythme saisonnier des espèces.",
+  "TY04","","Le support principal est un jeu de 28 cartes (une par animal et par saison).",
+  "FA2","Objectifs : connaître les besoins vitaux des animaux, comprendre migration, hibernation et rythme saisonnier : question de contrôle possible.",
+  "MI00","Lieu actuel Intérieur/Extérieur ; jeu de cartes en classe sans milieu requis.",
+  "","Besoin : jeu de cartes couvrant les quatre saisons ; le sujet est le cycle annuel, donc utilisable toute l'année, aucune saison unique.",
+  "","Lieu actuel Intérieur/Extérieur cohérent : jeu de cartes sur tableau ou à l'extérieur.",
+  "","Fiche : « Publics : cycles 2 et 3, 6e » ; C2,C3 cohérent.","")

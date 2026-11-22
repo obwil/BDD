@@ -1,0 +1,10 @@
+ID: 361
+NOM: Fabriquer un ocarina en noix
+FICHIER: C:\Users\moina\Dropbox\Animation\Activités v2\Fabriquer un ocarina en noix\_DESC_Fabriquer un ocarina en noix.pdf (1 page(s), 0 caractères extraits)
+SCAN_A_LIRE_VISUELLEMENT: OUI
+DESCRIPTION_BASE (tronquée, à ne pas utiliser pour classer): Cette activité invite les participants à fabriquer un ocarina à partir d'une noix. Ils apprendront à ouvrir, vider et limer la noix pour créer des encoches et des embouchures, puis à assembler les deux moitiés pour former un instrument. L'animation consiste ensuite à souffler dans l'ocarina et à mod
+ANCIEN (comparaison seulement): lieu=Intérieur/Extérieur ; mois=1,2,3,4,5,6,7,8,9,10,11,12 ; cycles=C2,C3
+AUTRES FICHIERS DU DOSSIER: 
+===== TEXTE INTÉGRAL DE LA FICHE =====
+
+===== FIN DE LA FICHE =====

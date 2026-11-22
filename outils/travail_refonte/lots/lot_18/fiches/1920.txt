@@ -1,0 +1,20 @@
+ID: 1920
+NOM: Construire une haie sèche
+FICHIER: C:\Users\moina\Dropbox\Animation\Activités v2\Construire une haie sèche\_DESC_Construire une haie sèche.txt (1 page(s), 968 caractères extraits)
+SCAN_A_LIRE_VISUELLEMENT: non
+DESCRIPTION_BASE (tronquée, à ne pas utiliser pour classer): Activité de construction collective d'une haie sèche réalisée en empilant ou entrelaçant des branches mortes et des épineux. Cette technique ancienne sert à réparer une haie vive, clôturer une parcelle ou protéger de jeunes arbres tout en créant un habitat pour la petite faune.
+ANCIEN (comparaison seulement): lieu=Extérieur ; mois=1,2,3,4,5,6,7,8,9,10,11,12 ; cycles=C1,C2,C3
+AUTRES FICHIERS DU DOSSIER: LA-HAIE-SECHE-CROQUEURS.pdf; infos.txt
+===== TEXTE INTÉGRAL DE LA FICHE =====
+Construire une haie sèche
+Objectifs
+• Découvrir la haie sèche, une technique ancienne qui réutilise le bois mort et les épineux.
+• Comprendre son intérêt pour la petite faune et comme clôture ou protection de jeunes plants.
+• Participer à la construction d'une haie sèche en travail collectif.
+Description
+La haie sèche consiste à empiler ou entrelacer des branches mortes et des épineux pour réparer une haie vive, clôturer une parcelle ou protéger de jeunes arbres. Pratiquée depuis très longtemps, elle revient aujourd'hui comme alternative au grillage et aux filets, et sert aussi d'abri à de nombreux animaux.
+Conseils pour l'activité avec les enfants
+• Récupérer les tailles et débits d'arbres existants comme matériau.
+• En période d'herbes hautes, ne faire emprunter qu'un seul chemin aux enfants.
+• Le transport de gros bois fatigue vite les enfants : ne pas faire durer l'activité trop longtemps et chercher des méthodes différentes pour transporter le bois.
+===== FIN DE LA FICHE =====

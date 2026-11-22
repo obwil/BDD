@@ -1,0 +1,312 @@
+ID: 1100
+NOM: Utiliser Stellarium pour préparer et accompagner une observation astronomique
+FICHIER: C:\Users\moina\Dropbox\Animation\Activités v2\Utiliser Stellarium pour préparer et accompagner une observation astronomique\_DESC_Utiliser Stellarium pour préparer et accompagner une observation astronomique.pdf (3 page(s), 12045 caractères extraits)
+SCAN_A_LIRE_VISUELLEMENT: non
+DESCRIPTION_BASE (tronquée, à ne pas utiliser pour classer): Cette activité propose une initiation au logiciel Stellarium, un planétarium numérique gratuit. Elle guide l'utilisateur à travers ses fonctions de base pour observer le ciel, identifier les objets célestes, et simuler des observations à différentes dates et lieux. L'objectif est de se familiariser 
+ANCIEN (comparaison seulement): lieu=Intérieur/Extérieur ; mois=1,2,3,4,5,6,7,8,9,10,11,12 ; cycles=C3
+AUTRES FICHIERS DU DOSSIER: 
+===== TEXTE INTÉGRAL DE LA FICHE =====
+Livret pédagogique Songe d’une Nuit étoilée
+Nous obtenons un paysage avec le ciel et deux 
+barres d’outils dans le coin en bas à gauche. Si ce 
+n’est pas le cas, faire apparaitre les barres en sur-
+volant le bas et la gauche de l’écran comme si vous 
+souhaitiez faire sortir la souris.
+La première fenêtre nous permet de découvrir le 
+ciel à l’heure et à la date auxquelles vous regardez 
+le logiciel, et depuis quel lieu. Elle permet de 
+changer les paramètres du logiciel (lieu, date, 
+configuration du ciel et de la vision, rechercher 
+un objet). 
+En l’occurrence, il est 19h04 et nous 
+sommes le 12/10/2009. Nous obser-
+vons le ciel au niveau de Paris.
+La seconde, composée de raccourcis, 
+est liée au ciel à proprement parler.
+Stellarium® est un logiciel de cartographie numéri-
+que (une sorte de planétarium sur ordinateur) 
+téléchargeable gratuitement sur le web (www. stel-
+larium.org). Ces quelques pages ont pour objectif 
+de vous permettre de l’appréhender rapidement 
+et de vous l’approprier. 
+Lancez le logiciel, vous arrivez alors sur cette 
+fenêtre :
+Lignes des constellations 
+Affiche (ou enlève) les constellations
+Nom des constellations
+Affiche (ou enlève) les noms
+Dessins de constellation
+Affiche (ou enlève) les dessins des constel-
+lations, que pourrait représenter un artiste
+Cette image combine les trois fonctions précédentes. 
+Nébuleuse 
+Affiche (ou enlève) le positionnement 
+des nébuleuses
+Noms des planètes
+Affiche (ou enlève) le nom des planètes
+Mode nuit
+Affiche (ou enlève) le ciel en couleur rouge 
+(permet une observation de l’écran en noc-
+turne sans nuire à notre vision nocturne)
+Sol
+Affiche (ou enlève) le sol
+Points cardinaux
+Affiche (ou enlève) les points cardinaux
+Atmosphère
+Affiche (ou enlève) l’effet de l’atmosphère
+Centrer sur un objet
+Permet de rester centré sur un objet 
+malgré la rotation de la Terre
+Plein écran
+Augmente ou diminue la surface d’af-
+fichage de l’écran
+Stellarium ® permet dans sa fonction 
+basique d’observer le ciel, d’y voir 
+les objets du ciel, de connaître leur 
+nom et leur place dans le ciel. Il 
+pourra “simuler” le ciel de telle ou 
+telle date afin de 
+se rendre compte 
+des objets qui 
+seront visibles ou 
+pas et de leurs 
+positions. Idéal 
+pour préparer une 
+soirée 
+d’observation...
+1- Pour personnaliser l’affichage
+2- Pour changer de référentiel
+Grille équatoriale
+Grille azimutale
+Inverser équatoriale/azimutale
+Bon à savoir
+Toutes les nébuleuses ne sont pas 
+faciles à observer. Pour une animation, 
+M57, M13 et Andromède (M32) sont 
+les plus remarquables.
+Glissez votre souris sur toutes les 
+icônes pour vous familiariser avec 
+leurs fonctions et faire apparaître 
+leurs noms.
+I 8 Prendre en 
+main Stellarium®
+Guillaume BEGON (Planète sciences)
+21
+Pour aller dans le futur, partir en arrière ou reve-
+nir à l’heure actuelle 
+Quelques raccourcis clavier :
+j : Diminue la vitesse à laquelle s’écoule le temps
+k : Écoulement normal du temps
+l : Augmente la vitesse à laquelle s’écoule le temps
+8 : Retour à la date et à l’heure courante
+Vous pouvez voyager temporellement dans le 
+futur ou dans le passé, comme avec une télécom-
+mande de magnétoscope ou de lecteur DVD :
+1 - Par exemple, pour observer com-
+ment sera le ciel prochainement, cliquez 
+une fois sur “avance rapide”
+Regarder l’heure en haut à gauche pour constater 
+que le temps défile sensiblement plus vite. 
+Cliquer à nouveau plusieurs fois sur cette icône 
+pour accélérer encore le défilement : les éléments 
+(étoiles, planètes, etc.) se déplacent à l’écran. 
+2 - Si le mouvement est trop rapide, 
+pour ralentir la vitesse de défilement, 
+cliquer sur “retour rapide”
+3 - Pour revenir à la vitesse réelle, cliquer 
+sur “play”
+4 - Pour revenir à l’heure actuelle
+Remarque : en partant de l’heure 
+actuelle, vous pouvez voyager de la 
+même façon dans le passé avec l’icône 
+Sinon, si vous la connaissez, pour entrer la 
+date et l’heure directement, cliquer sur
+La suite va être une liste de missions à réaliser. Elles vous permettront 
+d’utiliser le logiciel et les fonctions de base. 
+- Modifier la date et l’heure (barre d’outils de gauche, icône date et heure).
+- Avancer le temps (deux possibilités : avec la souris en appuyant sur le 
+bouton “avance rapide” ou avec le raccourci clavier “L”).
+Les étoiles s’affichent. 
+- Vérifier l’heure et la date au dessus de la barre d’outils
+Exercice : chercher la Lune.
+Elle est dans le ciel, cherchez-la, puis, centrez-la à l’aide du raccourci dans 
+la barre d’outils). 
+Vous ne la voyez pas ? 
+Faites une recherche (barre d’outils de gauche - icône “recherche” - écrire l’objet 
+céleste que vous voulez découvrir - taper “entrée”).
+Le ciel apparaît tout noir sans aucun objet visible, pensez à enlever le sol 
+(cela signifie que la Lune n’est pas visible pour le moment)
+Découvrir le ciel du 31 octobre 2009 à 21h00 !
+Vous n’arrivez pas 
+à vous repérer ? 
+Aidez-vous des 
+lignes de 
+constellations ou 
+des dessins.
+3- Pour se déplacer dans le temps
+4- Pour se déplacer dans l’espace
+Si vous avez une souris : 
+- Clic gauche pour se déplacer de droite à gauche, 
+en laissant le doigt appuyé sur le bouton gauche
+- Roulette pour zoomer ou dé zoomer.
+Si vous n’avez pas de souris (ordinateur portable) : 
+- Touchpad : pour se déplacer de droite à gauche
+- “Début de paragraphe” sur votre cla-
+vier pour zoomer
+- “Fin de paragraphe” sur votre clavier 
+pour dé zoomer
+// MISSIONS //
+Zoomer sur les satellites de Jupiter
+De la même façon que pour la Lune, recherchez Jupiter. 
+Une fois trouvée, centrez-la avec la barre “espace” et tentez de vous approcher et 
+de zoomer sur l’objet : soit à l’aide de la souris (si vous avez une molette), 
+soit à l’aide du clavier avec les touches paragraphes suivant ou précédent.
+A présent que vous avez Jupiter face à vous, centrez l’un de ses satellites et 
+zoomez de nouveau. (Idem : on sélectionne l’objet avec le clic gauche de la 
+souris, on centre avec la barre espace et on zoome).
+Observer les dessins constellaires
+Allez vers la constellation du Lynx sans utiliser la fonction “recherche”. 
+Déplacez-vous avec la souris (clic gauche) pour trouver la constellation dans 
+le ciel.
+• Observez (de nouveau ?) l’éclipse du 11/08/1999 aux alentours de 10h30. 
+Positionnez-vous à Paris d’abord, par exemple, et à Compiègne ensuite 
+(n’oubliez-pas de centrer le logiciel sur le Soleil en cliquant dessus et en appuyant 
+sur la barre “espace” de votre clavier). D’où pouvait-on la voir “totale” ?
+• Observez les “phases de Terre” en vous mettant sur la Lune (dans la fenêtre 
+Positionnement, changer le nom dans la case “planète” ­— bien que la Lune ne 
+soit pas une planète, en effet­ —) et en regardant en direction de la Terre. On 
+remarque bien d’ailleurs l’alternance jour/nuit lunaire (1 mois). Lorsque l’on 
+centre la vision sur la Terre et que l’on fait défiler le temps, on voit bien que 
+la Lune ne bouge pas. En effet, elle nous montre toujours la même face et la 
+Terre semble ne jamais “se coucher”. 
+A noter : le 26/06/2010, l’éclipse de Soleil sur la Lune par la Terre.
+• Observez des objets du ciel profond.
+Recherchez la constellation d’Orion et cliquez juste en dessous de la ceinture 
+du chasseur. Centrez l’objet en appuyant sur “espace”. Zoomez... Qu’observez-
+vous ? Vous êtes en train d’admirer la grande nébuleuse d’Orion... Faites de 
+même avec la constellation d’Andromède en cherchant sous son bras droit...
+• Observez une éclipse partielle de Saturne... vue depuis Uranus...
+Mettez-vous sur Saturne et regardez le Soleil le 08/04/2669, vers midi. Centrez 
+l’image sur le Soleil et zoomez... Vous apercevrez un phénomène saisissant... 
+(si vous ne trouvez pas le Soleil, enlever l’affichage du sol).
+Attention à 
+s’arrêter à 
+temps, si l’on 
+s’approche de 
+trop, nous ne 
+voyons qu’une 
+image 
+pixélisée. 
+Reculez de 
+manière à voir 
+de nouveau le 
+sol terrestre.
+D’autres observations remarquables...
+Livret pédagogique Songe d’une Nuit étoilée
+I 9 Marathon circumpolaire 
+aux jumelles
+Quels objets sont visibles et intéressants à observer toute l’année ? Voici une liste non exhaustive d’amas, 
+d’étoiles et de galaxies circumpolaires* dont, pour chaque constellation, vous aurez le type d’objet, la 
+magnitude* et les méthodes pour pouvoir l’observer. Vous verrez aussi de quoi les retrouver pour les pointer 
+avec votre instrument. Cette activité sera d’autant plus intéressante si vous préparez vos observations avec 
+Stellarium® et chercher ainsi les objets sur écran avant de les retrouver “en vrai” sur le terrain…
+Dans la constellation 
+de Persée
+* Le Double Amas de Persée (NGC 869 – 884)
+Type d’objet : amas ouvert
+Le célèbre double amas d’étoiles ouvert est 
+facilement observable à l’œil nu et splendide aux 
+jumelles. Situés à environ 7 000 années-lumière*, 
+chaque amas compte entre 150 et 200 étoiles. 
+Magnitudes : 4,3 et 4,4
+Pointage : vous pouvez repérer le double amas à 
+partir de Eta Persée ou strictement entre Alpha 
+Persée et Gamma Cassiopée.
+Observation : œil nu et jumelles
+* Amas ouvert dans Persée (M34, NGC 1039)
+Type d’objet : amas ouvert
+Accumulation d’étoiles brillantes (plus large que 
+la pleine Lune) à 1 400 années-lumière, 
+comptant environ 80 étoiles, dont la plupart sont 
+des étoiles doubles de couleurs blanc-bleu. Le 
+groupe central se trouve au milieu d’un trapèze 
+d’étoiles de même éclat.
+Magnitude : 5,2
+Pointage : M34 se situe au nord de la ligne reliant 
+Bêta Persée (Algol) à Gamma Andromède.
+Observation : jumelles
+* L’étoile variable ALGOL
+Type d’objet : étoile
+Sous sa lueur variable se cache une double, une 
+triple, et peut-être même, une quadruple 
+personnalité. Prototype des variables à éclipses, sa 
+magnitude oscille entre 2 et 3,5 avec une période* 
+de 2 jours 20 heures 49 minutes. Le système se 
+trouve à 75 années-lumière, et l’étoile principale 
+est 100 fois plus brillante que le Soleil !
+Magnitude : variable (entre 2 et 3,5)
+Pointage : Algol est la deuxième étoile la plus 
+brillante de la constellation.
+Observation : œil nu et jumelles
+Dans la constellation 
+de la Girafe
+* Amas ouvert dans la Girafe 
+(NGC 1502)
+Type d’objet : amas ouvert
+Lorsqu’on pointe l’étoile SZ 
+Girafe, on se trouve en 
+présence d’une très jolie étoile double dont les 
+2  composantes sont de magnitude 7. 
+Des étoiles plus faibles l’entourent et forment 
+l’amas NGC 1502.
+Magnitude : 6,9
+Pointage : retrouvez l’amas d’étoiles à partir 
+de Eta Persée.
+Observation : jumelles
+Dans la constellation 
+de Céphée
+* L’étoile variable Delta 
+Céphée
+Type d’objet : étoile variable
+C’est l’étoile variable la plus 
+importante de toute l’histoire 
+de l’astronomie. C’est d’elle 
+que vient le nom de 
+“Céphéide”, étoile dont la 
+courbe de lumière permet de 
+mesurer la distance d’objets très lointains, 
+comme les galaxies. La période* entre ses deux 
+magnitudes extrêmes est de 5 jours 8 heures et 
+48 minutes et, est d’une grande régularité.
+Magnitude : variable (entre 3,6 et 4,3)
+Pointage : la constellation de Céphée est souvent 
+représentée par cinq de ses principales étoiles 
+formant une maison. L’étoile que nous 
+recherchons est proche de Zeta Persée 
+située sur le coin inférieur gauche de cette 
+construction céleste.
+Observation : œil nu et jumelles
+* L’étoile grenat (Mu Céphée)
+Type d’objet : Etoile
+Appelée par Herschel “l’astre grenat”, elle est l’astre 
+le plus rouge du ciel boréal. C’est de plus une 
+étoile variable de période irrégulière et voisine 
+de 755 jours. Sa distance est estimée à 
+1 000 années-lumière, et physiquement, elle 
+ressemble beaucoup à la géante rouge Bételgeuse.
+Magnitude : variable (entre 3,7 et 5)
+Pointage : direct, dans la constellation de Céphée.
+Observation : œil nu et jumelles
+Dans la constellation 
+de la Grande Ourse
+Cette constellation servira de repère pour 
+retrouver l’étoile Polaire.
+* Vous avez dit Mizar ?
+Type d’objet : étoile
+Etoile multiple compliquée qui comporte 
+globalement 7 composantes ! Physiquement liée à 
+sa voisine Alcor, à environ 3 mois-lumière, visible 
+à l’œil nu, elle est elle-même double (observation à 
+faire à la lunette ou au télescope), et chacune de 
+Dominique LESUEUR (AFA)
+===== FIN DE LA FICHE =====

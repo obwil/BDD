@@ -1,0 +1,22 @@
+ID: 1947
+NOM: Lichen go
+FICHIER: C:\Users\moina\Dropbox\Animation\Activités v2\Lichen go\_DESC_Lichen go.txt (1 page(s), 1332 caractères extraits)
+SCAN_A_LIRE_VISUELLEMENT: non
+DESCRIPTION_BASE (tronquée, à ne pas utiliser pour classer): Activité de sciences participatives permettant de découvrir les lichens, organismes symbiotiques composés d'un champignon et d'une algue. Les participants inventorient les lichens présents sur des arbres pour évaluer la qualité de l'air et contribuer à l'observatoire Vigie-Nature École.
+ANCIEN (comparaison seulement): lieu=Extérieur ; mois=1,2,3,4,5,6,7,8,9,10,11,12 ; cycles=C3
+AUTRES FICHIERS DU DOSSIER: Infos.txt; lichens_go.pdf
+===== TEXTE INTÉGRAL DE LA FICHE =====
+Lichen go
+Objectifs
+• Découvrir les lichens, organismes formés d'un champignon et d'une algue en symbiose.
+• Évaluer la qualité de l'air en inventoriant les lichens présents sur des arbres.
+• Participer à un observatoire de sciences participatives (Vigie-Nature École).
+Description
+Les lichens sont très exposés à la pollution atmosphérique : certaines espèces y sont très sensibles et meurent quand l'air est pollué, d'autres sont très résistantes ou favorisées par certaines pollutions. Comme ils poussent très lentement, ils indiquent un niveau de pollution cumulé sur plusieurs années, pas une valeur instantanée.
+Protocole « Lichens Go ! »
+• Zone : au minimum 3 arbres isolés (ni en forêt ni dans un bosquet), espacés de 2 à 10 m.
+• Choix des arbres : 3 arbres (2 au minimum) bien droits, de circonférence supérieure à 40 cm, ni résineux ni platanes ni bouleaux (écorce renouvelée ou trop acide), peu ou pas recouverts de mousse ou de lierre.
+• On inventorie les lichens sur chaque arbre à l'aide de quadrats, de loupes et d'un livret d'aide à la reconnaissance, puis on envoie les données aux chercheurs sur vigienature-ecole.fr.
+Matériel : livret du participant, quadrats, loupes, fiche de relevé.
+Pistes pour décliner l'activité en cycle 3 : repérer les lieux adaptés, tester d'abord le protocole soi-même pour le maîtriser.
+===== FIN DE LA FICHE =====

@@ -1,0 +1,193 @@
+ID: 1098
+NOM: Représenter la diffusion de la lumière dans l’atmosphère
+FICHIER: C:\Users\moina\Dropbox\Animation\Activités v2\Représenter la diffusion de la lumière dans l’atmosphère\_DESC_Représenter la diffusion de la lumière dans l’atmosphère.pdf (2 page(s), 7862 caractères extraits)
+SCAN_A_LIRE_VISUELLEMENT: non
+DESCRIPTION_BASE (tronquée, à ne pas utiliser pour classer): Cette activité propose une expérience simple utilisant de l'eau, du lait et une torche électrique pour simuler la diffusion de la lumière dans l'atmosphère. Elle permet de comprendre concrètement pourquoi le ciel apparaît bleu en journée et rouge-orangé au lever ou au coucher du soleil.
+ANCIEN (comparaison seulement): lieu=Intérieur ; mois=1,2,3,4,5,6,7,8,9,10,11,12 ; cycles=aucun
+AUTRES FICHIERS DU DOSSIER: 
+===== TEXTE INTÉGRAL DE LA FICHE =====
+Livret pédagogique Songe d’une Nuit étoilée
+Pourquoi le ciel est-il bleu le jour et rouge-orangé quand le Soleil se couche ?
+❚ Matériel
+• un verre d’eau ;
+• du lait ;
+• une torche électrique.
+❚ Déroulement
+1 - Mettre une ou deux gouttes de lait dans le 
+verre d’eau. 
+2 - Pointer la torche sur le verre et observer le 
+faisceau lumineux à travers le liquide. 
+De quelle couleur est la lumière ?
+3 - Ajouter une dizaine de gouttes de lait et observer 
+à nouveau le faisceau lumineux à travers le liquide.
+De quelle couleur est la lumière maintenant ?
+❚ Explications
+La lumière du Soleil est un mélange de toutes 
+les couleurs de l’arc-en-ciel, que nous voyons 
+comme une lumière blanche. Les molécules 
+d’air dans l’atmosphère ont exactement la taille 
+et le nombre qu’il faut pour diffuser (dévier) la 
+partie bleue de la lumière solaire, et elle se pro-
+page sur tout le ciel. C’est pourquoi la lumière 
+solaire est blanche juste autour du Soleil, mais 
+bleue partout ailleurs.
+Le lait dans le verre agit de la même façon pour 
+diffuser la lumière de la torche électrique. On 
+appelle ce phénomène la diffusion de Rayleigh. 
+Lorsque l’on ajoute plus de lait dans l’eau, la 
+lumière de la torche électrique devient orangée 
+parce que le liquide s’épaissit et diffuse mainte-
+nant la lumière rouge. C’est ce qui se passe au 
+coucher du Soleil : il brille à l’horizon à travers 
+une couche d’atmosphère plus épaisse, et c’est la 
+lumière rouge et orange qui est diffusée.
+❚ Pour aller plus loin
+Un autre phénomène dû lui aussi à cette diffusion 
+de Rayleigh est la couleur de la Lune à certaines 
+périodes de l’année. Lorsqu’elle est basse sur l’hori-
+zon, les rayons du Soleil qu’elle renvoie traversent 
+l’atmosphère de la Terre sur une plus longue dis-
+tance que si elle était plus haute. Les rayons bleus et 
+verts de la lumière blanche du Soleil sont diffusés 
+(car ils ont une longueur d’onde plus courte que 
+le rouge, donc sont plus facilement “diffusables”), 
+ne laissant plus que les rayons rouges, oranges et 
+jaunes (à l’opposé des bleus, dans l’arc-en-ciel qui 
+sont de plus grande longueur d’onde) arriver (la 
+lumière s’est en gros “appauvrie” en bleu). 
+La diffusion de Rayleigh est accentuée par la 
+présence de vapeur d’eau (brumes) et de pous-
+sières. Le Soleil et la Lune apparaissent plus 
+rouge à leur lever comme à leur coucher... En 
+fonction de la teneur en eau dans l’atmosphère 
+qui diffuse leur rayonnement. 
+Extrait du livret 
+“Ciel, miroir des cultures”
+Représenter la 
+diffusion de la lumière 
+dans l’atmosphère
+IV 2
+© Corinne Chérel - “Ciel, miroir des cultures” (2007)
+Association Française d’Astronomie
+C’est ce même principe de diffusion qui accentue 
+les halos lumineux autour des villes, des villages 
+ou des éclairages publics. Ils deviennent ainsi plus 
+envahissants si l’atmosphère est humide et chargée 
+de poussières.
+Vous pouvez aisément en faire l’expérience en 
+comparant un paysage nocturne à différentes 
+périodes (dessinez le paysage et estimez la hauteur 
+et la largeur du halo qui entoure les agglomérations 
+que vous apercevez à l’horizon) : entre un paysage 
+– en juin par exemple – au moment des premières 
+chaleurs sans vent, puis après une pluie ou un 
+orage... La “densité” du halo n’est pas la même, le 
+pire étant, sans aucun doute, la même scène sous 
+la neige : la lumière se reflétant alors sur cette der-
+nière, ce “tapis” augmente l’efficacité de l’éclairage 
+et la nuit disparait complètement... 
+Ce pouvoir de réflexion du sol s’appelle l’albédo. Il 
+intervient aussi dans la diffusion de lumière para-
+site : un trottoir clair ou sombre ne restituera pas la 
+lumière des lampadaires de façon identique).
+Pour en savoir plus et 
+aller plus loin
+Ouvrages
+• Oh, l’univers ! , Petit guide de voyage
+Jean-Luc Robert-Esil, Jacques Paul (Dunod)
+• Ciel et étoiles sans complexe
+Alain Lecavelier des Etangs, Emilie Martin 
+(Hugo Doc)
+• L’astronomie en 300 questions / répon-
+ses
+Sylvain Bouley (Delachaux et Niestlé)
+• Collection “Les Petites pommes du savoir” 
+Divers (Le pommier)
+Web 
+• La Porte aux étoiles 
+www.porteauxetoiles.fr
+47
+IV 3 Mesurer 
+la qualité du ciel
+On estime en général que dans de bonnes condi-
+tions d’observation, un observateur moyen peut 
+voir les étoiles jusqu’à une magnitude de 6. En 
+réalité, certains observateurs arrivent parfois 
+à atteindre des magnitudes plus importantes : 
+au-delà de 7 avec une bonne acuité visuelle et 
+un ciel exceptionnel. Tout dépend également de 
+ce qu’on appelle “ de bonnes conditions d’obser-
+vation ”. Nous vous invitons à l’aide d’un moyen 
+simple (avec carte de la Petite Ourse) à tester 
+votre acuité visuelle ainsi que la qualité de votre 
+site d’observation.
+❚ Turbulence du ciel
+Les conditions météorologiques sont détermi-
+nantes pour observer le ciel dans de bonnes 
+conditions. On privilégie en général des climats 
+bien secs et sans vent. En effet, lorsque de l’hu-
+midité est en suspension dans l’atmosphère, cela 
+provoque parfois des halos, ou tout au moins un 
+scintillement important des étoiles. Si des étoiles 
+se trouvant très haut dans le ciel scintillent (on a 
+l’impression qu’elles clignotent), les conditions ne 
+sont alors pas bonnes. En revanche, si les étoiles 
+situées au ras de l’horizon ne scintillent pas, c’est 
+que les conditions sont exceptionnelles. En cas 
+de fort vent ou de grosse chaleur, les images vues 
+au travers d’un instrument semblent danser, on 
+parle alors de “turbulences”. 
+❚ Transparence du ciel
+L’étude de la transparence du ciel est moins aisée, 
+sans doute parce que l’appréciation de la trans-
+parence est plus subjective. Elle fait appel à des 
+notions aussi différentes que l’acuité visuelle, 
+l’humidité de l’air, la pollution lumineuse, la 
+région du ciel observée… Autant de notions qui 
+viennent jouer les troubles fêtes. Pour tenter d’y 
+voir clair, voici une méthode permettant une ana-
+lyse de la transparence du ciel. Comme toujours, 
+il n’existe pas de méthode idéale, aussi peut-être 
+est-il intéressant d’en essayer d’autres.
+❚ Comptage d’étoiles
+Il s’agit de compter les étoiles visibles dans une 
+région particulière du ciel, ici de la Petite Ourse. 
+En principe, plus on compte d’étoiles, plus le ciel 
+est sombre. Ce procédé peut s’avérer un peu long 
+Les Pléïades sont un amas ouvert 
+visible à l’oeil nu. En plus d’être 
+très jolies à regarder, elles 
+peuvent permettre de mesurer 
+son acuité visuelle. Plus on arrive 
+à en discerner, “meilleure” est 
+notre vue.
+Objectif : apprendre à déterminer les limites d’un site d’observation en utilisant la constellation de la Petite 
+Ourse.
+Durée : 30 minutes.
+Public : à partir de 8 ans.
+Matériel : oeil nu • une carte de la Petite Ourse • turbulence du ciel 
+et fastidieux, si la région choisie est vaste et le ciel 
+très sombre. Nous vous proposons, pour tester cette 
+méthode, de tenter de déterminer le nombre d’étoiles 
+de la Petite Ourse à l’aide de la carte ci-dessous.
+❚ Exploitation
+• Prolonger 5 fois la distance séparant Mérak et 
+Dubhé, les deux “gardes” de la Grande Ourse, et 
+même un ciel médiocre dévoilera Polaris, l’étoile 
+principale de la Petite Ourse.
+• S’isoler de toute pollution lumineuse directe et le 
+couple Kochab - Pherkad apparaîtra plus aisément. 
+Si l’on arrive à observer facilement les 7 étoiles 
+principales du Petit Chariot (autre nom de la Petite 
+Ourse), c’est que notre ciel est “bon” !
+• Compter le nombre d’étoiles dans l’amas des 
+Pléiades (le “guide” au Maghreb), est un exercice 
+permettant de tester son acuité visuelle. Sous un 
+ciel clair et de bonne qualité, on peut prétendre 
+observer 7 étoiles (les sept filles du titan Atlas). Si 
+l’on en observe 8 ou plus, notre acuité visuelle est 
+exceptionnelle et le site d’observation l’est également. 
+Par contre si l’on en dénombre moins de 5, il faut 
+peut-être penser à faire revérifier sa vue...
+Association Française d’Astronomie
+===== FIN DE LA FICHE =====

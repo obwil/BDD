@@ -1,0 +1,45 @@
+ID: 646
+NOM: Enquête de terrain - mare
+FICHIER: C:\Users\moina\Dropbox\Animation\Activités v2\Enquête de terrain - mare\_DESC_Enquête de terrain - mare.pdf (1 page(s), 1784 caractères extraits)
+SCAN_A_LIRE_VISUELLEMENT: non
+DESCRIPTION_BASE (tronquée, à ne pas utiliser pour classer): Cette activité invite les élèves à mener une enquête de terrain sur leur commune ou quartier afin de découvrir les mares existantes et celles qui ont disparu. En interrogeant des personnes ressources et en utilisant des cartes IGN, ils documentent les usages passés et actuels des mares. L'objectif e
+ANCIEN (comparaison seulement): lieu=Extérieur ; mois=1,2,3,4,5,6,7,8,9,10,11,12 ; cycles=C2,C3
+AUTRES FICHIERS DU DOSSIER: 
+===== TEXTE INTÉGRAL DE LA FICHE =====
+Enquête sur la commune, le quartier
+Objectifs
+Découvrir les mares existantes ou ayant existé.
+Prendre connaissance des usages anciens comparés à l'utilisation actuelle des 
+mares.
+Trouver des nouvelles fonctions aux mares pour éviter qu'elles ne 
+disparaissent.
+Matériel
+- Carte IGN au 1/25000e de la commune
+- Etablir une liste de personnes ressources que les élèves interrogeront
+- Liste des questions préparées en classe
+- Fiche d'observation mare (W34 rangée dans le dossier des fiches de travail)
+- Eventuellement enregistreur de son : dictaphone, magnétophone...
+Déroulement
+Avant de vous rendre sur le terrain, préparez :
+- les secteurs à explorer, 
+- les personnes à interwiever : naturalistes, pêcheurs, agriculteurs, chasseurs, 
+guides nature, les anciens, agents de l'ONF, facteur, mais aussi : commune, 
+associations culturelles, de protection de la nature, bibliothèque..., 
+- le questionnaire destiné à vous faire préciser des éléments sur les mares 
+locales.
+- les groupes d'élèves (4-5) accompagnés d'un adulte.
+Distribuez les cartes IGN à chaque groupe.
+Les groupes interrogeront les personnes ressources qui repéreront les mares 
+ou les emplacements des mares disparues sur les cartes IGN.
+Lorsque cela est possible, prenez des photos ,ou rassemblez les documents 
+pouvant illustrer les hypothèses émises par les interlocuteurs.
+Remplissez les fiches d'observation mare. (fiche W34)
+Au retour, rassemblez les données de chacun des groupes sur une seule 
+carte IGN, et notez sur le secteur prospecté les mares actuelles et les mares 
+disparues avec différentes couleurs.
+Rédigez au propre les données racontées par les personnes ressources sous 
+forme de tableau comparatif utile, par exemple, pour une exposition finale. 
+Les mares ont une histoire
+Fiche activité
+A6
+===== FIN DE LA FICHE =====

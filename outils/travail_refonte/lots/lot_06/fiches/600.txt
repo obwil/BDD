@@ -1,0 +1,94 @@
+ID: 600
+NOM: Observer l'orientation d'un insecte
+FICHIER: C:\Users\moina\Dropbox\Animation\Activités v2\Observer l'orientation d'un insecte\_DESC_Observer l'orientation d'un insecte.pdf (1 page(s), 2393 caractères extraits)
+SCAN_A_LIRE_VISUELLEMENT: non
+DESCRIPTION_BASE (tronquée, à ne pas utiliser pour classer): Cette activité propose une série d'expériences pour explorer comment les insectes, tels que les gendarmes ou les fourmis, s'orientent dans leur environnement. En plaçant les insectes dans une boîte à chaussures et en modifiant les stimuli (lumière solaire, repères visuels, odeurs, et champ magnétiqu
+ANCIEN (comparaison seulement): lieu=Intérieur/Extérieur ; mois=4,5,6,7,8,9 ; cycles=C2,C3
+AUTRES FICHIERS DU DOSSIER: 
+===== TEXTE INTÉGRAL DE LA FICHE =====
+Comment ne pas perdre le Nord !
+L’orientation des animaux
+Matériel nécessaire :
+- 1 boîte à chaussures 
+avec son couvercle
+- des feuilles de papier
+- des pots de yaourt
+- des insectes (fourmis, 
+gendarmes, bousiers...)
+- une boussole
+Pour se diriger, tous les animaux obéissent à des stimulis, des informations venues 
+de leur environnement, perçues par leurs sens et comprises par leur cerveau pour 
+prendre une décision.
+Voici quelques expériences pour tester les capacités d’orientation des insectes 
+faciles à rencontrer et à manipuler !
+1
+Attrapez quelques insectes (gendarmes, 
+fourmis, bousiers...) et placez-les dans des 
+pots de yaourts.
+Notez l’endroit d’où ils viennent, pour voir 
+s’ils se dirigent vers cet endroit.
+À l’aide d’une boussole et par convention, 
+orientez la boîte à chaussures nord/sud et 
+posez une feuille de papier au fond.
+Placez les gendarmes chacun leur tour au milieu de la boîte et notez leur déplacement. Pour éviter que les 
+gendarmes suivent la signature odorante laissée sur la feuille par le gendarme précédent, il est indispensable de 
+changer de papier à chaque expérience. Renouvelez l’expérience 5 fois pour chaque gendarme. Si un gendarme 
+se déplace 3 fois sur 5 dans la même direction, on dit qu’il est orienté. Sinon, il s’est déplacé au hazard sans 
+utiliser de repères.
+2
+3
+4
+Avec la boîte à chaussures.
+Les bords de la boîte sont 
+hauts. L’animal ne voit pas 
+l’extérieur (arbres, murs...). 
+S’il choisit la même direction 
+c’est qu’il s’oriente au soleil.
+Avec le couvercle de la boîte.
+Les bords du couvercle sont bas.
+L’animal voit les arbres, les murs...
+S’il s’oriente, c’est qu’il utilise des 
+repères visuels.
+Avec une source d’odeur.
+Placez à l’extérieur de la 
+boîte, hors de vue, de la 
+nourriture ayant une forte 
+odeur. Changez-la de place 
+entre chaque série de 5 
+expériences. Si l’animal se 
+dirige vers la nourriture, il 
+s’oriente à l’odeur. 
+5
+À l’intérieur, volets fermés et lampe 
+allumée.
+Changez la position de la boîte par 
+rapport à la lampe entre chaque 
+série de 5 expériences.
+Si la direction préférée de l’animal
+reste la même, il n’utilise pas le 
+soleil (représenté par la lampe), 
+mais un autre repére. Probablement 
+le champ magnétique terrestre.
+Ces expériences sont proposées par Stéphane HERGUETA de la Société zoologique de Paris
+O
+r
+i
+e
+n
+t
+a
+t
+i
+o
+n
+n
+o
+v
+e
+m
+b
+r
+e
+© FCPN (2014) - Tous droits réservés
+3
+===== FIN DE LA FICHE =====

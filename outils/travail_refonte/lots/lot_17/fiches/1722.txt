@@ -1,0 +1,17 @@
+ID: 1722
+NOM: jeu de la grimace transmise de voisin en voisin en cercle
+FICHIER: C:\Users\moina\Dropbox\Animation\Activités v2\jeu de la grimace transmise de voisin en voisin en cercle\_DESC_jeu de la grimace transmise de voisin en voisin en cercle.txt (1 page(s), 487 caractères extraits)
+SCAN_A_LIRE_VISUELLEMENT: non
+DESCRIPTION_BASE (tronquée, à ne pas utiliser pour classer): Jeu d'expression en cercle où l'animateur initie une grimace que les participants imitent et transmettent successivement de voisin en voisin. Chaque personne qui a imité avec succès crée à son tour une nouvelle grimace à transmettre au suivant.
+ANCIEN (comparaison seulement): lieu=Intérieur ; mois=1,2,3,4,5,6,7,8,9,10,11,12 ; cycles=C1,C2,C3
+AUTRES FICHIERS DU DOSSIER: 
+===== TEXTE INTÉGRAL DE LA FICHE =====
+NOM : Face pass
+CATÉGORIE : Jeux d'expression / créatifs
+ÂGE : Tout âge
+LIEU : Intérieur
+PARTICIPANTS : 6 à 15
+DÉROULEMENT :
+Former un cercle. L'animateur commence par faire une grimace ou quelque chose de spécial avec son visage. Il le montre à la personne à côté de lui qui doit l'imiter. Une fois l'imitation réussie, les deux montrent leurs visages aux autres.
+C'est ensuite à celui qui vient d'imiter l'animateur de faire une grimace et de la passer à son voisin, et ainsi de suite.
+===== FIN DE LA FICHE =====

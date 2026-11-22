@@ -1,0 +1,69 @@
+ID: 608
+NOM: Jeu ravageurs et auxiliaires
+FICHIER: C:\Users\moina\Dropbox\Animation\Activités v2\Jeu ravageurs et auxiliaires\_DESC_Jeu ravageurs et auxiliaires.pdf (16 page(s), 2398 caractères extraits)
+SCAN_A_LIRE_VISUELLEMENT: non
+DESCRIPTION_BASE (tronquée, à ne pas utiliser pour classer): Ce jeu de cartes éducatif vise à enseigner les interactions entre les plantes cultivées, les animaux ravageurs et leurs auxiliaires naturels. Les participants associent des cartes pour comprendre l'équilibre des écosystèmes agricoles et l'importance de la biodiversité au jardin pour une gestion natu
+ANCIEN (comparaison seulement): lieu=Intérieur/Extérieur ; mois=1,2,3,4,5,6,7,8,9,10,11,12 ; cycles=C1,C2,C3
+AUTRES FICHIERS DU DOSSIER: 
+===== TEXTE INTÉGRAL DE LA FICHE =====
+Ravageurs et auxiliaires 
+REALISATION : BERGERIE NATIONALE 
+Marie-Sylvie Coquillaud 
+Union européenne 
+Cet outil est cofinancé 
+par l’union européenne. 
+Jeu des ravageurs et auxiliaires 
+Objectif du jeu : Comprendre qu’il existe des animaux qui font des dégâts aux cultures, mais que d’autres 
+aident les cultures en détruisant les prédateurs. Il est donc important de privilégier la biodiversité au jardin et 
+dans les cultures. Comprendre qu’une famille d’insectes n’est pas toute ravageuse ou toute auxiliaire. 
+(Exemple pour les coléoptères, le taupin et le doryphore sont des ravageurs alors que le carabe et la 
+coccinelle sont des auxiliaires.) 
+Principe du jeu : Associer une plante avec un prédateur et un auxiliaire. 14 associations sont proposées plus 
+deux cartes « intervenants » supplémentaires pour introduire le rôle important de l’abeille et la fourmi. 
+Attention il existe des associations spécialisées et des associations généralistes. 
+L’approche se fait progressivement par niveaux de difficultés. On commence avec les animaux les plus 
+connus puis on introduit des animaux moins connus du grand public. Les niveaux mélangent des espèces 
+totalement différentes. 
+Niveau 1 (dès la maternelle): 
+Mettre en vrac sur la table 3 cartes « plantes », 3 cartes « prédateurs » et 3 cartes « auxiliaires » 
+- 
+salade / escargot / lézard 
+- 
+rose / puceron / coccinelle 
+- 
+blé / mulot / chouette 
+Niveau 2. Ajouter 4 autres ensembles de cartes sur la table à côté de celles déjà classées 
+- 
+chou / chenille de piéride / mésange 
+- 
+fraise / limace / carabe 
+- 
+carotte / mouche de la carotte/ staphylin 
+- 
+poireau / taupin / musaraigne 
+Niveau 3. Ce niveau introduit la notion de manque de prédateur. Compléter avec les 3 jeux de cartes. 
+- 
+pomme de terre / doryphore / ramassage à la main 
+- 
+pêche / cochenille / chrysopte verte 
+- 
+tomate / courtilière / taupe 
+Niveau 4. Ce niveau introduit des notions de moyen de luttes programmées. Compléter avec les 3 jeux 
+de cartes. 
+- 
+maïs / pyrale du maïs / trichogramme 
+- 
+poire / carpocapse / phéromone 
+- 
+vigne / acarien / forficule 
+- 
+colza / altise / crapaud 
+Deux cartes « intervenants » peuvent être ajoutées à n’importe quel niveau pour compléter la discussion : 
+- 
+La fourmi pour son rôle d’élevage de puceron 
+- 
+L’abeille pour son rôle de pollinisateur. 
+Union européenne 
+Cet outil est cofinancé 
+par l’union européenne.
+===== FIN DE LA FICHE =====

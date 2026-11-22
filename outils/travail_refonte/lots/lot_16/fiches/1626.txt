@@ -1,0 +1,66 @@
+ID: 1626
+NOM: Expérience d'estimation de populations écologiques
+FICHIER: C:\Users\moina\Dropbox\Animation\Activités v2\Expérience d'estimation de populations écologiques\_DESC_Expérience d'estimation de populations écologiques.pdf (4 page(s), 2463 caractères extraits)
+SCAN_A_LIRE_VISUELLEMENT: non
+DESCRIPTION_BASE (tronquée, à ne pas utiliser pour classer): Une activité de modélisation écologique où les élèves utilisent des haricots secs dispersés sur du papier pour apprendre les techniques d'estimation des populations. En comptant les haricots dans des sections d'échantillonnage et en appliquant des calculs mathématiques, les élèves estiment le nombre
+ANCIEN (comparaison seulement): lieu=Intérieur ; mois=1,2,3,4,5,6,7,8,9,10,11,12 ; cycles=C3
+AUTRES FICHIERS DU DOSSIER: 
+===== TEXTE INTÉGRAL DE LA FICHE =====
+TRY THIS! Could this food chain be expanded into a
+food web that shows more relationships between life
+forms? Give it a try. How many chains can you connect
+into one larger web? What does this show you about the
+interconnectivity of life on Earth?
+WORDS TO KNOW
+interconnectivity:
+interconnectivity: the state of being connected
+together.
+POPULATION SAMPLING
+SUPPLIES
+* a piece of construction paper
+* pencil
+* ruler
+* ¼ cup dried beans
+Scientists sometimes learn about the number of animals
+living in a certain environment by counting the number that
+they see in a small area and then using math to make
+predictions about a larger area.
+1 Using your pencil and ruler, draw two lines to divide your
+paper into four equal sections. Scatter the beans over your
+paper, making sure some land in each section.
+2 Randomly choose one section of your paper and count the
+beans in it. Record the total number. Do the same for another
+section.
+3 Find the average number of beans by adding the totals
+together and dividing by two.
+4 Now that you have your average, take that number and
+multiply by four. This will give you an estimate of the total
+number of beans on the paper.
+5 Count the actual beans on your paper. How close was the
+estimate in step 4 to the actual number you counted?
+WORDS TO KNOW
+estimate: to make a close guess.
+THINK ABOUT IT! In this activity, beans represent
+individual animals, such as frogs or pike fish in a lake,
+and the paper represents the lake environment. The
+process is similar to population sampling, which gives an
+estimate (though not an exact count) of the animals in a
+given area. Population sampling can be useful since it’s
+very difficult to count all the animals in the wild!
+THE GREAT BACKYARD BIRD COUNT
+Did you know you can be a part of the world’s biggest bird
+count? Every February, more than 160,000 people all over
+the world participate in the Great Backyard Bird Count.
+They observe nature around them and count the number of
+different species of birds they see. During the last 20 years,
+the bird count has taken place in more than 1,000
+countries and has counted more than 6,000 species of
+birds! To participate, register at GBBC.BirdCount.org.
+Want to be a citizen scientist? You can help count penguins with
+the Zooniverse website! This program uses volunteers who count
+animals they see in pictures, so scientists know how many
+penguins there are in certain places.
+KEYWORD PROMPTS
+KEYWORD PROMPTS
+Zooniverse penguins
+===== FIN DE LA FICHE =====

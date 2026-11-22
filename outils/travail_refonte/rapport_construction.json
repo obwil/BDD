@@ -1,0 +1,124 @@
+{
+ "rapport": {
+  "activités traitées": 1991,
+  "activités en base": 1991,
+  "activités avec thématique": 1660,
+  "liens thématiques": 2202,
+  "sans thématique (étiquette dans à vérifier)": 332,
+  "activités avec « à vérifier »": 873,
+  "types principaux": [
+   [
+    "TY01",
+    262
+   ],
+   [
+    "TY02",
+    322
+   ],
+   [
+    "TY03",
+    395
+   ],
+   [
+    "TY04",
+    120
+   ],
+   [
+    "TY05",
+    294
+   ],
+   [
+    "TY06",
+    126
+   ],
+   [
+    "TY07",
+    103
+   ],
+   [
+    "TY08",
+    24
+   ],
+   [
+    "TY09",
+    66
+   ],
+   [
+    "TY10",
+    92
+   ],
+   [
+    "TY11",
+    165
+   ],
+   [
+    "TY12",
+    22
+   ]
+  ],
+  "familles": [
+   [
+    "FA1",
+    210
+   ],
+   [
+    "FA2",
+    1255
+   ],
+   [
+    "FA3",
+    86
+   ],
+   [
+    "FA4",
+    142
+   ],
+   [
+    "FA5",
+    298
+   ]
+  ],
+  "activités avec milieu": 1485,
+  "lieux": [
+   [
+    "Extérieur",
+    595
+   ],
+   [
+    "Intérieur",
+    480
+   ],
+   [
+    "Intérieur/Extérieur",
+    916
+   ]
+  ],
+  "activités à mois restreints": 378,
+  "cycles": [
+   [
+    "C1",
+    652
+   ],
+   [
+    "C2",
+    1586
+   ],
+   [
+    "C3",
+    1871
+   ],
+   [
+    "C4",
+    150
+   ]
+  ],
+  "activités sans cycle": 0,
+  "liens attendus": 23100,
+  "intégrité": "ok",
+  "clés étrangères": 0,
+  "écarts": 1
+ },
+ "ecarts": [
+  "628: milieux ['MI00'] mais lieu Intérieur"
+ ]
+}

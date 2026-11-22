@@ -1,0 +1,33 @@
+ID: 1777
+NOM: jeu des consignes où chaque zone de la salle impose un comportement différent
+FICHIER: C:\Users\moina\Dropbox\Animation\Activités v2\jeu des consignes où chaque zone de la salle impose un comportement différent\_DESC_jeu des consignes où chaque zone de la salle impose un comportement différent.txt (1 page(s), 2792 caractères extraits)
+SCAN_A_LIRE_VISUELLEMENT: non
+DESCRIPTION_BASE (tronquée, à ne pas utiliser pour classer): Jeu d'expression corporelle où la salle est divisée en trois zones distinctes, chacune imposant des comportements spécifiques. Les enfants, répartis en groupes, se déplacent d'une zone à l'autre au signal et adoptent les comportements représentatifs de chaque lieu (par exemple : planter du riz dans 
+ANCIEN (comparaison seulement): lieu=Intérieur ; mois=1,2,3,4,5,6,7,8,9,10,11,12 ; cycles=C2,C3
+AUTRES FICHIERS DU DOSSIER: 
+===== TEXTE INTÉGRAL DE LA FICHE =====
+NOM : Les consignes (jeu n°33)
+SOURCE : 40 jeux pour l'expression corporelle à l'école, Anne-Marie Venner, Éditions Retz
+CATÉGORIE : Expression corporelle – enchaînements, lieux, comportements
+ÂGE / NIVEAU : CP → CM
+LIEU : Salle ou gymnase divisée en zones
+NOMBRE DE PARTICIPANTS : Classe entière, par groupes
+MATÉRIEL : Musique évocatrice d'un pays (ex. : musique chinoise) ; bâtons ou bouteilles de plastique
+DÉROULEMENT :
+Trois espaces distincts sont matérialisés dans la salle. Si on choisit d'illustrer le thème de la civilisation chinoise, la répartition des espaces peut se faire de la manière suivante :
+- Le premier espace symbolise une rizière (mot à expliquer aux enfants)
+- Le deuxième, une école de Kung-Fu
+- Le troisième, une rivière
+À chaque lieu correspondent des comportements précis :
+- Dans la rizière, on plante le riz
+- Dans l'école de Kung-Fu, un maître initie ses disciples aux techniques de combat
+- Dans la rivière, on navigue, on se promène sur le bord, on se lave…
+Les enfants sont, au départ, répartis en trois groupes. Chacun d'entre eux se place à proximité du premier espace qui lui est dévolu. Dès que la musique commence, les enfants pénètrent dans cet espace et adoptent les comportements qui en sont représentatifs, avec les bouteilles ou les bâtons.
+Au signal du maître, les joueurs changent d'espace, tout en restant avec leur groupe initial. Les déplacements inter-lieux s'effectuent rapidement, à tout petits pas, en abandonnant les objets utilisés dans l'espace qu'ils viennent de quitter.
+Chaque groupe a le même nombre de participants. Dès qu'un membre du groupe arrive dans le nouvel espace, il s'immobilise et attend que ses partenaires l'y aient rejoint. Quand tout le groupe est là, les joueurs reprennent les comportements de ce nouvel espace.
+OBJECTIFS :
+Accepter une contrainte. Collaborer ou s'opposer dans un espace donné. Répéter et systématiser certains comportements. Répondre à un signal et pouvoir enchaîner trois comportements différents.
+OBSERVATIONS :
+Au CP, choisir des pays légendaires, comme le pays des Ogres (tout y est grand ou gros), le pays du Petit Poucet (tout y est petit), le pays des Paresseux (tout y est lent) et utiliser des musiques variées et bien rythmées (« Âge tendre », de Francis Lai, par exemple). Changer d'espace au signal, avec des déplacements en angles et en regardant droit devant soi.
+Au CM, pour développer le thème sur la Chine, on peut partir de documents sur le repiquage et la récolte du riz et, par des suggestions verbales, amener les enfants à diversifier leurs comportements. Travailler le « combat » en mémorisant des séquences de combat enrichira les comportements dans le deuxième espace. Répertorier les activités dans la rivière ou au bord de celle-ci produira des comportements nouveaux.
+===== FIN DE LA FICHE =====

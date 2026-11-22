@@ -1,0 +1,358 @@
+ID: 1142
+NOM: Analyser la coupe d'un arbre
+FICHIER: C:\Users\moina\Dropbox\Animation\Activités v2\Analyser la coupe d'un arbre\_DESC_Analyse des cernes d'arbres et histoire environnementale.pdf (9 page(s), 16061 caractères extraits)
+SCAN_A_LIRE_VISUELLEMENT: non
+DESCRIPTION_BASE (tronquée, à ne pas utiliser pour classer): Cette activité invite les participants à analyser une rondelle d'arbre pour comprendre la structure interne du tronc, les mécanismes de la croissance de l'arbre et les mouvements de sève. À travers l'identification des différentes couches (écorce, liber, cambium, aubier, bois de cœur) et l'observati
+ANCIEN (comparaison seulement): lieu=Intérieur/Extérieur ; mois=1,2,3,4,5,6,7,8,9,10,11,12 ; cycles=C2,C3
+AUTRES FICHIERS DU DOSSIER: 100_Cle_Bois_Fiche4_Comment-poussent-les-arbres.pdf; 2.11.dendrochronologie.v1.pdf; Les cernes annuels, l'histoire d'un arbre - LBprofor.pdf; dendrogeomorphologie-web.pdf; desktop.ini; tree_cookies_fr.html
+===== TEXTE INTÉGRAL DE LA FICHE =====
+GRADES 
+3-5 
+SUBJECTS 
+Science, English Language 
+Arts, Math, Social Studies, 
+Visual Arts 
+PLT CONCEPTS 
+5.1, 5.3 
+STEM SKILLS 
+Commun1cat1on, Nature-based 
+Design, Organization 
+DIFFERENTIATED INSTRUCTION 
+Hands-on Learning, 
+Literacy Skills, Mult pie 
+Solution Pathways, Personal 
+Connections 
+MATERIALS 
+Part A: Tree cookies. Optional: 
+Magnifying glasses. 
+Part 8: Large sheet of paper, 
+string, tacks or pins, small 
+paper labels, strips of paper 2" 
+(5 cm) wide. Variation: White 
+paper plates with ridges. 
+TIME CONSIDERATIONS 
+Preparation: 15 minutes 
+(more 1f cutting tree cookies) 
+Activity: 50 minutes 
+K-8 ACTIVITY GUIDE 
+One way to learn about tree growth is to look at annual rings. Tree rings 
+show patterns of change in the tree's life, as well as changes in the area 
+where it grows. Students will trace environmental and historical changes 
+using a cross-section of a tree, or "tree cookie." 
+OBJECTIVES 
+Students will 
+• Examine cross-sections of trees. 
+• Infer from a tree's rings what environmental conditions it might have 
+experienced. 
+• Correlate the time it takes a tree to grow with events in human history. 
+BACKGROUND 
+By counting a tree's growth rings in the trunk, you can tell how old a tree was 
+when it was cut. By counting the rings in a limb or branch, you can tell how old 
+that part of the tree was. Every growth season, a tree adds a new layer of wood to 
+its tru nk and limbs. Each ring has two parts: a wide, light part (early wood) and a 
+narrow, dark part (late wood). In temperate climates, the early wood grows during 
+the wet, spring growing season. During the transition from the drier summer to fall 
+and winter, growth slows and the late wood forms. The rings provide clues about 
+the area's cl imate and weather over time, as well as evidence of environmental 
+disturbances, such as insect pests, fires, and floods. 
+The shape and width of the annual rings often differ from year to year because 
+of varying annual growth conditions. During a moist season with fast growth, a 
+tree in a temperate region will produce a wider ring. During a drought, a colder-
+than-average winter, or an unseasonable frost, a tree will produce a narrow ring. 
+Dendrochronology (which literally means "the study of tree time" ) is the science of 
+learning about past cl imates by studying the ring patterns of very old trees. 
+You can see the growth rings of a tree without 
+cutting it down! Foresters use a tool called an 
+increment borer to see tree growth history and 
+make management decisions. This tool drills a 
+small hole into a tree and extracts a sample of the 
+tree r ings to analyze. The tree can heal this small 
+hole, just as humans heal from small injuries. 
+TREE COOKIES 171 
+Many factors can affect a tree's growth, and a tree's rings reflect its responses 
+to these factors. Sometimes a disturbance will occur after the growth season 
+has ended, producing a narrow or misshapen ring the following year. Scars may 
+indicate fire or other bark damage. Lopsided rings, characterized by one narrow 
+side and one wide side, may indicate that the tree was crowded by another tree, 
+with the narrow rings on the side closer to the neighboring tree. 
+Tree rings provide viable data for foresters, forest ecologists, and climate scientists 
+who are interested in environmental conditions. They may use core samples of 
+the tree to study growth rings without cutting the trees down (see Did You Know? 
+Forest Fact). The growth rings appear as lines on the core sample. 
+GETTING READY 
+• 
+Obtain tree cross-sections or "tree cookies," or make your own. Tree cookies 
+can be obtained from a local tree-trimming service, county or state forester, or 
+utility, forest products, or firewood company. 
+• 
+To make your own tree cookies, saw the trunk or limb of a fallen tree into sec-
+tions that are 1-2 inches (4-5 cm) thick. 
+• 
+Dry the tree cookies to prevent them from splitting. To dry, place them on foil in 
+a kitchen oven set to "warm" for five hours; put them on a hot, sunny driveway 
+for five days, or lay them on a dry, well-ventilated surface under low humidity for 
+10 days. Whichever method is used, be sure to turn the cookies over periodically 
+so that both sides dry. Once they are dry, gently treat with sandpaper so that the 
+rings are clearly visible. 
+SAFETY CHECK! If you use an oven to dry the wood, use "warm" 
+setting only. Higher temperatures can cause some wood species to give 
+off fumes or to ignite. 
+• 
+If you cannot obtain tree cookies, use the Tree Rings student page. 
+• 
+Plan to share student pages electronically or make copies. Consider enlarging 
+the Reading Tree Cookies student page so that the whole group can see it. 
+• 
+See the activity Tree Factory for information about tree parts. 
+172 PROJECT LEARNING TREE© SUSTAINABLE FORESTRY INITIATIVE 
+l
+~
+PROJECT 
+LEARNING 
+TREE 
+,111 
+PART A: COOKIE COUNTING 
+1 ~ 
+HANDS-O~ LEARNING Distribute tree cookies (or share the Tree Rings student 
+W 
+page) with students. Challenge them to estimate how old this part of the 
+tree was when the cookie was cut. Have them describe how they estimated the age. 
+2 
+Give students a copy of the Reading Tree Cookies student page. Explain how to 
+count the rings to find the age of a cross-section by counting only the light or only 
+the dark rings. Count with the group the number of rings on the tree cookie parts 
+cross-section on the student page, using the enlarged version if you made one. 
+Then, have them count the rings of their tree cookie to determine its age. 
+3 
+~ 
+LITERACY SKILLS List the following terms for all to see: outer bark, phloem 
+W 
+(FLOW-uhm) or inner bark, cambium (KAM-bee-uhm), xylem (ZEYE-
+luhm) or sapwood, and heartwood. Have the students label the diagram on the 
+student page with these terms, and cha I lenge students to identify these parts 
+on their own tree cookies. 
+4 
+Explain the different kinds of markings that tree cookies display (see 
+Background; tree cookies might show scars from a forest fire, narrow rings from 
+insect attacks or drought, etc.). Have students look at the three tree cookies on 
+the bottom of the Reading Tree Cookies student page and interpret what might 
+have happened to the tree. Discuss responses and review the answers provided 
+in the "Answers to Reading Tree Cookies student page." 
+5 
+Optional: Distribute magnifying glasses, and have students look for small holes 
+in the sapwood and heartwood of the tree cookie. The tiny channels enable 
+water and nutrients to travel up the trunk and branches of the tree. 
+PART B: TREE STORIES 
+1 
+On a large piece of paper, have students draw a life-size cross-section of a 
+redwood tree trunk (or other large tree native to your area). An average mature 
+redwood is about 6 feet (1.8 m) in diameter. Draw an appropriate number of 
+growth rings for the tree's size, about 2-4 rings per inch (2.54 cm) in diameter. 
+Remember, there should be some variety in the growth rings to reflect changing 
+environmental conditions. As a group, decide on the year the tree began growing 
+and the year it was cut. 
+2 
+~ 
+MULTIPLE SOLUTION PATHWAYS Divide the group into teams. Assign each team to 
+~ 
+research certain information about the tree. Topics should include (1) 
+significant events in the tree's lifetime, such as years of drought, flood, or fire; (2) 
+significant world events during the life of the tree; (3) significant events in state or 
+national history during the life of the tree; and (4) significant events of people in 
+your community during the life of the tree. Each team should identify at least five 
+dates for events, using the internet and other resources to obtain information. 
+K-8 ACTIVITY GUIDE 
+Locate one or more tree stumps (or 
+fallen trees cut to clear a trail or 
+road) near you. Encourage students 
+to analyze the tree rings visible in 
+each stump to determine the age and 
+growing conditions of the tree. 
+TREE COOKIES 173 
+1. Heartwood 
+2. Xylem 
+3. Cambium 
+4. Phloem 
+5. Outer bark 
+3 
+Have each team select a color and make labels for their events that feature that 
+color. Students can staple the cross-section to a bulletin board, place labels 
+around the outside margin, and connect the labels with string to a tack inserted at 
+the appropriate year. 
+4 
+Optional: Using a three-foot of strip of paper, make a "core sample" for the same 
+tree (see Background). Mark lines on the tape that correspond to the tree's rings 
+(from the bark to the tree's center). Add the core sample to the bulletin board and 
+again use string to connect the event labels to the appropriate places on the core 
+sample. 
+5 
+Invite teams to present the events they researched and describe how their events 
+relate to the I ife of the tree. 
+VARIATION: GRADES K-2 
+1 
+Show students a tree cookie and explain how it was obtained from a tree. Let 
+students feel and examine the tree cookie. 
+2 
+Point out the growth rings and explain what they can tell us about the tree (see 
+Background). Show students how to count the rings to determine the tree's (or 
+limb's) age and let them practice. 
+3 
+Using a paper plate, demonstrate how to create a "tree cookie" using the bumpy 
+perimeter as the bark, the smooth inside edge as the cambium, and the center 
+circle as the heartwood. 
+4 
+~ 
+PERSONAL CONNECTIONS Have students use a paper plate and crayons to create a 
+~ 
+tree cookie the same age as themselves. Have them identify when important 
+events in their lives took place, such as when they were born, when they started 
+school, and so on. Use this information to write or narrate a "My Life as a Tree" 
+autobiography. 
+6. Drought or insect attack. The narrow rings signify growth-inhibiting factors. 
+7. Crowding. The lopsided rings show what happens when a tree is too close to another 
+tree. The narrow rings are on the side that is closest to the other tree. 
+17 4 PROJECT LEARNING TREE © SUSTAINABLE FORESTRY INITIATIVE 
+l
+..l,. PROJECT 
+LEARNING 
+TREE 
+11 .. 1--. .. ..,,cr,, {& 
+ACADEMIC STANDARDS 
+SCIENCE 
+Practices 
+• 
+Obtaining, evaluating, 
+and communicating 
+information 
+Concepts 
+• 
+Structure and function 
+• 
+Stability and change 
+ASSESSMENT 
+Ask students to 
+ENGLISH LANGUAGE ARTS 
+Practices 
+• 
+Reading informational 
+text: integration of 
+knowledge and ideas 
+MATH 
+Practices 
+• 
+Reason abstractly and 
+quantitatively 
+Concepts 
+• 
+Measurement and data 
+~'lCIAI ~TUDIES 
+Practices 
+• 
+Evaluati ng sources and 
+using evidence 
+• 
+Communicating 
+conclusions and taking 
+informed action 
+Concepts 
+• 
+History: change, 
+continuity, and context 
+• 
+Examine a tree cross-section (or photograph of one) and write a possible scenario that accurately interprets the 
+growth ring pattern displayed. 
+• 
+Read "The Forest Tree's Tale" on the Tales of Two Trees student page and draw what the tree's growth rings might look 
+like. Make sure students have indicated the events in the tree's life at points that match the timeframe in the story. 
+• 
+Read "The Urban Tree's Tale" on the Tales of Two Trees student page and extend the story to include what would 
+happen in the tree's sixth, eighth, fifteenth, and twentieth years. Students should include events that affect the tree's 
+growth, both positively and negatively, and should draw a tree cookie showing appropriate growth rings to support 
+their story. 
+ENRICHMENT 
+• 
+Introduce the idea that forests can be sustainably managed in ways that protect their health and allow for the 
+production of timber and other forest products. Develop a list of actions that foresters might take to encourage 
+sustainable tree growth. For example, foresters might assess tree health, check for disease or pests and treat as 
+necessary, remove selected large trees to allow smaller trees to grow (using the cut trees for timber), or harvest 
+mature trees (and replant). Discuss how these actions affect tree growth and ring patterns. 
+• 
+Invite a forester to talk with your group about how he or she uses core sampling to learn about trees and the forest 
+environment and make forest decisions. Ask the forester to bring an increment borer and demonstrate its use on a 
+tree at your site (be sure to obtain all necessary permissions). 
+• 
+Locate a nearby tree to adopt. See the activity Adopt a Tree (in Grades K-2) for more information. 
+K-8 ACTIVITY GUIDE 
+TREE COOKIES 175 
+NAME ______________________ DATE. ______ 
+_ 
+Estimate how old this part of the tree was when it was cut. How do you know? 
+I LOVE MY 
+GREEN JOBo 
+FORESTRY TECHNICIANS help foresters monitor the health of forest trees. 
+One way they do that is to take core samples from living trees to see the pattern 
+of the trees' growth rings. 
+PROJECT LEARNING TREE K-8 ACTIVITY GUIDE © SUSTAINABLE FORESTRY INITIATIVE 
+Readin Tree Cookies 
+NAME ____________________ _ DATE. _______ _ 
+Use the image at the right to label the tree cookie parts: 
+• ---------
+f) ________ _ 
+E) _____ 
+_ 
+9 _ ____ 
+_ 
+• ---------
+How old was th is tree when it was cut? ------
+Cookie clues: What happened to the tree where the arrow points? 
+CLIMATE SCIENTISTS study long-term weather patterns. One way they learn 
+about weather that happened in the past is to look at tree growth rings. In warm, 
+wet years, trees grow faster-and have wider growth rings-than in cool, dry years. 
+PROJECT ~EARNING TREE K-8 ACTIVITY GUIDE © SUSTAINABLE FORESTRY INITIATIVE 
+I LOVE MY 
+GREEN JOB0 
+Tales of Two Trees 
+NAME _______________________ DATE ______ _ 
+Draw growth rings in the blank tree cookies to match each story. 
+The Forest Tree's Tale 
+Once upon a time, a tree grew in the forest. In its first 10 years, it grew slowly because the large trees 
+overhead blocked the sunlight. 
+In its 11th year, a large tree next to it blew down in a storm. This allowed sunlight to reach the little tree, 
+and for the next 10 years it grew rapidly. 
+In its 21st and 22nd years, there was a severe drought, and the tree could not get enough water. This 
+stress caused the tree to grow very slowly for three years. 
+In its 25th year, favorable conditions returned, and the tree grew normally for 15 years. 
+In its 40th year, wildfire raged through the forest. The tree's thick bark enabled it to survive, but it was 
+deeply scarred. It grew slowly for several years after that. 
+Year 45 was particularly bad. Bark beetles got under its skin, fungus entered its body through woodpecker 
+holes, and caterpillars ate most of its leaves. For five years, the tree hardly grew at all and became very 
+weak. 
+In its 50th year, it blew down in a storm. A science teacher found the fallen tree and used a chainsaw to 
+make a big tree cookie from the trunk. 
+PROJECT LEARNING TREE K-8 ACTIVITY GUIDE © SUSTAINABLE FORESTRY INITIATIVE 
+Tales of Two Trees (cont.) 
+NAME _________________ _____ 
+DATE ______ _ 
+The Urban Tree's Tale 
+Once upon a time, a tree seedling was planted on an urban street close 
+to a school. 
+In the first two years after the tree was planted, there was not much rain. 
+Since the tree's root system was not very developed, it grew very slowly. 
+In the third year, there was lots of rai nfal I and the tree grew rapidly. 
+In the fourth year, a car backed into the trunk of the tree, tearing off parts 
+of the bark and leaving some of the trunk exposed. 
+In the fifth year, students from the school adopted the street tree. They 
+watered it weekly and placed trunk-protecting mesh around it so that it could heal from its injury. 
+Add to Urban Tree's Tale, describing events for each of these years that follow. Add these rings to your drawing. 
+In the sixth year ... 
+In the eighth year ... ____________________________ _ 
+In the 15th year ... ___________________________ _ 
+In the 20th year ... ______ _____________________ _ 
+Source: Jessica Kratz, Greenbelt Conservancy, Staten Island, NY. 
+•-=.,,=1 URBAN FORESTERS plant, care for, and protect the trees in a city. Urban 
+forests provide shade, improve air quality, reduce energy use, absorb carbon 
+dioxide, and add beauty to the community. 
+PROJECT LEARNING TREE K-8 ACTIVITY GUIDE © SUSTAINABLE FORESTRY INITIATIVE 
+I LOVE MY 
+G EEN JOBo
+===== FIN DE LA FICHE =====

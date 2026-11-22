@@ -1,0 +1,20 @@
+ID: 1937
+NOM: Fabriquer un piège à empreintes de boue
+FICHIER: C:\Users\moina\Dropbox\Animation\Activités v2\Fabriquer un piège à empreintes de boue\_DESC_Fabriquer un piège à empreintes de boue.txt (1 page(s), 875 caractères extraits)
+SCAN_A_LIRE_VISUELLEMENT: non
+DESCRIPTION_BASE (tronquée, à ne pas utiliser pour classer): Activité consistant à préparer une zone boueuse dans un lieu de passage animal pour y capturer les empreintes des animaux. Les participants créent une surface propice en humidifiant le sol, puis reviennent observer, photographier et identifier les traces laissées par la faune.
+ANCIEN (comparaison seulement): lieu=Extérieur ; mois=1,2,3,4,5,6,7,8,9,10,11,12 ; cycles=C1,C2,C3
+AUTRES FICHIERS DU DOSSIER: Fabriquer un piège à empreintes de boue.mp4
+===== TEXTE INTÉGRAL DE LA FICHE =====
+Fabriquer un piège à empreintes de boue
+Objectifs
+• Découvrir les traces et indices de présence des animaux, en particulier les empreintes.
+• Aménager une zone propice à la capture d'empreintes et comprendre comment elle fonctionne.
+• Identifier les animaux de passage d'après les empreintes relevées.
+Description
+Le piège à empreintes de boue consiste à préparer une zone boueuse sur laquelle les animaux qui passent laissent leurs empreintes. La boue peut être naturelle, formée par la pluie, ou créée en ajoutant de l'eau au sol pour l'humidifier.
+Déroulé
+1. Choisir un emplacement sur un lieu de passage probable de la faune.
+2. Préparer la zone boueuse : profiter de la pluie ou ajouter soi-même de l'eau pour obtenir une boue qui garde bien les empreintes.
+3. Revenir observer la zone, relever les empreintes (photos, dessins) et identifier les animaux qui sont passés.
+===== FIN DE LA FICHE =====

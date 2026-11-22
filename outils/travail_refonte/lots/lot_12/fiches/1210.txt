@@ -1,0 +1,38 @@
+ID: 1210
+NOM: Faire sauter une grenouille
+FICHIER: C:\Users\moina\Dropbox\Animation\Activités v2\Faire sauter une grenouille\_DESC_Faire sauter une grenouille.txt (1 page(s), 2859 caractères extraits)
+SCAN_A_LIRE_VISUELLEMENT: non
+DESCRIPTION_BASE (tronquée, à ne pas utiliser pour classer): Les participants fabriquent une grenouille sauteuse à partir d’un rouleau de papier toilette recyclé : ils découpent les pattes, façonnent la bouche, décorent et plient les pattes en ressort. Une pression sur le dos provoque le saut.
+ANCIEN (comparaison seulement): lieu=Intérieur ; mois=1,2,3,4,5,6,7,8,9,10,11,12 ; cycles=C1,C2,C3
+AUTRES FICHIERS DU DOSSIER: Faire sauter une grenouille.mp4
+===== TEXTE INTÉGRAL DE LA FICHE =====
+Voici la description de l'activité pédagogique :
+**Description synthétique de l'activité**
+Cette activité propose de fabriquer une grenouille sauteuse à partir d'un rouleau de papier toilette recyclé. Les participants découpent, plient et décorent le carton pour donner vie à leur amphibien, puis découvrent le mécanisme simple qui lui permet de sauter en appuyant sur son dos.
+**Déroulement étape par étape**
+1. **Préparation du rouleau :** Prendre un rouleau de papier toilette vide.
+2. **Marquage des découpes :** À l'aide d'un crayon et d'un bâtonnet (ou d'une règle), tracer des lignes pour définir les futures pattes (environ 4 fentes verticales de chaque côté du rouleau, en bas) et une ligne de coupe centrale sur le dessus qui servira pour la bouche. Dessiner aussi les contours supérieurs pour la forme de la tête.
+3. **Découpe :** Découper les fentes verticales pour les pattes. Couper le long de la ligne centrale sur le dessus et suivre les contours de la tête. Plier les bandes découpées des pattes vers l'extérieur.
+4. **Façonnage de la bouche :** Plier l'avant du rouleau vers l'intérieur pour créer l'ouverture de la bouche.
+5. **Décoration :** Colorier la grenouille en vert à l'aide de feutres ou de peinture. Coller des yeux mobiles (ou les dessiner).
+6. **Mise en forme des pattes :** Plier les pattes en carton de manière à créer des "coudes" et des "genoux" qui leur donneront un aspect plus réaliste et un effet de ressort pour le saut.
+7. **Test de saut :** Appuyer délicatement sur le dos de la grenouille pour la faire sauter.
+**Matériel nécessaire**
+* Rouleaux de papier toilette vides
+* Crayons à papier
+* Ciseaux
+* Feutres ou peinture verte
+* Yeux mobiles (optionnel, on peut aussi les dessiner ou les découper dans du papier)
+* Colle (si utilisation d'yeux mobiles ou découpés)
+* Un bâtonnet de glace ou une petite règle (pour aider au traçage des lignes)
+**Lieu conseillé**
+Intérieur ou extérieur (sur une surface plane et propre).
+**Durée estimée**
+Environ 30 à 45 minutes pour la fabrication d'une grenouille et les premiers tests de saut.
+**Prolongements ou variantes**
+* **Course de grenouilles :** Organiser des courses entre les grenouilles créées par les participants.
+* **Cible à atteindre :** Créer une cible (par exemple, un nénuphar dessiné, un cercle, ou une petite boîte) et essayer de faire sauter les grenouilles dedans.
+* **Variations animales :** Utiliser la même technique de base pour créer d'autres animaux qui sautent ou rampent (sauterelles, chenilles, etc.).
+* **Décoration naturelle :** Encourager à décorer les grenouilles avec des éléments naturels trouvés dans la nature (petites feuilles, brins d'herbe, etc.).
+* **Discussion sur les amphibiens :** Profiter de l'activité pour échanger sur les grenouilles réelles : leur habitat, leur cycle de vie, leur alimentation, et leur rôle dans l'écosystème.
+===== FIN DE LA FICHE =====

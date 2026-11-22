@@ -1,0 +1,27 @@
+ID: 1811
+NOM: jeu du savant qui transforme les joueurs en robots saccadés
+FICHIER: C:\Users\moina\Dropbox\Animation\Activités v2\jeu du savant qui transforme les joueurs en robots saccadés\_DESC_jeu du savant qui transforme les joueurs en robots saccadés.txt (1 page(s), 2064 caractères extraits)
+SCAN_A_LIRE_VISUELLEMENT: non
+DESCRIPTION_BASE (tronquée, à ne pas utiliser pour classer): Jeu de poursuite et d'expression corporelle où des « savants » poursuivants transforment les joueurs qu'ils touchent en « robots » aux mouvements saccadés et rigides. Les joueurs transformés deviennent des obstacles mobiles et peuvent aider les savants à capturer les autres joueurs. Le jeu se déroul
+ANCIEN (comparaison seulement): lieu=Intérieur ; mois=1,2,3,4,5,6,7,8,9,10,11,12 ; cycles=C2
+AUTRES FICHIERS DU DOSSIER: 
+===== TEXTE INTÉGRAL DE LA FICHE =====
+Nom : Les savants
+Catégorie : Jeu de déplacement / poursuite / expression corporelle
+Âge : CP (environ 6-7 ans)
+Lieu : Gymnase, salle, cour
+Nombre de participants : Grand groupe (classe entière)
+Matériel : Musique « Pop Corn »
+DÉROULEMENT :
+Jeu dérivé du jeu des sorciers. Deux ou trois « savants » sont les poursuivants, opposés aux autres joueurs. Quand les savants touchent un joueur, celui-ci devient un « robot » ; il pourra toujours se déplacer mais avec des mouvements saccadés, caractéristiques des robots : déplacements brusques, dans des directions les plus variées possible.
+OBJECTIFS PÉDAGOGIQUES :
+- Passer d'un déplacement fluide (sautillés ou course par exemple) à une rigidité des comportements (robot)
+- Les déplacements des joueurs doivent être variés, précis, rapides, puisque les joueurs touchés continuent à évoluer dans le champ du jeu et font figure d'obstacles mobiles
+- Les joueurs non touchés ont des informations variées et multiples à décoder pour décider de leurs déplacements
+- Chacun doit s'adapter aux déplacements de tous les autres
+- Il y a opposition, mais il peut y avoir aussi collaboration, cohabitation entre les joueurs
+VARIANTE / TÂCHE 1 :
+Les robots deviennent les auxiliaires des savants. Ils ont un contact physique — volontaire ou non — avec des joueurs non touchés. Au cours de leurs déplacements, ces derniers joueurs deviendront robots également. Le jeu se terminera quand tous les joueurs auront été transformés en robots.
+Observations de la variante : Cette tâche présente une certaine ambiguïté. En effet, les robots peuvent pleinement remplir leur fonction d'assistant du savant, c'est-à-dire collaborer, ou au contraire résister, c'est-à-dire éviter délibérément de toucher les joueurs ou passer de l'une à l'autre des attitudes en fonction des joueurs rencontrés.
+Le robot a donc une grande liberté d'action : il peut éviter les autres joueurs, il peut toucher un joueur non pris qui passe à proximité, il peut décider seul ou avec l'aide d'un autre robot de poursuivre et de bloquer un joueur non encore pris.
+===== FIN DE LA FICHE =====

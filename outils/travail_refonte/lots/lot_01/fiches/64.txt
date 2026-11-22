@@ -1,0 +1,10 @@
+ID: 64
+NOM: Suivre une fourmi
+FICHIER: C:\Users\moina\Dropbox\Animation\Activités v2\Suivre une fourmi\_DESC_Suivre une fourmi.png (0 page(s), 0 caractères extraits)
+SCAN_A_LIRE_VISUELLEMENT: OUI
+DESCRIPTION_BASE (tronquée, à ne pas utiliser pour classer): Les participants observent une fourmi dans la forêt et la suivent avec précaution pour tenter de trouver sa fourmilière. Ils estiment ensuite la longueur du chemin parcouru par la fourmi et comparent leurs observations avec celles de leurs camarades, en veillant à ne pas nuire à la végétation ou aux
+ANCIEN (comparaison seulement): lieu=Extérieur ; mois=3,4,5,6,7,8,9,10 ; cycles=C1,C2,C3
+AUTRES FICHIERS DU DOSSIER: 
+===== TEXTE INTÉGRAL DE LA FICHE =====
+
+===== FIN DE LA FICHE =====

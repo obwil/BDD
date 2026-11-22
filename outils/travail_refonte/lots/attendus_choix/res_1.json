@@ -1,0 +1,165 @@
+[
+ {
+  "id": 293,
+  "cycles": {
+   "C2": [
+    643,
+    635,
+    639,
+    607,
+    661
+   ]
+  },
+  "justification": "Jeu coopératif où la classe doit coordonner ses mains levées sans parler, avec gestion de la frustration, des échecs et décomptes.",
+  "doute": ""
+ },
+ {
+  "id": 475,
+  "cycles": {
+   "C3": [
+    774,
+    775
+   ]
+  },
+  "justification": "Expériences sensorielles et manipulations sur la matérialité de l'air (ballons, bouteilles) : décrire et caractériser un état de la matière.",
+  "doute": "Fiche quasi vide (une ligne de source) : choix déduit du titre et de la description de la base, à confirmer."
+ },
+ {
+  "id": 978,
+  "cycles": {
+   "C1": [
+    470,
+    471,
+    472,
+    564,
+    572
+   ]
+  },
+  "justification": "Observation de l'abeille et de la fleur, rôle des pollinisateurs, protection concrète des abeilles : curiosité sur le vivant, interactions, biodiversité proche et respect du vivant.",
+  "doute": "Dossier conçu pour les cycles 2-3 ; choix C1 adaptés à des activités d'observation simplifiées."
+ },
+ {
+  "id": 1060,
+  "cycles": {
+   "C1": [
+    488,
+    489,
+    503,
+    506,
+    501
+   ]
+  },
+  "justification": "Récit lu aux élèves de 1-2H pour repérer les gestes nuisibles au climat et réécrire l'histoire en version durable : questionnement sur les gestes du quotidien, écogestes, langage oral et écrit dicté.",
+  "doute": ""
+ },
+ {
+  "id": 1098,
+  "cycles": {
+   "C2": [],
+   "C3": [
+    781,
+    783
+   ]
+  },
+  "justification": "Expérience eau-lait-lampe sur la diffusion de la lumière dans l'atmosphère (couleur du ciel, coucher de soleil) : lien lumière-Soleil-Terre.",
+  "doute": "C2 : aucun attendu ne correspond à la physique de la lumière ; C3 : correspondance partielle seulement (781, 783)."
+ },
+ {
+  "id": 1548,
+  "cycles": {
+   "C1": [
+    490,
+    472,
+    556,
+    570,
+    501
+   ],
+   "C2": [
+    648,
+    655,
+    606,
+    617
+   ],
+   "C3": [
+    784,
+    788,
+    716
+   ]
+  },
+  "justification": "Sorties répétées sur un même site pour observer le printemps, photographier, dessiner et raconter les changements dans un journal : saisons, vivant, temps, expression.",
+  "doute": "Fiche PDF scannée lue par OCR ; contenu court, choix par cycle approximatifs."
+ },
+ {
+  "id": 1677,
+  "cycles": {
+   "C1": [
+    554,
+    550,
+    525,
+    553,
+    501
+   ]
+  },
+  "justification": "Recherche, décrit et enregistre (frottages, dessins) des motifs répétitifs en extérieur : régularités, formes, graphismes, description orale.",
+  "doute": ""
+ },
+ {
+  "id": 1723,
+  "cycles": {
+   "C3": [
+    741,
+    743,
+    749,
+    750
+   ]
+  },
+  "justification": "Jeu de marionnette en binômes puis groupes avec mise en scène de petits scénarios mimés : expression corporelle, se produire devant les autres, confiance et respect d'autrui.",
+  "doute": ""
+ },
+ {
+  "id": 1825,
+  "cycles": {
+   "C1": [
+    493,
+    571,
+    572,
+    522
+   ],
+   "C2": [
+    574,
+    577,
+    648
+   ]
+  },
+  "justification": "Triangle du feu et prévention des incendies de forêt, avec jeu « Incendie de forêt » pour les plus jeunes : risques naturels, comportement responsable, rôles coopératifs, interactions humain-vivant.",
+  "doute": "Fiche destinée à la 4e-8e année (partie C maternelle-2e) ; choix C1/C2 centrés sur le jeu et la sensibilisation."
+ },
+ {
+  "id": 1882,
+  "cycles": {
+   "C1": [
+    519,
+    560,
+    563,
+    522,
+    559
+   ]
+  },
+  "justification": "Rallye boussole en équipes de 5-8 ans : suivre des directions pour retrouver des bornes dans l'espace, se repérer, coopérer.",
+  "doute": ""
+ },
+ {
+  "id": 2009,
+  "cycles": {
+   "C2": [
+    604,
+    607
+   ],
+   "C3": [
+    717
+   ]
+  },
+  "justification": "Courte séquence orale de présentation du rendez-vous Nuits des étoiles (accroche, échange, mini-jeu constellation) : écoute et échanges plutôt que contenu scientifique approfondi.",
+  "doute": "Séquence très brève de 10-15 min ; peu d'attendus véritablement travaillés."
+ }
+]

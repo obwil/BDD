@@ -1,0 +1,10 @@
+ID: 594
+NOM: Bingo loto nature
+FICHIER: C:\Users\moina\Dropbox\Animation\Activités v2\Bingo loto nature\_DESC_FR_Nature-Bingo-Words-3-v2.docx (1 page(s), 365 caractères extraits)
+SCAN_A_LIRE_VISUELLEMENT: non
+DESCRIPTION_BASE (tronquée, à ne pas utiliser pour classer): Cette activité propose une chasse aux trésors ludique où les participants doivent trouver et identifier différents éléments de la nature (animaux, végétaux, roches, etc.) listés sur une grille de bingo. L'objectif est de compléter une ligne ou la grille entière en repérant ces éléments lors d'une pr
+ANCIEN (comparaison seulement): lieu=Extérieur ; mois=1,2,3,4,5,6,7,8,9,10,11,12 ; cycles=C1,C2,C3
+AUTRES FICHIERS DU DOSSIER: 5955_nature_bingo.pdf; Bingo nature.txt; FR-Bingo-nature-Nature-Bingo-by-ThrivalKits-PDF.pdf; bingo nature printemps.pdf; fseprd864775.pdf
+===== TEXTE INTÉGRAL DE LA FICHE =====
+Bingo nature Fleur blanche Fleur rose Feuilles de patience Vache ou mouton Une graine Lapin Quelque chose de jaune Excrément Baies Brindilles Plume Longue feuille fine Arbre ou arbuste en fleurs Bords lisses libres Feuille avec bords Petite fleur Petit oiseau Feuille sèche Roche ou pierre brillante Écureuil Ver Empreintes de chien Papillon Fourmi Abeille Scarabée
+===== FIN DE LA FICHE =====

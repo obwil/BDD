@@ -1,0 +1,10 @@
+ID: 849
+NOM: Tournette à feu avec feuille de buis
+FICHIER: C:\Users\moina\Dropbox\Animation\Activités v2\Tournette à feu avec feuille de buis\_DESC_Tournette à feu avec feuille de buis.png (0 page(s), 0 caractères extraits)
+SCAN_A_LIRE_VISUELLEMENT: OUI
+DESCRIPTION_BASE (tronquée, à ne pas utiliser pour classer): Cette activité propose d'observer le comportement étonnant d'une feuille de buis lorsqu'elle est placée sur une surface très chaude. La feuille se gonfle, tourne et éclate en produisant de la fumée, un phénomène expliqué par la dilatation des gaz internes et la structure spécifique de la feuille.
+ANCIEN (comparaison seulement): lieu=Extérieur ; mois=1,2,3,4,5,6,7,8,9,10,11,12 ; cycles=C3
+AUTRES FICHIERS DU DOSSIER: 
+===== TEXTE INTÉGRAL DE LA FICHE =====
+
+===== FIN DE LA FICHE =====

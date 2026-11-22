@@ -1,0 +1,33 @@
+ID: 1340
+NOM: Démonstration pratique des ondes sonores du tonnerre
+FICHIER: C:\Users\moina\Dropbox\Animation\Activités v2\Démonstration pratique des ondes sonores du tonnerre\_DESC_Démonstration pratique des ondes sonores du tonnerre.pdf (1 page(s), 1386 caractères extraits)
+SCAN_A_LIRE_VISUELLEMENT: non
+DESCRIPTION_BASE (tronquée, à ne pas utiliser pour classer): Cette activité propose de simuler le bruit du tonnerre en faisant éclater un sac en papier gonflé. Cela illustre comment la libération rapide d'énergie, comme celle de la foudre, génère une onde de choc sonore qui se propage dans l'air.
+ANCIEN (comparaison seulement): lieu=Intérieur/Extérieur ; mois=1,2,3,4,5,6,7,8,9,10,11,12 ; cycles=C2,C3
+AUTRES FICHIERS DU DOSSIER: 
+===== TEXTE INTÉGRAL DE LA FICHE =====
+air.
+est  une  onde  sonore
+Avez­vous  déjà  eu  peur  à  cause  d'un  coup  de  tonnerre ?  Le  tonnerre,  c'est  simplement  
+le  bruit  que  fait  la  foudre  lorsqu'elle  chauffe  l'air  ambiant.  L'énergie  de  la  foudre  est  
+si  forte  qu'elle  génère  une  onde  de  choc  sonore :  le  tonnerre.  C'est  un  peu  comme…
+Cela  se  produit  lorsqu'on  jette  une  pierre  dans  une  flaque  d'eau.  La  pierre  frappe  
+l'eau  et  crée  des  ondulations.  Le  tonnerre  fonctionne  de  la  même  manière,  à  la  
+différence  qu'il  produit  un  son.  C'est  une  façon  simple  d'illustrer  comment  la  
+libération  rapide  d'énergie  de  la  foudre  génère  une  onde  sonore  puissante.
+2C’est  ce  que  fait  la  foudre :  elle  libère  de  l’énergie  à  travers
+Le  sac  est  le  résultat  de  l'onde  de  choc  qui  traverse  le  
+papier,  tout  comme  le  
+tonnerre  qui  éclate  dans  le  ciel.
+l'air  très,  très  rapidement.  Le  bruit  sec  et  bruyant  de
+Éclatez  rapidement  le  sachet  avec  les  deux  mains.  Vos  mains  sont  le
+1.  Gonflez  votre  sac  à  lunch  et  fermez­le  bien  en  le  tordant.  Maintenant
+La  puissance  de  l'éclair.  La  force  avec  laquelle  vos  mains  frappent  le  
+sac  comprime  l'air,  qui  jaillit  alors  du  sac.
+Faites  un  peu  de  Th  sous
+Fournitures
+80
+sacs  à  lunch  
+en  papier  brun
+Machine Translated by Google
+===== FIN DE LA FICHE =====

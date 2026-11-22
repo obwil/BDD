@@ -1,0 +1,10 @@
+ID: 376
+NOM: Créer un astrolabe
+FICHIER: C:\Users\moina\Dropbox\Animation\Activités v2\Créer un astrolabe\_DESC_infos.docx (1 page(s), 1376 caractères extraits)
+SCAN_A_LIRE_VISUELLEMENT: non
+DESCRIPTION_BASE (tronquée, à ne pas utiliser pour classer): Cette activité consiste à fabriquer un astrolabe simple à l'aide d'un rapporteur et de matériaux communs. Les participants apprennent ensuite à utiliser cet instrument pour mesurer la hauteur des étoiles au-dessus de l'horizon en degrés. Ils sont invités à observer le mouvement apparent des étoiles 
+ANCIEN (comparaison seulement): lieu=Extérieur ; mois=1,2,3,4,5,6,7,8,9,10,11,12 ; cycles=C2,C3
+AUTRES FICHIERS DU DOSSIER: Créer un astrolabe.pdf
+===== TEXTE INTÉGRAL DE LA FICHE =====
+Astrolabe (#96) Apprenez à mesurer la position des étoiles avec cet instrument simple. Matériel nécessaire : Ficelle, rapporteur en plastique, poids (rondelle, pierre ou plomb de pêche), stylo et papier Quand les scientifiques décrivent la position d'une étoile dans le ciel, ils mesurent sa position par rapport à l'horizon. Un instrument appelé astrolabe mesure à quelle hauteur au-dessus de l'horizon se trouve l'étoile, en degrés. Attachez un morceau de ficelle de 30 cm au trou situé au milieu de la barre transversale du rapporteur. Attachez un poids à l'autre extrémité. Tenez le rapporteur de façon à ce que la partie courbe soit vers le bas et que la marque de zéro degré soit la plus proche de vous. Asseyez-vous au sol et regardez le long du bord plat du rapporteur avec votre œil au niveau de la marque zéro. Pointez le bord plat vers l'étoile dont vous voulez mesurer la position. Une fois que vous avez l'étoile au bout de votre ligne de visée, maintenez la ficelle contre le côté du rapporteur. Notez quel degré la ficelle traverse. Inscrivez ce nombre dans votre carnet. Ce nombre vous indique combien de degrés au-dessus de l'horizon se trouve votre étoile. Prenez des mesures pour plusieurs étoiles. Revenez toutes les 30 minutes et prenez de nouvelles mesures. Remarquez la façon dont les étoiles semblent se déplacer dans le ciel alors que la Terre tourne.
+===== FIN DE LA FICHE =====

@@ -1,0 +1,36 @@
+ID: 930
+NOM: Créer une carte des écosystèmes
+FICHIER: C:\Users\moina\Dropbox\Animation\Activités v2\Créer une carte des écosystèmes\_DESC_Créer une carte des écosystèmes.txt (1 page(s), 3230 caractères extraits)
+SCAN_A_LIRE_VISUELLEMENT: non
+DESCRIPTION_BASE (tronquée, à ne pas utiliser pour classer): Les participants colorient, découpent et assemblent une carte interactive pliable représentant différents microhabitats (sous une pierre, au bord de l’eau, dans un arbre...). Ils associent chaque animal à son microhabitat en le collant dans la section correspondante, puis présentent leurs choix au g
+ANCIEN (comparaison seulement): lieu=Intérieur ; mois=1,2,3,4,5,6,7,8,9,10,11,12 ; cycles=C1,C2,C3
+AUTRES FICHIERS DU DOSSIER: Créer une carte des écosystèmes.mp4
+===== TEXTE INTÉGRAL DE LA FICHE =====
+Voici la description de l'activité pédagogique :
+### Créer une carte des microhabitats
+Cette activité invite les participants à fabriquer une carte interactive et pliable illustrant différents microhabitats. En coloriant, découpant et assemblant divers éléments, ils associent des animaux spécifiques à leur environnement, favorisant ainsi la découverte de la biodiversité et des liens entre les êtres vivants et leur milieu.
+#### Déroulement étape par étape :
+1. **Introduction aux microhabitats :** Présenter le concept de microhabitat, c'est-à-dire les petits environnements spécifiques où vivent certains animaux (sous une pierre, dans la terre, au bord de l'eau, etc.).
+2. **Préparation des gabarits :** Distribuer les feuilles imprimées des gabarits de la carte (les éléments de paysage extérieurs et les sections intérieures) ainsi que les illustrations des animaux à intégrer.
+3. **Coloriage créatif :** Inviter les participants à colorier les différentes parties du paysage de la carte (rochers, eau, ciel, etc.) et toutes les illustrations d'animaux.
+4. **Découpage précis :** Découper soigneusement la carte principale et chaque illustration d'animal.
+5. **Assemblage de la carte :** Plier la carte principale selon les lignes indiquées pour créer le mécanisme de pliage/dépliage qui révélera les microhabitats intérieurs.
+6. **Association et collage :** Demander aux participants d'identifier les animaux et de les coller dans les sections de la carte correspondant à leur microhabitat naturel (ex: étoiles de mer, anémones et crabes dans le microhabitat marin).
+7. **Partage et discussion :** Une fois les cartes terminées, les participants peuvent présenter leur création, expliquant quels animaux vivent dans quels microhabitats et pourquoi.
+#### Matériel nécessaire :
+* Imprimés des gabarits de cartes (éléments de paysage et sections intérieures).
+* Imprimés des illustrations d'animaux liés aux microhabitats.
+* Crayons de couleur, feutres ou petites quantités de peinture.
+* Ciseaux.
+* Colle.
+#### Lieu conseillé :
+Intérieur (pour la réalisation du bricolage). Une phase d'observation préalable en extérieur pour identifier de vrais microhabitats et leurs habitants peut enrichir l'activité.
+#### Durée estimée :
+Environ 45 minutes à 1 heure (variable selon la complexité des gabarits et le niveau de détail du coloriage et de l'assemblage).
+#### Prolongements ou variantes :
+* **Observation sur le terrain :** Organiser une sortie pour observer et photographier différents microhabitats présents dans l'environnement immédiat (sous un tronc, une pierre, dans la mousse, etc.) avant ou après l'activité.
+* **Recherche thématique :** Inciter les participants à rechercher d'autres microhabitats (par exemple, la forêt, le désert, la montagne) et les animaux qui y vivent pour créer de nouvelles cartes.
+* **Création libre :** Demander aux participants de dessiner eux-mêmes les paysages et les animaux, sans utiliser de gabarits.
+* **Fiches d'identification :** Utiliser des fiches d'identification pour classer des animaux observés en fonction de leur microhabitat.
+* **Chaînes alimentaires :** Ajouter des flèches sur les cartes pour représenter les relations prédateurs-proies au sein d'un microhabitat donné.
+===== FIN DE LA FICHE =====

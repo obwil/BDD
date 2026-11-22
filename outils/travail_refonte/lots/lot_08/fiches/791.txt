@@ -1,0 +1,21 @@
+ID: 791
+NOM: Jeu d'attrappe à l'aveugle en cercle
+FICHIER: C:\Users\moina\Dropbox\Animation\Activités v2\Jeu d'attrappe à l'aveugle en cercle\_DESC_Jeu d'attrappe à l'aveugle en cercle.txt (1 page(s), 875 caractères extraits)
+SCAN_A_LIRE_VISUELLEMENT: non
+DESCRIPTION_BASE (tronquée, à ne pas utiliser pour classer): Cette activité est un jeu de rôle où les participants simulent une scène de chasse nocturne. Un enfant incarne un renard aveuglé qui doit attraper des proies (souris et écureuil) équipées de clochettes, en utilisant uniquement son sens de l'ouïe. Les autres enfants forment un cercle autour d'eux, dé
+ANCIEN (comparaison seulement): lieu=Intérieur/Extérieur ; mois=1,2,3,4,5,6,7,8,9,10,11,12 ; cycles=C1,C2,C3
+AUTRES FICHIERS DU DOSSIER: 
+===== TEXTE INTÉGRAL DE LA FICHE =====
+Prédateurs et proies
+Dans ce jeu, le prédateur (le renard) doit attraper la proie (la souris et
+l'écureuil) en utilisant uniquement le sens de l'ouïe. Tous les enfants forment
+un cercle et se tiennent la main. Trois enfants se tiennent au centre du cercle.
+L'un est un renard, le deuxième une souris et le troisième un écureuil. La
+souris et l'écureuil reçoivent une cloche attachée à leur jambe, le renard reçoit
+un foulard noué sur ses yeux pour qu'il ne puisse pas voir et le jeu peut
+maintenant commencer. Le renard chasse la nuit et doit faire appel à son
+formidable sens de l'écoute pour retrouver sa proie. Tous les trois peuvent se
+déplacer librement à l'intérieur du cercle, mais ils ne peuvent pas glisser à
+l'extérieur. Chaque fois que la souris ou l'écureuil bouge, le renard peut
+entendre les cloches sonner, mais il est de toute façon difficile de les attraper.
+===== FIN DE LA FICHE =====

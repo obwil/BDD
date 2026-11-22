@@ -350,14 +350,10 @@
     </div>
 
     <div class="sidebar-section">
-      <div class="sidebar-label">Format groupe</div>
-      <select id="f-groupe">
-        <option value="">Tous</option>
-        <option value="individuel">Individuel</option>
-        <option value="binôme">Binôme</option>
-        <option value="petit groupe">Petit groupe</option>
-        <option value="grand groupe">Grand groupe</option>
-      </select>
+      <div class="sidebar-label">À vérifier</div>
+      <div class="check-group">
+        <label class="check-item"><input type="checkbox" id="f-averifier"> ⚠ Seulement les fiches à vérifier</label>
+      </div>
     </div>
 
     <div class="sidebar-section">
@@ -397,6 +393,22 @@
       <div class="sidebar-label">Cycle</div>
       <div class="legend-hint">1 clic = inclure · 2 clics = exclure · 3 clics = désélectionner</div>
       <div class="check-group" id="f-cycles"></div>
+    </div>
+
+    <div class="sidebar-section">
+      <div class="sidebar-label">Type d'activité</div>
+      <div class="legend-hint">1 clic = inclure · 2 clics = exclure · 3 clics = désélectionner</div>
+      <div class="check-group" id="f-ref-type"></div>
+    </div>
+    <div class="sidebar-section">
+      <div class="sidebar-label">Famille</div>
+      <div class="legend-hint">1 clic = inclure · 2 clics = exclure · 3 clics = désélectionner</div>
+      <div class="check-group" id="f-ref-famille"></div>
+    </div>
+    <div class="sidebar-section">
+      <div class="sidebar-label">Milieu naturel</div>
+      <div class="legend-hint">1 clic = inclure · 2 clics = exclure · 3 clics = désélectionner</div>
+      <div class="check-group" id="f-ref-milieu"></div>
     </div>
 
     <div class="sidebar-section" id="section-attendus-edd" style="display:none">
@@ -513,7 +525,9 @@
 // ÉTAT GLOBAL
 // ============================================================================
 const S = {
-  q:'', lieu:'', meteo:[], mois:null, moisMode:'incl', groupe:'',
+  q:'', lieu:'', meteo:[], mois:null, moisMode:'incl', averifier:false,
+  // type / famille / milieu : id -> 'incl'|'excl'
+  ref_states: {type:{}, famille:{}, milieu:{}},
   // thématiques : Map id -> 'incl'|'excl'
   thematique_states: {},   // id -> 'incl'|'excl'
   thematique_op: 'or',
@@ -588,6 +602,40 @@ function cycleState(stateMap, id) {
   if (!cur)          { stateMap[id] = 'incl'; return 'incl'; }
   if (cur === 'incl') { stateMap[id] = 'excl'; return 'excl'; }
   delete stateMap[id]; return null;
+}
+
+// ============================================================================
+// TYPE / FAMILLE / MILIEU (listes fermées de la refonte)
+// ============================================================================
+const REFS = {
+  type:    {titre:"Type", ico:'🧩', liste:'types',    p:'type_ids',    x:'exclude_type_ids'},
+  famille: {titre:"Famille", ico:'🧭', liste:'familles', p:'famille_ids', x:'exclude_famille_ids'},
+  milieu:  {titre:"Milieu", ico:'🌲', liste:'milieux',  p:'milieu_ids',  x:'exclude_milieu_ids'}
+};
+const REF_NOMS = {type:{}, famille:{}, milieu:{}};
+let REFERENTIELS = {types:[], familles:[], milieux:[]};
+async function initRefs() {
+  try {
+    REFERENTIELS = await api('/api/referentiels');
+    Object.entries(REFS).forEach(([k, r]) => {
+      const c = document.getElementById('f-ref-' + k);
+      REFERENTIELS[r.liste].forEach(x => {
+        REF_NOMS[k][x.id] = x.nom;
+        const item = document.createElement('div');
+        item.className = 'cycle-item';
+        item.dataset.ref = k + ':' + x.id;
+        item.title = x.definition || '';
+        item.innerHTML = `<span class="cycle-state-icon"></span><span>${x.nom}</span>`;
+        item.addEventListener('click', () => {
+          const st = cycleState(S.ref_states[k], x.id);
+          item.className = 'cycle-item' + (st ? ' state-' + st : '');
+          item.querySelector('.cycle-state-icon').textContent = st === 'incl' ? '✓' : st === 'excl' ? '✗' : '';
+          S.offset = 0; search();
+        });
+        c.appendChild(item);
+      });
+    });
+  } catch(e){}
 }
 
 // ============================================================================
@@ -667,6 +715,8 @@ async function init() {
       c.appendChild(item);
     });
   } catch(e){}
+
+  await initRefs();
 
   // Tags — rendu avec triple état
   try {
@@ -868,7 +918,7 @@ function bindEvents() {
     S.offset=0; search();
   });
   document.getElementById('f-lieu').addEventListener('change', e => { S.lieu=e.target.value; S.offset=0; search(); });
-  document.getElementById('f-groupe').addEventListener('change', e => { S.groupe=e.target.value; S.offset=0; search(); });
+  document.getElementById('f-averifier').addEventListener('change', e => { S.averifier=e.target.checked; S.offset=0; search(); });
   document.querySelectorAll('input[name="anime"]').forEach(r => {
     r.addEventListener('change', e => { S.anime=e.target.value; S.offset=0; search(); });
   });
@@ -907,7 +957,7 @@ function bindEvents() {
 }
 
 function resetAll() {
-  S.q=''; S.lieu=''; S.meteo=[]; S.mois=null; S.moisMode='incl'; S.groupe='';
+  S.q=''; S.lieu=''; S.meteo=[]; S.mois=null; S.moisMode='incl'; S.averifier=false; S.ref_states={type:{}, famille:{}, milieu:{}};
   S.thematique_states={}; S.thematique_op='or';
   S.objectif_states={};   S.objectif_op='or';
   S.cycle_states={};
@@ -920,7 +970,8 @@ function resetAll() {
   document.getElementById('sort-select').value='nom';
   document.getElementById('sort-dir-btn').textContent='↑ Croissant';
   document.getElementById('f-lieu').value='';
-  document.getElementById('f-groupe').value='';
+  document.getElementById('f-averifier').checked=false;
+  document.querySelectorAll('[data-ref]').forEach(el => { el.className='cycle-item'; el.querySelector('.cycle-state-icon').textContent=''; });
   document.querySelectorAll('input[name="meteo"]').forEach(cb=>cb.checked=false);
   document.querySelectorAll('.month-btn').forEach(b=>b.classList.remove('active-incl','active-excl'));
   document.querySelectorAll('input[name="anime"]').forEach(r=>{ r.checked = r.value===''; });
@@ -1043,6 +1094,19 @@ function buildChipsBar() {
     });
   });
 
+  // Type / famille / milieu
+  Object.entries(REFS).forEach(([k, r]) => {
+    Object.entries(S.ref_states[k]).forEach(([id, mode]) => {
+      addChip(r.ico + ' ' + (REF_NOMS[k][id] || r.titre), mode, () => {
+        delete S.ref_states[k][id];
+        const el = document.querySelector(`[data-ref="${k}:${id}"]`);
+        if (el) { el.className='cycle-item'; el.querySelector('.cycle-state-icon').textContent=''; }
+        S.offset=0; search();
+      });
+    });
+  });
+  if (S.averifier) addChip('⚠ À vérifier', 'incl', () => { S.averifier=false; document.getElementById('f-averifier').checked=false; S.offset=0; search(); });
+
   // Attendus
   const opLabAtt = Object.keys(S.attendu_states).length > 1
     ? ' [' + S.attendu_op.toUpperCase() + ']' : '';
@@ -1085,7 +1149,13 @@ async function search() {
     if (S.moisMode === 'excl') p.set('exclude_mois', S.mois);
     else p.set('mois', S.mois);
   }
-  if(S.groupe) p.set('competence',S.groupe);
+  if(S.averifier) p.set('a_verifier','1');
+  Object.entries(REFS).forEach(([k, r]) => {
+    const inc = Object.entries(S.ref_states[k]).filter(([,v])=>v==='incl').map(([i])=>i);
+    const exc = Object.entries(S.ref_states[k]).filter(([,v])=>v==='excl').map(([i])=>i);
+    if(inc.length) p.set(r.p, inc.join(','));
+    if(exc.length) p.set(r.x, exc.join(','));
+  });
   if(S.anime !== '') p.set('anime',S.anime);
 
   // Météo
@@ -1163,8 +1233,7 @@ function renderResults(data) {
         ${a.lieu?`<span>📍 ${a.lieu}</span>`:''}
         ${meteos?`<span>${meteos}</span>`:''}
         <span class="frise">${frise}</span>
-        ${a.duree_min?`<span>⏱ ${a.duree_min} min</span>`:''}
-        ${a.format_groupe?`<span>👥 ${a.format_groupe}</span>`:''}
+        ${a.a_verifier?`<span title="Fiche à vérifier">⚠ à vérifier</span>`:''}
       </div>
       ${a.description?`<div class="card-desc">${a.description.substring(0,160)}${a.description.length>160?'…':''}</div>`:''}`;
     card.addEventListener('click',()=>openDrawer(a.id));
@@ -1244,16 +1313,16 @@ function buildDrawer(a) {
 
   h+=`<div class="drawer-section"><div class="info-grid">
     <div class="info-item"><div class="key">Lieu</div><div class="val">${a.lieu||'—'}</div></div>
-    <div class="info-item"><div class="key">Durée</div><div class="val">${a.duree_min?a.duree_min+' min':'—'}</div></div>
-    <div class="info-item"><div class="key">Format</div><div class="val">${a.format_groupe||'—'}</div></div>
     <div class="info-item"><div class="key">Animé</div><div class="val">${a.anime?'✓ Oui':'Non'}</div></div>
   </div></div>`;
 
+  if(a.a_verifier) h+=`<div class="drawer-section" style="border:1px solid var(--excl);background:var(--excl-light);border-radius:var(--radius);padding:8px 10px"><h3 style="color:var(--excl)">⚠ À vérifier</h3><p style="font-size:.85rem;line-height:1.5;white-space:pre-wrap">${a.a_verifier.replace(/</g,'&lt;')}</p></div>`;
+  h+=`<div class="drawer-section"><h3>Classement</h3><div class="badges-wrap">${[a.famille&&('🧭 '+a.famille.nom), a.type_principal&&('🧩 '+a.type_principal.nom), a.type_secondaire&&('🧩 '+a.type_secondaire.nom)].filter(Boolean).map(x=>`<span class="badge">${x}</span>`).join('')||'<span style="color:var(--text-muted);font-size:.82rem">—</span>'}</div>
+    <div class="badges-wrap" style="margin-top:6px">${(a.milieux||[]).map(m=>`<span class="badge">🌲 ${m.nom}</span>`).join('')}${(a.cycles||[]).map(c=>`<span class="badge">${c.code}</span>`).join('')}</div></div>`;
   if(meteos) h+=`<div class="drawer-section"><h3>Météo</h3><div class="badges-wrap">${meteos}</div></div>`;
   if(mStr)   h+=`<div class="drawer-section"><h3>Mois</h3><p style="font-size:.84rem">${mStr}</p></div>`;
   if(a.description)   h+=`<div class="drawer-section"><h3>Description</h3><p style="font-size:.87rem;line-height:1.6">${a.description}</p></div>`;
   if(a.objectif_texte) h+=`<div class="drawer-section"><h3>Visée pédagogique</h3><p style="font-size:.87rem;line-height:1.6">${a.objectif_texte}</p></div>`;
-  if(a.materiel_produit) h+=`<div class="drawer-section"><h3>Matériel produit</h3><p style="font-size:.87rem">${a.materiel_produit}</p></div>`;
 
   h+=`<div class="drawer-section"><h3>Thématiques</h3><div class="badges-wrap">${badges(a.thematiques)}</div></div>`;
   h+=`<div class="drawer-section"><h3>Objectifs</h3><div class="badges-wrap">${badges(a.objectifs)}</div></div>`;
@@ -1529,19 +1598,22 @@ async function toggleEdit(id) {
           <option value="Intérieur/Extérieur" ${a.lieu==='Intérieur/Extérieur'?'selected':''}>Intérieur/Extérieur</option>
         </select>
       </div>
-      <div style="flex:1"><div style="font-size:.72rem;color:var(--text-muted);margin-bottom:3px">Durée (min)</div>
-        <input type="number" class="edit-field" id="edit-duree" value="${a.duree_min||''}" min="0">
-      </div>
-      <div style="flex:1"><div style="font-size:.72rem;color:var(--text-muted);margin-bottom:3px">Format groupe</div>
-        <select class="edit-field" id="edit-format">
-          <option value="">—</option>
-          <option value="individuel" ${a.format_groupe==='individuel'?'selected':''}>Individuel</option>
-          <option value="binôme" ${a.format_groupe==='binôme'?'selected':''}>Binôme</option>
-          <option value="petit groupe" ${a.format_groupe==='petit groupe'?'selected':''}>Petit groupe</option>
-          <option value="grand groupe" ${a.format_groupe==='grand groupe'?'selected':''}>Grand groupe</option>
-        </select>
-      </div>
     </div>
+    <div class="edit-section-title" style="color:var(--excl)">⚠ À vérifier (vider ce champ une fois la vérification faite)</div>
+    <textarea class="edit-field" id="edit-averifier" rows="3">${a.a_verifier||''}</textarea>
+    <div class="edit-section-title">Classement</div>
+    <div class="edit-row">
+      <div style="flex:1"><div style="font-size:.72rem;color:var(--text-muted);margin-bottom:3px">Famille</div>
+        <select class="edit-field" id="edit-famille"><option value="">—</option>${REFERENTIELS.familles.map(x=>`<option value="${x.id}" ${a.famille_id===x.id?'selected':''}>${x.nom}</option>`).join('')}</select></div>
+      <div style="flex:1"><div style="font-size:.72rem;color:var(--text-muted);margin-bottom:3px">Type principal</div>
+        <select class="edit-field" id="edit-type1"><option value="">—</option>${REFERENTIELS.types.map(x=>`<option value="${x.id}" ${a.type_principal_id===x.id?'selected':''}>${x.nom}</option>`).join('')}</select></div>
+      <div style="flex:1"><div style="font-size:.72rem;color:var(--text-muted);margin-bottom:3px">Type secondaire</div>
+        <select class="edit-field" id="edit-type2"><option value="">—</option>${REFERENTIELS.types.map(x=>`<option value="${x.id}" ${a.type_secondaire_id===x.id?'selected':''}>${x.nom}</option>`).join('')}</select></div>
+    </div>
+    <div class="edit-section-title">Milieux (3 au maximum, « Tous milieux » seul)</div>
+    <div class="edit-check-grid">${makeCheckboxes(REFERENTIELS.milieux, new Set((a.milieux||[]).map(x=>x.id)), 'edit-milieu', x=>x.nom)}</div>
+    <div class="edit-section-title">Cycles (indépendants des attendus)</div>
+    <div class="edit-check-grid">${makeCheckboxes(cycles, new Set((a.cycles||[]).map(x=>x.id)), 'edit-cycle', x=>x.code+' — '+x.nom)}</div>
     <div class="edit-section-title">Description</div>
     <textarea class="edit-field" id="edit-description" rows="4">${a.description||''}</textarea>
     <div class="edit-section-title">Visée pédagogique</div>
@@ -1597,8 +1669,12 @@ async function saveEdit(id) {
     description: document.getElementById('edit-description').value,
     objectif_texte: document.getElementById('edit-objectif').value,
     lieu: document.getElementById('edit-lieu').value,
-    duree_min: parseInt(document.getElementById('edit-duree').value) || null,
-    format_groupe: document.getElementById('edit-format').value || null,
+    a_verifier: document.getElementById('edit-averifier').value,
+    famille_id: parseInt(document.getElementById('edit-famille').value) || null,
+    type_principal_id: parseInt(document.getElementById('edit-type1').value) || null,
+    type_secondaire_id: parseInt(document.getElementById('edit-type2').value) || null,
+    milieu_ids: getChecked('edit-milieu'),
+    cycle_ids: getChecked('edit-cycle'),
     anime: document.getElementById('edit-anime').checked ? 1 : 0,
     meteo_soleil: document.getElementById('edit-soleil').checked ? 1 : 0,
     meteo_pluie:  document.getElementById('edit-pluie').checked ? 1 : 0,

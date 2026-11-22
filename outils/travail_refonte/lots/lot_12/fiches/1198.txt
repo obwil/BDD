@@ -1,0 +1,41 @@
+ID: 1198
+NOM: Fabriquer une flûte à eau
+FICHIER: C:\Users\moina\Dropbox\Animation\Activités v2\Fabriquer une flûte à eau\_DESC_Fabriquer une flûte à eau.txt (1 page(s), 3581 caractères extraits)
+SCAN_A_LIRE_VISUELLEMENT: non
+DESCRIPTION_BASE (tronquée, à ne pas utiliser pour classer): Les participants fabriquent une flûte à eau en fixant un sifflet sur un bâton puis en glissant une bouteille coupee autour. En plongeant et remontant la bouteille dans l’eau tout en soufflant, la hauteur du son varie en temps réel.
+ANCIEN (comparaison seulement): lieu=Intérieur/Extérieur ; mois=1,2,3,4,5,6,7,8,9,10,11,12 ; cycles=C2,C3
+AUTRES FICHIERS DU DOSSIER: Fabriquer une flûte à eau.mp4
+===== TEXTE INTÉGRAL DE LA FICHE =====
+Voici une description d'activité pédagogique pour la fabrication d'une flûte à eau :
+---
+**Description synthétique de l'activité**
+Cette activité propose de fabriquer un instrument de musique simple, une flûte à eau, à partir de matériaux de récupération et d'un sifflet. Elle permet d'explorer les principes de la production sonore et la modulation de la hauteur d'un son grâce à l'immersion dans l'eau. Les participants construiront leur propre instrument pour ensuite expérimenter avec les variations de notes.
+**Déroulement étape par étape**
+1. **Préparation du sifflet :** Détacher l'embouchure d'une flûte à bec ou utiliser un sifflet existant avec un embout qui peut être ajusté. Tester le son.
+2. **Préparation du bâton :** Couper un bâton à une longueur d'environ 40 à 60 cm, idéalement d'un diamètre légèrement inférieur à celui de l'embouchure pour un bon maintien.
+3. **Assemblage de la poignée :** Fixer solidement l'embouchure du sifflet à l'une des extrémités du bâton.
+4. **Préparation de la bouteille :** Vider et couper le fond d'une bouteille en plastique (type bouteille d'eau de 50 cl ou 1 L) pour créer une ouverture. Le diamètre de la bouteille doit permettre de l'insérer autour de l'embouchure et du bâton.
+5. **Assemblage de la flûte à eau :** Insérer la bouteille coupée sur l'embouchure fixée au bâton, de manière à ce qu'elle puisse glisser le long du bâton, le goulot au niveau de l'embouchure. La bouteille doit être suffisamment lâche pour monter et descendre, mais avec une légère résistance pour maintenir la position.
+6. **Expérimentation sonore :** Remplir un grand récipient (seau, bac) d'eau. Tenir la flûte à eau verticalement par le bâton. Souffler dans l'embouchure tout en plongeant et remontant la bouteille dans l'eau. Observer comment la hauteur du son varie en fonction du niveau d'immersion de la bouteille. Plus la bouteille est plongée, plus le son est aigu.
+**Matériel nécessaire**
+* Une flûte à bec (pour récupérer l'embouchure) ou un sifflet avec une embouchure adaptée.
+* Une bouteille en plastique vide par participant (environ 50 cl à 1 L).
+* Un bâton par participant (manche à balai, baguette de bois, branche d'arbre droite et solide, etc. d'environ 40-60 cm).
+* Une scie (pour le bâton).
+* Un cutter ou des ciseaux robustes (pour la bouteille).
+* De l'eau.
+* Un grand récipient profond par instrument (seau, grand verre, bac).
+* Éventuellement, des matériaux pour fixer l'embouchure au bâton si elle ne tient pas seule (ruban adhésif, colle, élastiques).
+**Lieu conseillé**
+L'activité peut se dérouler aussi bien en intérieur qu'en extérieur. En extérieur, il est plus facile de gérer les éclaboussures d'eau et de trouver des bâtons naturels.
+**Durée estimée**
+* **Fabrication :** 15 à 30 minutes par instrument.
+* **Expérimentation :** 15 à 30 minutes.
+* **Total :** 30 minutes à 1 heure.
+**Prolongements ou variantes**
+* **Exploration sonore :** Essayer des bouteilles de différentes tailles ou de différentes formes pour voir comment elles influencent le son.
+* **Orchestre à eau :** Construire plusieurs flûtes et tenter de jouer des mélodies simples ou d'expérimenter des harmonies en groupe.
+* **Décoration :** Personnaliser les bouteilles avec de la peinture, des marqueurs indélébiles ou des éléments naturels collés.
+* **Recherche de matériaux :** Chercher d'autres matériaux naturels pour fabriquer le bâton ou même le sifflet (roseau, bambou).
+* **Mesure et observation :** Mesurer la hauteur de l'eau dans le récipient à différentes notes pour établir une relation entre le volume d'air et la fréquence du son.
+===== FIN DE LA FICHE =====

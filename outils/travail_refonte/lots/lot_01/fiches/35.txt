@@ -1,0 +1,10 @@
+ID: 35
+NOM: Ecouter manger une limace
+FICHIER: C:\Users\moina\Dropbox\Animation\Activités v2\Ecouter manger une limace\_DESC_Ecouter manger une limace.png (0 page(s), 0 caractères extraits)
+SCAN_A_LIRE_VISUELLEMENT: OUI
+DESCRIPTION_BASE (tronquée, à ne pas utiliser pour classer): Cette activité propose aux participants d'observer et d'écouter attentivement une limace en train de manger. En plaçant l'animal dans un pot fermé par un film tendu, le son de sa radula frottant sur les végétaux est amplifié, permettant une expérience auditive unique. L'objectif est de découvrir les
+ANCIEN (comparaison seulement): lieu=Extérieur ; mois=3,4,5,6,7,8,9,10 ; cycles=C1,C2,C3
+AUTRES FICHIERS DU DOSSIER: 
+===== TEXTE INTÉGRAL DE LA FICHE =====
+
+===== FIN DE LA FICHE =====

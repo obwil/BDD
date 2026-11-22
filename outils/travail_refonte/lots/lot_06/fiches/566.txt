@@ -1,0 +1,10 @@
+ID: 566
+NOM: Jeu des éléments de la forêt
+FICHIER: C:\Users\moina\Dropbox\Animation\Activités v2\Jeu des éléments de la forêt\_DESC_Jeu des éléments de la forêt.pdf (1 page(s), 0 caractères extraits)
+SCAN_A_LIRE_VISUELLEMENT: OUI
+DESCRIPTION_BASE (tronquée, à ne pas utiliser pour classer): Les participants, divisés en deux équipes, créent des plateaux de jeu sur le sol forestier. Chaque équipe collecte trois éléments naturels à placer sur son plateau. Elles échangent ensuite les plateaux et tentent de retrouver des éléments similaires à ceux laissés par l'autre équipe, favorisant l'ob
+ANCIEN (comparaison seulement): lieu=Extérieur ; mois=1,2,3,4,5,6,7,8,9,10,11,12 ; cycles=C1,C2,C3
+AUTRES FICHIERS DU DOSSIER: 
+===== TEXTE INTÉGRAL DE LA FICHE =====
+
+===== FIN DE LA FICHE =====

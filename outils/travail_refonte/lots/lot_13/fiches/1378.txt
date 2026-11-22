@@ -1,0 +1,231 @@
+ID: 1378
+NOM: Découverte du développement des fourmis par observation et jeu
+FICHIER: C:\Users\moina\Dropbox\Animation\Activités v2\Découverte du développement des fourmis par observation et jeu\_DESC_Découverte du développement des fourmis par observation et jeu.pdf (2 page(s), 4565 caractères extraits)
+SCAN_A_LIRE_VISUELLEMENT: non
+DESCRIPTION_BASE (tronquée, à ne pas utiliser pour classer): Cette activité permet de découvrir le développement des fourmis en deux parties. D'abord, les participants sont invités à observer directement les œufs, larves et cocons de fourmis des jardins en soulevant délicatement des pierres. Ensuite, un jeu de rôle simule la vie d'une fourmilière, où les joue
+ANCIEN (comparaison seulement): lieu=Intérieur/Extérieur ; mois=3,4,5,6,7,8,9,10 ; cycles=C1,C2,C3
+AUTRES FICHIERS DU DOSSIER: 
+===== TEXTE INTÉGRAL DE LA FICHE =====
+Du côté des naissances 
+11 
+Visite de la maternité 
+li est difficile d'observer les œufs et les larves des fourmis des bois. Pour 
+pouvoir observer les différents stades de développement de la fourmi, 
+nous vous proposons d'observer l'une de ses cousines, la fourmi des 
+jardins. Il suffit pour cela de partir à la recherche de celles qui 
+établissent leur maison sous des pierres. En soulevant délicatement les 
+pierres on peut voir les œufs, les larves et les cocons. 
+Mission: rechercher des fourmilières sous les pierres. En forêt ou en 
+lisière de forêt, on rencontre souvent cette espèce de fourmi. 
+Noter tout ce que l'on voit quand la pierre est soulevée. 
+Jeu 
+Une grande fourmilière est construite à l'aide d'une ficelle. Dans 
+cette fourmilière on retrouvera la chambre de la reine, celles des 
+oeufs, des larves, des nymphes. On répartit les rôles. Un des joueurs 
+est la reine, la moitié des élèves restants sont les ouvrières, l'autre 
+moitié reste près de la reine. Celle-ci tient les diverses cartes de 
+rôles. Quand elle distribue une carte «oeuf» à run des élèves près • 
+d'elle, les ouvrières emmènent ce joueur dans la chambre des oeufs 
+et prennent soin de lui. Un oeuf se transforme en larve quand il 
+dépose la carte «oeuf» derrière lui. Aussitôt les ouvrières l'emmènent dans la chambre des larves et lui 
+donnent une carte «larve». Celle-ci se transformera en nymphe, puis en adulte, selon le même principe. 
+Les ouvrières devront faire attention à ne pas oublier de changer de chambre un joueur qui aura changé 
+de stade de développement. Quand un joueur aura atteint le stade adulte, il aidera ses congénères. 
+Matériel: ficelle, cartes stades p.17, pinces à linge pour accrocher les cartes de jeu. 
+La reine pond les œufs du printemps à l'été, sans s'arrêter. Une reine de fourmi des bois pond plusieurs dizaines de 
+milliers d'œufs tout au long de sa vie. Aussitôt pondus, les œufs sont pris en charge par les ouvrières. Ils sont soig-
+neusement nettoyés et léchés. Deux semaines après la ponte, de petites larves sortent des œufs. Les ouvrières devront 
+les nourrir car elles sont affamées. Leur repas se compose de bouillie de viande des insectes chassés, et de miellat, 
+pour les larves qui deviendront les adultes ailés (mâles et femelles). En grandissant, les larves changent plusieurs fois 
+de peau. Après trois mues, elles s'entourent d'un cocon de soie et se changent en nymphes. Quand la métamorpho-
+se est achevée, une fourmi adulte sort du cocon. De l'œuf à l'adulte, plus d'un mois s'est écoulé. On dit que la four-
+mi est un insecte à métamorphose complète, car son développement et sa croissance se déroulent en quatre phases: 
+œuf, larve, nymphe, adulte. 
+Saviez-vous qu'une reine de fourmi rousse pond un œuf toutes les 2 à 3 minutes? 
+Pour en savoir plus, Pro Natura magazine, Fourmis: l'union fait la force, p. 6-7 
+© Pro Natura 
+9 
+© 
+" 
+ô z 
+~ 
+C 
+ôl 
+--.J 
+CASTE 
+Ouvrière 
+CASTE 
+Prince 
+CASTE 
+Reine 
+CASTE 
+Princesse 
+STADE 
+Oeuf 
+~ 
+STADE 
+SERVICE EXTERIEUR 
+Larve 
+Défense 
+SERVICE EXTERIEUR 
+STADE 
+Chasse aux 
+Nymphe 
+insectes 
+STADE 
+SERVICE EXTERIEUR 
+Insecte 
+Evacuation 
+adulte 
+des crottes 
+SERVICE EXTERIEUR 
+SERVICE EXTERIEUR 
+Matériel de 
+Traite des 
+construction 
+pucerons 
+SERVICE EXTERIEUR 
+SERVICE EXTERIEUR 
+Service de 
+Evacuation 
+garde 
+des cadavres 
+SERVICE EXTERIEUR 
+SERVICE EXTERIEUR 
+Elimination 
+Portier 
+des déchets 
+SERVICE EXTERIEUR 
+SÉRVICE INTERIEUR 
+Evacuer 
+Pondre 
+les enveloppes 
+les oeufs 
+des nymphes 
+SERVICE EXTERIEUR 
+SERVICE INTERIEUR 
+Bain 
+Nettoyer 
+de soleil 
+les oeufs 
+SERVICE EXTERIEUR 
+SERVICE INTRIEUR 
+Construire 
+Prémâcher 
+les pistes 
+la nourriture 
+SERVICE EXTERIEUR 
+SERVICE INTERIEUR 
+Réparation 
+Nourrir 
+du dôme 
+la reine 
+SERVICE INTERIEUR 
+SERVICE INTERIEUR 
+Tourner 
+Toilette de 
+les oeufs 
+la reine 
+SERVICE INTERIEUR 
+SERVICE INTERIEUR 
+Humidifier 
+Nourrir 
+les oeufs 
+les larves 
+SERVICE INTERIEUR 
+Toilette 
+des larves 
+SERVICE INTERIEUR 
+Déplacer 
+les larves 
+SERVICE INTERIEUR 
+Transformer 
+le nid 
+SERVICE INTERIEUR 
+Sauvetage 
+des nymphes 
+SERVICE INTERIEUR 
+Toilette des 
+nymphes 
+SERVICE INTERIEUR 
+Déplacer les 
+nymphes 
+Il) () 
+(.Q 
+(1) 
+.... 
+CJ) 
+(1), 
+Il) (') 
+O" Il) 
+-~ 
+SI> 
+(1) 
+= CJ) 
+(1) 
+CJ) 
+CJ) 0 - ::::; 
+(') -
+0 
+Ill' 
+::::; 
+CJ) 
+C 
+~- Ë: 
+(1), ~-
+c. .... 
+(1) "C 
+-o 
+(1) C 
+CJ) 
+.... 
+Il) -
+(.Q 
+(1) 
+.... 
+CJ) 
+Il) Il) 
+::::; 
+(') 
+C. -
+~- <' 
+;:::ï: 
+(1), 
+·CJ) 
+C. 
+(1) 
+CJ) 
+"C 
+Il) 
+(.Q 
+(1) 
+CJ) 
+~ 
+~ 
+CO 
+"'O 
+0 
+C .... 
+C 
+::::; 
+(1) 
+C 
+~ 
+üï 
+~ 
+5· 
+::::; 
+"2.. 
+C 
+CJ) 
+n 
+0.) 
+~ 
+(1) 
+en 
+a. 
+(1) 
+'--• 
+(1) 
+C:
+===== FIN DE LA FICHE =====

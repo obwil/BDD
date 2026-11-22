@@ -1,0 +1,10 @@
+ID: 573
+NOM: Jeux avec des bâtons
+FICHIER: C:\Users\moina\Dropbox\Animation\Activités v2\Jeux avec des bâtons\_DESC_Jeux avec des bâtons.pdf (1 page(s), 0 caractères extraits)
+SCAN_A_LIRE_VISUELLEMENT: OUI
+DESCRIPTION_BASE (tronquée, à ne pas utiliser pour classer): Cette activité invite les enfants à trouver et à s'approprier des bâtons dans la nature, puis à les utiliser pour une grande variété de jeux imaginatifs. Ils peuvent transformer les bâtons en outils, instruments de musique, éléments de décoration ou même les utiliser pour des activités physiques et 
+ANCIEN (comparaison seulement): lieu=Extérieur ; mois=1,2,3,4,5,6,7,8,9,10,11,12 ; cycles=C1,C2,C3
+AUTRES FICHIERS DU DOSSIER: Autres jeux.txt
+===== TEXTE INTÉGRAL DE LA FICHE =====
+
+===== FIN DE LA FICHE =====

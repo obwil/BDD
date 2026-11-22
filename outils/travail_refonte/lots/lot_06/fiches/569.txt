@@ -1,0 +1,10 @@
+ID: 569
+NOM: Former des mots avec des éléments de la nature
+FICHIER: C:\Users\moina\Dropbox\Animation\Activités v2\Former des mots avec des éléments de la nature\_DESC_Former des mots avec des éléments de la nature.png (0 page(s), 0 caractères extraits)
+SCAN_A_LIRE_VISUELLEMENT: OUI
+DESCRIPTION_BASE (tronquée, à ne pas utiliser pour classer): Cette activité invite les participants à former des mots en utilisant des éléments naturels collectés dans la forêt, tels que des feuilles, des branches ou des fruits. Divisés en groupes, ils recherchent des objets dont la première lettre correspond à celles d'un mot choisi, les alignent, puis d'aut
+ANCIEN (comparaison seulement): lieu=Extérieur ; mois=1,2,3,4,5,6,7,8,9,10,11,12 ; cycles=C1,C2,C3
+AUTRES FICHIERS DU DOSSIER: 
+===== TEXTE INTÉGRAL DE LA FICHE =====
+
+===== FIN DE LA FICHE =====

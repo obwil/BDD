@@ -1,0 +1,24 @@
+ID: 1966
+NOM: Spipoll
+FICHIER: C:\Users\moina\Dropbox\Animation\Activités v2\Spipoll\_DESC_Spipoll.txt (1 page(s), 1723 caractères extraits)
+SCAN_A_LIRE_VISUELLEMENT: non
+DESCRIPTION_BASE (tronquée, à ne pas utiliser pour classer): Le SPIPOLL est un protocole scientifique de suivi des insectes pollinisateurs basé sur la photographie. Les participants observent une fleur pendant 20 minutes, photographient tous les insectes qui s'y posent, puis identifient les espèces avec un outil en ligne pour contribuer à une base de données 
+ANCIEN (comparaison seulement): lieu=Extérieur ; mois=4,5,6,7,8,9,10 ; cycles=C3
+AUTRES FICHIERS DU DOSSIER: infos.txt; spipoll.pdf
+===== TEXTE INTÉGRAL DE LA FICHE =====
+Spipoll
+Objectifs
+• Découvrir les insectes pollinisateurs et leur rôle.
+• Appliquer un protocole scientifique de photographie : observer une fleur pendant 20 minutes.
+• Identifier les insectes avec l'outil en ligne de Vigie-Nature École et contribuer au Suivi Photographique des Insectes POLLinisateurs (SPIPOLL).
+Description
+Le SPIPOLL, créé par l'Office pour les insectes et leur environnement (OPIE) et le Muséum national d'Histoire naturelle, collecte des données sur les insectes floricoles grâce à des photographies d'insectes en train de butiner. Elles permettent de mesurer les variations de leur diversité en France métropolitaine et d'étudier les effets des pratiques agricoles, de la fragmentation du paysage et du réchauffement climatique.
+Protocole
+• Choisir une fleur et photographier tous les insectes qui s'y posent pendant 20 minutes. Si la plante a plusieurs pieds, ne pas s'éloigner de plus de 5 m du lieu de la première photo.
+• Photographier aussi la fleur et une feuille en gros plan, la plante entière et l'environnement.
+• Groupes de 2 ou 3 élèves autour d'une fleur, mais un seul élève prend les photos pour ne pas biaiser le protocole.
+• Possible toute l'année, mais plus de pollinisateurs au printemps (dès avril), par temps ensoleillé.
+Organisation possible avec une classe
+Un premier groupe identifie pendant 20 min tandis que l'autre fait une activité complémentaire ; on récupère les photos, le groupe qui a observé passe à l'identification et le groupe qui a fini d'identifier fait l'activité complémentaire.
+Points d'attention : vérifier que les tablettes permettent des photos suffisamment bonnes, notamment en macro, sinon prévoir des appareils photo ; tester le protocole soi-même avant.
+===== FIN DE LA FICHE =====

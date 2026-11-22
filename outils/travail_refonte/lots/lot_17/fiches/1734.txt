@@ -1,0 +1,20 @@
+ID: 1734
+NOM: jeu de mimer éléphant palmier ou lapin avec ses voisins
+FICHIER: C:\Users\moina\Dropbox\Animation\Activités v2\jeu de mimer éléphant palmier ou lapin avec ses voisins\_DESC_jeu de mimer éléphant palmier ou lapin avec ses voisins.txt (1 page(s), 623 caractères extraits)
+SCAN_A_LIRE_VISUELLEMENT: non
+DESCRIPTION_BASE (tronquée, à ne pas utiliser pour classer): Jeu de mime en cercle où un meneur désigne des participants qui doivent mimer un animal ou un végétal (éléphant, palmier ou lapin) avec l'aide de leurs voisins. Les joueurs qui se trompent vont au milieu pour devenir meneur. C'est une activité ludique et conviviale qui combine mimétisme et coordinat
+ANCIEN (comparaison seulement): lieu=Intérieur/Extérieur ; mois=1,2,3,4,5,6,7,8,9,10,11,12 ; cycles=C1,C2,C3
+AUTRES FICHIERS DU DOSSIER: 
+===== TEXTE INTÉGRAL DE LA FICHE =====
+NOM : Éléphant-palmier-singe (lapin)
+CATÉGORIE : Jeux calmes
+ÂGE : Tout âge
+LIEU : Extérieur / Intérieur
+PARTICIPANTS : 8 à 20
+DÉROULEMENT :
+En cercle avec le meneur au milieu, qui s'adresse à un participant en disant :
+- « Éléphant » : la personne désignée mime la trompe de l'éléphant, et ses deux voisins font les oreilles.
+- « Palmier » : la personne désignée et ses deux voisins lèvent les bras et ondulent pour faire le vent dans les branches.
+- « Lapin » : la personne désignée met ses pattes devant soi, chaque voisin agit la grande oreille de lapin à côté de la tête du « lapin ».
+Celui qui se trompe va au milieu.
+===== FIN DE LA FICHE =====

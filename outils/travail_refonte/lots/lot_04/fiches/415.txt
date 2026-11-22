@@ -1,0 +1,10 @@
+ID: 415
+NOM: Raconter une histoire
+FICHIER: C:\Users\moina\Dropbox\Animation\Activités v2\Raconter une histoire\_DESC_100_Cle_Bois_Fiche11_Sylvain.pdf (8 page(s), 0 caractères extraits)
+SCAN_A_LIRE_VISUELLEMENT: OUI
+DESCRIPTION_BASE (tronquée, à ne pas utiliser pour classer): L'activité consiste à raconter des histoires merveilleuses sur la nature aux enfants, assis en rond autour de l'animateur. Les récits sont basés sur la vie de la forêt, ses habitants et leurs interactions. Un débat et des questions peuvent suivre le conte pour aiguiser la réflexion.
+ANCIEN (comparaison seulement): lieu=Extérieur ; mois=1,2,3,4,5,6,7,8,9,10,11,12 ; cycles=C1,C2,C3
+AUTRES FICHIERS DU DOSSIER: Conte inversé.txt
+===== TEXTE INTÉGRAL DE LA FICHE =====
+
+===== FIN DE LA FICHE =====

@@ -1,0 +1,53 @@
+ID: 1433
+NOM: Activites pratiques temperature et mouvement moleculaire
+FICHIER: C:\Users\moina\Dropbox\Animation\Activités v2\Activites pratiques temperature et mouvement moleculaire\_DESC_Activites pratiques temperature et mouvement moleculaire.pdf (2 page(s), 1863 caractères extraits)
+SCAN_A_LIRE_VISUELLEMENT: non
+DESCRIPTION_BASE (tronquée, à ne pas utiliser pour classer): Deux expériences pratiques pour explorer le lien entre température et mouvement des molécules : la première observe la diffusion de colorant alimentaire dans de l'eau chaude et froide, la seconde consiste à fabriquer un thermomètre maison avec une bouteille, de l'eau, de l'alcool et une paille. Les 
+ANCIEN (comparaison seulement): lieu=None ; mois=1,2,3,4,5,6,7,8,9,10,11,12 ; cycles=C2,C3
+AUTRES FICHIERS DU DOSSIER: 
+===== TEXTE INTÉGRAL DE LA FICHE =====
+2 In your science journal, make a scientific method
+worksheet. What do you think will happen when you put
+food coloring in each jar? Record your predictions in your
+journal.
+3 Put a couple drops of food coloring in each jar. What
+happens? Record your observations and conclusions in your
+journal.
+THINK ABOUT IT! Since molecules move faster when
+they are warmer and slower when they are colder, the
+molecules in the hot water are moving around faster
+than the molecules in the cold water. The faster
+molecules mix with the water more quickly, which
+spreads the color through the water more quickly.
+MAKE A THERMOMETER
+SUPPLIES
+* tall, narrow, clear glass bottle
+* ½ cup water
+* ½ cup rubbing alcohol
+* food coloring
+* clear drinking straw
+* modeling clay
+You can make a simple thermometer to see the changes in
+air temperature in and around your home.
+1 Pour the water and the alcohol into the bottle. Add a
+couple drops of food coloring to the bottle and swirl the
+bottle gently to mix in the color.
+2 Put the straw in the bottle so that one end is in the liquid
+but not touching the bottom of the bottle.
+3 Wrap the modeling clay around the top of the bottle to
+hold the straw in place. Be sure not to cover the top of the
+straw!
+4 Observe where the water in the straw is. Try moving the
+bottle to a location where the temperature is different. When
+the temperature is warm, the liquid expands and moves up
+the straw. When the temperature is cool, the liquid contracts
+and the water moves down the straw.
+TRY THIS! If you have a room thermometer, try
+calibrating your thermometer. Find out the current
+temperature of the air where your thermometer is. Use a
+marker or piece of tape on the bottle to indicate the
+current room temperature. Take your thermometer
+somewhere hotter or colder, measure the air
+temperature, and then mark the temperature on the
+bottle.
+===== FIN DE LA FICHE =====

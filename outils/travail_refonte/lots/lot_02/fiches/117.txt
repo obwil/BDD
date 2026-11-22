@@ -1,0 +1,10 @@
+ID: 117
+NOM: Utiliser les jumelles
+FICHIER: C:\Users\moina\Dropbox\Animation\Activités v2\Utiliser les jumelles\_DESC_identification des oiseaux.txt (1 page(s), 100 caractères extraits)
+SCAN_A_LIRE_VISUELLEMENT: non
+DESCRIPTION_BASE (tronquée, à ne pas utiliser pour classer): Apprendre à manipuler des jumelles pour observer la faune et la flore à distance sans les déranger. L'activité permet d'affiner l'observation des détails et de mieux comprendre les comportements naturels, en se concentrant sur les caractéristiques visibles de loin.
+ANCIEN (comparaison seulement): lieu=Extérieur ; mois=1,2,3,4,5,6,7,8,9,10,11,12 ; cycles=C1,C2,C3
+AUTRES FICHIERS DU DOSSIER: 
+===== TEXTE INTÉGRAL DE LA FICHE =====
+on accroche au loin des images d'oiseaux, et les enfants doivent les identifier à l'aide d'un guide.
+===== FIN DE LA FICHE =====

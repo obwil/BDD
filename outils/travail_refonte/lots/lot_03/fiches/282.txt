@@ -1,0 +1,10 @@
+ID: 282
+NOM: Trouver les erreurs dans une histoire fausse
+FICHIER: C:\Users\moina\Dropbox\Animation\Activités v2\Trouver les erreurs dans une histoire fausse\_DESC_FR_Trouver les erreurs dans une histoire fausse.docx (1 page(s), 678 caractères extraits)
+SCAN_A_LIRE_VISUELLEMENT: non
+DESCRIPTION_BASE (tronquée, à ne pas utiliser pour classer): Les participants lisent une histoire décrivant une scène de nature et doivent identifier toutes les erreurs factuelles concernant les saisons, les comportements animaux et les cycles végétaux. L'activité permet de tester et de renforcer leurs connaissances sur la biodiversité et les phénomènes natur
+ANCIEN (comparaison seulement): lieu=Intérieur/Extérieur ; mois=1,2,3,4,5,6,7,8,9,10,11,12 ; cycles=C2,C3
+AUTRES FICHIERS DU DOSSIER: 
+===== TEXTE INTÉGRAL DE LA FICHE =====
+Qu'est-ce qui ne va pas avec le scénario ? Combien d'erreurs pouvez-vous trouver ? C'est une belle matinée d'automne. Alors que le soleil monte plus haut dans le ciel occidental, ses rayons brillent intensément sur les feuilles rouges des bouleaux. Les fleurs blanches de pommier, elles aussi, scintillent au soleil. Haut dans le ciel, une volée d'oies vole vers le nord, sifflant leur joyeuse chanson en chemin. Cependant, la majeure partie des chants d'oiseaux provient des rouges-gorges qui se donnent à cœur joie. Au loin, un ours noir attrape des poissons dans un ruisseau, un ourson nouveau-né agrippé à son dos. Rendez-vous à l'Annexe, page 342, pour voir vos résultats !
+===== FIN DE LA FICHE =====

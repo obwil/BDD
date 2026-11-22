@@ -1,0 +1,123 @@
+R=[]
+def r(id,th,thj,ty,ty2,tyj,fa,faj,mi,mij,mois,moisj,lieu,lieuj,cyc,cycj,ver):
+    R.append(dict(id=id,th=th,thj=thj,ty=ty,ty2=ty2,tyj=tyj,fa=fa,faj=faj,mi=mi,mij=mij,mois=mois,moisj=moisj,lieu=lieu,lieuj=lieuj,cyc=cyc,cycj=cycj,ver=ver))
+
+r(1085,"T057,T086",
+  "Le chapitre interroge la frontière entre l'humain et l'animal (intelligence, langage, empathie animale), donc le règne animal, et le totem animal est présenté comme une figure culturelle très répandue (mythes et symboles).",
+  "TY11","TY06",
+  "Le cœur de la fiche est une discussion philosophique guidée par des questions ; la création du totem suspendu (collage, écriture) occupe environ un tiers du temps (1 h 30 à 2 h).",
+  "FA1",
+  "L'objectif annoncé est de stimuler la compassion, l'empathie et le respect envers les autres êtres vivants : le but serait atteint même si l'enfant ne retenait aucun fait.",
+  "","Le lieu est Intérieur (discussion et création de table), donc aucun milieu.",
+  "","Rien de saisonnier : questions de philosophie, papier cartonné, images d'animaux découpées.",
+  "","Discussion et bricolage de table, rien n'impose le dehors : on garde Intérieur.",
+  "","Le texte s'adresse aux enfants dès le plus jeune âge avec des questions « pour les plus grands » : C2,C3 reste cohérent.",
+  "")
+
+r(1086,"T052",
+  "Le sujet principal est la mort et la finitude du vivant (la mort fait partie de la vie, le cycle de la vie), que prolonge le mandala nature éphémère.",
+  "TY11","TY06",
+  "Le chapitre est une discussion philosophique avec contes et questions ; le mandala naturel (composition de feuilles, fleurs, galets) occupe 45 min à 1 h 30, soit une part substantielle.",
+  "FA1",
+  "L'objectif est la pleine conscience, la connexion à la nature et l'acceptation de la nature passagère de toute vie, sans fait à retenir.",
+  "MI00","Le mandala se fait « dans votre jardin, à la plage, dans un parc ou lors d'une promenade dans les bois » : les milieux ne sont que des exemples, donc Tous milieux.",
+  "","Les éléments (feuilles, fleurs, galets, brindilles, mousse, vieux bouquets) se trouvent toute l'année et la fiche ne cite aucune saison comme condition.",
+  "Intérieur/Extérieur","L'ancien lieu Extérieur oublie la partie philosophique qui se fait au calme à l'intérieur, alors que le mandala exige un sol plan d'herbe, de sable ou de terre en extérieur.",
+  "","La fiche dit que les enfants posent des questions sur la mort dès 4-5 ans et propose des questions « pour les plus grands » : C1,C2,C3 reste cohérent.",
+  "Contenu sensible : mort, deuil, perte d'un proche, à aborder avec précaution avec les enfants.")
+
+r(1087,"T076",
+  "Le jeu consiste à mémoriser puis retrouver dans la nature une dizaine de feuilles ou de plantes, donc à reconnaître la diversité végétale ; la répartition de la flore selon la lumière n'est que l'introduction.",
+  "TY03","TY01",
+  "Deux équipes en compétition suivent la règle du jeu (mémoriser puis retrouver) ; la recherche sur le terrain des plantes correspondantes est une exploration substantielle.",
+  "FA2",
+  "Une question de contrôle est possible (reconnaître et nommer les feuilles, expliquer la création d'une forêt avec la variante).",
+  "MI00","Le lieu n'est pas précisé (« sur le lieu de l'activité ») ; la lisière et la forêt ne sont citées que dans l'introduction et la variante.",
+  "","Besoin : une dizaine de feuilles ou plantes que l'animateur choisit ; à toute saison on trouve des feuilles (persistantes, mousses, lierre) et la fiche ne donne aucune contrainte de saison.",
+  "","Extérieur est cohérent : on retrouve les plantes dans la nature.",
+  "","La fiche ne donne pas de public ; C2,C3 est plausible pour un jeu de mémoire en équipes.",
+  "")
+
+r(1088,"T057,T046",
+  "Le memory porte sur la faune des Alpes (marmotte, bouquetin, aigle royal, etc.) et sur l'association de chaque animal à son habitat (terrier, falaise, forêt d'aroles).",
+  "TY04","",
+  "Le support est un jeu de cartes de type memory (13 cartes faune, 13 cartes habitat, 13 cartes vocabulaire) à découper et plastifier.",
+  "FA2",
+  "Le jeu sert à se familiariser avec la faune et à apprendre des associations (animal, habitat, nom écrit) : une question de contrôle est possible.",
+  "","Le lieu indiqué par la fiche est « En classe » : Intérieur, donc aucun milieu.",
+  "","Jeu de cartes en classe sans élément saisonnier, utilisable toute l'année.",
+  "","L'ancien lieu Intérieur est confirmé par la mention « Lieu : En classe » de la fiche.",
+  "C1,C2","La fiche indique les degrés 1-2H et 3-4H (système suisse, environ 4-8 ans) et un objectif « apprendre à lire » : cela correspond aux cycles 1 et 2, pas au cycle 3.",
+  "Public : la fiche vise les degrés 1-4H (4-8 ans), l'ancien cycle C2,C3 est incohérent ; à relancer avec l'analyse des attendus.")
+
+r(1089,"T077",
+  "Les enfants modèlent le tronc d'un arbre en argile et le complètent de feuilles et de branches ; la fiche développe le vocabulaire de l'arbre (cime, feuillage, houppier) et le rôle des racines, du tronc et de l'écorce.",
+  "TY06","TY01",
+  "La production est une miniature d'arbre à valeur surtout esthétique (modelage, présentation) ; le choix d'un arbre modèle puis l'observation occupent une part secondaire.",
+  "FA5",
+  "Chaque enfant repart avec un arbre modelé en argile et éléments naturels : la fiche est classée « Créer dans et avec la nature ».",
+  "MI00","Aucun milieu n'est cité : les enfants délimitent un périmètre et choisissent un arbre, quel qu'il soit.",
+  "","Besoin : argile, feuilles et branches ramassées ; on en trouve à toute saison (brindilles, aiguilles, feuilles persistantes) et la frondaison n'est qu'un mot de vocabulaire.",
+  "","Les enfants choisissent un arbre dehors puis collectent les éléments, mais le modelage peut se faire à l'intérieur : Intérieur/Extérieur est conservé.",
+  "","La fiche ne précise pas le public ; C2,C3 est plausible pour du modelage de 90 minutes.",
+  "")
+
+r(1090,"T007",
+  "L'activité vise à repérer les déchets des fêtes d'anniversaire (vaisselle jetable, sachets, papier cadeau) et à trouver des alternatives zéro déchet, donc à réduire la consommation.",
+  "TY11","TY07",
+  "Les groupes imaginent et débattent des alternatives, puis la classe critique ; la rédaction du guide des fêtes zéro déchet est la production finale (part substantielle).",
+  "FA3",
+  "Le but est de changer les habitudes (guide officiel pour l'école, engagement concret sur la fiche « À nous de jouer »), donc la façon d'agir de l'enfant.",
+  "","Le lieu est Intérieur (classe), donc aucun milieu.",
+  "","Sujet sans lien avec une saison : déchets, alternatives et rédaction d'un guide.",
+  "","Travail en classe, discussion et rédaction : Intérieur est cohérent.",
+  "","La fiche s'adresse à des enfants de classe qui rédigent un guide, ce qui convient au cycle 2-3.",
+  "")
+
+r(1091,"T032",
+  "Le seul lien possible avec l'arbre est l'objectif de reconnaître ses émotions et de formaliser un « langage du cœur » avec le carnet ; le sujet réel est l'amour et l'amitié en philosophie.",
+  "TY11","TY06",
+  "La partie principale est une discussion philosophique guidée par des questions ; le carnet du cœur (collage, dessin, mots sur fils de laine) dure 1 h 45 à 2 h.",
+  "FA1",
+  "L'enjeu est de ressentir, nommer ses émotions et ses liens affectifs, sans fait à retenir : choisie faute de mieux pour une activité sans lien avec la nature.",
+  "","Le lieu est Intérieur (carnet de papier), donc aucun milieu.",
+  "","Sujet philosophique et carnet en papier, sans élément ni phénomène saisonnier.",
+  "","Discussion et bricolage de table : Intérieur est cohérent.",
+  "","La fiche cite les enfants et les adolescents ; C2,C3 reste cohérent.",
+  "Hors nature : philosophie de l'amour et de l'amitié avec carnet créatif ; thématique T032 et famille FA1 proposées faute de mieux, à décider.")
+
+r(1092,"-:Philosophie du rêve et de l'imagination",
+  "La fiche traite du sens du rêve et de l'imagination en philosophie et fabrique un attrape-rêves ; aucune thématique de l'arbre ne convient.",
+  "TY11","TY06",
+  "Le chapitre est une discussion philosophique avec contes et questions ; le mobile attrape-rêves (carton peint, collage) dure 2 h à 2 h 30 et occupe une part substantielle.",
+  "FA5",
+  "L'enfant repart avec un mobile personnel exprimant ses souhaits, ce qui est la seule finalité rattachable aux familles (faute de lien avec la nature).",
+  "","Le lieu est Intérieur (mobile suspendu près d'une fenêtre), donc aucun milieu.",
+  "","Sujet philosophique et bricolage en carton, sans élément ni phénomène saisonnier.",
+  "","Discussion et bricolage de table : Intérieur est cohérent.",
+  "","La fiche suit l'âge où l'enfant comprend le rêve (4 à 8 ans) et propose des questions pour les plus grands : C2,C3 reste cohérent.",
+  "Hors nature : philosophie du rêve et fabrication d'un attrape-rêves.")
+
+r(1093,"T077",
+  "L'activité utilise des écorces d'arbre tombées au sol comme support d'écriture et rappelle l'écorce utile à l'arbre et à l'humain (aspirine, liège, cannelle) ; le bostryche n'est que l'introduction.",
+  "TY06","TY07",
+  "La production est un message éphémère laissé sur l'écorce avec des outils naturels, d'abord expressif ; l'écriture d'un mot ou de lettres en est une part secondaire.",
+  "FA5",
+  "Les enfants créent une production avec des éléments naturels (rubrique « Créer dans et avec la nature »).",
+  "MI00","Aucun milieu n'est cité : l'écorce se trouve au sol sous n'importe quel arbre ; l'épicéa n'est qu'un exemple d'introduction.",
+  "","Besoin : une écorce au sol, une pierre, des tiges ou des feuilles : disponibles toute l'année, et la fiche ne cite aucune saison.",
+  "","Extérieur est cohérent : on cherche l'écorce et les outils dans la nature.",
+  "","La fiche ne précise pas le public ; C2,C3 est plausible pour écrire et jouer avec les messages.",
+  "")
+
+r(1094,"T076",
+  "Les participants récoltent des bourgeons de conifères pour une tisane et découvrent les plantes médicinales et leurs usages (maux de gorge, toux), donc le règne végétal et ses usages.",
+  "TY05","TY10",
+  "Le produit est une tisane préparée et dégustée (recette) ; la récolte des bourgeons est une collecte substantielle mais plus courte.",
+  "FA2",
+  "Le but annoncé est de découvrir la multitude de plantes médicinales et leurs usages : une question de contrôle est possible.",
+  "","Les milieux ne sont pas cités : les conifères (pin sylvestre, épicéa, sapin) ne suffisent pas à imposer la forêt.",
+  "5","Besoin : pousses de l'année d'épicéa et de sapin ; la fiche dit qu'elles « se récoltent en mai » (vert clair), seul mois retenu.",
+  "","Récolte dehors et infusion au thermos : Intérieur/Extérieur est cohérent.",
+  "","La fiche ne précise pas le public ; C2,C3 est plausible.",
+  "Sécurité : cueillette et consommation de conifères (risque de confusion avec l'if, toxique) et usage médical annoncé ; à encadrer.")

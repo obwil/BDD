@@ -1,0 +1,13 @@
+ID: 667
+NOM: Dessiner au sol
+FICHIER: C:\Users\moina\Dropbox\Animation\Activités v2\Dessiner au sol\_DESC_Dessiner au sol.txt (1 page(s), 150 caractères extraits)
+SCAN_A_LIRE_VISUELLEMENT: non
+DESCRIPTION_BASE (tronquée, à ne pas utiliser pour classer): Cette activité invite les enfants à explorer leur créativité en utilisant l'environnement naturel comme support et comme source d'outils. Ils sont encouragés à dessiner directement sur le sol, ou sur une feuille, en se servant de leur doigt ou d'éléments naturels trouvés, tels que des bâtons ou des 
+ANCIEN (comparaison seulement): lieu=Extérieur ; mois=1,2,3,4,5,6,7,8,9,10,11,12 ; cycles=C1,C2,C3
+AUTRES FICHIERS DU DOSSIER: 
+===== TEXTE INTÉGRAL DE LA FICHE =====
+Le dessin nature
+Proposez à l’enfant de dessiner sur le sol, sur
+une feuille avec son doigt ou en utilisant un
+élément naturel (bâton, caillou, etc.).
+===== FIN DE LA FICHE =====

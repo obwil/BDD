@@ -1,0 +1,73 @@
+R=[]
+def r(id,th,thj,ty,ty2,tyj,fa,faj,mi,mij,mois,moisj,lieu,lieuj,cyc,cycj,ver):
+    R.append(dict(id=id,th=th,thj=thj,ty=ty,ty2=ty2,tyj=tyj,fa=fa,faj=faj,mi=mi,mij=mij,mois=mois,moisj=moisj,lieu=lieu,lieuj=lieuj,cyc=cyc,cycj=cycj,ver=ver))
+r(1411,"T067,T054","Les fourmis (arthropodes) et leur régime alimentaire, avec la trophallaxie (partage de la nourriture) : le sujet est la façon dont elles se nourrissent.",
+  "TY02","TY01","On propose divers aliments pour tester les préférences (expérience), en observant les fourmis autour de la fourmilière ; un schéma complète l'ensemble.",
+  "FA2","Les missions visent à apprendre ce que mangent les fourmis et à comprendre la trophallaxie, avec discussion de correction des schémas.",
+  "MI00","Les aliments sont déposés près d'une fourmilière, sans milieu précis cité (fourmis des bois seulement dans le texte documentaire).",
+  "3-10","Besoin : fourmilière active avec ouvrières qui sortent chercher la nourriture ; hiver : fourmis en repos dans le nid ; retenu : mars à octobre (repère fourmis actives).",
+  "","Dépose d'aliments dehors et schéma possible en salle : on garde Intérieur/Extérieur.",
+  "","Aucun public précisé dans la fiche, C3 de la base reste plausible.","")
+r(1415,"T021","Aucune thématique d'orientation n'existe ; la fiche explique l'aimant terrestre (boussole) et la position du Soleil pour trouver le Sud : thème plus large Planète Terre.",
+  "TY05","TY02","On fabrique une boussole (épingle aimantée sur liège flottant) puis on applique une méthode avec une montre ; vérification de l'orientation de l'aiguille.",
+  "FA2","Le but est de comprendre comment la boussole fonctionne (champ magnétique terrestre) et comment trouver le Sud avec le Soleil ; la construction n'est que le moyen.",
+  "MI00","La fiche ne cite aucun milieu ; méthode de la montre utilisable partout dehors.",
+  "","Boussole : épingle, liège, assiette d'eau, valable en toute saison ; montre : la fiche donne la règle pour l'été et pour l'hiver, donc aucune restriction.",
+  "Intérieur/Extérieur","Fabriquer la boussole se fait à l'intérieur (assiette d'eau) et l'orientation au Soleil se fait dehors : la valeur Extérieur est trop étroite.",
+  "","Aucun public précisé ; C3 de la base reste plausible.","Thématique de repli (Planète Terre) faute de thème d'orientation.")
+r(1416,"-:Orientation et lecture de carte","Fiche en image : carte dessinée d'un site avec points de couleur et photos repères correspondantes (dossier : azimut, boussole, jeu de rôle sur les directions) ; l'objet est l'apprentissage de la boussole et des points cardinaux, sans thématique nature de l'arbre.",
+  "TY01","TY03","Les participants se repèrent sur le site avec carte, photos et azimuts pour retrouver des points précis ; le dossier contient aussi un jeu de rôle sur les directions.",
+  "FA4","Sans déplacement ni orientation sur le terrain l'activité n'existerait pas : l'enjeu est de s'orienter avec la boussole.",
+  "MI00","La carte représente un site de plein air varié (chemins, prairies, bois) mais aucun milieu précis n'est exigé.",
+  "","Orientation à la boussole et à l'azimut possible toute l'année, aucun besoin saisonnier.",
+  "","Extérieur conservé : retrouver des points du paysage par leur azimut exige d'être dehors.",
+  "","Public non écrit sur l'image ; C2,C3 de la base reste plausible.","Fiche image sans texte : classement d'après la carte, les photos repères et les autres fichiers du dossier (azimut, jeu de rôle). Hors thématiques nature (orientation).")
+r(1417,"T021","La boussole repose sur le magnétisme terrestre ; aucune thématique d'orientation n'existe, donc thème large Planète Terre.",
+  "TY05","","Les participants repartent avec une boussole fonctionnelle montée sur support en carton avec rose des vents.",
+  "FA5","L'enfant repart avec un objet fabriqué et utilisable, la fiche ne vise que la fabrication de la boussole.",
+  "MI00","Lieu actuel Intérieur/Extérieur : milieu non exigé, donc Tous milieux par défaut.",
+  "","Fabrication sans matériau saisonnier (« Attention au vent » est une simple précaution).",
+  "","Découpe et montage possibles dedans, et test dehors en abri du vent : on garde Intérieur/Extérieur.",
+  "","Aucun public précisé ; C2,C3 de la base reste plausible.","Thématique de repli (Planète Terre) faute de thème d'orientation.")
+r(1418,"T047,T008","Le jeu montre les relations alimentaires entre plantes, herbivores et prédateurs (interactions écologiques) puis la bioamplification des pesticides dans la chaîne.",
+  "TY03","","Les joueurs incarnent plantes, herbivores et carnivores et se placent en rangées pour former la pyramide : jeu de rôle à règle collective, sans plateau.",
+  "FA2","But d'apprentissage : transfert d'énergie, biomasse (1/10) et bioamplification, avec question finale de réflexion.",
+  "MI00","La fiche cite une clairière comme lieu mais n'exige aucun milieu précis ; espèces locales à choisir.",
+  "","Jeu sans matériau saisonnier ; la fiche dit seulement « jour ».",
+  "","Fiche technique : jour, clairière, ce qui est cohérent avec Intérieur/Extérieur (jeu possible en salle avec les cartes).",
+  "","Fiche : 7 ans et plus, ce qui correspond à C2,C3.","")
+r(1419,"T047","Les élèves recherchent un organisme forestier puis modélisent le réseau trophique et l'interdépendance des plantes et des animaux.",
+  "TY02","TY10","Le modèle avec étiquettes et ficelle simule ce qui arrive quand un lien est retiré ; une recherche documentaire sur un organisme précède.",
+  "FA2","Les objectifs sont d'apprendre comment un organisme est lié aux autres et de comprendre l'interdépendance ; questions de contrôle en fin d'activité.",
+  "MI00","La fiche décrit un modèle forestier mais l'adapte à d'autres écosystèmes et l'exécute en classe ou dehors sans milieu précis.",
+  "","Modèle sur documents et ficelle, sans besoin saisonnier.",
+  "","Recherche et cercle en classe, réseau extérieur facultatif : Intérieur/Extérieur reste cohérent.",
+  "","Programme K-8 de la fiche, C3 de la base reste plausible.","")
+r(1420,"T047","Plusieurs jeux sur les régimes alimentaires, réseaux trophiques, pyramide écologique et déséquilibres provoqués par des perturbations.",
+  "TY03","TY11","Les participants portent des cartes d'espèces et jouent leur place dans le réseau ; la fiche propose aussi un débat sur l'élément perturbateur.",
+  "FA2","Objectifs d'apprentissage écrits : régimes alimentaires, chaînes alimentaires, classification animale.",
+  "MI00","La haie et le jardin servent d'exemple pour choisir les cartes ; le jeu ne dépend pas d'un milieu.",
+  "","Jeux de cartes sans besoin saisonnier, aucune restriction.",
+  "","Jeux praticables en salle ou dehors : on garde Intérieur/Extérieur.",
+  "","Fiche pour élèves (livret pédagogique), C2,C3 de la base reste plausible.","")
+r(1422,"T047","Jeu pour comprendre chaîne et réseau trophique, équilibres et déséquilibres, avec proies, prédateurs et parasites.",
+  "TY03","","Jeu de rôle de poursuite type poule-renard-vipère avec cartes d'identité dans le dos.",
+  "FA2","Objectif pédagogique : comprendre la chaîne trophique et les déséquilibres écologiques, le ressenti n'est qu'un retour.",
+  "MI02","La fiche demande de choisir une prairie fauchée ou à défaut une pelouse, de préférence près d'un boisement.",
+  "","Jeu de poursuite sans besoin saisonnier : une pelouse suffit à défaut de prairie fauchée.",
+  "","Extérieur conservé : jeu de course sur prairie ou pelouse.",
+  "","Fiche : à partir de 7-8 ans, donc C2,C3.","")
+r(1423,"T047,T008","Simulation d'écosystème par la prédation, avec perturbations (absence de soleil, espèce invasive, pollution et bioaccumulation) ; sujet principal : interactions écologiques.",
+  "TY03","","Chaque enfant joue un être vivant et se poursuit sur le terrain avec des graines : jeu de rôle sans plateau.",
+  "FA2","Objectifs : observer le fonctionnement d'un écosystème, découvrir producteurs, consommateurs, décomposeurs et facteurs de perturbation.",
+  "MI02","La fiche prévoit une zone de 15 m sur 15 m dans une prairie sans reliefs.",
+  "","Jeu de course sans matériau saisonnier, aucune restriction.",
+  "","Extérieur conservé : jeu de poursuite sur prairie, plots.",
+  "","Fiche : cycles 2 et 3.","")
+r(1424,"T020,T024","Repérage dans le ciel avec la Petite et la Grande Ourse, l'étoile Polaire et les points cardinaux par la course du Soleil et des astres (rotation de la Terre).",
+  "TY01","TY05","Les participants repèrent les points cardinaux et les astres avec carte du ciel et boussole ; ils fabriquent une boussole en complément.",
+  "FA2","Le livret enseigne comment identifier les points cardinaux et les astres (questions de contrôle possibles).",
+  "MI00","Observation du ciel sans milieu précis ; un ciel dégagé suffit.",
+  "","Grande Ourse et Polaire visibles toute l'année ; la fiche ne demande aucune saison (été/hiver cités seulement pour les méthodes avec le Soleil).",
+  "","Observation nocturne et du Soleil exige le dehors : on garde Extérieur.",
+  "","Aucun public précisé ; C3 de la base reste plausible.","")

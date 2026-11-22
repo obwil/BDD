@@ -1,0 +1,14 @@
+ID: 1189
+NOM: Fabriquer un xylophone en bambou
+FICHIER: C:\Users\moina\Dropbox\Animation\Activités v2\Fabriquer un xylophone en bambou\_DESC_Fabriquer un xylophone en bambou.txt (1 page(s), 1052 caractères extraits)
+SCAN_A_LIRE_VISUELLEMENT: non
+DESCRIPTION_BASE (tronquée, à ne pas utiliser pour classer): Les participants découpent des tubes de bambou de longueurs différentes et les posent sur un support pour créer un xylophone. L’accord se fait par découpe progressive jusqu’à obtenir la note souhaitée. Les tubes sont frappés avec des baguettes.
+ANCIEN (comparaison seulement): lieu=Intérieur/Extérieur ; mois=1,2,3,4,5,6,7,8,9,10,11,12 ; cycles=C2,C3
+AUTRES FICHIERS DU DOSSIER: 607bb7b60ec29fa41149ffbb4011b4fc.jpg; Bamboo Xylophone Bali Traditional Music Instrument 竹琴 敲琴 敲打樂器 樂器伴奏 Handmade Bamboo Music Instrument [N5joHaG2PrQ].mp4; Bamboo xylophone [P8HGs_P0jjA].mp4; Calung Indonesian Bamboo Xylophone (Sound Demo) [vLBnD1iRMJ0].mp4; Como fazer xilofone de bambu ｜ Bambulofone [QN_Ycc0RlpI].mp4; DIY music instruments Bamboo Xylophone [uS3P-zRiNrA].mp4; bamboo xylophone indonesia [QdPXnhonLb0].mp4; homemade xylophone [ub-aWROMqdU].mp4; techniques.txt
+===== TEXTE INTÉGRAL DE LA FICHE =====
+Fabriquer un xylophone en bambou
+Les participants fabriquent un xylophone en découpant des tubes de bambou de longueurs différentes et en les posant sur un support (cordes, cadre en bois). Plus le tube est long, plus le son est grave. Les tubes sont frappés avec des baguettes pour produire une gamme de notes. L'accord se fait en ajustant la longueur des tubes par découpe progressive jusqu'à obtenir la note souhaitée. Une variante (Calung, style indonésien) consiste à suspendre les tubes verticalement ou à les disposer sur un support incliné.
+Objectif : Comprendre la relation entre longueur d'un tube et hauteur du son, initier à la lutherie et à la physique acoustique, développer l'oreille musicale et la coordination.
+Matériel : Bambou sec de différents diamètres, scie, cordes ou cadre en bois pour le support, baguettes (bois ou caoutchouc).
+Conditions : Activité réalisable toutes saisons, en intérieur ou extérieur. La découpe nécessite un encadrement adulte. Phase de jeu adaptée à tous les âges. Prévoir du temps pour l'accord des tubes.
+===== FIN DE LA FICHE =====

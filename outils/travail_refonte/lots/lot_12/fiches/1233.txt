@@ -1,0 +1,49 @@
+ID: 1233
+NOM: jeu mémory carton sur le potager
+FICHIER: C:\Users\moina\Dropbox\Animation\Activités v2\jeu mémory carton sur le potager\_DESC_jeu mémory carton sur le potager.txt (1 page(s), 3470 caractères extraits)
+SCAN_A_LIRE_VISUELLEMENT: non
+DESCRIPTION_BASE (tronquée, à ne pas utiliser pour classer): Les participants fabriquent un jeu de mémory en carton recyclé sur le thème du potager : des légumes-racines (carottes, radis) sont fixés sous leurs fanes dans une boîte-potager. Les joueurs « récoltent » des légumes en tirant sur les fanes et cherchent les paires.
+ANCIEN (comparaison seulement): lieu=Intérieur/Extérieur ; mois=1,2,3,4,5,6,7,8,9,10,11,12 ; cycles=C1,C2,C3
+AUTRES FICHIERS DU DOSSIER: jeu mémory carton sur le potager.mp4
+===== TEXTE INTÉGRAL DE LA FICHE =====
+Voici une description de l'activité pédagogique tirée de la vidéo :
+Cette activité propose la création d'un jeu de mémoire sur le thème du potager, utilisant des matériaux recyclés. Les participants fabriquent des légumes colorés en carton qu'ils "plantent" dans une boîte transformée en planche de jeu. Le jeu consiste ensuite à retrouver les paires de légumes en les "récoltant" et en les "replantant" sous leurs fanes respectives.
+**Déroulement étape par étape :**
+1. **Préparation des légumes-racines** :
+ * Imprimer des images de légumes-racines (carottes de différentes couleurs, radis, etc.) avec leurs fanes vertes. Il faut prévoir des paires de chaque légume.
+ * Coller ces images sur des morceaux de carton épais (issu d'emballages recyclés par exemple).
+ * Découper soigneusement chaque légume en carton.
+ * Pour chaque légume, séparer la partie racine de la partie fane (feuilles vertes), en laissant une petite languette de carton sur la fane qui permettra de la maintenir en place sur la "terre".
+2. **Préparation de la planche de jeu (le potager)** :
+ * Prendre une boîte en carton peu profonde (comme une boîte à chaussures ou un couvercle de boîte).
+ * Dessiner une grille de petits traits espacés sur le dessus de la boîte, représentant les emplacements des légumes.
+ * À l'aide d'un cutter, découper de petites fentes le long de ces traits, suffisamment larges pour y insérer les languettes des fanes des légumes.
+3. **Mise en place du jeu** :
+ * Insérer les languettes des fanes de tous les légumes dans les fentes préparées sur la boîte, de manière à ce que seule la partie verte dépasse, simulant les légumes en terre.
+ * À l'intérieur de la boîte, accrocher la partie racine correspondante à sa fane. Les paires sont alors mélangées de sorte que leur emplacement ne soit pas visible de l'extérieur.
+4. **Jeu du mémory potager** :
+ * Les participants, à tour de rôle, "récoltent" un légume en tirant sur sa fane pour découvrir la racine cachée.
+ * Ils essaient de retrouver le légume-racine identique en "récoltant" un deuxième légume.
+ * Si les deux légumes sont identiques, le joueur gagne la paire.
+ * Si les légumes sont différents, le joueur les "replante" (les replace dans la boîte) et c'est au tour du joueur suivant.
+ * Le jeu continue jusqu'à ce que toutes les paires aient été trouvées.
+**Matériel nécessaire :**
+* Boîte en carton peu profonde
+* Carton épais recyclé
+* Images de légumes-racines avec fanes (à imprimer ou à dessiner)
+* Ciseaux
+* Colle
+* Cutter (à utiliser avec précaution par un adulte ou sous stricte supervision)
+* Crayon
+**Lieu conseillé :**
+Intérieur ou extérieur (sur une surface stable et par temps sec).
+**Durée estimée :**
+* Préparation du matériel : 1h30 à 2h
+* Durée d'une partie de jeu : 20 à 30 minutes
+**Prolongements ou variantes :**
+* **Jeu des sens** : Utiliser de vrais légumes-racines miniatures pour les paires, ou d'autres éléments naturels à identifier au toucher (feuilles, graines, écorces).
+* **Thématique spécifique** : Créer des paires "légume - animal qui le mange" ou "légume - saison de récolte".
+* **Création artistique** : Demander aux participants de dessiner et colorier eux-mêmes les légumes avant de les découper.
+* **Apprentissage** : L'activité peut servir à apprendre les couleurs, les formes, le nom des légumes ou les principes du potager.
+* **Fabrication collaborative** : Chaque participant crée une ou deux paires de légumes, puis le groupe assemble le potager et joue ensemble.
+===== FIN DE LA FICHE =====

@@ -1,0 +1,397 @@
+ID: 1510
+NOM: Concevoir une expérience sur les besoins des plantes
+FICHIER: C:\Users\moina\Dropbox\Animation\Activités v2\Concevoir une expérience sur les besoins des plantes\_DESC_Concevoir une expérience sur les besoins des plantes.pdf (3 page(s), 12843 caractères extraits)
+SCAN_A_LIRE_VISUELLEMENT: non
+DESCRIPTION_BASE (tronquée, à ne pas utiliser pour classer): Les élèves font germer des semis de pois, haricots ou luzerne dans des bocaux avec du papier humide, puis conçoivent une expérience contrôlée pour tester si les plantes ont vraiment besoin de lumière, d'eau ou de sol. Un groupe témoin (conditions normales) et des groupes expérimentaux (privés d'une 
+ANCIEN (comparaison seulement): lieu=None ; mois=1,2,3,4,5,6,7,8,9,10,11,12 ; cycles=C2,C3
+AUTRES FICHIERS DU DOSSIER: 
+===== TEXTE INTÉGRAL DE LA FICHE =====
+BACKGROUND
+A plant is a living system. To function 
+and survive, it needs sunlight, air, water, 
+nutrients, and space in the amount suit-
+able to that plant.
+Green plants get their energy from the 
+sun. In a process called photosyn­thesis, 
+sunlight activates the chloro­phyll in 
+leaves to convert raw materi­als from soil 
+and air into carbohy­drates (starches and 
+sugars), which are the plant’s food. Plant 
+leaves draw car­bon dioxide from air and 
+combine it with water to make carbohy-
+drates. (See Activity 28, “Air Plants,” for 
+more information.)
+Water is essential to 
+plants for several rea-
+sons. Besides being a 
+main ingredient for 
+photosynthesis, water 
+is a primary component 
+of protoplasm, the basic 
+material that constitutes 
+the plant’s structure. 
+Water also helps trans-
+port nutrients from the 
+soil to the plant’s roots.
+Plants depend on a growing medium for 
+support and to provide nutrients. For 
+most plants, this growing medium is soil. 
+How well soil sustains a plant depends 
+on its texture (compact or porous), its 
+water-holding capacity, its acidity, and 
+its population of bene­ficial soil organ-
+isms. Different plants depend on differ-
+ent soil types for their particular needs. 
+(See Activity 70, “Soil Stories,” for more 
+information.) Some plants – including 
+aquatic plants and epiphytes (which grow 
+on other plants) – do not need soil, but 
+get nutrients from the water or other 
+medium in which they grow. Hydroponic 
+gardeners cultivate plants in water or 
+another soil-free medium by adding 
+nutrients to it. 
+Plants also need space to grow. 
+If they do not have enough 
+space and if they must 
+compete with neighbor­
+ing plants for nutrients, 
+light, and water, plants 
+may find it difficult to 
+grow or survive.
+In this activity, students 
+can design an experiment 
+to test whether these basic 
+requirements are, in fact, 
+OBJECTIVES
+n Students will set up an experiment to determine 
+what factors are neces­sary for plant growth.
+n Students will mea­sure and compare plant growth 
+under different environmental conditions.
+ASSESSMENT OPPORTUNITIES
+n Have students write conclusions to their experi-
+ments, explaining whether their predictions 
+were correct and giving data to support their 
+conclusions.
+n 
+Ask students to draw a series of pictures 
+showing the develop­ment of a seedling 
+under differ­ent environmental conditions. 
+Below each picture, have stu­dents use symbols 
+to show what the plant has or lacks in each sit-
+uation.
+n After completing the activity, have students 
+develop a research question and write new pro-
+cedures for an experiment in which they test a 
+new variable, such as type of soil, type of liquid 
+used for “watering,” or hours of daylight. 
+179
+How Plants Grow
+© Sustainable Forestry Initiative Inc.
+Level
+Grades 4-8
+Variation: Grades K-2
+Subjects
+Science, Math, Language Arts, 
+Visual Arts
+Concepts
+n In biological systems, energy 
+flows and materials continu-
+ally cycle in predictable and 
+measurable pat­terns. (3.1)
+n Populations of organisms 
+exhibit variations in size 
+and structure as a result 
+of their adaptation to their 
+habitats. (4.1)
+n Organisms are interdepen-
+dent; they all depend on 
+nonliving com­ponents of the 
+Earth. (2.1)
+Skills
+Observing, Predicting, 
+Organizing, Analyzing Results
+Key Vocabulary, Paired/ 
+Cooperative Learning, 
+Nonlinguistic Representations, 
+Realia/Hands-on Learning
+Spreadsheet/Database Software, 
+Digital/Video Cameras
+Materials
+50 pea, bean, or alfalfa seeds; 
+a large jar; paper towels; 
+20 planting containers (small 
+pots, cups, plastic baggies, 
+or egg cartons); potting soil; 
+masking tape and pens
+Time Considerations
+Preparation: 45 minutes plus 
+time to sprout seeds 
+Activity: two 50-minute peri-
+ods, and time to measure 
+plants 2-3 times per week over 
+four weeks
+Related Activities
+Trees in Trouble, Have Seeds, 
+­Will Travel, Sunlight and 
+Shades of Green, Adopt a Tree, 
+Every Tree for Itself, Plant a Tree
+Activity
+ 41
+How Plants Grow
+A plant is a biological system that needs sunlight, water, air, nutrients, and space for 
+functioning and growing. In this inquiry-based activity, students design experiments to 
+explore what happens when a plant’s basic needs are unmet. 
+necessary. Remember that a scientific 
+experiment must have a control group 
+and an experimental group. This is 
+necessary to make comparisons and 
+to determine the cause of any changes 
+in the experimental group. The con-
+trol group should be kept under nor-
+mal conditions, that is, given normal 
+amounts of space, water, light, etc. The 
+experimental group is kept under nor-
+mal conditions in all aspects except for 
+the one variable being tested. 
+GETTING READY
+Approximately three weeks before 
+beginning the activity, place about 50 
+bean, pea, or alfalfa seeds in a clear jar 
+on a layer of damp paper towels and 
+put the jar near a window. Monitor the 
+seeds daily, and keep the paper tow-
+els moist. Discuss with students what 
+seeds need to sprout and develop. 
+Seedlings will be ready for experi-
+mentation when they have developed 
+leaves and roots.
+(Optional) Make a class spread-
+sheet for recording the daily 
+growth of the seedlings.
+DOING THE ACTIVITY
+1. Ask students what factors they think 
+are necessary for plants to grow. 
+2. Invite student teams to devise exper-
+iments to test whether or not plants 
+really need those elements to grow. 
+Help teams develop a research ques-
+tion, think through each step of their 
+experiments, and then predict what 
+might happen; then, help them con-
+duct their experiments. Make sure that 
+they understand the need for a control 
+as well as experimental conditions.
+Alternatively, have teams use the fol­
+lowing experiment model. (See Activity 
+77, “Trees in Trouble,” for addition­al 
+plant experiments.)
+Control
+Plant four of the same type of seedlings 
+in four separate containers of potting 
+soil. Label these containers “Control.” 
+Place them near a window or other 
+light source. Water as needed.
+Test for Light
+Plant four of the same type of seed-
+lings in four separate containers of 
+potting soil. Label the containers “No 
+Light.” Place them in a dark cupboard 
+or closet. Water as needed.
+Test for Water
+Plant four of the same type of seedlings 
+in four separate containers of potting 
+soil. Do not water. Label the containers 
+“No Water.” Place them near a window 
+or other light source.
+Test for Soil
+Put four of the same type of seedlings 
+in four separate containers on a wet 
+paper towel. Label the containers “No 
+Soil.” Place them near a window or 
+other light source. Add water to keep 
+the towel wet.
+3. As the plants begin to grow, 
+have students measure and 
+graph their heights. Older students 
+can mea­sure the plants’ heights 
+with rulers and transfer the mea-
+surement to graph paper or the 
+class spreadsheet. Younger students 
+can use construction paper strips to 
+find the height of the plant and can 
+glue the strips onto poster board to 
+make a bar graph. Graph the plants 
+daily or weekly.
+4. Discuss these questions:
+As you discuss the following 
+questions, ensure students 
+understand the meaning and pro-
+cess of photosynthesis. You might 
+also go over relevant terms, such as 
+aquatic (living in water), organisms 
+(living things), and sustain (to keep 
+alive).
+n Which plants grew the most? Which 
+grew the least?
+n What other differences did you 
+observe among the plants?
+n What does a plant need to grow? 
+How do plants get those needs met?
+n What happens if a plant doesn’t get 
+enough sunlight? Water? Soil?
+n Which parts of the plants seemed 
+most affected by lack of sunlight? 
+Water? Soil?
+n If you were going to plant a tree on 
+the school grounds, where might you 
+plant it? Why? (Look for a place with 
+the right condi­tions: sunlight, air, 
+water, soil, room to grow.)
+n If you were to plant a tree on the 
+school grounds, how might you ben-
+efit from it? (It looks nice, attracts 
+animals, provides fruit, blocks wind, 
+and provides oxygen.)
+Project Learning Tree • PreK–8 Activity Guide
+© Sustainable Forestry Initiative Inc.
+180
+How Plants Grow
+© Sustainable Forestry Initiative Inc.
+181
+Alternatively, to prepare stu-
+dents for answering the ques-
+tions, you might break the class into 
+small groups and give each group 
+one or two questions. Each group 
+would then report back to the class 
+their response(s).
+Variation­—Growing 
+Up Green
+1. Ask students what plants require for 
+growth. Let them choose one require­
+ment to test: light, water, soil, or space.
+2. Using two plants or seedlings of the 
+same size and species, allow one to 
+have a single requirement, while deny-
+ing that requirement to the other (as 
+described in Step 1 of the main activity).
+3. At set intervals, let students mea­
+sure the seedlings. After a period of 
+time, have students measure and com­
+pare the plants. Ask students whether 
+the plants look different, and if they do, 
+what caused the difference?
+4. Follow the same procedure to test 
+another requirement chosen by 
+the students.
+Enrichment
+n 
+During the experiment, have 
+students take digital photos of 
+their plant every few days. Then 
+help them use presentation soft
+ ware to create a visual timeline of 
+the plant’s growth. 
+n 
+Help students compare their 
+own growth to that of the 
+experimental plants. Measure 
+student heights at the beginning 
+and end of the experiment.
+n Arrange to visit a nursery or 
+orchard to see trees in various 
+stages of growth and to find out 
+about the needs of dif­ferent trees.
+n 
+Have students visit pre-selected 
+plants in the schoolyard, or 
+nearby, to monitor the plants’ 
+growth and needs.
+n Have students try propagating 
+seeds from their “adopted tree” 
+(see Activity 21, “Adopt a Tree”). If 
+possible, collect a number of seeds. 
+Experiment with planting and car-
+ing for the seeds under various 
+conditions. For exam­ple, try dif-
+ferent soils, some from near the 
+parent plant and some from other 
+areas; or try different amounts 
+of water. After a seedling is well 
+estab­lished, plant it in an area 
+suited to the tree’s needs.
+n Have older students make a small 
+“flip-it” book that shows plant 
+growth in animation. Give each 
+student four 3” x 5” (7.6 cm x 12.7 
+cm) index cards. Have students cut 
+each card into quarters so that they 
+have 16 small rectangular cards. 
+On the far right edge of each card, 
+have students draw a small picture 
+of the plant as it grows from a seed 
+to a mature plant. For example, 
+card #1 can show a seed, cards 
+#2-#15 can show the seed sprout­
+ing and gradually growing until 
+it’s full grown in card #16. Tell stu-
+dents to stack the cards in numeri-
+cal order and hold them on the left 
+side with their thumb and forefin-
+ger. By flipping through the cards 
+on the right side, students will see 
+the seed sprout and continue to 
+grow. (Create and illus­trate a sam-
+ple booklet to show 
+stu­dents before 
+they begin 
+their flip-it 
+books.)
+READING CONNECTIONS
+Bang, Molly and Penny Chisholm. Living 
+Sunlight: How Plants Bring the Earth to Life. 
+The Blue Sky Press. 2009. This book focuses 
+on photosynthesis and its connection to 
+all living things. The sun is the “star” of 
+the show, as it narrates the lyrical text. The 
+verse is a mix of fun and fact, connecting 
+the sun’s energy to plants, animals, and 
+people. Grades 3-6. ISBN: 0545044227.
+Cole, Joanna. The Magic School Bus Plants 
+Seeds: A Book About How Living Things 
+Grow. Scholastic. 1995. Ms. Frizzle’s class is 
+growing a beautiful garden. But, Phoebe’s 
+pot is empty. Her flowers are back at her old 
+school! The class climbs aboard the Magic 
+School Bus, and the kids don’t only go back 
+to Phoebe’s school, but they go inside one of 
+her flowers! Grades K-4. ISBN: 0590222961.
+Ehlert, Lois. Red Leaf, Yellow Leaf. Harcourt. 
+1991. A child describes the growth of a maple 
+tree from seed to sapling. A special glossary 
+explains how roots absorb nutrients, what 
+photosynthesis is, how sap circulates, and 
+other facts about trees. Grades K-3. ISBN: 
+0152661972.
+Jordan, Helen J. and Loretta Krupinski. How 
+A Seed Grows. HarperCollins. 1992. Uses 
+observations of bean seeds planted in 
+eggshells to demonstrate the growth 
+of seeds into plants. Grades K-2. ISBN: 
+0064451070.
+Kudlinski, Kathleen V. How Plants Survive. 
+Newbridge. 2003. A plant’s life is not as easy 
+as you might think. Plants compete with 
+one another for sunshine, wage battles for 
+water, and struggle to protect their own 
+patch of soil. Their lives are a constant battle 
+for survival. Grades 2-6. ISBN: 0791074226.
+Levenson, George. The Pumpkin Circle: The 
+Story of A Garden. Tricycle Press. 2002. A 
+first rate introduction to the growth cycle. 
+Photographer Shmuel Thater matches 
+the author’s informative, rhythmic text 
+with pictures that convey a wealth of 
+information. Grades K-2. ISBN: 1582460787.
+===== FIN DE LA FICHE =====

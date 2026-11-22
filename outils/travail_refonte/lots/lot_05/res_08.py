@@ -1,0 +1,73 @@
+R=[]
+def r(id,th,thj,ty,ty2,tyj,fa,faj,mi,mij,mois,moisj,lieu,lieuj,cyc,cycj,ver):
+    R.append(dict(id=id,th=th,thj=thj,ty=ty,ty2=ty2,tyj=tyj,fa=fa,faj=faj,mi=mi,mij=mij,mois=mois,moisj=moisj,lieu=lieu,lieuj=lieuj,cyc=cyc,cycj=cycj,ver=ver))
+r(516,"T044","La fiche vise à permettre aux espèces de se déplacer en ville : trame verte et bleue, corridors écologiques, continuités.",
+  "TY05","TY03","Les groupes construisent une maquette de ville avec bouchons et boîtes (construction), en jeu collectif avec consignes d'équipe.",
+  "FA2","L'objectif est de comprendre la notion de continuités écologiques, évaluée par la restitution (question de contrôle possible).",
+  "","Lieu Intérieur : jeu de table sur maquette ; la balade in situ n'est qu'un prolongement.",
+  "","Besoins : bouchons, boîtes, étiquettes, aucun élément saisonnier ; réalisable toute l'année.",
+  "","Intérieur conservé : construction sur un espace de 1,20 m x 1,20 m par groupe.",
+  "","C3 conservé : la fiche cite cycle 3, collège, lycée.","")
+r(517,"T093,T008","Les enfants testent la filtration pour nettoyer l'eau et appréhender les difficultés du traitement pour protéger cette ressource.",
+  "TY02","","Ils schématisent une hypothèse de filtration puis la testent avec sable, charbon, grillage, tissu et observent le résultat.",
+  "FA2","Objectif : comprendre l'importance de la filtration pour nettoyer l'eau, ce qui se vérifie par une question de contrôle.",
+  "","Lieu non précisé dans la fiche, séance en classe à une table avec le matériel : Intérieur.",
+  "","Matériel (bouteilles, sable, charbon, filtre) sans contrainte saisonnière.",
+  "","Intérieur conservé : une table avec le matériel, élèves en petits groupes.",
+  "","C3 conservé : la fiche indique cycle 3.","")
+r(518,"T060","La maquette montre les abris des animaux (terriers, cavités d'arbres, sous les pierres) et leur lien avec leur environnement.",
+  "TY05","TY06","On construit une maquette en coupe avec terre, mousse et figurines ; la mise en scène a aussi une part créative.",
+  "FA2","Objectif : découvrir la diversité des habitats et comprendre les liens entre un animal et son environnement.",
+  "MI00","Aucun milieu précis imposé : la maquette est réalisable partout avec des éléments naturels.",
+  "","La fiche dit « réalisable toutes saisons », brindilles, mousse et terre se trouvent toute l'année.",
+  "","Lieu Intérieur/Extérieur conservé : la fiche dit « en intérieur ou extérieur ».",
+  "","C1, C2, C3 conservés : la fiche dit « tous les âges, particulièrement cycle 1 et 2 ».","")
+r(519,"T009","L'activité porte sur l'énergie éolienne : transformation de l'énergie du vent en électricité, avantages et inconvénients.",
+  "TY02","","Les enfants montent générateur, hélice, câbles et ampoule pour faire s'allumer l'ampoule, puis schématisent.",
+  "FA2","Objectifs : connaître les parties d'une éolienne et leurs fonctions, ainsi que ses avantages et inconvénients.",
+  "","Lieu Intérieur : maquette sur table et schéma grand format.",
+  "","Matériel de maquette sans élément saisonnier ; l'énergie éolienne se traite toute l'année.",
+  "","Intérieur conservé : montage de maquette et étiquettes à placer sur un schéma.",
+  "","C2,C3 conservés : la fiche ne précise pas de niveau, la base reste plausible.","")
+r(520,"T005,T096","L'urbanisation et ses compromis (place de la nature, corridors) sont le sujet ; la fiche insiste sur l'artificialisation et la consommation des sols.",
+  "TY03","TY05","Les participants jouent des rôles d'acteurs aux intérêts différents (jeu de rôle) en construisant une maquette de ville avec bouchons et boîtes.",
+  "FA2","Objectifs : comprendre l'organisation d'une ville et prendre conscience que l'urbanisation rime avec artificialisation des sols.",
+  "","Lieu Intérieur : construction sur une plaque verte de 80 x 120 cm.",
+  "","Maquette en bouchons et cartons sans élément saisonnier.",
+  "","Intérieur conservé : maquette sur plaque, discussion en salle.",
+  "","C3 conservé : la fiche cite cycle 3, collège, lycée.","")
+r(521,"T005","La fiche traite de l'aménagement des villes pour limiter déplacements, pollutions et gaz à effet de serre : réduction des impacts humains.",
+  "TY05","TY11","Les groupes construisent une maquette de ville avec bouchons et boîtes puis argumentent leurs choix après une présentation historique.",
+  "FA2","Objectif : comprendre les enjeux de mobilité dans l'urbanisme et la perspective historique des villes.",
+  "","Lieu Intérieur : espace dégagé au sol et tableau, le prolongement est une visite d'exposition.",
+  "","Matériel de bouchons et de boîtes, sans contrainte de saison.",
+  "","Intérieur conservé : tableau, jeu de construction au sol.",
+  "","C3 conservé : la fiche cite cycle 3, collège, lycée.","")
+r(522,"T093","L'expérience illustre le principe des vases communicants et le fonctionnement d'un château d'eau qui alimente les habitations.",
+  "TY02","","On fait varier la hauteur de la bouteille « château d'eau » et on observe l'écoulement de l'eau dans le tuyau.",
+  "FA2","Une question de contrôle est posée (« As-tu bien compris ? », réponse : la maison C).",
+  "","Lieu Intérieur : bouteilles, tuyau et eau, expérience de table.",
+  "","Matériel (bouteilles, tuyau, eau) sans élément saisonnier.",
+  "","Intérieur conservé : expérience sur table avec bouteilles.",
+  "","C2,C3 conservés : la fiche ne précise pas d'âge, la base reste plausible.","")
+r(523,"T028","Le sujet est la mesure du vent : direction avec une girouette, force avec l'échelle de Beaufort.",
+  "TY05","TY02","On construit une girouette (bouteille, pique, paille) puis on la teste dehors avec une boussole et l'échelle de Beaufort.",
+  "FA2","Objectif : savoir déterminer la direction et la force du vent, notions vérifiables.",
+  "MI00","Test de la girouette à l'extérieur sans milieu particulier.",
+  "","Le vent existe toute l'année ; aucune saison n'est demandée dans la fiche.",
+  "","Lieu Intérieur/Extérieur conservé : construction à l'intérieur puis test à l'extérieur.",
+  "","C2,C3 conservés : la fiche ne précise pas d'âge, la base reste plausible.","")
+r(524,"T096,T066","Les vers de terre mélangent les couches du sol et creusent des galeries : formation et aération du sol.",
+  "TY01","TY05","On observe les galeries dans l'observatoire pendant 2 à 3 jours après l'avoir construit avec des bouteilles PET.",
+  "FA2","Le but est de comprendre l'importance du ver de terre pour l'aération du sol et l'écosystème.",
+  "MI00","La capture se fait dans un jardin, un parc, une forêt, un champ ou un pré cités comme choix possibles, sans milieu imposé.",
+  "","Les vers se trouvent par temps pluvieux ou en repérant les turricules par temps sec : pas de saison imposée.",
+  "","Lieu Intérieur/Extérieur conservé : capture dehors, observatoire en classe.",
+  "C2","Le groupe cible est « 3-5 HarmoS » (environ 6-9 ans), soit le cycle 2 et non le cycle 3.","")
+r(525,"T060,T047","Les enfants construisent un nid selon la fiche d'identité de l'animal puis relient les êtres vivants pour comprendre la chaîne alimentaire.",
+  "TY03","TY01","Chaque enfant incarne un animal de la forêt (jeu de rôle) et cherche ses matériaux et sa nourriture dans le peuplement.",
+  "FA2","Objectifs : comprendre le mode de vie des animaux de la forêt et la chaîne alimentaire.",
+  "MI01","La fiche demande un lieu avec deux peuplements forestiers différents (feuillus, résineux).",
+  "","La fiche note que certains aliments sont saisonniers mais comme exemples ; l'activité reste faisable toute l'année.",
+  "","Lieu Extérieur conservé : le jeu se déroule en forêt.",
+  "","C2,C3 conservés : la fiche dit « convient à tous les âges » avec adaptation.","")

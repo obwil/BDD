@@ -1,0 +1,49 @@
+ID: 1283
+NOM: Calculer l'impact du gaspillage d'eau douce
+FICHIER: C:\Users\moina\Dropbox\Animation\Activités v2\Calculer l'impact du gaspillage d'eau douce\_DESC_Calculer l'impact du gaspillage d'eau douce.pdf (2 page(s), 2491 caractères extraits)
+SCAN_A_LIRE_VISUELLEMENT: non
+DESCRIPTION_BASE (tronquée, à ne pas utiliser pour classer): Cette activité propose de mesurer la quantité d'eau qui s'échappe d'un robinet qui goutte sur une heure. Les participants utilisent ensuite des calculs mathématiques pour déterminer le gaspillage d'eau douce sur une journée entière et sur une année, puis extrapoler cet impact à l'échelle d'une école
+ANCIEN (comparaison seulement): lieu=Intérieur ; mois=1,2,3,4,5,6,7,8,9,10,11,12 ; cycles=C3
+AUTRES FICHIERS DU DOSSIER: 
+===== TEXTE INTÉGRAL DE LA FICHE =====
+FOURNITURES
+crayon
+tasse
+Un  robinet  qui  goutte  ne  semble  pas  gaspiller  beaucoup  d'eau.  Mais  que  se  passerait­il  s'il  goutteait  
+toute  la  journée,  tous  les  jours ?  Et  si  chaque  robinet  de  votre  école  fuyait ?  Utilisons  les  
+mathématiques  pour  comprendre  comment  une  simple  goutte  peut  avoir  un  impact  considérable !
+robinet  (le  goutte­à­goutte  est  facultatif)
+Vérifiez  vos  robinets  à  la  maison.  Est­ce  que  l'un  d'eux  goutte ?  Si  oui,  placez
+eau.
+cuillères  doseuses
+calculatrice  (facultative)  ou  un  adulte  pour  aider  en  
+mathématiques  si  nécessaire
+Placez  votre  tasse  sous  le  goutte­à­goutte  pour  recueillir  l'eau.
+Si  aucun  de  vos  robinets  ne  goutte,  choisissez­en  un.  Ouvrez­le  à  un  tout  petit  filet  d'eau.
+papier
+Réduisez  la  quantité  d'eau  de  façon  à  ce  qu'un  petit  filet  s'écoule  à  intervalles  réguliers,  toutes  
+les  quelques  secondes.  Placez  votre  tasse  sous  le  robinet  pour  recueillir  l'eau.
+Mesurer  un
+Robinet  qui  goutte
+2
+1
+Machine Translated by Google
+5
+3
+4
+Cela  représente  24  heures.  Quantité  d'eau  consommée  en  1  heure  x  24  heures  =  quantité  d'eau  
+consommée  en  1  jour.  Demandez  à  un  adulte  de  vous  aider  à  convertir  vos  mesures  de  cuillères  à  
+café,  tasses  ou  millilitres  en  gallons  ou  en  litres.
+Quelle  quantité  d'eau  sera  gaspillée  en  une  année  entière ?  Soit  365  jours.
+LIEN  AVEC  LA  CLASSE :  Et  si  tous  les  élèves  de  votre  école  avaient  le  même  robinet  qui  goutte ?  
+Quelle  quantité  d’eau  serait  gaspillée  chaque  jour ?  Multipliez  la  quantité  d’eau  gaspillée  en  une  
+journée  par  le  nombre  d’élèves  de  votre  école.  Si  vous  voulez  savoir  quelle  quantité  d’eau  serait  
+gaspillée  en  une  année  scolaire,  multipliez  ce  résultat  par  365  jours.
+Passons  maintenant  aux  calculs.  Vous  savez  combien  coûte  le  robinet
+Attendez  une  heure.  Au  bout  d'une  heure,  retirez  la  tasse.  Si  vous  aviez
+Pour  faire  couler  un  filet  d'eau  au  robinet,  assurez­vous  qu'il  est  bien  fermé.  À  l'aide  d'une  
+cuillère  doseuse,  mesurez  la  quantité  d'eau  qui  s'est  écoulée  dans  votre  tasse.
+Quantité  d'eau  consommée  en  1  jour  x  365  jours  =  quantité  d'eau  consommée  en  1  an.
+Combien  de  gouttes  s'écouleraient  en  une  heure ?  Quelle  quantité  s'écoulerait  en  une  journée  entière ?
+Machine Translated by Google
+===== FIN DE LA FICHE =====

@@ -1,0 +1,363 @@
+ID: 1106
+NOM: Comprendre la magnitude des étoiles et leur luminosité apparente
+FICHIER: C:\Users\moina\Dropbox\Animation\Activités v2\Comprendre la magnitude des étoiles et leur luminosité apparente\_DESC_Comprendre la magnitude des étoiles et leur luminosité apparente.pdf (3 page(s), 12193 caractères extraits)
+SCAN_A_LIRE_VISUELLEMENT: non
+DESCRIPTION_BASE (tronquée, à ne pas utiliser pour classer): Cette activité explore la notion de magnitude et de luminosité apparente des étoiles. À travers une simulation concrète avec des lampes et des cartons, elle permet de comprendre pourquoi la distance des étoiles est difficile à évaluer visuellement. Elle aborde aussi l'œil humain comme un appareil ph
+ANCIEN (comparaison seulement): lieu=Intérieur/Extérieur ; mois=1,2,3,4,5,6,7,8,9,10,11,12 ; cycles=C3
+AUTRES FICHIERS DU DOSSIER: 
+===== TEXTE INTÉGRAL DE LA FICHE =====
+La magnitude 
+des étoiles
+I 11
+❚ Une échelle de luminosité
+En regardant le ciel, par une nuit sans nuages, nous 
+pouvons observer de quelques dizaines à plus d’un 
+millier d’étoiles et l’on a la curieuse impression 
+qu’elles sont toutes différentes. Certaines sont très 
+lumineuses, d’autres sont de faible éclat, certaines 
+clignotent ou sont colorées.
+Les étoiles les plus lumineuses portent des noms 
+comme Sirius, Véga ou Bételgeuse.
+Pour parler d’une étoile ou la montrer à une autre 
+personne, nous indiquons alors sa position dans 
+le ciel (on peut s’aider des constellations) et sa 
+brillance. 
+L’une des cartes de référence de l’Antiquité (1080 
+étoiles) a été tracée par le célèbre Hipparque au 
+IIe siècle avant notre ère. Pour indiquer l’éclat (ou 
+la brillance) des astres, il a alors défini 6 grandeurs : 
+de la première pour les étoiles les plus lumineuses 
+telles Sirius ou Véga, jusqu’à la sixième pour les 
+étoiles les moins lumineuses. 
+• une différence de 1 magnitude c’est équivalent 
+à 2,5 en éclat ;
+• une différence de 10 magnitudes c’est équivalent 
+à 10 000 en éclat.
+❚ Magnitudes des astres proches
+Allons un peu plus loin dans la définition de 
+la magnitude. Vous avez pu remarquer que 
+certains astres comme les planètes sont par-
+fois plus lumineux que les étoiles : leur magni-
+tude est donc inférieure à 1 voire à 0. On 
+obtient ainsi des magnitudes négatives pour 
+Mars, Vénus, Mercure, Jupiter ou Saturne, 
+de 0 à - 4. Mais il y a encore plus lumineux : 
+La Lune et le Soleil ! 
+Ainsi, le Soleil possède une magnitude apparente 
+négative de - 26, c’est l’astre le plus brillant du 
+ciel, la Pleine Lune possèdant quant à elle une 
+magnitude de - 12. 
+La magnitude limite visuelle est de 6 sous un ciel 
+bien noir. Malheureusement, comme vous pouvez 
+vous en douter, les éclairages urbains de plus en 
+plus nombreux nous permettent difficilement 
+de voir autant d’étoiles à l’oeil nu. Il ne faut donc 
+guère espérer apercevoir des étoiles ayant des 
+magnitudes inférieures à 3 ou à 4 en raison de 
+cette pollution lumineuse : la Voie Lactée est alors 
+invisible mais, même en ville, vous pouvez tout de 
+même voir les principales constellations.
+Soleil 
+-26,7
+Pleine Lune 
+-12,7
+Quartier de Lune 
+-10,2
+Jupiter 
+-1,8
+Saturne 
+-0,2
+Vénus 
+-3,9
+Sirius 
+-1,5
+Véga 
+0,0
+Étoile polaire 
+2,0
+Alkaîd 
+1,9
+Limite pour télescope Ilubble : 30
+Voici un tableau qui permet de connaître 
+la magnitude des principaux astres visibles 
+dans le ciel. Il vous permettra 
+de vous rendre compte des différences 
+de magnitude entre les astres :
+Association Française d’Astronomie
+Un oeil photographique
+Pour présenter notre œil, on pourrait le 
+comparer à un appareil photo : 
+- le boîtier serait le globe oculaire ; 
+- l’objectif serait le cristallin ; 
+- le diaphragme (l’ouverture) serait l’iris ; 
+- la sensibilité (notée iso sur les APN) serait 
+la pupille ;
+- la pellicule (ou capteur sur les numériques) 
+serait la rétine. 
+De même, pour voir de près, nous 
+accomodons, ce qui s’apparenterait à faire 
+une mise au point. 
+Lorsque la lumière rentre dans l’appareil 
+et traverse l’objectif, elle vient imprimer 
+la pellicule. De la même manière, 
+dans notre œil, la lumière traverse 
+le cristallin et va “exciter” les cellules 
+du fond de notre œil, avant que l’image 
+ne soit transmise au cerveau.
+Sclérotique
+Cornée
+Cristallin
+Humeur
+Aqueuse
+Iris
+Corps ciliaire
+Corps Vitré
+Membrane opaque
+Milieu Transparent
+Légende
+Choroïde
+Rétine
+Fovéa
+Nerf Optique
+Les étoiles 
+brillantes sont-
+elles proches ?
+Objectif : 
+comprendre la difficulté de mesurer 
+la distance des étoiles.
+Matériel :
+- 10 lampes de poches ;
+- du carton.
+Faire des masques avec des trous de diamètre 
+différent. Par exemple : 1 mm, 2 mm, 5 mm, 
+10 mm (maximum) sur différents cartons et 
+placer ces “étoiles” à des distances compri-
+ses entre 20 et 100 m du public. On peut par 
+exemple mettre les plus faibles à proximité et 
+les plus brillantes au loin, mais on pensera à 
+bien les mélanger. Si le champ d’expérience 
+est très sombre on peut faire un jeu comme 
+par exemple, deviner quelle est l’étoile la plus 
+proche ou la plus lointaine.
+Cette observation met en évidence que l’éclat des 
+étoiles dans le ciel (magnitude relative) ne nous 
+renseigne ni sur leurs distances ni sur leurs réelles 
+luminosités si on les mettait toutes à la même 
+distance de nous (magnitude absolue). 
+La température 
+des étoiles
+Repérer à l’aide d’une carte du ciel les étoiles sui-
+vantes et estimer leur couleur : Antarès (constel-
+lation du Scorpion), Capella (du Cocher), Véga 
+(de la Lyre) et Altaïr (de l’Aigle).
+Lorsque l’on regarde le ciel avec attention, on peut 
+remarquer que les étoiles les plus brillantes présen-
+tent une légère coloration. Si le Soleil possède une 
+couleur, le jaune, il en est de même pour toutes 
+les étoiles. Dans le cœur de l’étoile se produisent 
+des réactions nucléaires chauffant énormément. 
+Suivant la masse de l’étoile et son âge, les réactions 
+de fusion sont plus ou moins violentes et la tem-
+pérature à sa surface est plus ou moins élevée. Or, 
+une étoile ne brillera pas de la même couleur si sa 
+température de surface est faible (3 000°C : étoiles 
+rouges) ou élevée (15000°C : étoiles bleues). Ainsi, 
+Antarès est rouge (3 000°C), Capella est orange 
+(4 500°C), Véga est blanche (10 000°C) et Altaïr, 
+bleutée (15 000°C).
+Cette “température de couleur” peut aussi s’obser-
+ver sur Terre (les lois de la Nature sont partout les 
+mêmes !), comme par exemple chez le forgeron 
+qui travaille le fer au rouge (métal chaud) ou au 
+blanc (métal très chaud). A l’inverse des codes 
+de couleur de nos robinets qui résultent d’une 
+convention “culturelle” du rapport entre la couleur 
+et la température.
+Objectif : 
+estimer la température de surface de 
+certaines étoiles à l’œil nu
+Matériel : 
+une carte du ciel avec le nom des étoiles.
+La couleur 
+des étoiles
+1 - Disposer une feuille de plastique de couleur 
+devant la lampe puis faire un masque troué (petit 
+trou d’environ 1 mm de diamètre) afin d’obtenir 
+une étoile de couleur et se tenir à environ 5 
+mètres du public.
+2 - Montrer que l’étoile est bien colorée. Placer 
+un calque devant l’étoile, celle-ci faiblit mais ne 
+change pas de couleur.
+4 - Placer un autre calque… puis encore un 
+autre… jusqu’à ce qu’une personne du public voit 
+encore la lumière mais plus sa couleur.
+5 - Continuer jusqu’à ce que plus personne ne 
+voit de couleur.
+Objectif :
+comprendre que l’œil ne voit pas les 
+couleurs des objets d’une luminosité trop 
+faible. 
+Matériel :
+- une lampe de poche puissante (type 
+torche) ;
+- quelques feuilles transparentes de 
+plastique coloré ;
+- quelques feuilles de papier calque (ou 
+papier blanc de faible grammage < 40 g/m²) ;
+- du carton.
+I 11
+La lumière de la Lune
+La Lune ne brille pas par elle-même. Elle 
+reçoit de la lumière du Soleil, comme la 
+Terre et, c’est la lumière qu’elle nous 
+renvoie que nous percevons. C’est elle qui 
+donne le clair de lune. Si elle brillait par 
+elle-même, comme le Soleil, elle serait 
+toujours pleine ! Lorsqu’il y a le clair de 
+Lune, on voit le sol et les arbres, les 
+bâtiments... 
+Les photorécepteurs
+Ce sont des cellules photosensibles 
+(sensibles à la lumière) qui tapissent 
+notre rétine : les cônes et les bâtonnets. 
+Elles sont complémentaires et permettent 
+à notre cerveau d’interpréter l’image 
+formée sur la rétine suivant certaines 
+conditions.
+• les cônes sont sensibles aux couleurs et 
+utilisés en lumière vive. Ils sont situés 
+dans le prolongement de l’axe de l’œil 
+(dans la fovea) et existent sous trois types : 
+ceux sensibles à la lumière rouge, à la 
+lumière verte et à la lumière bleue. Ils 
+nous permettent de voir de jour et en 
+couleurs.
+• les bâtonnets sont spécifiques aux 
+faibles luminosités et fonctionnent dans 
+l’obscurité et la pénombre. Ils se 
+répartissent sur toute la surface de la 
+rétine. Ils sont tous identiques, 
+réagissent à toutes les couleurs et ne 
+permettent qu’une vision en nuances de 
+gris (en noir et blanc). Dans des 
+conditions de faible éclairage, nous 
+voyons donc sans couleurs.
+Ce n’est qu’au bout d’une vingtaine de 
+minutes que l’on peut discerner les 
+objets dans la nuit, la pupille devant se 
+dilater au maximum. En effet, hormis 
+pour admirer la Lune qui est très 
+brillante, pour pouvoir observer le ciel, 
+les yeux doivent s’habituer à l’obscurité.
+Pour ne pas détériorer cette “aptitude 
+optique”, il faut donc faire attention à ne 
+pas allumer de lumière vive au cours de 
+la soirée d’observation, mais on peut 
+utiliser de la lumière rouge, pour 
+regarder une carte du ciel par exemple, 
+les bâtonnets n’y sont pas sensibles.
+27
+Livret pédagogique Songe d’une Nuit étoilée
+Les étoiles que l’on voit dans le ciel forment des dessins imaginaires. Ces étoiles 
+sont-elles vraiment reliées ensemble ? Sont-elles aussi proches les unes des autres ?
+❚ Matériel
+• une planche de polystyrène 
+de 50 cm x 50 cm x 2 cm ;
+• 5 pics à brochettes de 35 cm de long ;
+• 5 boules de papier de 4 cm de diamètre ;
+• une carte du ciel.
+❚ Déroulement
+1 - Reproduire sur la planche de polystyrène le 
+schéma simplifié de la constellation de Cassiopée. 
+On peut s’aider d’une carte du ciel afin de repro-
+duire la forme exacte.
+2 - Tailler les pics à brochettes en fonction des 
+distances respectives des cinq étoiles principales 
+de la constellation :
+a. Segin = 4 cm (correspond à l’étoile de Cassiopée 
+la plus éloignée de la Terre). Les 4 cm permet-
+tent l’insertion de la boule et l’introduction 
+dans la planche.
+b. Ksora = 25 cm ; c. Cih = 22 cm ; d. Schedar = 
+18 cm ; e. Caph = 25 cm
+3 - Enfoncer les boules de papier à l’extrémité 
+des pics.
+4 - Introduire les autres extrémités des pics en 
+fonction de leur emplacement respectif. 
+Observer la constellation face à la planche (vue de 
+la Terre), puis de côté (vue d’un espace lointain)…
+La célèbre forme du W n’est plus reconnaissable !
+Une constellation en 3D
+I 12
+❚ Explications
+Dans l’espace, les étoiles qui forment le W dans 
+la constellation de Cassiopée ne sont pas proches 
+les unes des autres : l’étoile Ségin est à 520 années-
+lumière de la Terre alors que Ksora et Caph sont 
+11 fois plus proches, à 45 années-lumière de nous, 
+soit 450 000 milliards de kilomètres. Il en est de 
+même pour toutes les autres constellations du ciel 
+qui ne sont en fait que la projection des étoiles sur 
+une sphère imaginaire : la voûte céleste.
+Les figures géométriques que forment les constel-
+lations sont donc des illusions d’optique qui nous 
+cachent la réalité d’un univers en trois dimensions. 
+© Corinne Chérel
+“Ciel, miroir des cultures” (2007)
+Qu’est ce qu’une 
+année lumière ?
+L’année lumière est l’unité 
+qui sert à mesurer les distance 
+entre les planètes. 
+C’est comme le kilogramme 
+pour mesurer une masse ou 
+la seconde pour mesurer 
+le temps. 
+Elle correspond à la distance 
+que parcourt la lumière 
+en une année à la vitesse 
+de 300 000 km/s, soit environ 
+10 millions de millions de km 
+(ou 10 000 milliards de km). 
+On préfère utiliser cette unité 
+car les distances sont toujours 
+très grandes lorsque l’on parle 
+de planètes ou d’étoiles.
+Pour retrouver sa valeur :
+• 1 année = 365 jours = 8760 h 
+= 31 536 000 s 
+• Vitesse lumière 
+= 300 000 km/s (1 milliard km/h)
+Donc :
+1 AL = 300 000 x 31 536 000 
+= 9 460 800 000 000 km
+Soit :
+1 AL = env. 10 000 milliards km
+Association Française d’Astronomie
+Pour en savoir plus 
+et aller plus loin
+Ouvrages
+• Explorer le ciel est un jeu d’enfant et  L’as-
+tronomie est un jeu d’enfant
+Mireille Hartmann (Le Pommier)
+• Le ciel à portée de main
+Pierre CAUSERET, Jean-Luc FOUQUET, 
+(Belin, 2005)
+Web 
+• Les @teliers “Ciel et espace” 
+ateliers.afanet.fr
+Qu’est ce qu’une constellation ?
+Une constellation est un ensemble d’étoiles 
+suffisamment proches les unes des 
+autres vues depuis la Terre, pour qu’une 
+civilisation donnée ait décidé de les relier 
+par des lignes imaginaires, traçant ainsi 
+une figure sur la voûte céleste. C’est une 
+“figure” que semblent tracer certaines 
+étoiles dans le ciel, un assemblage 
+“évident” de points que beaucoup de 
+civilisations d’ailleurs ont identifié de 
+manière identique... sans s’être concerté... 
+(à l’image de la Grande Ourse ou de la 
+ceinture d’Orion).
+===== FIN DE LA FICHE =====

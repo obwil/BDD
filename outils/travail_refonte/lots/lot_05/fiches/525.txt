@@ -1,0 +1,10 @@
+ID: 525
+NOM: Jeu de rôle pour fabriquer son nid
+FICHIER: C:\Users\moina\Dropbox\Animation\Activités v2\Jeu de rôle pour fabriquer son nid\_DESC_100_Cle_Bois_Fiche10_Fabrique-ton-nid.pdf (12 page(s), 0 caractères extraits)
+SCAN_A_LIRE_VISUELLEMENT: OUI
+DESCRIPTION_BASE (tronquée, à ne pas utiliser pour classer): Les participants se glissent dans la peau d'animaux de la forêt pour construire un nid adapté à leur espèce, en sélectionnant les bons matériaux et l'emplacement idéal. Ils recherchent ensuite la nourriture spécifique à leur animal. L'activité se conclut par la représentation et la compréhension de 
+ANCIEN (comparaison seulement): lieu=Extérieur ; mois=3,4,5,6,7,8,9,10 ; cycles=C2,C3
+AUTRES FICHIERS DU DOSSIER: 
+===== TEXTE INTÉGRAL DE LA FICHE =====
+
+===== FIN DE LA FICHE =====

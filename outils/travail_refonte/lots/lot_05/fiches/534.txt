@@ -1,0 +1,10 @@
+ID: 534
+NOM: Mesurer la température avec les stridulations d'un orthoptère
+FICHIER: C:\Users\moina\Dropbox\Animation\Activités v2\Mesurer la température avec les stridulations d'un orthoptère\_DESC_Mesurer la température avec les stridulations d'une sauterelle.png (0 page(s), 0 caractères extraits)
+SCAN_A_LIRE_VISUELLEMENT: OUI
+DESCRIPTION_BASE (tronquée, à ne pas utiliser pour classer): Cette activité propose d'utiliser les stridulations d'un orthoptère, comme la Grande sauterelle verte ou un grillon, pour mesurer la température ambiante. En comptant le nombre de stridulations sur une courte période et en appliquant une formule simple, les participants estiment la température de l'
+ANCIEN (comparaison seulement): lieu=Extérieur ; mois=5,6,7,8,9 ; cycles=C2,C3
+AUTRES FICHIERS DU DOSSIER: fr_wikipedia_org__wiki_Loi_de_Dolbear.pdf; www_futura-sciences_com__planete_questions-reponses_ete-mesurer-temperature-grace-criquet-grillon-12085_.pdf
+===== TEXTE INTÉGRAL DE LA FICHE =====
+
+===== FIN DE LA FICHE =====

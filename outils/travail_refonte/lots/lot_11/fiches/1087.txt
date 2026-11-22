@@ -1,0 +1,91 @@
+ID: 1087
+NOM: Mémoriser les plantes avec un jeu de memory botanique
+FICHIER: C:\Users\moina\Dropbox\Animation\Activités v2\Mémoriser les plantes avec un jeu de memory botanique\_DESC_Mémoriser les plantes avec un jeu de memory botanique.pdf (2 page(s), 2934 caractères extraits)
+SCAN_A_LIRE_VISUELLEMENT: non
+DESCRIPTION_BASE (tronquée, à ne pas utiliser pour classer): Cette activité propose un jeu de memory botanique où les participants, répartis en équipes, doivent mémoriser une dizaine de feuilles ou de plantes cachées sous un tissu. Après une courte période de mémorisation, les équipes partent dans la nature pour retrouver des éléments correspondants. L'object
+ANCIEN (comparaison seulement): lieu=Extérieur ; mois=3,4,5,6,7,8,9,10 ; cycles=C2,C3
+AUTRES FICHIERS DU DOSSIER: 
+===== TEXTE INTÉGRAL DE LA FICHE =====
+MATÉRIEL
+MEMORY DES PLANTES
+« C’EST ENREGISTRÉ ! »
+30 min
+- Drap 
+- Feuilles ou fleurs 
+INTRODUCTION: 
+La lumière est un facteur de répartition pour la flore. Elle influence la taille des espèces 
+qui poussent pour s'en rapprocher. Ainsi, la lisière est la zone la plus riche de la forêt, car 
+l'accès à la lumière est facile. D'autres facteurs rentrent en jeux comme le type de sol ou 
+le climat. 
+PRÉPARATION: 
+Sur le lieu de l'activité, l'animateur sélectionne une dizaine de feuilles ou plantes avant 
+que les enfants arrivent. 
+DÉROULEMENT DE L'ACTIVITÉ: 
+- Disposer sur un drap des feuilles (ou plantes) cachées par un tissu. 
+- Répartir les enfants en deux équipes. 
+- Dévoiler les feuilles aux deux équipes pendant une trentaine de secondes pour qu'ils les 
+mémorisent. 
+- Par équipe, les laisser retrouver l'ensemble des feuilles dans la nature. 
+L'équipe gagnante est celle qui a ramené le plus de plantes correspondantes. 
+POUR ALLER PLUS LOIN: 
+Ce jeu peut être transformé pour expliquer la création d'une forêt. L'animateur demande 
+aux enfants de retrouver différents éléments naturels : caillou, lichen, mousse, plante 
+herbacée, fougère, arbuste, arbre. Grâce à cela, il est possible de raconter les étapes de 
+création d'une forêt. On peut ajouter des graines ou indices de présences d'animaux 
+(empreintes, cône rongé, crottes, etc.) pour amener d'autres explications. 
+aO 
+aO cO 
+oO 
+E:J> 
+MEMORY DES PLANTES 
+« C'EST ENREGISTRE | » 
+MATÉRIEL 
+- Drap 
+- Feuilles 
+ou fleurs 
+INTRODUCTION : 
+La lumière est un facteur de répartition pour la flore. Elle influence la taille des espèces 
+qui poussent pour s’en rapprocher. Ainsi, la lisière est la zone la plus riche de la forêt, car 
+l’accès à la lumière est facile. D’autres facteurs rentrent en jeux comme le type de sol ou 
+le climat. 
+PRÉPARATION : 
+Sur le lieu de l’activité, l'animateur sélectionne une dizaine de feuilles ou plantes avant 
+que les enfants arrivent. 
+DÉROULEMENT DE L'ACTIVITÉ : 
+- Disposer sur un drap des feuilles (ou plantes) cachées par un tissu. 
+- Répartir les enfants en deux équipes. 
+- Dévoiler les feuilles aux deux équipes pendant une trentaine de secondes pour qu'ils les 
+mémorisent. 
+- Par équipe, les laisser retrouver l’ensemble des feuilles dans la nature. 
+L'équipe gagnante est celle qui a ramené le plus de plantes correspondantes. 
+POUR ALLER PLUS LOIN : 
+Ce jeu peut être transformé pour expliquer la création d’une forêt. L’animateur demande 
+aux enfants de retrouver différents éléments naturels : caillou, lichen, mousse, plante 
+herbacée, fougère, arbuste, arbre. Grâce à cela, il est possible de raconter les étapes de 
+création d’une forêt. On peut ajouter des graines ou indices de présences d’animaux 
+(empreintes, cône rongé, crottes, etc.) pour amener d’autres explications. 
+DÉCOUVERTE SENSORIELLE
+----.... 
+37 
+[Ldbl] 
+c=dl 
+c=dl 
+[Ldbl] 
+= 
+~ 
+g 
+~ 
+~ 
+[Ldbl] 
+~ 
+[Ldbl] 
+~ 
+[Ldbl] 
+~ 
+~ 
+g 
+~ 
+'[Ldbl] 
+~ 
+37
+===== FIN DE LA FICHE =====

@@ -1,0 +1,10 @@
+ID: 735
+NOM: Relais nature - mare
+FICHIER: C:\Users\moina\Dropbox\Animation\Activités v2\Relais nature - mare\_DESC_Relais nature - mare.docx (1 page(s), 1097 caractères extraits)
+SCAN_A_LIRE_VISUELLEMENT: non
+DESCRIPTION_BASE (tronquée, à ne pas utiliser pour classer): Cette activité est un jeu de relais dynamique où les participants, organisés en deux équipes, doivent collecter des images d'espèces de la mare (faune et flore) en fonction de critères précis tels que la locomotion, la respiration ou le régime alimentaire. Elle combine dépense physique et réflexion,
+ANCIEN (comparaison seulement): lieu=Intérieur/Extérieur ; mois=1,2,3,4,5,6,7,8,9,10,11,12 ; cycles=C2,C3
+AUTRES FICHIERS DU DOSSIER: 
+===== TEXTE INTÉGRAL DE LA FICHE =====
+Le relais mare Durée : 20' intérieur/extérieur Concept illustré faune ou flore, les espèces, la locomotion (nageur/marcheurs) la respiration (aquatique, aérienne), régime alimentaire (herbivore/carnivore) Matériel Autant d'images ou photos des espèces abordées (plantes ou d'animaux) que d'enfants Déroulement Former deux équipes ayant pour mission de ramener dans leur équipe la totalité des images ou photos du thème donné par le meneur de jeu (ex : invertébrés carnivores et invertébrés herbivores, détritivores). Disposez les images/photos bien en vue au sol, plus ou moins loin des 2 équipes. Placez-vous vers les images, pour aiguiller les participants en cas de difficulté, et donnez le signal de départ. Les numéros 1 de chacune des équipes se précipitent chercher leur image respective, et retournent donner le relais, en tapant dans la main du numéro 2 et ainsi de suite jusqu'à ce que toutes les images soient ramassées. Une bonne manière d'allier dépense physique et réflexion sur des notions abordées. Après vérification, la revanche peut être menée en inversant les cartes à ramener.
+===== FIN DE LA FICHE =====

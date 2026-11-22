@@ -1,0 +1,10 @@
+ID: 493
+NOM: Faire pousser des cheveux végétaux
+FICHIER: C:\Users\moina\Dropbox\Animation\Activités v2\Faire pousser des cheveux végétaux\_DESC_2.pdf (4 page(s), 0 caractères extraits)
+SCAN_A_LIRE_VISUELLEMENT: OUI
+DESCRIPTION_BASE (tronquée, à ne pas utiliser pour classer): Les enfants créent un personnage en utilisant une coquille d'œuf (ou autre contenant), de la terre et des graines de cresson ou d'herbe. Ils décorent leur "bonhomme" et observent ensuite quotidiennement la germination des graines et la pousse de leurs "cheveux végétaux".
+ANCIEN (comparaison seulement): lieu=Intérieur ; mois=1,2,3,4,5,6,7,8,9,10,11,12 ; cycles=C1,C2,C3
+AUTRES FICHIERS DU DOSSIER: 
+===== TEXTE INTÉGRAL DE LA FICHE =====
+
+===== FIN DE LA FICHE =====

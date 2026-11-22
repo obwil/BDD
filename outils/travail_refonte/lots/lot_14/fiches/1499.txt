@@ -1,0 +1,265 @@
+ID: 1499
+NOM: Comprendre la hauteur des sons des insectes par manipulation
+FICHIER: C:\Users\moina\Dropbox\Animation\Activités v2\Comprendre la hauteur des sons des insectes par manipulation\_DESC_Comprendre la hauteur des sons des insectes par manipulation.pdf (3 page(s), 6904 caractères extraits)
+SCAN_A_LIRE_VISUELLEMENT: non
+DESCRIPTION_BASE (tronquée, à ne pas utiliser pour classer): Expérience avec une règle en bois posée sur une table, dont on fait vibrer la partie qui dépasse. En augmentant progressivement la longueur qui déborde, on passe de sons aigus (courte longueur = haute fréquence) à des sons graves (longue longueur = basse fréquence). Ce principe est mis en relation a
+ANCIEN (comparaison seulement): lieu=None ; mois=1,2,3,4,5,6,7,8,9,10,11,12 ; cycles=C2,C3
+AUTRES FICHIERS DU DOSSIER: 
+===== TEXTE INTÉGRAL DE LA FICHE =====
+t's late at night and both an 
+Asian vampire moth and a 
+female mosquito are in 
+your room, looking for a 
+meal of blood. Which 
+• 
+one are you going to 
+hear and have a 
+chance to swat before 
+you become dinner? 
+Materials 
+A wooden yardstick (meter stick) 
+A table 
+Place the stick on the table 
+with 2 inches (5 cm) hanging 
+over the edge. Hold the 
+remaining length of stick 
+firmly on the table with 
+one hand. Watch and 
+listen to what hap-
+pens as you push 
+the thumb on your 
+free hand down and 
+off the hanging 
+I 
+I Z. 
+I 
+edge. Increase the part of the 
+stick that hangs over the edge 
+to 4 inches (10 cm) and repeat 
+the experiment. Continue the 
+activity increasing the part 
+that hangs over the edge by 
+2 inches (5 cm) each 
+time until you have only 
+2 inches (5 cm) remain-
+ing on the table. 
+14 
+As the hanging edge gets 
+longer, does the sound get 
+higher or lower? 
+Does the hanging piece move 
+faster or slower? 
+Does the sound get louder or 
+softer? 
+The 2-inch (5-cm) piece of stick 
+doesn't have much length to move, 
+making its wavelength short, giving 
+it a high frequency and a high-
+pitched sound. The 34-inch (95 cm) 
+piece has a greater length to travel, 
+producing a longer, slower sound 
+wave with a lower pitch. What this 
+means is that a mosquito with a 
+wingspan of around one-half inch 
+(1.3 cm) produces a high-pitched 
+whine, while you never hear the 
+vampire moths that have 
+wingspans several inches (or cen-
+timeters) wide. 
+59 
+60 
+Notable Insects 
+Depending upon the size of an 
+insect, the size of its wings, how 
+warm it is, and what it is trying 
+to do, it will flap its wings at dif-
+ferent speeds. If you were to lis-
+ten to insects while playing the 
+piano, you could match their 
+sounds with these piano notes. 
+Crickets, katydids, and cicadas 
+are definitely the stars of an 
+insect orchestra, but that may be 
+because of where they live-
+above ground and out in the 
+open. Most of your hearing hap-
+pens when vibrations in the air 
+reach your eardrun1s. Insects liv-
+ing inside wood or underwater 
+could be singing a symphony, 
+and you would never know it. 
+Do You Hear What I Hear? 
+Just under the bark of a dead or 
+dying tree, adult click beetles, 
+stag beetle larvae, and termites all 
+stake out a dinner claim as they 
+gnaw through the decaying 
+wood. After the sounds of their 
+chewing alert a woodpecker to 
+their location, they may beat 
+their heads against the walls of 
+their tunnels and nests to warn 
+others of the approaching attack. 
+Listen carefully as you gently 
+scratch the top of a wooden 
+table. Lay one ear on the table 
+and scratch again. Notice any 
+difference? Can you hear any-
+thing if you put your ear against 
+a dead tree? 
+When you make a sound 
+through air vibrations, the air 
+scatters the sound in all direc-
+tions. When you direct your 
+sound efforts through a solid, 
+such as wood, the vibrations are 
+more contained, and therefore 
+are stronger (or louder). So an 
+Two common words used when sci-
+entists are talking about sounds are 
+. 
+hertz an.d decibels. Hertz (qbbrevi-
+ated Hz) is the measurement of the 
+frequency, or how many sound 
+• 
+• 
+• 
+waves pass a given point 1n one sec-
+"' 
+~.,,, 
+ond. One kilohertz (kHz) is 1,000 
+cycles per seco-nd; 1 megal:iertz 
+(MHz) is 1 million cycles per second. 
+Humans can hear sound frequencies 
+from about 20 Hz to about 20 kHz. 
+You don't hear your own heartbeat 
+because it beats too slowly, and you 
+can't hear a high-pitched dog whis-
+tle because it produces a sound at 
+3© kHz or more. 
+Decibels are the measurement of 
+sound energy and intensity, which is 
+related to loudness. Zero (o) is the 
+softest sound that humans can hear. 
+Sounds louder than 85 decibels can 
+cause hearing damage if you are 
+exposed to them for too long. 
+As an example of the difference 
+between the two terms, think of a 
+cicada. Male cicadas produce a song 
+that creates a sound wave measur-
+ing 390 Hz, which is about the same 
+pitch you hear for the word "star'' 
+when you sing Twinkle, Twinkle, Lit-
+tle Star (G above middle C on the 
+piano). Their song is one of the 
+loudest noises made by an animal, 
+registering up to 112 decibels, which 
+is about the same loudness as a 
+rock concert or leaf blower. 
+Common Insects 
+Butterfly 
+Dragonfly 
+40 c/s 
+Bumblebee 
+Tired Bee 
+Housefly 
+Active Bee 
+Mosquito 
+No-see-um midge 
+Measured Sound Wave Rates 
+(c/s = cycles per second) 
+Closest Piano Note Equivalents 
+8-20 c/s 
+117 c/s 
+too low to hear 
+the third E below 
+the second A 
+middle C 
+below middle C 
+326 c/s 
+345 c/s 
+E above middle C 
+F above middle C 
+435 c/s 
+587 c/s 
+A above middle C 
+D one octave 
+above middle C 
+1050 c/s 
+C two octaves 
+above middle C 
+• 
+animal communicating throt1gh 
+wood has to use less effort than 
+one that is communicating 
+through air. 
+Water Words 
+When you are near water, frogs 
+and ducks might make so much 
+noise that you can't hear any-
+thing else. But if you watch and 
+listen carefully, you might witness 
+aquatic insects using their own 
+water words. To attract a mate, 
+the male backswimmer makes a 
+very loud noise by rubbing his 
+front legs together or against his 
+beak.You can hear him 130 feet 
+( 40 m) away under water. 
+Whirligig beetles are like bats. 
+They use echolocation to find 
+their food. The beetles feed on 
+insects that fall into the water, 
+detecting them by the ripples 
+they make. 
+Insect Ears 
+You may know that some insects 
+use their antennae to sense 
+sound, but have you ever looked 
+for an insect's ears? What do 
+During the quiet hours of late 
+night, it is much easier to hear 
+sounds that are usually missed 
+during the day. Night is also a 
+,e, 
+~ • time of hidden insect activity! 
+Years ago, as people would sit 
+up at night with a sick relative 
+or friend, they would some-
+times hear a tap-tap-tap soumd 
+f:c 
+coming from within the walls 
+of the house. Since medicine 
+and doctors were hard to come 
+by, many times the sick person 
+,, 
+died. People started to believe 
+tha.t when they heard tapping 
+noises at night, someone was 
+about to die. When they dis-
+covered that the soupd was 
+made by a wood-eating beetle 
+living in the timbers •Of their 
+house, banging its head on its 
+tunnels to at.tract a mate, they 
+named the insect ''the death-
+watch beetle.'' 
+These scanning electron micrographs produce highly magnified views of a katydid's leg, show-
+ing its ear. Anna Price, Department of Biology, Wake Forest University 
+insects' ears look like, and where 
+are they located? Most insects' 
+ears are simply a thin membrane 
+called a tymbal, stretched over a 
+very small hole, so they look like 
+the top of a drum. But you won't 
+see an insect's ears on the side of 
+its head.You would need to use a 
+powerful magnifier and look on a 
+green lacewing's wings, on the 
+inside of a katydid's or cricket's 
+knees, or on the side of a short-
+horned grasshopper's body at the 
+base of its abdomen! 
+61
+===== FIN DE LA FICHE =====

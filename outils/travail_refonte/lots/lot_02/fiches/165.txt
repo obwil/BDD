@@ -1,0 +1,10 @@
+ID: 165
+NOM: Puzzle de feuille
+FICHIER: C:\Users\moina\Dropbox\Animation\Activités v2\Puzzle de feuille\_DESC_FR_infos.docx (1 page(s), 1130 caractères extraits)
+SCAN_A_LIRE_VISUELLEMENT: non
+DESCRIPTION_BASE (tronquée, à ne pas utiliser pour classer): Les participants, organisés en petits groupes, reçoivent les morceaux d'une grande feuille préalablement déchirée. Ils doivent collaborer en silence pour reconstituer la feuille le plus rapidement possible. L'activité est répétée avec et sans communication verbale pour analyser l'impact sur la colla
+ANCIEN (comparaison seulement): lieu=Extérieur ; mois=4,5,6,7,8,9,10 ; cycles=C2,C3
+AUTRES FICHIERS DU DOSSIER: 
+===== TEXTE INTÉGRAL DE LA FICHE =====
+Sélectionnez une grande feuille avec un limbe unique (pas une feuille composée avec des folioles). Essayez d'en trouver une qui mesure au moins cinq pouces de large. Déchirez-la en autant de morceaux qu'il y a de membres dans le petit groupe. Si le groupe compte plus de six ou huit personnes, divisez-les en plus petits groupes. Mélangez les morceaux de feuille et laissez chaque personne sélectionner un morceau du puzzle. Sans parler ni se faire de signaux, ils doivent assembler la feuille à nouveau en silence, en commençant par le sommet et en allant vers la base. L'objectif du jeu est de reconstituer la feuille dans les plus brefs délais en plaçant un morceau de feuille à la fois. Désignez un chronométreur pour lancer le groupe et chronométrer. Répétez la tâche en prenant une nouvelle feuille. Essayez de réaliser deux puzzles de feuille en combinant des morceaux d'un autre petit groupe et en répétant la tâche. Quelles difficultés sont apparues ? Comment le groupe a-t-il essayé de communiquer non verbalement ? Réessayez la tâche, mais cette fois en autorisant la communication verbale. En quoi était-ce différent ?
+===== FIN DE LA FICHE =====

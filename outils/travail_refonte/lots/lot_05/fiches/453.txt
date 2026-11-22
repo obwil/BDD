@@ -1,0 +1,10 @@
+ID: 453
+NOM: Faire un spectogramme des chants d'oiseaux
+FICHIER: C:\Users\moina\Dropbox\Animation\Activités v2\Faire un spectogramme des chants d'oiseaux\_DESC_Faire un spectogramme des chants d'oiseaux.docx (1 page(s), 883 caractères extraits)
+SCAN_A_LIRE_VISUELLEMENT: non
+DESCRIPTION_BASE (tronquée, à ne pas utiliser pour classer): Cette activité propose de créer un spectrogramme naturel, une représentation visuelle des sons naturels environnants, comme les chants d'oiseaux. Les participants dessinent un graphique simple pour transcrire l'intensité et la durée des sons perçus. L'objectif est d'affiner l'écoute et de mieux comp
+ANCIEN (comparaison seulement): lieu=Extérieur ; mois=1,2,3,4,5,6,7,8,9,10,11,12 ; cycles=C2,C3
+AUTRES FICHIERS DU DOSSIER: 
+===== TEXTE INTÉGRAL DE LA FICHE =====
+Spectrographe naturel Un spectrographe est une image visuelle du son. Voici une façon de vous concentrer réellement sur la qualité et l’intensité des sons naturels qui vous entourent. Vous aurez besoin d'un bloc de papier et d'un crayon pour cette activité. Dessinez un graphique simple (voir ci-dessous). Sur le côté gauche, tracez une flèche indiquant le niveau du son : plus haut dans la page signifie plus fort, plus bas plus doux. L'axe en bas de la page indique la durée du son. Choisissez un son. C'est peut-être un appel à un rouge-gorge. Votre son monte-t-il régulièrement, se courbe-t-il vers le haut ou trille-t-il ? Essayez de représenter le son sur le spectrographe. Utilisez votre spectrographe pour vous concentrer sur quelques autres sons naturels. Quelques jours plus tard, parvenez-vous à vous souvenir du son en lisant le spectrographe ? Crédit : Jacob Rodenburg .
+===== FIN DE LA FICHE =====

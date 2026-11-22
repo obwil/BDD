@@ -1,0 +1,68 @@
+ID: 498
+NOM: Jeu de codes (mathématiques)
+FICHIER: C:\Users\moina\Dropbox\Animation\Activités v2\Jeu de codes (mathématiques)\_DESC_Jeu de codes (mathématiques).pdf (1 page(s), 2210 caractères extraits)
+SCAN_A_LIRE_VISUELLEMENT: non
+DESCRIPTION_BASE (tronquée, à ne pas utiliser pour classer): Les enfants, par binôme, inventent un code d'équivalence mathématique en utilisant des éléments naturels (feuilles, noix, graines, plumes). Ils posent ensuite des suites d'opérations au sol que d'autres duos devront résoudre en décodant les symboles naturels pour trouver les résultats.
+ANCIEN (comparaison seulement): lieu=Extérieur ; mois=1,2,3,4,5,6,7,8,9,10,11,12 ; cycles=C2,C3
+AUTRES FICHIERS DU DOSSIER: 
+===== TEXTE INTÉGRAL DE LA FICHE =====
+Jeu de code 
+ Créons un code. Puis inventons des opérations 
+à résoudre à l’aide de celui-ci
+SAVOIR-FAIRE
+• Construire le sens des opérations.
+• Appréhender l’égalité
+• Utiliser des procédures de calculs 
+mental pour trouver le résultat 
+plus facilement.
+• Appliquer un algorithme de calcul 
+écrit pour en comprendre le mé­
+canisme.
+• Estimer et vérifier 
+COMPÉTENCES 
+Résoudre des problèmes en mobili­
+sant des nombres et des opérations
+SAVOIR
+• Les opérations et leurs propriétés.
+• Les automatismes de bases en 
+calcul.
+DÉROULEMENT DE L’ACTIVITÉ
+1- Par deux, les enfants inventent un code d’équivalence mathématiques et posent sur le sol une combinaison. 
+exemple: (à complexifier selon le niveau de la classe)
+Code
+• 3 feuilles de chêne = 2 feuilles de Hêtre =100
+• 4 noix = 5 noisettes = 10
+• 2 graines = 1 plume = 1
+Combinaison (suite de 3 éléments x 2 à chaque fois)
+• 2 feuilles de hêtre - 5 noisettes - 1 plume -
+• 4(2x2) feuilles de hêtre - 10(5x2) noisettes - 2 (1x2) plumes 
+• 8 (4x2) feuilles de hêtre - 20 (10x2) noisettes - 4 (2x2)plumes…
+Additionner les nombres que représentent tous les éléments.
+• 100 + 10 + 1 =
+• 200 + 20 + 2 =
+• 400 + 40 + 4 =
+2- Les enfants complètent les opérations avec des éléments naturels 
+exemple (à complexifier selon le niveau de la classe)
+• 1 feuille de chêne = 50+ …
+• 2 feuilles de hêtre + 4 noix + 5 noisettes = 125 - …
+• 1 noisette = 5x…
+Chaque duo doit calculer et connaître la solution des suites qu’il propose aux autres duo.
+Ils changent de lieu et essaient de répondre aux suites d’un autre groupe.
+LE + PÉDA
+• Choisir une opération différente pour chacun des éléments de la suite (multiplier les feuilles, additionner les 
+fruits…)
+• De nombreuses autres activités mathématiques à partir d’un code (<, >, = ; comparaisons de collections, 
+créer des familles de nombres…) sont facilement réalisables dehors en manipulant les éléments naturels. Elles 
+peuvent ensuite être retravaillées en classe. 
+• grands tissus 
+• planchettes (pour écrire)
+• papier cartonné 
+(pour écrire les signes 
+mathématiques (+, x, =, -)
+• marqueurs
+Approche des
+mathématiques
+MATÉRIEL
+PRIMAIRE 3 - PRIMAIRE 4 - PRIMAIRE 5 - PRIMAIRE 6 
+Livre de chevet : L’école à ciel ouvert
+===== FIN DE LA FICHE =====

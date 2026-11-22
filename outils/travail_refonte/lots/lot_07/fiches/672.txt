@@ -1,0 +1,25 @@
+ID: 672
+NOM: Conte - la fille qui grimpait aux arbres
+FICHIER: C:\Users\moina\Dropbox\Animation\Activités v2\Conte - la fille qui grimpait aux arbres\_DESC_Another Way to Climb a Tree - Scanlon, Liz Garton.txt (1 page(s), 1272 caractères extraits)
+SCAN_A_LIRE_VISUELLEMENT: non
+DESCRIPTION_BASE (tronquée, à ne pas utiliser pour classer): Ce conte narre l'histoire de Lulu, une jeune fille passionnée par l'escalade des arbres. Lorsque la maladie l'empêche de sortir, elle vit son absence de nature avec frustration, observant le soleil et la lune "grimper" à sa place. Finalement, elle trouve le réconfort en "grimpant" un arbre imaginair
+ANCIEN (comparaison seulement): lieu=Intérieur ; mois=1,2,3,4,5,6,7,8,9,10,11,12 ; cycles=C1,C2,C3
+AUTRES FICHIERS DU DOSSIER: _0000_2.jpg; _0001_3.jpg; _0002_4.jpg; _0003_5.jpg; _0004_6.jpg; _0005_14.jpg; _0006_16.jpg; _0007_18.jpg; _0008_20.jpg; _0009_22.jpg; _0010_24.jpg; _0011_26.jpg; _0012_28.jpg; _0013_30.jpg; _0014_32.jpg
+===== TEXTE INTÉGRAL DE LA FICHE =====
+Lulu grimpe aux plus grands arbres du quartier,
+ceux qui ont les branches les plus larges, les nœuds les plus gros et la sève la plus collante.
+Lulu grimpe aux arbres qui piègent les chats, aux arbres qui attrapent les cerfs-volants et aux arbres que les autres enfants ne veulent pas escalader.
+Lulu grimpe même aux arbres dont les autres enfants tombent.
+Quand Lulu voit un arbre à grimper, elle est là, et puis elle n'est plus là, en un clin d'oeil.
+Quand Lulu est malade, elle manque aux oiseaux... et aux branches aussi.
+Quand Lulu est malade, elle regarde par la fenêtre les arbres qui lui manquent et elle leur manque en retour.
+Lulu devient pâle et silencieuse. Les oiseaux cessent de chanter et les branches se courbent.
+Personne ne grimpe aux arbres, sauf le soleil, petit à petit.
+Lulu est jalouse. Le soleil passe presque toute la journée là, à grimper, à atteindre et à se reposer.
+Et la nuit, la lune fait la même chose.
+Lulu tourne le dos aux branches lumineuses.
+Mais il est là, sur son mur, l'arbre le plus grand, le plus large, le plus gros de tous.
+Et Lulu, du bout des doigts, grimpe à cet arbre, petit bout par petit bout lumineux et chaud.
+Elle s'étire, se balance, se tortille et se cache. Elle est ici. . .
+et elle n'est plus là, en un clin d'oeil.
+===== FIN DE LA FICHE =====

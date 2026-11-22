@@ -1,0 +1,11 @@
+ID: 231
+NOM: Observation de groupe
+FICHIER: C:\Users\moina\Dropbox\Animation\Activités v2\Observation de groupe\_DESC_Observation de groupe.txt (1 page(s), 814 caractères extraits)
+SCAN_A_LIRE_VISUELLEMENT: non
+DESCRIPTION_BASE (tronquée, à ne pas utiliser pour classer): Cette activité invite les participants, lors d'une promenade, à choisir un objet naturel (arbre, oiseau, rocher) et à l'observer sous leur perspective unique. Chacun décrit ensuite ce qu'il voit précisément. En partageant leurs observations, le groupe construit une vision plus complète de l'objet et
+ANCIEN (comparaison seulement): lieu=Extérieur ; mois=1,2,3,4,5,6,7,8,9,10,11,12 ; cycles=C1,C2,C3
+AUTRES FICHIERS DU DOSSIER: 
+===== TEXTE INTÉGRAL DE LA FICHE =====
+Observation de groupe
+C’est un fait incontestable de la physique : deux personnes ne peuvent pas occuper le même espace en même temps. Cela signifie que peu importe ce que vous regardez – un arbre, un oiseau ou un rocher – vous avez une perspective unique. Vous voyez l'objet d'un point de vue que personne d'autre ne peut voir. Vos yeux sont les seuls à regarder cet objet sous cet angle précis, à ce moment et à cet endroit. Lors d'une promenade, choisissez un objet naturel qui vous intéresse (une souche, un trou, un panorama). Demandez à chaque participant, à tour de rôle, de regarder cet objet et de décrire exactement ce qu'il voit. En partageant nos idées et nos perspectives, nous obtenons une vision plus holistique de l’objet. Nous apprenons également à valoriser d’autres points de vue, littéralement.
+===== FIN DE LA FICHE =====

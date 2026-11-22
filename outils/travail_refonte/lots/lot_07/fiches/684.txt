@@ -1,0 +1,10 @@
+ID: 684
+NOM: Pétanque et bowling nature
+FICHIER: C:\Users\moina\Dropbox\Animation\Activités v2\Pétanque et bowling nature\_DESC_Pétanque et bowling nature.txt (1 page(s), 65 caractères extraits)
+SCAN_A_LIRE_VISUELLEMENT: OUI
+DESCRIPTION_BASE (tronquée, à ne pas utiliser pour classer): Cette activité propose de revisiter les jeux classiques de pétanque et de bowling en utilisant des éléments naturels ramassés dans la nature. Les participants utilisent des marrons, des pommes de pin, des cailloux ou des bâtons comme projectiles ou quilles.
+ANCIEN (comparaison seulement): lieu=Extérieur ; mois=9,10,11 ; cycles=C1,C2,C3
+AUTRES FICHIERS DU DOSSIER: 
+===== TEXTE INTÉGRAL DE LA FICHE =====
+utiliser des marrons, des pommes de pin, des caillou, des bâtons.
+===== FIN DE LA FICHE =====

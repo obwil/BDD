@@ -1,0 +1,37 @@
+ID: 1227
+NOM: Jeu de plateau de poursuite
+FICHIER: C:\Users\moina\Dropbox\Animation\Activités v2\Jeu de plateau de poursuite\_DESC_Jeu de plateau de poursuite.txt (1 page(s), 2941 caractères extraits)
+SCAN_A_LIRE_VISUELLEMENT: non
+DESCRIPTION_BASE (tronquée, à ne pas utiliser pour classer): Jeu de plateau stratégique à deux joueurs sur un réseau de points reliés par des chemins. L’un joue le poursuivant, l’autre le poursuivi ; chacun avance d’un point par tour. Le poursuivant gagne en atteignant le point du poursuivi. Peut également se jouer en grandeur nature dans la nature.
+ANCIEN (comparaison seulement): lieu=Intérieur/Extérieur ; mois=1,2,3,4,5,6,7,8,9,10,11,12 ; cycles=C1,C2,C3
+AUTRES FICHIERS DU DOSSIER: Jeu de plateau de poursuite.mp4
+===== TEXTE INTÉGRAL DE LA FICHE =====
+Voici l'analyse de la vidéo pour l'activité "Jeu de plateau de poursuite" :
+---
+**Titre de l'activité :** Jeu de plateau de poursuite
+**Description synthétique de l'activité :**
+Cette activité propose un jeu de plateau à deux joueurs où chacun incarne un personnage sur un réseau de points connectés. L'objectif est qu'un joueur, le poursuivant, capture l'autre, le poursuivi, en se déplaçant stratégiquement le long des chemins. C'est un jeu de logique et d'anticipation des mouvements.
+**Déroulement étape par étape :**
+1. **Préparation du plateau :** Dessiner sur une feuille ou un support rigide un réseau de points (cercles) reliés entre eux par des chemins (lignes). Le nombre de points et la complexité des connexions peuvent varier.
+2. **Placement des personnages :** Placer deux jetons ou objets distincts sur deux points de départ différents du plateau.
+3. **Attribution des rôles :** Un joueur est désigné comme le "poursuivant" et l'autre comme le "poursuivi".
+4. **Début du jeu :** Les joueurs jouent à tour de rôle.
+5. **Déplacement :** À chaque tour, un joueur déplace son jeton d'un seul point vers un point adjacent, en suivant l'un des chemins tracés.
+6. **Objectif du poursuivant :** Le poursuivant tente d'atteindre le point où se trouve le poursuivi.
+7. **Objectif du poursuivi :** Le poursuivi tente d'éviter que le poursuivant n'arrive sur son point.
+8. **Fin de partie :** Le jeu se termine lorsque le poursuivant et le poursuivi se trouvent sur le même point (capture).
+**Matériel nécessaire :**
+* Une feuille de papier ou un support pour le plateau.
+* Des marqueurs ou des crayons pour dessiner les points et les chemins.
+* Deux jetons ou petits objets facilement déplaçables et distincts (représentant les personnages).
+**Lieu conseillé :**
+Les deux (intérieur ou extérieur).
+**Durée estimée :**
+Environ 15 à 30 minutes (incluant la préparation du plateau si nécessaire et plusieurs parties).
+**Prolongements ou variantes :**
+* **Complexité du plateau :** Varier le nombre de points et de chemins, ou créer des réseaux plus élaborés pour augmenter la difficulté stratégique.
+* **Matériaux naturels :** Utiliser des éléments trouvés dans la nature pour construire le plateau (branches, pierres, feuilles pour les points et chemins) et les jetons. Le plateau peut être dessiné à même le sol.
+* **Règles additionnelles :** Introduire des "points de refuge" pour le poursuivi, des "zones d'obstacle" pour le poursuivant (ralentissant le mouvement), ou la possibilité de bloquer un chemin temporairement.
+* **Jeu grandeur nature :** Transposer le jeu à une plus grande échelle en utilisant des éléments du paysage comme points (arbres, rochers, bancs) et les participants comme personnages se déplaçant physiquement entre eux.
+* **Thématique :** Associer les rôles à des animaux (par exemple, un renard et un lapin, un hibou et une souris) ou à des concepts de l'écosystème (chaîne alimentaire, dispersion des graines).
+===== FIN DE LA FICHE =====

@@ -1,0 +1,10 @@
+ID: 596
+NOM: Faire un chant pendant des travaux
+FICHIER: C:\Users\moina\Dropbox\Animation\Activités v2\Faire un chant pendant des travaux\_DESC_Faire un chant pendant des travaux.pdf (2 page(s), 0 caractères extraits)
+SCAN_A_LIRE_VISUELLEMENT: OUI
+DESCRIPTION_BASE (tronquée, à ne pas utiliser pour classer): Cette activité explore la tradition galicienne des tailleurs de pierre qui utilisaient des chants pour rythmer et accompagner leur travail fastidieux. Elle met en lumière l'utilisation d'outils comme des ciseaux à pierre comme idiophones pour créer un son caractéristique, favorisant la coordination 
+ANCIEN (comparaison seulement): lieu=Extérieur ; mois=1,2,3,4,5,6,7,8,9,10,11,12 ; cycles=C1,C2,C3
+AUTRES FICHIERS DU DOSSIER: 
+===== TEXTE INTÉGRAL DE LA FICHE =====
+
+===== FIN DE LA FICHE =====

@@ -1,0 +1,10 @@
+ID: 786
+NOM: Jeu de voir sans être vu
+FICHIER: C:\Users\moina\Dropbox\Animation\Activités v2\Jeu de voir sans être vu\_DESC_Jeu de voir sans être vu.png (0 page(s), 0 caractères extraits)
+SCAN_A_LIRE_VISUELLEMENT: OUI
+DESCRIPTION_BASE (tronquée, à ne pas utiliser pour classer): Cette activité est un jeu collectif où la classe est divisée en plusieurs groupes. Les élèves portent des chiffres ou symboles collés dans leur dos. Le but pour chaque groupe est d'observer et de retenir les chiffres des équipes adverses tout en élaborant des tactiques pour se cacher et ne pas être 
+ANCIEN (comparaison seulement): lieu=Extérieur ; mois=3,4,5,6,7,8,9,10 ; cycles=C1,C2,C3
+AUTRES FICHIERS DU DOSSIER: 
+===== TEXTE INTÉGRAL DE LA FICHE =====
+
+===== FIN DE LA FICHE =====

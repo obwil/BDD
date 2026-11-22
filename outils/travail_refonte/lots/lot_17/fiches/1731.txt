@@ -1,0 +1,51 @@
+ID: 1731
+NOM: jeu de mime individuel d un métier ou d un mot à deviner
+FICHIER: C:\Users\moina\Dropbox\Animation\Activités v2\jeu de mime individuel d un métier ou d un mot à deviner\_DESC_jeu de mime individuel d un métier ou d un mot à deviner.txt (1 page(s), 4276 caractères extraits)
+SCAN_A_LIRE_VISUELLEMENT: non
+DESCRIPTION_BASE (tronquée, à ne pas utiliser pour classer): Jeu de mime où un enfant mime individuellement un métier, un mot ou un concept pour que ses camarades le devinent. Trois variantes proposées : mimes de métiers en petits groupes, jeu des ambassadeurs par équipes avec listes de mots, ou jeu des étiquettes où chaque enfant porte un mot sur le dos et d
+ANCIEN (comparaison seulement): lieu=Intérieur ; mois=1,2,3,4,5,6,7,8,9,10,11,12 ; cycles=C2,C3
+AUTRES FICHIERS DU DOSSIER: 
+===== TEXTE INTÉGRAL DE LA FICHE =====
+Nom : Mimes individuels (3 variantes)
+Catégorie : Jeu de mime / expression corporelle
+Âge : Maternelle à CM (environ 3-12 ans, selon la variante)
+Lieu : Salle de classe, gymnase, salle de motricité
+Nombre de participants : Petits groupes de 5 ou 6, ou classe entière
+Matériel : Feuilles de papier et trombones (pour « Les étiquettes »)
+═══════════════════════════════════════
+VARIANTE 1 : JEU DES MÉTIERS
+═══════════════════════════════════════
+Âge : Maternelle à CM
+DÉROULEMENT :
+Les enfants sont par petits groupes de cinq ou six. Un enfant qui a en tête un métier le mime devant ses camarades.
+OBJECTIFS :
+- Dissociation segmentaire
+- Pouvoir reproduire une action, donc avoir intériorisé des éléments caractéristiques d'une profession
+OBSERVATIONS :
+Le maître peut remplacer les métiers par des sports, des personnages de dessins animés ou de contes connus, des animaux, des actions, des verbes…
+Les jeux de mime sont toujours très prisés des enfants. Ils permettent à l'adulte de situer leur niveau de compréhension, de noter les éléments caractéristiques que les enfants retiennent pour se faire comprendre des autres.
+═══════════════════════════════════════
+VARIANTE 2 : JEU DES AMBASSADEURS
+═══════════════════════════════════════
+Âge : Maternelle à CM
+DÉROULEMENT :
+Plusieurs équipes sont constituées et placées chacune dans un des coins de la salle. Le maître a une liste de mots par équipe, que celles-ci devront découvrir peu à peu. Chaque équipe délègue un ambassadeur auprès du meneur. Celui-ci confie le premier mot de la liste à chacun des ambassadeurs. Chaque diplomate retourne auprès de son équipe et mime le mot qui lui a été confié. Dès la découverte du mot, un membre de l'équipe le note et celui qui a trouvé le mot retourne près du meneur qui lui confie le deuxième mot, etc. L'équipe qui découvre la première sa liste complète a gagné. Pour éviter les infractions à la règle (ex. : dire le mot oralement), un contrôleur d'une autre équipe est nommé.
+OBJECTIFS :
+- Affiner son geste pour faciliter la compréhension
+- L'exigence de la liste oblige chaque jeune mime à une grande rapidité d'exécution
+═══════════════════════════════════════
+VARIANTE 3 : LES ÉTIQUETTES
+═══════════════════════════════════════
+Âge : Maternelle à CM (en adaptant le contenu des étiquettes)
+Matériel : Feuilles de papier individuelles et trombones
+DÉROULEMENT :
+À chaque enfant, le maître attribue une étiquette qu'il fixe dans son dos, sans la montrer. Sur cette étiquette, le maître a écrit un mot (niveau CP-CM), ou dessiné un objet connu des enfants (niveau maternelle). Quand tous les enfants ont reçu leur étiquette, ils se dispersent dans la salle et vont à la rencontre d'un enfant de leur choix. Celui-ci regarde, lit ce qui est inscrit sur l'étiquette de son vis-à-vis et lui mime ce qui lui semble correspondre à l'inscription. Puis les enfants se séparent et vont à la rencontre d'un nouveau vis-à-vis, ainsi de suite jusqu'à ce que chaque enfant ait rencontré cinq ou six autres enfants. Il doit donc avoir, à ce moment du jeu, une idée assez précise du mot ou du dessin affiché derrière son dos : il vient alors mimer devant ses camarades le mot qu'il croit avoir deviné.
+OBJECTIFS :
+- Imagination pour les représentations
+- Déduction, observation, synthèse pour l'enfant qui essaie de trouver la signification de son étiquette
+OBSERVATIONS :
+Dans un cours préparatoire, en début d'année, les mots connus étaient, pêle-mêle : chemise, vole, pipe, court, déchire, bulle, colère, machine, dort, voit, oreilles, lit, savon, pyjama, cache, rentre, terrier, lève. Ces mots étaient écrits sur les étiquettes avec des lettres plus petites qu'à l'habitude.
+Dans un premier temps, en grand groupe, le maître a montré chaque étiquette l'une après l'autre et a demandé aux enfants les différentes façons de représenter les mots avec leur corps en soulignant l'interdiction d'utiliser sa bouche.
+Dans un second temps, chacun a reçu son étiquette et le jeu a commencé. Il a permis de noter une certaine finesse d'observation et une grande variété d'interprétation chez les enfants.
+Par ailleurs, les exploitations de ce jeu sont nombreuses en lecture : après des verbes d'action simples et des mots usuels, le maître peut s'orienter vers des mots de plus en plus abstraits.
+===== FIN DE LA FICHE =====

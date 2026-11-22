@@ -1,0 +1,41 @@
+ID: 243
+NOM: Fiche d'observation faune - mare
+FICHIER: C:\Users\moina\Dropbox\Animation\Activités v2\Fiche d'observation faune - mare\_DESC_Fiche d'observation faune - mare.pdf (1 page(s), 583 caractères extraits)
+SCAN_A_LIRE_VISUELLEMENT: non
+DESCRIPTION_BASE (tronquée, à ne pas utiliser pour classer): Cette fiche d'activité propose aux participants d'observer la faune présente autour et dans une mare. Ils sont invités à relever diverses caractéristiques de l'animal observé (nombre de pattes, d'antennes, d'ailes, couleurs, taille), son habitat, son mode de déplacement et son régime alimentaire, av
+ANCIEN (comparaison seulement): lieu=Extérieur ; mois=3,4,5,6,7,8,9,10 ; cycles=C1,C2,C3
+AUTRES FICHIERS DU DOSSIER: 
+===== TEXTE INTÉGRAL DE LA FICHE =====
+Carte d’identité
+faite par…………………………
+Nombre de pattes : 
+Nombre d’antennes : 
+Couleurs: ……………………
+Nombre d’ailes : 
+Taille :…………....................... 
+
+J'habite : 
+ 
+Je me déplace : 
+□ en marchant
+□ en nageant
+□ en sautant
+□ en flottant
+□ en volant
+□ en glissant 
+□ en rampant
+□ en……………
+ 
+Je mange : ………………………………………………………………………………
+…………………………………………………………………………………
+ Dessin de l’animal
+Nom français : …………………………
+Nom que tu imagines pour cet animal : ………………
+Fiche travail
+W0
+□ dans l'eau 
+ □ sous la surface de l'eau
+□ sur l'eau
+ □ au fond de l'eau
+□ au bord de l'eau □ hors de l'eau
+===== FIN DE LA FICHE =====

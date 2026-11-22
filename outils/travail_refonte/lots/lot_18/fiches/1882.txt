@@ -1,0 +1,121 @@
+ID: 1882
+NOM: Rallye boussole pour apprendre l'orientation
+FICHIER: C:\Users\moina\Dropbox\Animation\Activités v2\Rallye boussole pour apprendre l'orientation\_DESC_Rallye boussole pour apprendre l'orientation.pdf (3 page(s), 5571 caractères extraits)
+SCAN_A_LIRE_VISUELLEMENT: non
+DESCRIPTION_BASE (tronquée, à ne pas utiliser pour classer): Les jeunes effectuent un parcours d'initiation à la boussole divisés en trois équipes. Chaque participant doit suivre des directions (azimuts) à la boussole pour trouver des bornes marquées dans un parc ou un espace intérieur. L'équipe gagnante est celle qui accumule le plus de points en trouvant co
+ANCIEN (comparaison seulement): lieu=Intérieur/Extérieur ; mois=1,2,3,4,5,6,7,8,9,10,11,12 ; cycles=C2,C3
+AUTRES FICHIERS DU DOSSIER: 
+===== TEXTE INTÉGRAL DE LA FICHE =====
+13 
+FICHE 1 - RALLYE BOUSSOLE 
+5-8 ans 30-45 minutes 
+Lieu 
+Parc ou à l’intérieur 
+Thématique 
+Orientation 
+Matériel 
+o Une boussole par 
+jeune (ou 1 boussole 
+par équipe, en quel 
+cas les participants 
+utiliseront 
+l’instrument à tour 
+de rôle) 
+o 1 boussole géante 
+sur un carton 
+o Bornes (vire-vent ou 
+piquets avec des 
+éléments de la 
+nature) 
+o 3 cartons pour 
+inscrire les missions 
+o 1 carton réponses 
+pour l’animateur 
+L’activité en bref 
+Les jeunes effectuent un parcours d’initiation à la boussole. 
+Préparation 
+ Déterminez trois points de départ différents. 
+ Rendez-vous au premier point de départ, choisissez un repère bien visible 
+et, sur votre boussole, déterminez l’angle de visée (qu’on appelle azimut) 
+(ex. : 40 degrés). 
+ Faites ensuite un certain nombre de pas (ex. : 20 pas). Attention, ne faites 
+pas de grands pas, car les enfants ont de plus petites jambes que vous! 
+Plantez une borne dans le sol et prenez soin de noter sa couleur, sa forme 
+ou d’autres caractéristiques. 
+ À partir de cette borne, choisissez un nouveau repère et un nouvel azimut, 
+et faites à nouveau l’exercice des 20 pas. Plantez une nouvelle borne et 
+notez ses caractéristiques. 
+ Procédez ainsi jusqu’à ce que vous ayez planté autant de bornes qu’il y 
+aura de participants dans une équipe (cinq bornes s’il y a cinq participants, 
+six s’il y en a six, etc.). Vous avez alors établi le parcours de la première 
+équipe. 
+ Notez bien les emplacements et les caractéristiques de chaque borne, que 
+vous reporterez sur votre carton réponses. 
+ Répétez les étapes à partir des deux autres points de départ pour la 
+deuxième et la troisième équipe. 
+Déroulement 
+Divisez le groupe en trois équipes et attribuez un numéro de mission à chacun des 
+membres. Choisissez un chef pour chacune des équipes (pour des jeunes de 5 ou 6 
+ans, il est conseillé de confier le rôle de chef à un jeune plus âgé, ou même à un 
+animateur ou à un accompagnateur). Le chef fait partie de l’équipe et doit 
+effectuer le parcours. 
+Remettez au chef un carton où toutes les missions de son équipe sont inscrites. 
+Chaque mission consiste à réaliser un segment du parcours suivant un azimut. 
+Ainsi, le participant 1 aura à exécuter la mission 1 à partir de l’azimut indiqué. 
+Chaque équipe se voit attribuer un point de départ. L’activité débute au signal de 
+l’animateur. À tour de rôle, les participants doivent réaliser leur mission avec la 
+boussole. Par ailleurs, toute l’équipe doit se rendre à la borne en même temps que 
+celui qui exécute la mission. Il est préférable que toute l’équipe compte les pas 
+ensemble. 
+14 
+(SUITE fiche 1) 
+Ainsi, le participant 1 demande au chef de lui indiquer sa mission (ex. : 20 pas à 40 
+degrés). Il doit alors trouver la direction sur sa boussole et orienter son corps dans 
+cette direction. Il identifie un repère bien visible (ex. : un grand arbre) situé dans la 
+direction indiquée et effectue 20 pas. 
+Tout le groupe devrait atteindre une borne au terme des 20 pas. L’équipe 
+demeure près de la borne tandis que le participant 1 court décrire la borne à 
+l’animateur, qui vérifie si c’est la bonne réponse sur son carton réponses. Si c’est 
+le cas, le participant retourne à son équipe et annonce au chef qu’il a obtenu cinq 
+points. Si la borne décrite n’est pas la bonne, l’animateur donne un indice (repère 
+pour mieux s’orienter) et vérifie la technique de visée. L’équipe doit revenir au 
+point de départ et recommencer. Si la réponse est correcte au deuxième essai, 
+l’équipe obtient trois points. Si c’est au troisième essai, elle obtient un point. Si, 
+après trois essais, l’équipe a échoué, l’animateur donne la réponse. 
+À partir de la première borne, le participant 2 prend les choses en main et le 
+scénario se poursuit comme précédemment. 
+Et ainsi de suite jusqu’à ce que l’équipe ait trouvé toutes les bornes sur le 
+parcours. 
+Le jeu se termine lorsque tous les participants dans chaque équipe ont accompli 
+leur mission. L’équipe gagnante est celle qui a accumulé le plus de points. 
+15 
+Saviez-vous que… 
+ La boussole a plus de 3 000 ans? Ce sont les Chinois qui 
+ont découvert les premiers qu’une aiguille aimantée était 
+toujours attirée vers la même direction. Dès lors, ils ont 
+utilisé cet instrument pour s’orienter en mer lorsqu’il n’y 
+avait pas de soleil et pas d’étoiles. Ensuite, ils ont 
+transmis cette technique aux Vikings et aux Arabes, qui 
+eux aussi voyageaient beaucoup en bateau. Par la suite, 
+les Arabes ont montré aux Européens à utiliser cette 
+méthode (autour du 12e siècle). À l’époque, on déposait 
+une aiguille aimantée sur deux morceaux de paille 
+flottant sur l’eau. En 1483, un Portugais du nom de 
+Ferrande conçut une boussole avec un cadran et des 
+directions comme on la connaît aujourd’hui. 
+ La flèche rouge sur la boussole pointe vers le nord 
+magnétique? Imaginons que la Terre est un immense 
+aimant. Comme l’aimant, elle possède un champ 
+magnétique et des pôles. Le pôle vers lequel se tourne 
+l’aiguille de la boussole n’est pas le pôle Nord en soi 
+(qu’on appelle nord géographique), mais un endroit situé 
+à environ 1500 km du pôle Nord (c’est le nord 
+magnétique). Cet endroit se trouve dans les îles de la 
+Reine-Élizabeth, dans le Grand Nord canadien. 
+ Le champ magnétique terrestre est causé par le 
+mouvement du magma au centre de la Terre. C’est pour 
+cette raison que le nord magnétique n’est pas situé à la 
+même place que le nord géographique. C’est également 
+en raison de ce mouvement à l’intérieur de la Terre que 
+le nord magnétique se déplace de 10 km par année.
+===== FIN DE LA FICHE =====

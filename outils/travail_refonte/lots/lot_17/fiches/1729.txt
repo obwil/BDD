@@ -1,0 +1,18 @@
+ID: 1729
+NOM: jeu de marcher sur l'ombre de l'adversaire
+FICHIER: C:\Users\moina\Dropbox\Animation\Activités v2\jeu de marcher sur l'ombre de l'adversaire\_DESC_jeu de marcher sur l'ombre de l'adversaire.txt (1 page(s), 331 caractères extraits)
+SCAN_A_LIRE_VISUELLEMENT: non
+DESCRIPTION_BASE (tronquée, à ne pas utiliser pour classer): Jeu dynamique d'extérieur où les participants jouent au chat-souris en se touchant uniquement via leurs ombres. Un joueur doit marcher sur l'ombre d'un autre pour l'attraper. Le jeu nécessite un ensoleillement direct pour que les ombres soient bien visibles.
+ANCIEN (comparaison seulement): lieu=Extérieur ; mois=1,2,3,4,5,6,7,8,9,10,11,12 ; cycles=C1,C2,C3
+AUTRES FICHIERS DU DOSSIER: 
+===== TEXTE INTÉGRAL DE LA FICHE =====
+NOM : Chat ombre
+CATÉGORIE : Jeux dynamiques (variante chat-souris)
+ÂGE : Tout âge
+LIEU : Extérieur (soleil nécessaire)
+PARTICIPANTS : 10 à 15
+DÉROULEMENT :
+On n'attrape pas les joueurs mais seulement leur ombre, en marchant dessus. Le moniteur garde un œil sur qui touche qui.
+CONSIGNES PARTICULIÈRES :
+Ce jeu nécessite du soleil.
+===== FIN DE LA FICHE =====

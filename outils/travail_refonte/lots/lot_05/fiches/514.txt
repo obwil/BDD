@@ -1,0 +1,10 @@
+ID: 514
+NOM: Entrainement au rythme
+FICHIER: C:\Users\moina\Dropbox\Animation\Activités v2\Entrainement au rythme\_DESC_Entrainement au rythme.pdf (2 page(s), 0 caractères extraits)
+SCAN_A_LIRE_VISUELLEMENT: OUI
+DESCRIPTION_BASE (tronquée, à ne pas utiliser pour classer): Cette activité propose une séance de lecture verticale de rythmes, suivie de leur exécution par percussion corporelle. Les participants utilisent leurs cuisses pour frapper des rythmes simples, en solo puis collectivement, en suivant des schémas visuels. L'activité évolue vers la superposition de ry
+ANCIEN (comparaison seulement): lieu=Extérieur ; mois=1,2,3,4,5,6,7,8,9,10,11,12 ; cycles=C1,C2,C3
+AUTRES FICHIERS DU DOSSIER: 
+===== TEXTE INTÉGRAL DE LA FICHE =====
+
+===== FIN DE LA FICHE =====

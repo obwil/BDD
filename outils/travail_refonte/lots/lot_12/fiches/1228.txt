@@ -1,0 +1,46 @@
+ID: 1228
+NOM: Jeu de pog à l'ancienne avec des cartes
+FICHIER: C:\Users\moina\Dropbox\Animation\Activités v2\Jeu de pog à l'ancienne avec des cartes\_DESC_Jeu de pog à l'ancienne avec des cartes.txt (1 page(s), 3367 caractères extraits)
+SCAN_A_LIRE_VISUELLEMENT: non
+DESCRIPTION_BASE (tronquée, à ne pas utiliser pour classer): Les participants fabriquent des « plioirs » en pliant des cartes à jouer recyclées en plusieurs épaisseurs, puis s’affrontent en lançant leurs plioirs pour retourner ceux des adversaires. Le joueur qui collecte le plus de plioirs retourne gagne.
+ANCIEN (comparaison seulement): lieu=Extérieur ; mois=1,2,3,4,5,6,7,8,9,10,11,12 ; cycles=C1,C2,C3
+AUTRES FICHIERS DU DOSSIER: Jeu de pog à l'ancienne avec des cartes.mp4
+===== TEXTE INTÉGRAL DE LA FICHE =====
+Voici une description de l'activité pédagogique "Jeu des 'pogs' de cartes (les 'plioirs')".
+---
+**Jeu des "pogs" de cartes (les "plioirs")**
+Ce jeu d'adresse, inspiré des "pogs" d'antan, invite à fabriquer des "plioirs" à partir de cartes à jouer recyclées. Les participants s'affrontent ensuite pour retourner les "plioirs" de leurs adversaires et collectionner le plus grand nombre de cartes.
+**Déroulement étape par étape :**
+1. **Fabrication des "plioirs" (les "pogs") :**
+ * Prendre une carte à jouer usagée. Pour obtenir des "plioirs" plus petits et plus nombreux, il est possible de couper chaque carte en deux.
+ * Plier la carte en deux dans la longueur.
+ * Plier à nouveau en deux dans la longueur.
+ * Plier les extrémités de ce long rectangle vers le centre, puis replier l'ensemble sur lui-même pour former un petit paquet rectangulaire et épais. L'objectif est de créer plusieurs épaisseurs et une certaine tension interne.
+ * Frotter fermement le "plioir" sur une surface plane (table, sol) pour bien marquer les plis et le compacter.
+2. **Préparation du jeu :**
+ * Chaque participant dispose d'un certain nombre de "plioirs" (par exemple, 5 ou 10 chacun).
+ * Définir une "mise" : chaque joueur place un ou plusieurs de ses "plioirs" face cachée sur une surface plane et dure.
+3. **Le jeu :**
+ * Les joueurs jouent à tour de rôle.
+ * Le joueur actif choisit un de ses "plioirs" et le lance ou le frappe vivement contre un des "plioirs" posés au sol, ou à proximité immédiate.
+ * L'objectif est de faire basculer un "plioir" adverse (le retourner pour qu'il soit face visible).
+ * Si un "plioir" est retourné (face visible), le joueur le gagne et le retire du jeu.
+ * Si aucun "plioir" n'est retourné, c'est au tour du joueur suivant.
+ * La partie se termine lorsqu'il n'y a plus de "plioirs" en jeu ou après un temps défini. Le participant ayant collecté le plus de "plioirs" est le vainqueur.
+**Matériel nécessaire :**
+* Cartes à jouer usagées (plus il y en a, mieux c'est).
+* Une surface plane et dure pour fabriquer les "plioirs" (table, sol).
+* Une surface plane et dure pour jouer (sol en béton, dalles, marches d'escalier, trottoir).
+**Lieu conseillé :**
+* **Extérieur :** Idéal sur une surface dure et plane pour une meilleure dynamique de jeu et éviter d'abîmer les surfaces intérieures.
+* **Intérieur :** Possible sur un sol résistant (carrelage, parquet), en veillant à ne pas endommager les meubles ou les murs.
+**Durée estimée :**
+* **Fabrication :** 15 à 30 minutes (selon le nombre de "plioirs" à réaliser).
+* **Jeu :** 15 à 45 minutes par partie.
+**Prolongements ou variantes :**
+* **Collection et échange :** Encourager les participants à collectionner différents types de cartes ou à échanger leurs "plioirs" pour des motifs variés.
+* **Défi de fabrication :** Organiser un concours pour le "plioir" le mieux plié, le plus résistant ou celui qui "saute" le plus haut.
+* **Règles thématiques :** Introduire des règles de jeu basées sur la valeur des cartes (par exemple, les figures ou les as rapportent plus de "plioirs" ou ont un pouvoir spécial).
+* **Art et personnalisation :** Décorer les cartes (avant le pliage) ou les "plioirs" finis avec des dessins, des motifs ou des couleurs pour les rendre uniques.
+* **Cible :** Placer une zone cible ou définir une distance de lancer pour les "plioirs" afin d'ajouter une difficulté au jeu.
+===== FIN DE LA FICHE =====

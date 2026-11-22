@@ -1,0 +1,10 @@
+ID: 138
+NOM: Se priver de sens dans la nature
+FICHIER: C:\Users\moina\Dropbox\Animation\Activités v2\Se priver de sens dans la nature\_DESC_Capture d'écran 2025-04-25 195100.png (0 page(s), 0 caractères extraits)
+SCAN_A_LIRE_VISUELLEMENT: OUI
+DESCRIPTION_BASE (tronquée, à ne pas utiliser pour classer): Cette activité propose de limiter volontairement un ou plusieurs sens, comme la vue avec un bandeau, afin d'exacerber les sens restants tels que l'ouïe, le toucher ou l'odorat. Elle vise à faire prendre conscience et à développer une appréciation accrue des sens une fois qu'ils sont de nouveau plein
+ANCIEN (comparaison seulement): lieu=Extérieur ; mois=1,2,3,4,5,6,7,8,9,10,11,12 ; cycles=C1,C2,C3
+AUTRES FICHIERS DU DOSSIER: desktop.ini
+===== TEXTE INTÉGRAL DE LA FICHE =====
+
+===== FIN DE LA FICHE =====

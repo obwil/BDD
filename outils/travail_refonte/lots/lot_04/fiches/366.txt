@@ -1,0 +1,10 @@
+ID: 366
+NOM: Fabriquer un frestel
+FICHIER: C:\Users\moina\Dropbox\Animation\Activités v2\Fabriquer un frestel\_DESC_Fabriquer un frestel.pdf (3 page(s), 0 caractères extraits)
+SCAN_A_LIRE_VISUELLEMENT: OUI
+DESCRIPTION_BASE (tronquée, à ne pas utiliser pour classer): Cette activité invite à découvrir le frestel, un instrument traditionnel sifflet ou flûte de Pan, souvent fabriqué à partir de roseaux ou de buis. Le document explore son histoire en Galice et dans d'autres cultures, ses usages par certains métiers comme les affûteurs ou les capadores, ainsi que sa 
+ANCIEN (comparaison seulement): lieu=Extérieur ; mois=1,2,3,4,5,6,7,8,9,10,11,12 ; cycles=C2,C3
+AUTRES FICHIERS DU DOSSIER: 
+===== TEXTE INTÉGRAL DE LA FICHE =====
+
+===== FIN DE LA FICHE =====

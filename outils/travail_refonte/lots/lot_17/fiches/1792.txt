@@ -1,0 +1,30 @@
+ID: 1792
+NOM: jeu du magnétiseur qui guide le visage de son partenaire avec la main
+FICHIER: C:\Users\moina\Dropbox\Animation\Activités v2\jeu du magnétiseur qui guide le visage de son partenaire avec la main\_DESC_jeu du magnétiseur qui guide le visage de son partenaire avec la main.txt (1 page(s), 2165 caractères extraits)
+SCAN_A_LIRE_VISUELLEMENT: non
+DESCRIPTION_BASE (tronquée, à ne pas utiliser pour classer): Jeu de confiance et de guidage où un joueur (magnétiseur) déplace sa main devant le visage d'un partenaire qui doit la suivre en maintenant une distance constante. Le conducteur explore l'espace de manière variée tandis que le suiveur doit faire confiance et répondre aux sollicitations motrices. L'a
+ANCIEN (comparaison seulement): lieu=Intérieur ; mois=1,2,3,4,5,6,7,8,9,10,11,12 ; cycles=C1,C2
+AUTRES FICHIERS DU DOSSIER: 
+===== TEXTE INTÉGRAL DE LA FICHE =====
+NOM : Suggestion (jeu n°22)
+SOURCE : 40 jeux pour l'expression corporelle à l'école, Anne-Marie Venner, Éditions Retz
+CATÉGORIE : Expression corporelle – confiance et guidage
+ÂGE / NIVEAU : Maternelle → CM
+LIEU : Salle de classe ou gymnase
+NOMBRE DE PARTICIPANTS : Classe entière, par deux
+MATÉRIEL : Musique d'ambiance, douce
+DÉROULEMENT :
+Les joueurs sont par deux. Un « magnétiseur » déplace sa main devant le visage de l'autre joueur. Celui-ci suit le mouvement aussi fidèlement que possible, de façon à maintenir constamment la même distance entre son visage et la main du « magnétiseur ».
+Le conducteur cherche à obtenir des tracés les plus variés possible, sollicitant et exploitant toutes les dimensions de l'espace, en faisant preuve d'imagination.
+Le suiveur doit faire confiance au conducteur et répondre aux sollicitations.
+OBSERVATIONS :
+Le conducteur est souvent grisé par son pouvoir de décision. Il impose alors au suiveur des changements de rythme nombreux et difficiles à respecter. Il faut alors échanger les rôles et/ou faire remarquer au magnétiseur la nécessité de tenir compte du suiveur.
+La situation, si elle perdure, est éprouvante visuellement : fixer la main du magnétiseur est perturbant et exige une concentration oculaire importante.
+TÂCHE 1 : Un conducteur et un suiveur.
+Observations : les déplacements sont cantonnés à l'espace frontal du conducteur. Il faut imposer l'utilisation de l'espace arrière et faire varier les trajectoires.
+TÂCHE 2 : Un conducteur et deux suiveurs. Chaque main dirige un suiveur. Les deux suiveurs ne doivent jamais se toucher, encore moins se percuter. Le conducteur est responsable de leur sécurité. Le maître peut imposer une opposition spatiale entre les suiveurs (l'un debout, l'autre au sol…).
+Objectifs : dissociation segmentaire.
+TÂCHE 3 : Quand un conducteur rencontre un autre conducteur, ils échangent un ou les deux suiveurs.
+TÂCHE 4 : Pour perfectionner les trajets frontaux, on peut imaginer une vitre matérialisée par une ligne au sol. D'un côté de la vitre, le conducteur dirige les deux suiveurs, placés de l'autre côté de la vitre.
+Note : jeu inspiré du jeu « Hypnose » d'Augusto Boal.
+===== FIN DE LA FICHE =====

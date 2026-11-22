@@ -1,0 +1,10 @@
+ID: 204
+NOM: Créer un collier d'aiguilles de pin (bijou)
+FICHIER: C:\Users\moina\Dropbox\Animation\Activités v2\Créer un collier d'aiguilles de pin (bijou)\_DESC_Créer un collier d'aiguilles de pin (bijou).png (0 page(s), 0 caractères extraits)
+SCAN_A_LIRE_VISUELLEMENT: OUI
+DESCRIPTION_BASE (tronquée, à ne pas utiliser pour classer): Les participants apprennent à fabriquer un collier en utilisant des aiguilles de pin maritimes fraîches. L'activité consiste à ramasser les aiguilles, à les attacher deux par deux, puis à les replier pour former des anneaux successifs qui seront ensuite assemblés pour créer le bijou.
+ANCIEN (comparaison seulement): lieu=Extérieur ; mois=1,2,3,4,5,6,7,8,9,10,11,12 ; cycles=C2,C3
+AUTRES FICHIERS DU DOSSIER: 
+===== TEXTE INTÉGRAL DE LA FICHE =====
+
+===== FIN DE LA FICHE =====

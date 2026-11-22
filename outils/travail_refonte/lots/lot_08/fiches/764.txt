@@ -1,0 +1,14 @@
+ID: 764
+NOM: Jeu - Concept kids animaux
+FICHIER: C:\Users\moina\Dropbox\Animation\Activités v2\Jeu - Concept kids animaux\_DESC_Jeu - Concept kids animaux.txt (1 page(s), 1053 caractères extraits)
+SCAN_A_LIRE_VISUELLEMENT: non
+DESCRIPTION_BASE (tronquée, à ne pas utiliser pour classer): Jeu coopératif où un joueur fait deviner un animal en plaçant des pions sur des pictogrammes (habitat, alimentation, taille, mode de déplacement) sans parler. Les autres observent les indices et proposent des animaux.
+ANCIEN (comparaison seulement): lieu=Intérieur ; mois=1,2,3,4,5,6,7,8,9,10,11,12 ; cycles=C1,C2,C3
+AUTRES FICHIERS DU DOSSIER: Plateau (1).jpg; Plateau.jpg; animaux_concept_kids (1).xlsx; animaux_concept_kids.xlsx; cases.txt
+===== TEXTE INTÉGRAL DE LA FICHE =====
+Jeu - Concept kids animaux
+Concept Kids Animaux est un jeu de société coopératif adapté du jeu Concept, dans lequel un joueur doit faire deviner un animal aux autres en plaçant des pions sur des pictogrammes représentant des caractéristiques (habitat, alimentation, taille, couleur, mode de déplacement, etc.) sans parler. Les autres joueurs observent les indices et proposent des animaux. Le plateau de jeu illustre différents écosystèmes (forêt, mer, désert, prairie, maison) et des traits distinctifs des animaux. Peut être utilisé pour introduire ou réviser les caractéristiques des animaux.
+Objectif : Développer la connaissance des animaux et de leurs caractéristiques, travailler la communication non verbale et la coopération, exercer la déduction et le raisonnement.
+Matériel : Plateau de jeu Concept Kids Animaux, pions de couleur, cartes animaux (fichiers Excel et images fournis dans le dossier pour version personnalisée).
+Conditions : Activité en intérieur, toutes saisons. Adaptée dès 4 ans. Idéale pour des groupes de 3 à 8 participants.
+===== FIN DE LA FICHE =====

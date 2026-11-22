@@ -1,0 +1,10 @@
+ID: 792
+NOM: Jeu d'association sur les oiseaux
+FICHIER: C:\Users\moina\Dropbox\Animation\Activités v2\Jeu d'association sur les oiseaux\_DESC_règles.png (0 page(s), 0 caractères extraits)
+SCAN_A_LIRE_VISUELLEMENT: OUI
+DESCRIPTION_BASE (tronquée, à ne pas utiliser pour classer): Le jeu d'association « Prises de becs » invite les participants à former des groupes de quatre cartes (oiseaux, becs, fonctions et régimes alimentaires) en associant les éléments correspondants. L'activité permet de découvrir les liens entre la forme du bec d'un oiseau, son utilisation et son alimen
+ANCIEN (comparaison seulement): lieu=Intérieur/Extérieur ; mois=1,2,3,4,5,6,7,8,9,10,11,12 ; cycles=C2,C3
+AUTRES FICHIERS DU DOSSIER: Prises de becs-11_page-0001.jpg; Prises de becs-1_page-0001.jpg; Prises de becs-3_page-0001.jpg; Prises de becs-5_page-0001.jpg; Prises de becs-7_page-0001.jpg; Prises de becs-9_page-0001.jpg; Prises de becs.pdf; Présentation1.pptx
+===== TEXTE INTÉGRAL DE LA FICHE =====
+
+===== FIN DE LA FICHE =====

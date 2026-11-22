@@ -1,0 +1,2444 @@
+{
+"C1": [
+{
+"id": 470,
+"domaine": "Biodiversite et ecosystemes",
+"sous": "1.1 - Le tissu vivant de la planete",
+"type": "EDD",
+"libelle": "Formuler des interrogations, a partir de l'observation, pour identifier quelques caracteristiques des etres vivants et prendre conscience de leur diversite et de quelques-unes de leurs interactions."
+},
+{
+"id": 471,
+"domaine": "Biodiversite et ecosystemes",
+"sous": "1.2 - Erosion, gestion et preservation",
+"type": "EDD",
+"libelle": "Identifier quelques interactions entre l'etre humain et les autres etres vivants."
+},
+{
+"id": 472,
+"domaine": "Biodiversite et ecosystemes",
+"sous": "1.2 - Erosion, gestion et preservation",
+"type": "EDD",
+"libelle": "Prendre conscience de la richesse de la biodiversite dans son environnement proche."
+},
+{
+"id": 473,
+"domaine": "Biodiversite et ecosystemes",
+"sous": "1.3 - Biodiversite et sante",
+"type": "EDD",
+"libelle": "Formuler des interrogations sur les liens entre le vivant et la sante humaine."
+},
+{
+"id": 474,
+"domaine": "Biodiversite et ecosystemes",
+"sous": "1.3 - Biodiversite et sante",
+"type": "EDD",
+"libelle": "Prendre conscience d'emotions ressenties au contact de la biodiversite et de leurs bienfaits pour la sante, en particulier en termes de bien-etre."
+},
+{
+"id": 475,
+"domaine": "Alimentation",
+"sous": null,
+"type": "EDD",
+"libelle": "Formuler des questions sur les besoins d'une plante."
+},
+{
+"id": 476,
+"domaine": "Alimentation",
+"sous": null,
+"type": "EDD",
+"libelle": "Decrire et nommer les differentes saveurs primaires."
+},
+{
+"id": 477,
+"domaine": "Alimentation",
+"sous": null,
+"type": "EDD",
+"libelle": "S'interroger sur le gout d'un aliment."
+},
+{
+"id": 478,
+"domaine": "Alimentation",
+"sous": null,
+"type": "EDD",
+"libelle": "Prendre conscience que son alimentation a une influence sur sa sante."
+},
+{
+"id": 479,
+"domaine": "Alimentation",
+"sous": null,
+"type": "EDD",
+"libelle": "Prendre conscience de l'impact des emballages alimentaires sur la production de dechets."
+},
+{
+"id": 480,
+"domaine": "Alimentation",
+"sous": null,
+"type": "EDD",
+"libelle": "Adapter son choix d'aliment en fonction de l'emballage."
+},
+{
+"id": 481,
+"domaine": "Alimentation",
+"sous": null,
+"type": "EDD",
+"libelle": "Nommer les principaux criteres de tri des emballages alimentaires."
+},
+{
+"id": 482,
+"domaine": "Eau et changement climatique",
+"sous": null,
+"type": "EDD",
+"libelle": "Prendre conscience de la presence de l'eau dans son environnement."
+},
+{
+"id": 483,
+"domaine": "Eau et changement climatique",
+"sous": null,
+"type": "EDD",
+"libelle": "Observer et decrire les differents usages de l'eau a l'ecole et a la maison."
+},
+{
+"id": 484,
+"domaine": "Eau et changement climatique",
+"sous": null,
+"type": "EDD",
+"libelle": "Formuler des interrogations sur les differents usages quotidiens de l'eau."
+},
+{
+"id": 485,
+"domaine": "Eau et changement climatique",
+"sous": null,
+"type": "EDD",
+"libelle": "Adopter quelques ecogestes pour limiter la consommation d'eau a l'ecole."
+},
+{
+"id": 486,
+"domaine": "Gestion durable des ressources naturelles",
+"sous": null,
+"type": "EDD",
+"libelle": "Observer et decrire les constructions humaines a l'ecole et dans ses abords, puis nommer et identifier des matieres et des materiaux naturels utilises."
+},
+{
+"id": 487,
+"domaine": "Gestion durable des ressources naturelles",
+"sous": null,
+"type": "EDD",
+"libelle": "Prendre conscience des risques lies a l'usage de ressources dans son quotidien."
+},
+{
+"id": 488,
+"domaine": "Gestion durable des ressources naturelles",
+"sous": null,
+"type": "EDD",
+"libelle": "Progresser dans la formulation d'interrogations concernant les gestes du quotidien (consommation d'eau et d'energie notamment) pour initier une attitude responsable."
+},
+{
+"id": 489,
+"domaine": "Gestion durable des ressources naturelles",
+"sous": null,
+"type": "EDD",
+"libelle": "Adopter quelques ecogestes (extinction des lumieres, utilisation de gourdes, tri des dechets, etc.)."
+},
+{
+"id": 490,
+"domaine": "Amenagement durable des territoires",
+"sous": null,
+"type": "EDD",
+"libelle": "Comparer les caracteristiques de son environnement a travers les saisons."
+},
+{
+"id": 491,
+"domaine": "Amenagement durable des territoires",
+"sous": null,
+"type": "EDD",
+"libelle": "Identifier differentes constructions humaines et quelques materiaux utilises."
+},
+{
+"id": 492,
+"domaine": "Amenagement durable des territoires",
+"sous": null,
+"type": "EDD",
+"libelle": "Prendre conscience de la diversite des constructions dans son environnement."
+},
+{
+"id": 493,
+"domaine": "Amenagement durable des territoires",
+"sous": null,
+"type": "EDD",
+"libelle": "Prendre conscience des risques qui concernent son environnement (risques naturels, risques technologiques, etc.)."
+},
+{
+"id": 494,
+"domaine": "Numerique",
+"sous": null,
+"type": "EDD",
+"libelle": "Prendre conscience des usages multiples des ecrans et des risques associes pour identifier des gestes favorables a sa sante."
+},
+{
+"id": 495,
+"domaine": "Numerique",
+"sous": null,
+"type": "EDD",
+"libelle": "Prendre conscience que le numerique repose sur des objets qui ont une duree de vie limitee et peuvent donc etre repares, tries, recycles, avant d'etre remplaces."
+},
+{
+"id": 496,
+"domaine": "Mobiliser le langage",
+"sous": "Oral",
+"type": "disciplinaire",
+"libelle": "Communiquer avec les adultes et avec les autres enfants par le langage, en se faisant comprendre."
+},
+{
+"id": 497,
+"domaine": "Mobiliser le langage",
+"sous": "Oral",
+"type": "disciplinaire",
+"libelle": "S'exprimer dans un langage oral syntaxiquement correct et precis."
+},
+{
+"id": 498,
+"domaine": "Mobiliser le langage",
+"sous": "Oral",
+"type": "disciplinaire",
+"libelle": "Utiliser le lexique appris en classe de facon appropriee."
+},
+{
+"id": 499,
+"domaine": "Mobiliser le langage",
+"sous": "Oral",
+"type": "disciplinaire",
+"libelle": "Reformuler son propos pour se faire mieux comprendre."
+},
+{
+"id": 500,
+"domaine": "Mobiliser le langage",
+"sous": "Oral",
+"type": "disciplinaire",
+"libelle": "Reformuler le propos d'autrui."
+},
+{
+"id": 501,
+"domaine": "Mobiliser le langage",
+"sous": "Oral",
+"type": "disciplinaire",
+"libelle": "Pratiquer divers usages de la langue orale : raconter, decrire, evoquer, expliquer, questionner, proposer des solutions, discuter un point de vue."
+},
+{
+"id": 502,
+"domaine": "Mobiliser le langage",
+"sous": "Oral",
+"type": "disciplinaire",
+"libelle": "Dire de memoire et de maniere expressive plusieurs comptines et poesies."
+},
+{
+"id": 503,
+"domaine": "Mobiliser le langage",
+"sous": "Decouverte de l'ecrit",
+"type": "disciplinaire",
+"libelle": "Comprendre des textes ecrits sans autre aide que le langage entendu."
+},
+{
+"id": 504,
+"domaine": "Mobiliser le langage",
+"sous": "Decouverte de l'ecrit",
+"type": "disciplinaire",
+"libelle": "Manifester de la curiosite par rapport a la comprehension et a la production de l'ecrit."
+},
+{
+"id": 505,
+"domaine": "Mobiliser le langage",
+"sous": "Decouverte de l'ecrit",
+"type": "disciplinaire",
+"libelle": "Pouvoir redire les mots d'une phrase ecrite apres sa lecture par l'adulte, les mots du titre connu d'un livre ou d'un texte."
+},
+{
+"id": 506,
+"domaine": "Mobiliser le langage",
+"sous": "Decouverte de l'ecrit",
+"type": "disciplinaire",
+"libelle": "Participer verbalement a la production d'un ecrit. Savoir qu'on n'ecrit pas comme on parle."
+},
+{
+"id": 507,
+"domaine": "Mobiliser le langage",
+"sous": "Phonologie",
+"type": "disciplinaire",
+"libelle": "Reperer des regularites dans la langue a l'oral en francais (eventuellement dans une autre langue)."
+},
+{
+"id": 508,
+"domaine": "Mobiliser le langage",
+"sous": "Phonologie",
+"type": "disciplinaire",
+"libelle": "Distinguer et manipuler des syllabes : scander les syllabes constitutives d'un mot, comprendre qu'on peut en supprimer, en ajouter, en inverser."
+},
+{
+"id": 509,
+"domaine": "Mobiliser le langage",
+"sous": "Phonologie",
+"type": "disciplinaire",
+"libelle": "Reperer et produire des rimes, des assonances."
+},
+{
+"id": 510,
+"domaine": "Mobiliser le langage",
+"sous": "Phonologie",
+"type": "disciplinaire",
+"libelle": "Identifier et distinguer a l'oreille des sons dans des mots ou des syllabes : les sons-voyelles (a, i, o, u...) et quelques sons-consonnes parmi les plus faciles a percevoir (f, s, l, r, m, n...)."
+},
+{
+"id": 511,
+"domaine": "Mobiliser le langage",
+"sous": "Alphabet et ecriture",
+"type": "disciplinaire",
+"libelle": "Reconnaitre les lettres de l'alphabet, connaitre leur nom, savoir que le nom d'une lettre peut etre different du son qu'elle transcrit."
+},
+{
+"id": 512,
+"domaine": "Mobiliser le langage",
+"sous": "Alphabet et ecriture",
+"type": "disciplinaire",
+"libelle": "Connaitre les correspondances entre les trois manieres d'ecrire les lettres : cursive, script, capitales d'imprimerie, et commencer a faire le lien avec le son qu'elles codent. Copier a l'aide d'un clavier."
+},
+{
+"id": 513,
+"domaine": "Mobiliser le langage",
+"sous": "Alphabet et ecriture",
+"type": "disciplinaire",
+"libelle": "Reconnaitre son prenom ecrit en lettres capitales, en script ou en cursive. Connaitre le nom des lettres qui le composent."
+},
+{
+"id": 514,
+"domaine": "Mobiliser le langage",
+"sous": "Alphabet et ecriture",
+"type": "disciplinaire",
+"libelle": "Copier en cursive un mot ou une tres courte phrase dont le sens est connu."
+},
+{
+"id": 515,
+"domaine": "Mobiliser le langage",
+"sous": "Alphabet et ecriture",
+"type": "disciplinaire",
+"libelle": "Ecrire son prenom en ecriture cursive, sans modele."
+},
+{
+"id": 516,
+"domaine": "Mobiliser le langage",
+"sous": "Alphabet et ecriture",
+"type": "disciplinaire",
+"libelle": "Ecrire seul un mot en utilisant des lettres ou groupes de lettres empruntes aux mots connus."
+},
+{
+"id": 517,
+"domaine": "Activite physique",
+"sous": null,
+"type": "disciplinaire",
+"libelle": "Courir, sauter, lancer de differentes facons, dans des espaces et avec des materiels varies, dans un but precis."
+},
+{
+"id": 518,
+"domaine": "Activite physique",
+"sous": null,
+"type": "disciplinaire",
+"libelle": "Ajuster et enchainer ses actions et ses deplacements en fonction d'obstacles a franchir ou de la trajectoire d'objets sur lesquels agir."
+},
+{
+"id": 519,
+"domaine": "Activite physique",
+"sous": null,
+"type": "disciplinaire",
+"libelle": "Se deplacer avec aisance et en securite dans des environnements varies, naturels ou amenages."
+},
+{
+"id": 520,
+"domaine": "Activite physique",
+"sous": null,
+"type": "disciplinaire",
+"libelle": "Construire et conserver une sequence d'actions et de deplacements, en relation avec d'autres partenaires, avec ou sans support musical."
+},
+{
+"id": 521,
+"domaine": "Activite physique",
+"sous": null,
+"type": "disciplinaire",
+"libelle": "Coordonner ses gestes et ses deplacements avec ceux des autres, lors de rondes et jeux chantes."
+},
+{
+"id": 522,
+"domaine": "Activite physique",
+"sous": null,
+"type": "disciplinaire",
+"libelle": "Cooperer, exercer des roles differents complementaires, s'opposer, elaborer des strategies pour viser un but ou un effet commun."
+},
+{
+"id": 523,
+"domaine": "Activites artistiques",
+"sous": "Arts plastiques",
+"type": "disciplinaire",
+"libelle": "Choisir differents outils, mediums, supports en fonction d'un projet ou d'une consigne et les utiliser en adaptant son geste."
+},
+{
+"id": 524,
+"domaine": "Activites artistiques",
+"sous": "Arts plastiques",
+"type": "disciplinaire",
+"libelle": "Pratiquer le dessin pour representer ou illustrer, en etant fidele au reel ou a un modele, ou en inventant."
+},
+{
+"id": 525,
+"domaine": "Activites artistiques",
+"sous": "Arts plastiques",
+"type": "disciplinaire",
+"libelle": "Realiser une composition personnelle en reproduisant des graphismes. Creer des graphismes nouveaux."
+},
+{
+"id": 526,
+"domaine": "Activites artistiques",
+"sous": "Arts plastiques",
+"type": "disciplinaire",
+"libelle": "Realiser des compositions plastiques, seul ou en petit groupe, en choisissant et combinant des materiaux, en reinvestissant des techniques et des procedes."
+},
+{
+"id": 527,
+"domaine": "Activites artistiques",
+"sous": "Musique",
+"type": "disciplinaire",
+"libelle": "Avoir memorise un repertoire varie de comptines et de chansons et les interpreter de maniere expressive."
+},
+{
+"id": 528,
+"domaine": "Activites artistiques",
+"sous": "Musique",
+"type": "disciplinaire",
+"libelle": "Jouer avec sa voix pour explorer des variantes de timbre, d'intensite, de hauteur, de nuance."
+},
+{
+"id": 529,
+"domaine": "Activites artistiques",
+"sous": "Musique",
+"type": "disciplinaire",
+"libelle": "Reperer et reproduire, corporellement ou avec des instruments, des formules rythmiques simples."
+},
+{
+"id": 530,
+"domaine": "Activites artistiques",
+"sous": "Expression",
+"type": "disciplinaire",
+"libelle": "Decrire une image, parler d'un extrait musical et exprimer son ressenti ou sa comprehension en utilisant un vocabulaire adapte."
+},
+{
+"id": 531,
+"domaine": "Activites artistiques",
+"sous": "Expression",
+"type": "disciplinaire",
+"libelle": "Proposer des solutions dans des situations de projet, de creation, de resolution de problemes, avec son corps, sa voix ou des objets sonores."
+},
+{
+"id": 532,
+"domaine": "Mathematiques",
+"sous": "Nombres",
+"type": "disciplinaire",
+"libelle": "Comparer deux collections d'objets pour savoir laquelle en contient le plus, en utilisant differentes methodes : le coup d'oeil, la mise en correspondance un a un, ou le comptage."
+},
+{
+"id": 533,
+"domaine": "Mathematiques",
+"sous": "Nombres",
+"type": "disciplinaire",
+"libelle": "Realiser une collection dont le cardinal (nombre) est compris entre 1 et 10."
+},
+{
+"id": 534,
+"domaine": "Mathematiques",
+"sous": "Nombres",
+"type": "disciplinaire",
+"libelle": "Utiliser le denombrement pour comparer deux quantites ou pour realiser une collection de quantite egale a la collection proposee (quantites inferieures ou egales a 10)."
+},
+{
+"id": 535,
+"domaine": "Mathematiques",
+"sous": "Nombres",
+"type": "disciplinaire",
+"libelle": "Utiliser le nombre pour exprimer la position d'un objet ou d'une personne dans un jeu, dans une situation organisee, sur un rang ou pour comparer des positions."
+},
+{
+"id": 536,
+"domaine": "Mathematiques",
+"sous": "Nombres",
+"type": "disciplinaire",
+"libelle": "Mobiliser des symboles analogiques (constellations, doigts), verbaux (mots-nombres) ou ecrits (en chiffres), pour communiquer des informations sur une quantite, jusqu'a 10 au moins."
+},
+{
+"id": 537,
+"domaine": "Mathematiques",
+"sous": "Nombres",
+"type": "disciplinaire",
+"libelle": "Avoir compris que le cardinal ne change pas si on modifie la disposition spatiale ou la nature des elements."
+},
+{
+"id": 538,
+"domaine": "Mathematiques",
+"sous": "Nombres",
+"type": "disciplinaire",
+"libelle": "Avoir compris que tout nombre s'obtient en ajoutant un au nombre precedent et que cela correspond a l'ajout d'une unite a la quantite precedente."
+},
+{
+"id": 539,
+"domaine": "Mathematiques",
+"sous": "Nombres",
+"type": "disciplinaire",
+"libelle": "Quantifier des collections jusqu'a dix au moins ; les composer et les decomposer par manipulations effectives puis mentales."
+},
+{
+"id": 540,
+"domaine": "Mathematiques",
+"sous": "Nombres",
+"type": "disciplinaire",
+"libelle": "Dire combien il faut ajouter ou enlever pour obtenir des quantites ne depassant pas dix."
+},
+{
+"id": 541,
+"domaine": "Mathematiques",
+"sous": "Nombres",
+"type": "disciplinaire",
+"libelle": "Parler des nombres a l'aide de leur decomposition."
+},
+{
+"id": 542,
+"domaine": "Mathematiques",
+"sous": "Nombres",
+"type": "disciplinaire",
+"libelle": "Dire la suite des nombres jusqu'a trente. Dire la suite des nombres a partir d'un nombre donne (entre 1 et 30)."
+},
+{
+"id": 543,
+"domaine": "Mathematiques",
+"sous": "Nombres",
+"type": "disciplinaire",
+"libelle": "Lire les nombres ecrits en chiffres jusqu'a 10."
+},
+{
+"id": 544,
+"domaine": "Mathematiques",
+"sous": "Nombres",
+"type": "disciplinaire",
+"libelle": "Commencer a ecrire les nombres en chiffres jusqu'a 10."
+},
+{
+"id": 545,
+"domaine": "Mathematiques",
+"sous": "Nombres",
+"type": "disciplinaire",
+"libelle": "Commencer a comparer deux nombres inferieurs ou egaux a 10 ecrits en chiffres."
+},
+{
+"id": 546,
+"domaine": "Mathematiques",
+"sous": "Nombres",
+"type": "disciplinaire",
+"libelle": "Commencer a positionner des nombres les uns par rapport aux autres et a completer une bande numerique lacunaire (les nombres en jeu sont inferieurs ou egaux a 10)."
+},
+{
+"id": 547,
+"domaine": "Mathematiques",
+"sous": "Nombres",
+"type": "disciplinaire",
+"libelle": "Commencer a resoudre des problemes de composition de deux collections, d'ajout ou de retrait, de produit ou de partage (les nombres en jeu sont tous inferieurs ou egaux a 10)."
+},
+{
+"id": 548,
+"domaine": "Mathematiques",
+"sous": "Geometrie",
+"type": "disciplinaire",
+"libelle": "Classer des objets en fonction de caracteristiques liees a leur forme."
+},
+{
+"id": 549,
+"domaine": "Mathematiques",
+"sous": "Geometrie",
+"type": "disciplinaire",
+"libelle": "Reconnaitre quelques solides (cube, pyramide, boule, cylindre)."
+},
+{
+"id": 550,
+"domaine": "Mathematiques",
+"sous": "Geometrie",
+"type": "disciplinaire",
+"libelle": "Savoir nommer quelques formes planes (carre, triangle, cercle ou disque, rectangle) et ce dans toutes leurs orientations et configurations."
+},
+{
+"id": 551,
+"domaine": "Mathematiques",
+"sous": "Geometrie",
+"type": "disciplinaire",
+"libelle": "Classer ou ranger des objets selon un critere de longueur ou de masse ou de contenance."
+},
+{
+"id": 552,
+"domaine": "Mathematiques",
+"sous": "Geometrie",
+"type": "disciplinaire",
+"libelle": "Reproduire un assemblage a partir d'un modele (puzzle, pavage, assemblage de solides)."
+},
+{
+"id": 553,
+"domaine": "Mathematiques",
+"sous": "Geometrie",
+"type": "disciplinaire",
+"libelle": "Reproduire, dessiner des formes planes."
+},
+{
+"id": 554,
+"domaine": "Mathematiques",
+"sous": "Geometrie",
+"type": "disciplinaire",
+"libelle": "Identifier une organisation reguliere (repetition) et poursuivre son application."
+},
+{
+"id": 555,
+"domaine": "Explorer le monde",
+"sous": "Temps",
+"type": "disciplinaire",
+"libelle": "Situer des evenements vecus les uns par rapport aux autres et en les reperant dans la journee, la semaine, le mois ou une saison."
+},
+{
+"id": 556,
+"domaine": "Explorer le monde",
+"sous": "Temps",
+"type": "disciplinaire",
+"libelle": "Ordonner une suite de photographies ou d'images, pour rendre compte d'une situation vecue ou d'un recit fictif entendu, en marquant de maniere exacte succession et simultaneite."
+},
+{
+"id": 557,
+"domaine": "Explorer le monde",
+"sous": "Temps",
+"type": "disciplinaire",
+"libelle": "Utiliser des marqueurs temporels adaptes (puis, pendant, avant, apres...) dans des recits, descriptions ou explications."
+},
+{
+"id": 558,
+"domaine": "Explorer le monde",
+"sous": "Espace",
+"type": "disciplinaire",
+"libelle": "Situer des objets par rapport a soi, entre eux, par rapport a des objets reperes."
+},
+{
+"id": 559,
+"domaine": "Explorer le monde",
+"sous": "Espace",
+"type": "disciplinaire",
+"libelle": "Se situer par rapport a d'autres, par rapport a des objets reperes."
+},
+{
+"id": 560,
+"domaine": "Explorer le monde",
+"sous": "Espace",
+"type": "disciplinaire",
+"libelle": "Dans un environnement bien connu, realiser un trajet, un parcours a partir de sa representation (dessin ou codage)."
+},
+{
+"id": 561,
+"domaine": "Explorer le monde",
+"sous": "Espace",
+"type": "disciplinaire",
+"libelle": "Elaborer des premiers essais de representation plane, communicables (construction d'un code commun)."
+},
+{
+"id": 562,
+"domaine": "Explorer le monde",
+"sous": "Espace",
+"type": "disciplinaire",
+"libelle": "Orienter et utiliser correctement une feuille de papier, un livre ou un autre support d'ecrit, en fonction de consignes, d'un but ou d'un projet precis."
+},
+{
+"id": 563,
+"domaine": "Explorer le monde",
+"sous": "Espace",
+"type": "disciplinaire",
+"libelle": "Utiliser des marqueurs spatiaux adaptes (devant, derriere, droite, gauche, dessus, dessous, etc.) dans des recits, descriptions ou explications."
+},
+{
+"id": 564,
+"domaine": "Explorer le monde",
+"sous": "Vivant",
+"type": "disciplinaire",
+"libelle": "Reconnaitre et decrire les principales etapes du developpement d'un animal ou d'un vegetal, dans une situation d'observation du reel ou sur des images fixes ou animees."
+},
+{
+"id": 565,
+"domaine": "Explorer le monde",
+"sous": "Vivant",
+"type": "disciplinaire",
+"libelle": "Connaitre les besoins essentiels de quelques animaux et vegetaux."
+},
+{
+"id": 566,
+"domaine": "Explorer le monde",
+"sous": "Corps et sante",
+"type": "disciplinaire",
+"libelle": "Situer et nommer les differentes parties du corps humain, sur soi ou sur une representation."
+},
+{
+"id": 567,
+"domaine": "Explorer le monde",
+"sous": "Corps et sante",
+"type": "disciplinaire",
+"libelle": "Connaitre et mettre en oeuvre quelques regles d'hygiene corporelle et d'une vie saine."
+},
+{
+"id": 568,
+"domaine": "Explorer le monde",
+"sous": "Objets et materiaux",
+"type": "disciplinaire",
+"libelle": "Choisir, utiliser et savoir designer des outils et des materiaux adaptes a une situation, a des actions techniques specifiques (plier, couper, coller, assembler, actionner...)."
+},
+{
+"id": 569,
+"domaine": "Explorer le monde",
+"sous": "Objets et materiaux",
+"type": "disciplinaire",
+"libelle": "Realiser des constructions ; construire des maquettes simples en fonction de plans ou d'instructions de montage."
+},
+{
+"id": 570,
+"domaine": "Explorer le monde",
+"sous": "Numerique",
+"type": "disciplinaire",
+"libelle": "Utiliser des objets numeriques : appareil photo, tablette, ordinateur."
+},
+{
+"id": 571,
+"domaine": "Explorer le monde",
+"sous": "Securite",
+"type": "disciplinaire",
+"libelle": "Prendre en compte les risques de l'environnement familier proche (objets et comportements dangereux, produits toxiques)."
+},
+{
+"id": 572,
+"domaine": "Explorer le monde",
+"sous": "Securite",
+"type": "disciplinaire",
+"libelle": "Commencer a adopter une attitude responsable en matiere de respect des lieux et de protection du vivant."
+}
+],
+"C2": [
+{
+"id": 573,
+"domaine": "Biodiversite et ecosystemes",
+"sous": "1.1 - Le tissu vivant de la planete",
+"type": "EDD",
+"libelle": "Etre sensible aux incidences de son comportement sur la biodiversite."
+},
+{
+"id": 574,
+"domaine": "Biodiversite et ecosystemes",
+"sous": "1.2 - Erosion, gestion et preservation",
+"type": "EDD",
+"libelle": "Decrire quelques interactions entre l'humain et les autres etres vivants pour expliquer differents impacts des actions humaines sur la biodiversite."
+},
+{
+"id": 575,
+"domaine": "Biodiversite et ecosystemes",
+"sous": "1.2 - Erosion, gestion et preservation",
+"type": "EDD",
+"libelle": "Apprehender la biodiversite comme bien commun et etre sensible aux incidences de son comportement sur la biodiversite."
+},
+{
+"id": 576,
+"domaine": "Biodiversite et ecosystemes",
+"sous": "1.2 - Erosion, gestion et preservation",
+"type": "EDD",
+"libelle": "Proposer des actions simples favorables a la preservation de la biodiversite en expliquant leur interet."
+},
+{
+"id": 577,
+"domaine": "Biodiversite et ecosystemes",
+"sous": "1.3 - Biodiversite et sante",
+"type": "EDD",
+"libelle": "Etre sensible aux incidences de son comportement sur son environnement et sa sante."
+},
+{
+"id": 578,
+"domaine": "Biodiversite et ecosystemes",
+"sous": "1.3 - Biodiversite et sante",
+"type": "EDD",
+"libelle": "Mettre en oeuvre et comprendre le sens de quelques ecogestes favorables a la biodiversite visant une meilleure sante des humains et des autres etres vivants."
+},
+{
+"id": 579,
+"domaine": "Alimentation",
+"sous": null,
+"type": "EDD",
+"libelle": "Comparer des modes de production agricole et les impacts sur l'ecosysteme : taille de l'exploitation, engins et intrants agricoles, techniques utilisees."
+},
+{
+"id": 580,
+"domaine": "Alimentation",
+"sous": null,
+"type": "EDD",
+"libelle": "Representer les relations alimentaires entre les organismes vivants, notamment en lien avec la production agricole."
+},
+{
+"id": 581,
+"domaine": "Alimentation",
+"sous": null,
+"type": "EDD",
+"libelle": "Pratiquer une demarche d'investigation visant a definir le regime alimentaire d'animaux."
+},
+{
+"id": 582,
+"domaine": "Alimentation",
+"sous": null,
+"type": "EDD",
+"libelle": "Pratiquer une demarche d'investigation visant a definir ce qu'est un equilibre alimentaire."
+},
+{
+"id": 583,
+"domaine": "Alimentation",
+"sous": null,
+"type": "EDD",
+"libelle": "Identifier les fruits et legumes de saison."
+},
+{
+"id": 584,
+"domaine": "Alimentation",
+"sous": null,
+"type": "EDD",
+"libelle": "Expliquer l'interet de consommer des aliments de saison et issus de circuits courts et de proximite."
+},
+{
+"id": 585,
+"domaine": "Alimentation",
+"sous": null,
+"type": "EDD",
+"libelle": "Expliquer l'importance et les moyens de reduire les dechets lies a la consommation alimentaire."
+},
+{
+"id": 586,
+"domaine": "Eau et changement climatique",
+"sous": null,
+"type": "EDD",
+"libelle": "Identifier et nommer differents reservoirs d'eau de son environnement (lac, riviere, ruisseau, glacier, etc.)."
+},
+{
+"id": 587,
+"domaine": "Eau et changement climatique",
+"sous": null,
+"type": "EDD",
+"libelle": "Decrire differents usages de l'eau au quotidien et mesurer son importance en tant que bien commun."
+},
+{
+"id": 588,
+"domaine": "Eau et changement climatique",
+"sous": null,
+"type": "EDD",
+"libelle": "Expliquer les incidences de son comportement sur la qualite et sur la disponibilite de l'eau."
+},
+{
+"id": 589,
+"domaine": "Eau et changement climatique",
+"sous": null,
+"type": "EDD",
+"libelle": "Imaginer des solutions pour reduire le gaspillage de l'eau a la maison."
+},
+{
+"id": 590,
+"domaine": "Eau et changement climatique",
+"sous": null,
+"type": "EDD",
+"libelle": "Participer a une action concrete de gestion raisonnee de l'eau a l'ecole."
+},
+{
+"id": 591,
+"domaine": "Gestion durable des ressources naturelles",
+"sous": null,
+"type": "EDD",
+"libelle": "Etre sensibilise aux incidences de ses consommations, par exemple consommation de papier, alimentation."
+},
+{
+"id": 592,
+"domaine": "Gestion durable des ressources naturelles",
+"sous": null,
+"type": "EDD",
+"libelle": "Identifier des liens entre l'alimentation, les besoins des etres humains et la gestion des ressources."
+},
+{
+"id": 593,
+"domaine": "Gestion durable des ressources naturelles",
+"sous": null,
+"type": "EDD",
+"libelle": "Avoir conscience de l'impact des actions individuelles sur la reduction des dechets."
+},
+{
+"id": 594,
+"domaine": "Gestion durable des ressources naturelles",
+"sous": null,
+"type": "EDD",
+"libelle": "Imaginer des solutions et mettre en oeuvre une action concrete pour reduire le gaspillage alimentaire, le gaspillage de papier, etc."
+},
+{
+"id": 595,
+"domaine": "Gestion durable des ressources naturelles",
+"sous": null,
+"type": "EDD",
+"libelle": "Comprendre le sens et l'interet de quelques ecogestes a appliquer a l'ecole concernant la gestion des dechets."
+},
+{
+"id": 596,
+"domaine": "Amenagement durable des territoires",
+"sous": null,
+"type": "EDD",
+"libelle": "Identifier et nommer quelques amenagements de son environnement immediat, de sa commune, en lien avec le developpement durable."
+},
+{
+"id": 597,
+"domaine": "Amenagement durable des territoires",
+"sous": null,
+"type": "EDD",
+"libelle": "Participer a une action d'amenagement durable proposee dans sa commune."
+},
+{
+"id": 598,
+"domaine": "Amenagement durable des territoires",
+"sous": null,
+"type": "EDD",
+"libelle": "Identifier les equipements et amenagements qui permettent de mieux s'adapter aux evenements climatiques extremes (pluie intense, canicule, etc.)."
+},
+{
+"id": 599,
+"domaine": "Amenagement durable des territoires",
+"sous": null,
+"type": "EDD",
+"libelle": "Comparer des paysages, des images de sa commune du passe et du present en faisant ressortir des evolutions en lien avec un ou des risques."
+},
+{
+"id": 600,
+"domaine": "Amenagement durable des territoires",
+"sous": null,
+"type": "EDD",
+"libelle": "Etre sensibilise aux incidences du choix de son mode de deplacement sur sa sante."
+},
+{
+"id": 601,
+"domaine": "Numerique",
+"sous": null,
+"type": "EDD",
+"libelle": "Pratiquer une premiere demarche d'investigation sur une question liee a un enjeu de developpement durable, et se rendre compte de l'interet des outils numeriques."
+},
+{
+"id": 602,
+"domaine": "Numerique",
+"sous": null,
+"type": "EDD",
+"libelle": "Etre sensibilise a l'impact du numerique sur l'environnement (utilisation de composants, d'electricite)."
+},
+{
+"id": 603,
+"domaine": "Numerique",
+"sous": null,
+"type": "EDD",
+"libelle": "Comprendre le sens et l'interet d'adopter quelques ecogestes concernant les usages du numerique (reparer, recycler) et les mettre en oeuvre."
+},
+{
+"id": 604,
+"domaine": "Francais",
+"sous": "Langage oral",
+"type": "disciplinaire",
+"libelle": "Conserver une attention soutenue lors de situations d'ecoute ou d'echanges et manifester, si besoin et a bon escient, son incomprehension."
+},
+{
+"id": 605,
+"domaine": "Francais",
+"sous": "Langage oral",
+"type": "disciplinaire",
+"libelle": "Dans les differentes situations de communication, produire des enonces clairs en tenant compte de l'objet du propos et des interlocuteurs."
+},
+{
+"id": 606,
+"domaine": "Francais",
+"sous": "Langage oral",
+"type": "disciplinaire",
+"libelle": "Pratiquer les formes de discours attendues -- notamment raconter, decrire, expliquer -- dans des situations ou les attentes sont explicites ; en particulier raconter seul un recit etudie en classe."
+},
+{
+"id": 607,
+"domaine": "Francais",
+"sous": "Langage oral",
+"type": "disciplinaire",
+"libelle": "Participer avec pertinence a un echange (questionner, repondre a une interpellation, exprimer un accord ou un desaccord, apporter un complement, etc.)."
+},
+{
+"id": 608,
+"domaine": "Francais",
+"sous": "Lecture",
+"type": "disciplinaire",
+"libelle": "Identifier des mots rapidement : decoder aisement des mots inconnus reguliers, reconnaitre des mots frequents et des mots irreguliers memorises."
+},
+{
+"id": 609,
+"domaine": "Francais",
+"sous": "Lecture",
+"type": "disciplinaire",
+"libelle": "Lire et comprendre des textes varies, adaptes a la maturite et a la culture scolaire des eleves."
+},
+{
+"id": 610,
+"domaine": "Francais",
+"sous": "Lecture",
+"type": "disciplinaire",
+"libelle": "Lire a voix haute avec fluidite, apres preparation, un texte d'une demi-page (1 400 a 1 500 signes) ; participer a une lecture dialoguee apres preparation."
+},
+{
+"id": 611,
+"domaine": "Francais",
+"sous": "Ecriture",
+"type": "disciplinaire",
+"libelle": "Copier ou transcrire, dans une ecriture lisible, un texte d'une dizaine de lignes en respectant la mise en page, la ponctuation, l'orthographe et en soignant la presentation."
+},
+{
+"id": 612,
+"domaine": "Francais",
+"sous": "Ecriture",
+"type": "disciplinaire",
+"libelle": "Rediger un texte d'environ une demi-page, coherent, organise, ponctue, pertinent par rapport a la visee et au destinataire."
+},
+{
+"id": 613,
+"domaine": "Francais",
+"sous": "Ecriture",
+"type": "disciplinaire",
+"libelle": "Ameliorer un texte, notamment son orthographe, en tenant compte d'indications."
+},
+{
+"id": 614,
+"domaine": "Francais",
+"sous": "Etude de la langue",
+"type": "disciplinaire",
+"libelle": "Orthographier les mots les plus frequents (notamment en situation scolaire) et les mots invariables memorises."
+},
+{
+"id": 615,
+"domaine": "Francais",
+"sous": "Etude de la langue",
+"type": "disciplinaire",
+"libelle": "Raisonner pour realiser les accords dans le groupe nominal d'une part (determinant, nom, adjectif), entre le verbe et son sujet d'autre part (cas simples)."
+},
+{
+"id": 616,
+"domaine": "Francais",
+"sous": "Etude de la langue",
+"type": "disciplinaire",
+"libelle": "Utiliser ses connaissances sur la langue pour mieux s'exprimer a l'oral, pour mieux comprendre des mots et des textes, pour ameliorer des textes ecrits."
+},
+{
+"id": 617,
+"domaine": "Arts plastiques",
+"sous": null,
+"type": "disciplinaire",
+"libelle": "Realiser et donner a voir, individuellement ou collectivement, des productions plastiques de natures diverses."
+},
+{
+"id": 618,
+"domaine": "Arts plastiques",
+"sous": null,
+"type": "disciplinaire",
+"libelle": "Proposer des reponses inventives dans un projet individuel ou collectif."
+},
+{
+"id": 619,
+"domaine": "Arts plastiques",
+"sous": null,
+"type": "disciplinaire",
+"libelle": "Cooperer dans un projet artistique."
+},
+{
+"id": 620,
+"domaine": "Arts plastiques",
+"sous": null,
+"type": "disciplinaire",
+"libelle": "S'exprimer sur sa production, celle de ses pairs, sur l'art."
+},
+{
+"id": 621,
+"domaine": "Arts plastiques",
+"sous": null,
+"type": "disciplinaire",
+"libelle": "Comparer quelques oeuvres d'art."
+},
+{
+"id": 622,
+"domaine": "Education musicale",
+"sous": null,
+"type": "disciplinaire",
+"libelle": "Experimenter sa voix parlee et chantee, explorer ses parametres, la mobiliser au benefice d'une reproduction expressive."
+},
+{
+"id": 623,
+"domaine": "Education musicale",
+"sous": null,
+"type": "disciplinaire",
+"libelle": "Connaitre et mettre en oeuvre les conditions d'une ecoute attentive et precise."
+},
+{
+"id": 624,
+"domaine": "Education musicale",
+"sous": null,
+"type": "disciplinaire",
+"libelle": "Imaginer des organisations simples ; creer des sons et maitriser leur succession."
+},
+{
+"id": 625,
+"domaine": "Education musicale",
+"sous": null,
+"type": "disciplinaire",
+"libelle": "Exprimer sa sensibilite et exercer son esprit critique tout en respectant les gouts et points de vue de chacun."
+},
+{
+"id": 626,
+"domaine": "EPS",
+"sous": "Performance",
+"type": "disciplinaire",
+"libelle": "Courir, sauter, lancer a des intensites et des durees variables dans des contextes adaptes."
+},
+{
+"id": 627,
+"domaine": "EPS",
+"sous": "Performance",
+"type": "disciplinaire",
+"libelle": "Savoir differencier : courir vite et courir longtemps / lancer loin et lancer precis / sauter haut et sauter loin."
+},
+{
+"id": 628,
+"domaine": "EPS",
+"sous": "Performance",
+"type": "disciplinaire",
+"libelle": "Accepter de viser une performance mesuree et de se confronter aux autres."
+},
+{
+"id": 629,
+"domaine": "EPS",
+"sous": "Performance",
+"type": "disciplinaire",
+"libelle": "Remplir quelques roles specifiques."
+},
+{
+"id": 630,
+"domaine": "EPS",
+"sous": "Environnements varies",
+"type": "disciplinaire",
+"libelle": "Realiser un parcours en adaptant ses deplacements a un environnement inhabituel. L'espace est amenage et securise."
+},
+{
+"id": 631,
+"domaine": "EPS",
+"sous": "Environnements varies",
+"type": "disciplinaire",
+"libelle": "Respecter les regles de securite qui s'appliquent."
+},
+{
+"id": 632,
+"domaine": "EPS",
+"sous": "Expression artistique",
+"type": "disciplinaire",
+"libelle": "Mobiliser le pouvoir expressif du corps, en reproduisant une sequence simple d'actions apprise ou en presentant une action inventee."
+},
+{
+"id": 633,
+"domaine": "EPS",
+"sous": "Expression artistique",
+"type": "disciplinaire",
+"libelle": "S'adapter au rythme, memoriser des pas, des figures, des elements et des enchainements pour realiser des actions individuelles et collectives."
+},
+{
+"id": 634,
+"domaine": "EPS",
+"sous": "Affrontement",
+"type": "disciplinaire",
+"libelle": "S'engager dans un affrontement individuel ou collectif en respectant les regles du jeu."
+},
+{
+"id": 635,
+"domaine": "EPS",
+"sous": "Affrontement",
+"type": "disciplinaire",
+"libelle": "Controler son engagement moteur et affectif pour reussir des actions simples."
+},
+{
+"id": 636,
+"domaine": "EPS",
+"sous": "Affrontement",
+"type": "disciplinaire",
+"libelle": "Connaitre le but du jeu."
+},
+{
+"id": 637,
+"domaine": "EPS",
+"sous": "Affrontement",
+"type": "disciplinaire",
+"libelle": "Reconnaitre ses partenaires et ses adversaires."
+},
+{
+"id": 638,
+"domaine": "EMC",
+"sous": "Respecter autrui",
+"type": "disciplinaire",
+"libelle": "Respecter autrui : accepter et respecter les differences ; respecter les engagements pris envers soi-meme et envers les autres ; adopter un comportement responsable par rapport a soi et a autrui ; savoir ecouter autrui."
+},
+{
+"id": 639,
+"domaine": "EMC",
+"sous": "Respecter autrui",
+"type": "disciplinaire",
+"libelle": "Identifier et partager des emotions, des sentiments dans des situations et a propos d'objets diversifies."
+},
+{
+"id": 640,
+"domaine": "EMC",
+"sous": "Valeurs de la Republique",
+"type": "disciplinaire",
+"libelle": "Respecter les regles de la vie collective."
+},
+{
+"id": 641,
+"domaine": "EMC",
+"sous": "Valeurs de la Republique",
+"type": "disciplinaire",
+"libelle": "Connaitre les valeurs, les principes et les symboles de la Republique francaise : le drapeau, l'hymne national, les monuments, la fete nationale."
+},
+{
+"id": 642,
+"domaine": "EMC",
+"sous": "Valeurs de la Republique",
+"type": "disciplinaire",
+"libelle": "Acceder a une premiere connaissance des cadres d'une societe democratique."
+},
+{
+"id": 643,
+"domaine": "EMC",
+"sous": "Culture civique",
+"type": "disciplinaire",
+"libelle": "Participer et prendre sa place dans un groupe."
+},
+{
+"id": 644,
+"domaine": "EMC",
+"sous": "Culture civique",
+"type": "disciplinaire",
+"libelle": "Distinguer son interet personnel de l'interet general."
+},
+{
+"id": 645,
+"domaine": "EMC",
+"sous": "Culture civique",
+"type": "disciplinaire",
+"libelle": "Ecouter autrui et produire un point de vue argumente."
+},
+{
+"id": 646,
+"domaine": "Questionner le monde",
+"sous": "Matiere",
+"type": "disciplinaire",
+"libelle": "Identifier les trois etats de la matiere et observer des changements d'etats."
+},
+{
+"id": 647,
+"domaine": "Questionner le monde",
+"sous": "Matiere",
+"type": "disciplinaire",
+"libelle": "Identifier un changement d'etat de l'eau dans un phenomene de la vie quotidienne."
+},
+{
+"id": 648,
+"domaine": "Questionner le monde",
+"sous": "Vivant",
+"type": "disciplinaire",
+"libelle": "Connaitre des caracteristiques du monde vivant, ses interactions, sa diversite."
+},
+{
+"id": 649,
+"domaine": "Questionner le monde",
+"sous": "Vivant",
+"type": "disciplinaire",
+"libelle": "Reconnaitre des comportements favorables a sa sante."
+},
+{
+"id": 650,
+"domaine": "Questionner le monde",
+"sous": "Objets techniques",
+"type": "disciplinaire",
+"libelle": "Comprendre la fonction et le fonctionnement d'objets fabriques."
+},
+{
+"id": 651,
+"domaine": "Questionner le monde",
+"sous": "Objets techniques",
+"type": "disciplinaire",
+"libelle": "Realiser quelques objets et circuits electriques simples, en respectant des regles elementaires de securite."
+},
+{
+"id": 652,
+"domaine": "Questionner le monde",
+"sous": "Objets techniques",
+"type": "disciplinaire",
+"libelle": "Commencer a s'approprier un environnement numerique."
+},
+{
+"id": 653,
+"domaine": "Questionner le monde",
+"sous": "Espace",
+"type": "disciplinaire",
+"libelle": "Se reperer dans l'espace et le representer."
+},
+{
+"id": 654,
+"domaine": "Questionner le monde",
+"sous": "Espace",
+"type": "disciplinaire",
+"libelle": "Situer un lieu sur une carte, sur un globe ou sur un ecran informatique."
+},
+{
+"id": 655,
+"domaine": "Questionner le monde",
+"sous": "Temps",
+"type": "disciplinaire",
+"libelle": "Se reperer dans le temps et mesurer des durees."
+},
+{
+"id": 656,
+"domaine": "Questionner le monde",
+"sous": "Temps",
+"type": "disciplinaire",
+"libelle": "Reperer et situer quelques evenements dans un temps long."
+},
+{
+"id": 657,
+"domaine": "Questionner le monde",
+"sous": "Organisations du monde",
+"type": "disciplinaire",
+"libelle": "Comparer quelques modes de vie des hommes et des femmes, et quelques representations du monde."
+},
+{
+"id": 658,
+"domaine": "Questionner le monde",
+"sous": "Organisations du monde",
+"type": "disciplinaire",
+"libelle": "Identifier quelques interactions elementaires entre mode de vie et environnement."
+},
+{
+"id": 659,
+"domaine": "Questionner le monde",
+"sous": "Organisations du monde",
+"type": "disciplinaire",
+"libelle": "Comprendre qu'un espace est organise."
+},
+{
+"id": 660,
+"domaine": "Questionner le monde",
+"sous": "Organisations du monde",
+"type": "disciplinaire",
+"libelle": "Identifier des paysages."
+},
+{
+"id": 661,
+"domaine": "Mathematiques",
+"sous": "Nombres et calculs",
+"type": "disciplinaire",
+"libelle": "Comprendre et utiliser des nombres entiers pour denombrrer, ordonner, reperer, comparer."
+},
+{
+"id": 662,
+"domaine": "Mathematiques",
+"sous": "Nombres et calculs",
+"type": "disciplinaire",
+"libelle": "Nommer, lire, ecrire, representer des nombres entiers."
+},
+{
+"id": 663,
+"domaine": "Mathematiques",
+"sous": "Nombres et calculs",
+"type": "disciplinaire",
+"libelle": "Resoudre des problemes en utilisant des nombres entiers et le calcul."
+},
+{
+"id": 664,
+"domaine": "Mathematiques",
+"sous": "Nombres et calculs",
+"type": "disciplinaire",
+"libelle": "Calculer avec des nombres entiers."
+},
+{
+"id": 665,
+"domaine": "Mathematiques",
+"sous": "Grandeurs et mesures",
+"type": "disciplinaire",
+"libelle": "Comparer, estimer, mesurer des longueurs, des masses, des contenances, des durees."
+},
+{
+"id": 666,
+"domaine": "Mathematiques",
+"sous": "Grandeurs et mesures",
+"type": "disciplinaire",
+"libelle": "Utiliser le lexique, les unites, les instruments de mesures specifiques de ces grandeurs."
+},
+{
+"id": 667,
+"domaine": "Mathematiques",
+"sous": "Grandeurs et mesures",
+"type": "disciplinaire",
+"libelle": "Resoudre des problemes impliquant des longueurs, des masses, des contenances, des durees, des prix."
+},
+{
+"id": 668,
+"domaine": "Mathematiques",
+"sous": "Espace et geometrie",
+"type": "disciplinaire",
+"libelle": "Se situer dans l'espace et decrire sa position ou celle d'un objet en utilisant des mots precis (devant, derriere, a gauche, a droite, etc.) ; suivre ou donner un itineraire simple en s'appuyant sur un plan ou un quadrillage."
+},
+{
+"id": 669,
+"domaine": "Mathematiques",
+"sous": "Espace et geometrie",
+"type": "disciplinaire",
+"libelle": "Reconnaitre, nommer, decrire, reproduire quelques solides."
+},
+{
+"id": 670,
+"domaine": "Mathematiques",
+"sous": "Espace et geometrie",
+"type": "disciplinaire",
+"libelle": "Reconnaitre, nommer, decrire, reproduire, construire quelques figures geometriques."
+},
+{
+"id": 671,
+"domaine": "Mathematiques",
+"sous": "Espace et geometrie",
+"type": "disciplinaire",
+"libelle": "Reconnaitre et utiliser les notions d'alignement, d'angle droit, d'egalite de longueurs, de milieu, de symetrie."
+}
+],
+"C3": [
+{
+"id": 672,
+"domaine": "Biodiversite et ecosystemes",
+"sous": "1.2 - Erosion, gestion et preservation",
+"type": "EDD",
+"libelle": "Identifier differents enjeux lies a la preservation de la biodiversite a l'echelle d'un territoire et des acteurs associes."
+},
+{
+"id": 673,
+"domaine": "Biodiversite et ecosystemes",
+"sous": "1.2 - Erosion, gestion et preservation",
+"type": "EDD",
+"libelle": "Participer a une action concrete collective ou individuelle de preservation de la biodiversite et envisager des actions qui depassent le cadre de l'ecole ou de l'etablissement."
+},
+{
+"id": 674,
+"domaine": "Biodiversite et ecosystemes",
+"sous": "1.2 - Erosion, gestion et preservation",
+"type": "EDD",
+"libelle": "Apprehender la biodiversite comme un bien commun."
+},
+{
+"id": 675,
+"domaine": "Biodiversite et ecosystemes",
+"sous": "1.3 - Biodiversite et sante",
+"type": "EDD",
+"libelle": "Distinguer une connaissance scientifique d'une opinion sur les comportements favorables a la sante humaine."
+},
+{
+"id": 676,
+"domaine": "Biodiversite et ecosystemes",
+"sous": "1.3 - Biodiversite et sante",
+"type": "EDD",
+"libelle": "Identifier les valeurs qui peuvent etre attribuees a la nature et a la sante des humains, des animaux et des ecosystemes."
+},
+{
+"id": 677,
+"domaine": "Biodiversite et ecosystemes",
+"sous": "1.3 - Biodiversite et sante",
+"type": "EDD",
+"libelle": "Faire un lien entre la consommation de produits locaux, de saison et issus d'une agriculture durable avec la sante des humains, des animaux et des ecosystemes."
+},
+{
+"id": 678,
+"domaine": "Alimentation",
+"sous": null,
+"type": "EDD",
+"libelle": "Reperer les acteurs et les specificites geographiques des productions agricoles."
+},
+{
+"id": 679,
+"domaine": "Alimentation",
+"sous": null,
+"type": "EDD",
+"libelle": "Relier la production alimentaire a quelques objectifs de developpement durable (par exemple, les objectifs 13 et 15)."
+},
+{
+"id": 680,
+"domaine": "Alimentation",
+"sous": null,
+"type": "EDD",
+"libelle": "Distinguer ce qui releve de la connaissance scientifique, de la croyance ou de la simple opinion en matiere d'alimentation et de sante."
+},
+{
+"id": 681,
+"domaine": "Alimentation",
+"sous": null,
+"type": "EDD",
+"libelle": "Proposer une solution concrete a l'echelle de l'ecole ou du college pour reduire le gaspillage alimentaire."
+},
+{
+"id": 682,
+"domaine": "Alimentation",
+"sous": null,
+"type": "EDD",
+"libelle": "Envisager des actions a l'echelle de la commune en lien avec les acteurs impliques dans la lutte contre le gaspillage alimentaire."
+},
+{
+"id": 683,
+"domaine": "Alimentation",
+"sous": null,
+"type": "EDD",
+"libelle": "Identifier et justifier les ecogestes pour une consommation alimentaire responsable (reduction des dechets, lutte contre le gaspillage, reduction des emissions de gaz a effet de serre, prise en compte du bien-etre animal, etc.)."
+},
+{
+"id": 684,
+"domaine": "Eau et changement climatique",
+"sous": "3.1 - Le cycle de l'eau",
+"type": "EDD",
+"libelle": "Representer le cycle de l'eau et expliquer son fonctionnement systemique."
+},
+{
+"id": 685,
+"domaine": "Eau et changement climatique",
+"sous": "3.1 - Le cycle de l'eau",
+"type": "EDD",
+"libelle": "Reperer des differences de climat et les mettre en lien avec le cycle de l'eau."
+},
+{
+"id": 686,
+"domaine": "Eau et changement climatique",
+"sous": "3.2 - Les usages de l'eau",
+"type": "EDD",
+"libelle": "Relier le cycle de l'eau avec les usages de l'eau par les societes humaines."
+},
+{
+"id": 687,
+"domaine": "Eau et changement climatique",
+"sous": "3.2 - Les usages de l'eau",
+"type": "EDD",
+"libelle": "Reperer des ecarts, a l'echelle mondiale, entre la disponibilite de l'eau et ses usages."
+},
+{
+"id": 688,
+"domaine": "Eau et changement climatique",
+"sous": "3.2 - Les usages de l'eau",
+"type": "EDD",
+"libelle": "Reperer et identifier des acteurs locaux impliques dans la gestion de la ressource en eau dans son environnement proche."
+},
+{
+"id": 689,
+"domaine": "Eau et changement climatique",
+"sous": "3.2 - Les usages de l'eau",
+"type": "EDD",
+"libelle": "Pratiquer une demarche d'investigation en lien avec la disponibilite ou la qualite des eaux locales."
+},
+{
+"id": 690,
+"domaine": "Eau et changement climatique",
+"sous": "3.2 - Les usages de l'eau",
+"type": "EDD",
+"libelle": "Reperer des conflits d'usages de l'eau et identifier les valeurs mises en jeu (solidarite, equite, justice)."
+},
+{
+"id": 691,
+"domaine": "Eau et changement climatique",
+"sous": "3.2 - Les usages de l'eau",
+"type": "EDD",
+"libelle": "Identifier l'eau comme un bien commun a preserver."
+},
+{
+"id": 692,
+"domaine": "Eau et changement climatique",
+"sous": "3.3 - Gestion durable de l'eau",
+"type": "EDD",
+"libelle": "Identifier des valeurs mises en jeu (solidarite, equite, justice) dans les questions de gestion et de partage de l'eau."
+},
+{
+"id": 693,
+"domaine": "Eau et changement climatique",
+"sous": "3.3 - Gestion durable de l'eau",
+"type": "EDD",
+"libelle": "Proposer des actions pour sensibiliser la population locale aux enjeux de l'eau en tant que bien commun, a preserver et a partager."
+},
+{
+"id": 694,
+"domaine": "Eau et changement climatique",
+"sous": "3.3 - Gestion durable de l'eau",
+"type": "EDD",
+"libelle": "Proposer des actions pour limiter les impacts des activites humaines sur l'eau qui depassent le cadre de l'ecole."
+},
+{
+"id": 695,
+"domaine": "Gestion durable des ressources naturelles",
+"sous": null,
+"type": "EDD",
+"libelle": "Pratiquer une demarche d'investigation pour comprendre les benefices d'une gestion raisonnee de ces ressources."
+},
+{
+"id": 696,
+"domaine": "Gestion durable des ressources naturelles",
+"sous": null,
+"type": "EDD",
+"libelle": "Reperer des complementarites et des mises en tension possibles entre des enjeux ethiques, environnementaux et sociaux lies a l'usage des ressources."
+},
+{
+"id": 697,
+"domaine": "Gestion durable des ressources naturelles",
+"sous": null,
+"type": "EDD",
+"libelle": "Identifier et justifier des ecogestes en lien avec l'usage des ressources."
+},
+{
+"id": 698,
+"domaine": "Gestion durable des ressources naturelles",
+"sous": null,
+"type": "EDD",
+"libelle": "Participer a une action collective concrete pour une consommation raisonnee et un partage ethique des ressources."
+},
+{
+"id": 699,
+"domaine": "Amenagement durable des territoires",
+"sous": null,
+"type": "EDD",
+"libelle": "Identifier le role de l'urbanisation dans le changement climatique (chauffage, transports, artificialisation des sols) et dans la pollution de l'air."
+},
+{
+"id": 700,
+"domaine": "Amenagement durable des territoires",
+"sous": null,
+"type": "EDD",
+"libelle": "Identifier, en milieu urbain, les actions qui peuvent etre mises en place face au changement climatique (strategies d'attenuation et d'adaptation) d'une part, et pour reduire la pollution de l'air d'autre part."
+},
+{
+"id": 701,
+"domaine": "Amenagement durable des territoires",
+"sous": null,
+"type": "EDD",
+"libelle": "Relier la question de l'habiter en ville a differents objectifs de developpement durable."
+},
+{
+"id": 702,
+"domaine": "Amenagement durable des territoires",
+"sous": null,
+"type": "EDD",
+"libelle": "Representer des possibles pour la ville de demain par la realisation de maquettes, schemas ou dessins."
+},
+{
+"id": 703,
+"domaine": "Amenagement durable des territoires",
+"sous": null,
+"type": "EDD",
+"libelle": "Expliquer la vulnerabilite des littoraux en lien avec le changement climatique."
+},
+{
+"id": 704,
+"domaine": "Amenagement durable des territoires",
+"sous": null,
+"type": "EDD",
+"libelle": "Participer a une action concrete de transformation ou preservation de son environnement proche pour reduire les risques."
+},
+{
+"id": 705,
+"domaine": "Amenagement durable des territoires",
+"sous": null,
+"type": "EDD",
+"libelle": "Differencier des choix possibles de moyens de deplacement en fonction de leur impact sur la sante et sur l'environnement."
+},
+{
+"id": 706,
+"domaine": "Amenagement durable des territoires",
+"sous": null,
+"type": "EDD",
+"libelle": "Identifier et justifier le choix d'un moyen de transport durable dans une situation donnee."
+},
+{
+"id": 707,
+"domaine": "Numerique",
+"sous": null,
+"type": "EDD",
+"libelle": "Participer a un diagnostic de son lieu de vie avec des outils numeriques, en caracteriser les specificites au regard des ODD et ainsi reperer les principaux enjeux de transition ecologique."
+},
+{
+"id": 708,
+"domaine": "Numerique",
+"sous": null,
+"type": "EDD",
+"libelle": "Estimer son empreinte carbone en utilisant un outil de simulation en ligne dans une perspective d'education au choix."
+},
+{
+"id": 709,
+"domaine": "Numerique",
+"sous": null,
+"type": "EDD",
+"libelle": "Pratiquer une demarche d'investigation sur un enjeu de developpement durable en s'appuyant sur Internet, distinguer les connaissances des opinions et justifier son point de vue a l'aide des informations collectees."
+},
+{
+"id": 710,
+"domaine": "Numerique",
+"sous": null,
+"type": "EDD",
+"libelle": "Identifier des enjeux de citoyennete et de sante lies aux usages du numerique."
+},
+{
+"id": 711,
+"domaine": "Numerique",
+"sous": null,
+"type": "EDD",
+"libelle": "Pratiquer une demarche d'investigation pour estimer l'empreinte carbone de quelques objets numeriques en utilisant des simulateurs et convertisseurs numeriques fiables."
+},
+{
+"id": 712,
+"domaine": "Numerique",
+"sous": null,
+"type": "EDD",
+"libelle": "Reperer des outils numeriques de simulation pouvant servir d'aide a la decision en termes de comportements ecoresponsables, afin de reduire les incidences environnementales de ses gestes."
+},
+{
+"id": 713,
+"domaine": "Numerique",
+"sous": null,
+"type": "EDD",
+"libelle": "Envisager des actions et s'engager dans le cadre d'un evenement visant a promouvoir des usages du numerique ecoresponsables et citoyens."
+},
+{
+"id": 714,
+"domaine": "Francais",
+"sous": "Langage oral",
+"type": "disciplinaire",
+"libelle": "Ecouter un recit et manifester sa comprehension en repondant a des questions sans se reporter au texte."
+},
+{
+"id": 715,
+"domaine": "Francais",
+"sous": "Langage oral",
+"type": "disciplinaire",
+"libelle": "Dire de memoire un texte a haute voix."
+},
+{
+"id": 716,
+"domaine": "Francais",
+"sous": "Langage oral",
+"type": "disciplinaire",
+"libelle": "Realiser une courte presentation orale en prenant appui sur des notes ou sur diaporama ou autre outil (numerique par exemple)."
+},
+{
+"id": 717,
+"domaine": "Francais",
+"sous": "Langage oral",
+"type": "disciplinaire",
+"libelle": "Participer de facon constructive aux echanges avec d'autres eleves dans un groupe pour confronter des reactions ou des points de vue."
+},
+{
+"id": 718,
+"domaine": "Francais",
+"sous": "Lecture",
+"type": "disciplinaire",
+"libelle": "Lire, comprendre et interpreter un texte litteraire adapte a son age et reagir a sa lecture."
+},
+{
+"id": 719,
+"domaine": "Francais",
+"sous": "Lecture",
+"type": "disciplinaire",
+"libelle": "Lire et comprendre des textes et des documents (textes, tableaux, graphiques, schemas, diagrammes, images) pour apprendre dans les differentes disciplines."
+},
+{
+"id": 720,
+"domaine": "Francais",
+"sous": "Ecriture",
+"type": "disciplinaire",
+"libelle": "Ecrire un texte d'une a deux pages, adapte a son destinataire."
+},
+{
+"id": 721,
+"domaine": "Francais",
+"sous": "Ecriture",
+"type": "disciplinaire",
+"libelle": "Apres revision, obtenir un texte organise et coherent, a la graphie lisible et respectant les regularites orthographiques etudiees au cours du cycle."
+},
+{
+"id": 722,
+"domaine": "Francais",
+"sous": "Etude de la langue",
+"type": "disciplinaire",
+"libelle": "En redaction de textes dans des contextes varies, maitriser les accords dans le groupe nominal (determinant, nom, adjectif), entre le verbe et son sujet dans des cas simples ainsi que l'accord de l'attribut avec le sujet."
+},
+{
+"id": 723,
+"domaine": "Francais",
+"sous": "Etude de la langue",
+"type": "disciplinaire",
+"libelle": "Raisonner pour analyser le sens des mots en contexte et en prenant appui sur la morphologie."
+},
+{
+"id": 724,
+"domaine": "Francais",
+"sous": "Etude de la langue",
+"type": "disciplinaire",
+"libelle": "Etre capable de reperer les principaux constituants d'une phrase simple et complexe."
+},
+{
+"id": 725,
+"domaine": "Education musicale",
+"sous": null,
+"type": "disciplinaire",
+"libelle": "Identifier, choisir et mobiliser les techniques vocales et corporelles au service du sens et de l'expression."
+},
+{
+"id": 726,
+"domaine": "Education musicale",
+"sous": null,
+"type": "disciplinaire",
+"libelle": "Mettre en lien des caracteristiques musicales d'oeuvres differentes, les nommer et les presenter en lien avec d'autres savoirs construits par les enseignements."
+},
+{
+"id": 727,
+"domaine": "Education musicale",
+"sous": null,
+"type": "disciplinaire",
+"libelle": "Explorer les sons de la voix, de l'environnement immediat et de la nature, imaginer des utilisations musicales, creer des organisations dans le temps d'un ensemble de sons selectionnes."
+},
+{
+"id": 728,
+"domaine": "Education musicale",
+"sous": null,
+"type": "disciplinaire",
+"libelle": "Developper sa sensibilite, son esprit critique et s'enrichir de la diversite des gouts personnels et des esthetiques."
+},
+{
+"id": 729,
+"domaine": "Histoire des arts",
+"sous": null,
+"type": "disciplinaire",
+"libelle": "Decrire une oeuvre en identifiant ses principales caracteristiques techniques et formelles a l'aide d'un lexique simple et adapte."
+},
+{
+"id": 730,
+"domaine": "Histoire des arts",
+"sous": null,
+"type": "disciplinaire",
+"libelle": "Emettre une proposition argumentee, fondee sur quelques grandes caracteristiques d'une oeuvre, pour situer celle-ci dans une periode et une aire geographique, au risque de l'erreur."
+},
+{
+"id": 731,
+"domaine": "Histoire des arts",
+"sous": null,
+"type": "disciplinaire",
+"libelle": "Exprimer un ressenti et un avis devant une oeuvre, etayes a l'aide d'une premiere analyse."
+},
+{
+"id": 732,
+"domaine": "Histoire des arts",
+"sous": null,
+"type": "disciplinaire",
+"libelle": "Se reperer dans un musee ou un centre d'art, adapter son comportement au lieu et identifier la fonction de ses principaux acteurs."
+},
+{
+"id": 733,
+"domaine": "Histoire des arts",
+"sous": null,
+"type": "disciplinaire",
+"libelle": "Identifier la marque des arts du passe et du present dans son environnement."
+},
+{
+"id": 734,
+"domaine": "EPS",
+"sous": "Performance",
+"type": "disciplinaire",
+"libelle": "Realiser des efforts et enchainer plusieurs actions motrices dans differentes familles pour aller plus vite, plus longtemps, plus haut, plus loin."
+},
+{
+"id": 735,
+"domaine": "EPS",
+"sous": "Performance",
+"type": "disciplinaire",
+"libelle": "Combiner une course, un saut, un lancer pour faire la meilleure performance cumulee."
+},
+{
+"id": 736,
+"domaine": "EPS",
+"sous": "Performance",
+"type": "disciplinaire",
+"libelle": "Mesurer et quantifier les performances, les enregistrer, les comparer, les classer, les traduire en representations graphiques."
+},
+{
+"id": 737,
+"domaine": "EPS",
+"sous": "Performance",
+"type": "disciplinaire",
+"libelle": "Assumer les roles de chronometreur et d'observateur."
+},
+{
+"id": 738,
+"domaine": "EPS",
+"sous": "Environnements varies",
+"type": "disciplinaire",
+"libelle": "Realiser, seul ou a plusieurs, un parcours dans plusieurs environnements inhabituels, en milieu naturel amenage ou artificiel."
+},
+{
+"id": 739,
+"domaine": "EPS",
+"sous": "Environnements varies",
+"type": "disciplinaire",
+"libelle": "Connaitre et respecter les regles de securite qui s'appliquent a chaque environnement."
+},
+{
+"id": 740,
+"domaine": "EPS",
+"sous": "Environnements varies",
+"type": "disciplinaire",
+"libelle": "Identifier la personne responsable a alerter ou la procedure en cas de probleme."
+},
+{
+"id": 741,
+"domaine": "EPS",
+"sous": "Expression artistique",
+"type": "disciplinaire",
+"libelle": "Realiser en petits groupes deux sequences : une a visee acrobatique destinee a etre jugee, une autre a visee artistique destinee a etre appreciee et a emouvoir."
+},
+{
+"id": 742,
+"domaine": "EPS",
+"sous": "Expression artistique",
+"type": "disciplinaire",
+"libelle": "Savoir filmer une prestation pour la revoir et la faire evoluer."
+},
+{
+"id": 743,
+"domaine": "EPS",
+"sous": "Expression artistique",
+"type": "disciplinaire",
+"libelle": "Respecter les prestations des autres et accepter de se produire devant les autres."
+},
+{
+"id": 744,
+"domaine": "EPS",
+"sous": "Affrontement",
+"type": "disciplinaire",
+"libelle": "S'organiser tactiquement pour gagner le duel ou le match en identifiant les situations favorables de marque."
+},
+{
+"id": 745,
+"domaine": "EPS",
+"sous": "Affrontement",
+"type": "disciplinaire",
+"libelle": "Maintenir un engagement moteur efficace sur tout le temps de jeu prevu."
+},
+{
+"id": 746,
+"domaine": "EPS",
+"sous": "Affrontement",
+"type": "disciplinaire",
+"libelle": "Respecter les partenaires, les adversaires et l'arbitre."
+},
+{
+"id": 747,
+"domaine": "EPS",
+"sous": "Affrontement",
+"type": "disciplinaire",
+"libelle": "Assurer differents roles sociaux (joueur, arbitre, observateur) inherents a l'activite et a l'organisation de la classe."
+},
+{
+"id": 748,
+"domaine": "EPS",
+"sous": "Affrontement",
+"type": "disciplinaire",
+"libelle": "Accepter le resultat de la rencontre et etre capable de le commenter."
+},
+{
+"id": 749,
+"domaine": "EMC",
+"sous": "Respecter autrui",
+"type": "disciplinaire",
+"libelle": "Respecter autrui : accepter et respecter les differences dans son rapport a l'alterite ; avoir conscience de sa responsabilite individuelle ; adopter une attitude et un langage adaptes dans le rapport aux autres ; tenir compte du point de vue des autres."
+},
+{
+"id": 750,
+"domaine": "EMC",
+"sous": "Respecter autrui",
+"type": "disciplinaire",
+"libelle": "Partager et reguler des emotions, des sentiments dans des situations et a propos d'objets diversifies, mobiliser le vocabulaire adapte a leur expression."
+},
+{
+"id": 751,
+"domaine": "EMC",
+"sous": "Valeurs de la Republique",
+"type": "disciplinaire",
+"libelle": "Comprendre les notions de droits, de devoirs et de regles, pour les appliquer et les accepter."
+},
+{
+"id": 752,
+"domaine": "EMC",
+"sous": "Valeurs de la Republique",
+"type": "disciplinaire",
+"libelle": "Connaitre les valeurs, les principes et les symboles de la Republique francaise, de l'Union europeenne et des societes democratiques."
+},
+{
+"id": 753,
+"domaine": "EMC",
+"sous": "Valeurs de la Republique",
+"type": "disciplinaire",
+"libelle": "Identifier et connaitre les cadres d'une societe democratique."
+},
+{
+"id": 754,
+"domaine": "EMC",
+"sous": "Culture civique",
+"type": "disciplinaire",
+"libelle": "Se positionner comme membre de la collectivite."
+},
+{
+"id": 755,
+"domaine": "EMC",
+"sous": "Culture civique",
+"type": "disciplinaire",
+"libelle": "Prendre en charge des aspects de la vie collective et de l'environnement et developper une conscience civique, y compris dans sa dimension ecologique."
+},
+{
+"id": 756,
+"domaine": "EMC",
+"sous": "Culture civique",
+"type": "disciplinaire",
+"libelle": "Exercer une aptitude a la reflexion critique pour construire son jugement."
+},
+{
+"id": 757,
+"domaine": "EMC",
+"sous": "Culture civique",
+"type": "disciplinaire",
+"libelle": "Ecouter autrui et justifier un point de vue au cours d'une conversation, d'un debat ou d'un dialogue."
+},
+{
+"id": 758,
+"domaine": "Arts plastiques",
+"sous": null,
+"type": "disciplinaire",
+"libelle": "Realiser des productions plastiques en deux et trois dimensions en mobilisant des outils, des materiaux et des gestes varies au service d'une intention."
+},
+{
+"id": 759,
+"domaine": "Arts plastiques",
+"sous": null,
+"type": "disciplinaire",
+"libelle": "Justifier ses choix plastiques et rendre compte, a l'oral ou a l'ecrit, du cheminement qui conduit de l'intention a la realisation."
+},
+{
+"id": 760,
+"domaine": "Arts plastiques",
+"sous": null,
+"type": "disciplinaire",
+"libelle": "Decrire et interroger ses propres productions, celles de ses pairs et des oeuvres d'artistes a l'aide d'un vocabulaire specifique adapte."
+},
+{
+"id": 761,
+"domaine": "Arts plastiques",
+"sous": null,
+"type": "disciplinaire",
+"libelle": "Identifier quelques caracteristiques (techniques, formelles, culturelles) qui inscrivent une oeuvre dans une aire geographique ou un temps historique."
+},
+{
+"id": 762,
+"domaine": "Arts plastiques",
+"sous": null,
+"type": "disciplinaire",
+"libelle": "Mettre en oeuvre un projet artistique individuel ou collectif en prenant en compte les conditions de presentation de la production."
+},
+{
+"id": 763,
+"domaine": "Histoire-Geographie",
+"sous": "Competences transversales",
+"type": "disciplinaire",
+"libelle": "Se reperer dans le temps en situant des evenements et des periodes sur une frise chronologique, en utilisant un vocabulaire approprie (anteriorite, simultaneite, duree, rupture)."
+},
+{
+"id": 764,
+"domaine": "Histoire-Geographie",
+"sous": "Competences transversales",
+"type": "disciplinaire",
+"libelle": "Se reperer dans l'espace en localisant et decrivant des lieux et des territoires a differentes echelles a l'aide de cartes et de planispheres."
+},
+{
+"id": 765,
+"domaine": "Histoire-Geographie",
+"sous": "Competences transversales",
+"type": "disciplinaire",
+"libelle": "Extraire des informations pertinentes d'un document (texte, image, carte, graphique) et identifier la nature et le point de vue de ce document."
+},
+{
+"id": 766,
+"domaine": "Histoire-Geographie",
+"sous": "Competences transversales",
+"type": "disciplinaire",
+"libelle": "Raconter ou decrire un fait historique, un espace ou un phenomene geographique en utilisant un lexique disciplinaire approprie."
+},
+{
+"id": 767,
+"domaine": "Histoire-Geographie",
+"sous": "Competences transversales",
+"type": "disciplinaire",
+"libelle": "Realiser ou completer des productions graphiques (croquis, frise, carte simple)."
+},
+{
+"id": 768,
+"domaine": "Histoire-Geographie",
+"sous": "Histoire",
+"type": "disciplinaire",
+"libelle": "Identifier les grandes periodes de l'histoire etudiees (Prehistoire, Antiquite, Moyen Age, Temps modernes, periode contemporaine) et les situer dans le temps."
+},
+{
+"id": 769,
+"domaine": "Histoire-Geographie",
+"sous": "Histoire",
+"type": "disciplinaire",
+"libelle": "Decrire quelques caracteristiques d'une societe a une epoque donnee (modes de vie, organisation sociale, pouvoirs, croyances) en s'appuyant sur des exemples concrets."
+},
+{
+"id": 770,
+"domaine": "Histoire-Geographie",
+"sous": "Histoire",
+"type": "disciplinaire",
+"libelle": "Identifier quelques grandes ruptures historiques et quelques figures ou evenements marquants du passe."
+},
+{
+"id": 771,
+"domaine": "Histoire-Geographie",
+"sous": "Geographie",
+"type": "disciplinaire",
+"libelle": "Decrire et expliquer comment des groupes humains habitent un espace (ville, campagne, espace a contraintes) en identifiant les principales fonctions de cet espace."
+},
+{
+"id": 772,
+"domaine": "Histoire-Geographie",
+"sous": "Geographie",
+"type": "disciplinaire",
+"libelle": "Identifier quelques grandes inegalites entre espaces et en expliquer simplement les causes."
+},
+{
+"id": 773,
+"domaine": "Histoire-Geographie",
+"sous": "Geographie",
+"type": "disciplinaire",
+"libelle": "Reconnaitre des paysages varies et les relier a leurs caracteristiques geographiques et humaines."
+},
+{
+"id": 774,
+"domaine": "Sciences et technologie",
+"sous": "La matiere",
+"type": "disciplinaire",
+"libelle": "Decrire un echantillon de matiere a l'aide du vocabulaire scientifique et des grandeurs physiques : masse, volume."
+},
+{
+"id": 775,
+"domaine": "Sciences et technologie",
+"sous": "La matiere",
+"type": "disciplinaire",
+"libelle": "Caracteriser la diversite de la matiere et de ses transformations a l'echelle macroscopique."
+},
+{
+"id": 776,
+"domaine": "Sciences et technologie",
+"sous": "La matiere",
+"type": "disciplinaire",
+"libelle": "Utiliser les proprietes physiques des materiaux pour les classer, notamment a des fins de tri."
+},
+{
+"id": 777,
+"domaine": "Sciences et technologie",
+"sous": "Le mouvement",
+"type": "disciplinaire",
+"libelle": "Decrire un mouvement en precisisant le point de vue (referentiel)."
+},
+{
+"id": 778,
+"domaine": "Sciences et technologie",
+"sous": "Le mouvement",
+"type": "disciplinaire",
+"libelle": "Caracteriser un mouvement par des mesures."
+},
+{
+"id": 779,
+"domaine": "Sciences et technologie",
+"sous": "Energie",
+"type": "disciplinaire",
+"libelle": "Identifier les formes d'energie mises en jeu dans un dispositif de conversion d'energie."
+},
+{
+"id": 780,
+"domaine": "Sciences et technologie",
+"sous": "Energie",
+"type": "disciplinaire",
+"libelle": "Rechercher et exploiter des informations relatives aux ressources en energie et a leur utilisation en exercant son esprit critique."
+},
+{
+"id": 781,
+"domaine": "Sciences et technologie",
+"sous": "Signal et information",
+"type": "disciplinaire",
+"libelle": "Interpreter la formation d'ombres, en particulier dans le contexte du systeme Soleil-Terre-Lune."
+},
+{
+"id": 782,
+"domaine": "Sciences et technologie",
+"sous": "Signal et information",
+"type": "disciplinaire",
+"libelle": "Mettre en oeuvre des circuits electriques a une boucle en respectant des consignes de securite."
+},
+{
+"id": 783,
+"domaine": "Sciences et technologie",
+"sous": "Signal et information",
+"type": "disciplinaire",
+"libelle": "Identifier des signaux de natures differentes et citer des applications dans lesquelles un signal permet de transmettre une information."
+},
+{
+"id": 784,
+"domaine": "Sciences et technologie",
+"sous": "Biodiversite et classification",
+"type": "disciplinaire",
+"libelle": "Caracteriser la richesse, l'unite et la diversite actuelle et passee du vivant."
+},
+{
+"id": 785,
+"domaine": "Sciences et technologie",
+"sous": "Biodiversite et classification",
+"type": "disciplinaire",
+"libelle": "Classer les organismes et etablir les liens de parente."
+},
+{
+"id": 786,
+"domaine": "Sciences et technologie",
+"sous": "Alimentation humaine",
+"type": "disciplinaire",
+"libelle": "Expliquer le role des aliments pour le fonctionnement de l'organisme."
+},
+{
+"id": 787,
+"domaine": "Sciences et technologie",
+"sous": "Alimentation humaine",
+"type": "disciplinaire",
+"libelle": "Identifier les principes des technologies mises en oeuvre pour transformer et conserver les aliments."
+},
+{
+"id": 788,
+"domaine": "Sciences et technologie",
+"sous": "Cycle de vie et reproduction",
+"type": "disciplinaire",
+"libelle": "Decrire le cycle de vie d'une plante a fleurs et celui d'un animal."
+},
+{
+"id": 789,
+"domaine": "Sciences et technologie",
+"sous": "Cycle de vie et reproduction",
+"type": "disciplinaire",
+"libelle": "Decrire les changements pubertaires chez les etres humains associes a la capacite de se reproduire."
+},
+{
+"id": 790,
+"domaine": "Sciences et technologie",
+"sous": "Cycle de vie et reproduction",
+"type": "disciplinaire",
+"libelle": "Identifier la dimension biologique de la sexualite humaine et la distinguer de ses autres dimensions (psycho-emotionnelle, juridique et sociale)."
+},
+{
+"id": 791,
+"domaine": "Sciences et technologie",
+"sous": "Objets techniques",
+"type": "disciplinaire",
+"libelle": "Identifier un besoin exprime par la societe et lui associer des objets techniques permettant d'y repondre."
+},
+{
+"id": 792,
+"domaine": "Sciences et technologie",
+"sous": "Objets techniques",
+"type": "disciplinaire",
+"libelle": "Distinguer un objet technique d'un objet naturel."
+},
+{
+"id": 793,
+"domaine": "Sciences et technologie",
+"sous": "Objets techniques",
+"type": "disciplinaire",
+"libelle": "Reperer les evolutions des objets techniques en fonction de leur contexte d'utilisation."
+},
+{
+"id": 794,
+"domaine": "Sciences et technologie",
+"sous": "Objets techniques",
+"type": "disciplinaire",
+"libelle": "Citer quelques exemples d'objets techniques concus pour repondre a un besoin specifique et ayant ete detournes de leur usage initial."
+},
+{
+"id": 795,
+"domaine": "Sciences et technologie",
+"sous": "Objets techniques",
+"type": "disciplinaire",
+"libelle": "Distinguer besoins, fonctions techniques et solutions technologiques."
+},
+{
+"id": 796,
+"domaine": "Sciences et technologie",
+"sous": "Objets techniques",
+"type": "disciplinaire",
+"libelle": "Decrire un objet technique par un schema (representation du fonctionnement de l'objet) et un croquis (ce que l'on observe)."
+},
+{
+"id": 797,
+"domaine": "Sciences et technologie",
+"sous": "Objets techniques",
+"type": "disciplinaire",
+"libelle": "Decrire et pratiquer la demarche technologique dans le cadre d'un projet."
+},
+{
+"id": 798,
+"domaine": "Sciences et technologie",
+"sous": "Objets techniques",
+"type": "disciplinaire",
+"libelle": "Participer a un travail collectif."
+},
+{
+"id": 799,
+"domaine": "Sciences et technologie",
+"sous": "Objets techniques",
+"type": "disciplinaire",
+"libelle": "Identifier les liens entre des choix de conception et leurs effets sur les etapes du cycle de vie d'un objet technique."
+},
+{
+"id": 800,
+"domaine": "Sciences et technologie",
+"sous": "Programmation",
+"type": "disciplinaire",
+"libelle": "Reperer la chaine d'information et la chaine d'action d'un objet programmable."
+},
+{
+"id": 801,
+"domaine": "Sciences et technologie",
+"sous": "Programmation",
+"type": "disciplinaire",
+"libelle": "Programmer un objet technique pour obtenir un comportement attendu."
+},
+{
+"id": 802,
+"domaine": "Sciences et technologie",
+"sous": "La Terre et ses activites",
+"type": "disciplinaire",
+"libelle": "Identifier l'activite de la planete Terre et ses consequences."
+},
+{
+"id": 803,
+"domaine": "Sciences et technologie",
+"sous": "La Terre et ses activites",
+"type": "disciplinaire",
+"libelle": "Decrire les conditions de la vie terrestre."
+},
+{
+"id": 804,
+"domaine": "Sciences et technologie",
+"sous": "La Terre et ses activites",
+"type": "disciplinaire",
+"libelle": "Differencier la meteorologie du climat."
+},
+{
+"id": 805,
+"domaine": "Sciences et technologie",
+"sous": "La Terre et ses activites",
+"type": "disciplinaire",
+"libelle": "Construire une argumentation scientifique pour expliquer le rechauffement climatique actuel."
+},
+{
+"id": 806,
+"domaine": "Sciences et technologie",
+"sous": "Ecosystemes",
+"type": "disciplinaire",
+"libelle": "Decrire un ecosysteme et caracteriser les interactions qui s'y deroulent."
+},
+{
+"id": 807,
+"domaine": "Sciences et technologie",
+"sous": "Ecosystemes",
+"type": "disciplinaire",
+"libelle": "Mettre en evidence la place et l'interdependance de differents etres vivants dans un reseau trophique."
+},
+{
+"id": 808,
+"domaine": "Sciences et technologie",
+"sous": "Ecosystemes",
+"type": "disciplinaire",
+"libelle": "Caracteriser les consequences d'une action humaine sur un ecosysteme."
+},
+{
+"id": 809,
+"domaine": "Mathematiques",
+"sous": "Nombres et calculs",
+"type": "disciplinaire",
+"libelle": "Utiliser et representer les grands nombres entiers, des fractions simples, les nombres decimaux."
+},
+{
+"id": 810,
+"domaine": "Mathematiques",
+"sous": "Nombres et calculs",
+"type": "disciplinaire",
+"libelle": "Calculer avec des nombres entiers et des nombres decimaux."
+},
+{
+"id": 811,
+"domaine": "Mathematiques",
+"sous": "Nombres et calculs",
+"type": "disciplinaire",
+"libelle": "Resoudre des problemes en utilisant des fractions simples, les nombres decimaux et le calcul."
+},
+{
+"id": 812,
+"domaine": "Mathematiques",
+"sous": "Grandeurs et mesures",
+"type": "disciplinaire",
+"libelle": "Comparer, estimer, mesurer des grandeurs geometriques avec des nombres entiers et des nombres decimaux : longueur (perimetre), aire, volume, angle."
+},
+{
+"id": 813,
+"domaine": "Mathematiques",
+"sous": "Grandeurs et mesures",
+"type": "disciplinaire",
+"libelle": "Utiliser le lexique, les unites, les instruments de mesures specifiques de ces grandeurs."
+},
+{
+"id": 814,
+"domaine": "Mathematiques",
+"sous": "Grandeurs et mesures",
+"type": "disciplinaire",
+"libelle": "Resoudre des problemes impliquant des grandeurs (geometriques, physiques, economiques) en utilisant des nombres entiers et des nombres decimaux."
+},
+{
+"id": 815,
+"domaine": "Mathematiques",
+"sous": "Espace et geometrie",
+"type": "disciplinaire",
+"libelle": "(Se) reperer et (se) deplacer dans l'espace en utilisant ou en elaborant des representations."
+},
+{
+"id": 816,
+"domaine": "Mathematiques",
+"sous": "Espace et geometrie",
+"type": "disciplinaire",
+"libelle": "Reconnaitre, nommer, decrire, reproduire, representer, construire des figures et solides usuels."
+},
+{
+"id": 817,
+"domaine": "Mathematiques",
+"sous": "Espace et geometrie",
+"type": "disciplinaire",
+"libelle": "Reconnaitre et utiliser quelques relations geometriques (notions d'alignement, d'appartenance, de perpendicularite, de parallelisme, d'egalite de longueurs, d'egalite d'angle, de distance entre deux points, de symetrie, d'agrandissement et de reduction)."
+}
+]
+}

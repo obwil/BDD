@@ -1,0 +1,1018 @@
+ID: 1459
+NOM: Analyse des données climatiques et effet de serre
+FICHIER: C:\Users\moina\Dropbox\Animation\Activités v2\Analyse des données climatiques et effet de serre\_DESC_Analyse des données climatiques et effet de serre.pdf (7 page(s), 30349 caractères extraits)
+SCAN_A_LIRE_VISUELLEMENT: non
+DESCRIPTION_BASE (tronquée, à ne pas utiliser pour classer): Séquence en trois parties sur le changement climatique : analyse graphique des données de CO₂ mesurées à Mauna Loa de 1958 à 2016, lecture de transcriptions d'interviews scientifiques sur le réchauffement climatique, et calcul de la quantité de CO₂ produite par le ménage à partir d'une facture d'éle
+ANCIEN (comparaison seulement): lieu=None ; mois=1,2,3,4,5,6,7,8,9,10,11,12 ; cycles=C3
+AUTRES FICHIERS DU DOSSIER: 
+===== TEXTE INTÉGRAL DE LA FICHE =====
+363
+The Global Climate
+© Sustainable Forestry Initiative Inc.
+Levels 
+Grades 6-8
+Subjects 
+Science, Math, Social Studies, 
+Language Arts
+Concepts
+n Our increasing knowledge of 
+the Earth’s ecosystems influ-
+ences strategies used for 
+resource management and 
+environmental stewardship. 
+(5.5)
+n When the Earth is studied 
+as an interacting ecological 
+system, every action, regard-
+less of its scale, affects the 
+biosphere in some way. (4.3)
+n International cooperation 
+directed toward conserving 
+resources and protecting 
+environmental quality is 
+beneficial to human health 
+and the well-being of other 
+life forms. (2.6)
+Skills
+Analyzing, Determining 
+Cause and Effects, Identifying 
+Relationships and Patterns
+Higher Order Thinking, Paired/
+Cooperative Learning, Realia/
+Hands-on Learning
+Technology Connections 
+Internet Resources, Graphics 
+Software
+Materials
+Copies of student pages for 
+each student, graph paper, 
+colored pencils, copy of an 
+electric bill (optional)
+Time Considerations
+Two to three 50-minute class 
+periods
+Related Activities
+Waste Watchers, Energy 
+Sleuths, In the Driver’s Seat
+BACKGROUND
+The Earth’s climate system is complex. It 
+is affected not only by what happens in 
+the atmosphere, but in the oceans, the 
+cryosphere (glaciers and ice caps), the geo-
+sphere (land areas), and the biosphere. The 
+interaction of these systems is difficult to 
+predict. Understanding the changes in the 
+Earth’s climate is one of the biggest ques-
+tions facing scientists today. 
+Carbon dioxide (CO2 ), nitrous oxide, 
+methane, and water vapor are sometimes 
+referred to as greenhouse gases. They are a 
+natural part of the atmosphere. In fact, they 
+are necessary to support Earth’s biosphere. 
+These gases (along with others) let in infra-
+red radiation given off by the sun but pre-
+vent some of the radiation that is emitted 
+by the earth from leaving the atmosphere, 
+similar to the way that the glass panes of 
+a greenhouse trap heat. Without this heat-
+trapping mechanism—called the green­
+house effect—the planet would be too cold 
+to support life as we know it.
+The concentrations of many greenhouse 
+gases have fluctuated during the history 
+of the planet. However, air samples from 
+ice cores representing the past several 
+thousand years indicate that CO2 lev-
+els in the earth’s atmosphere have been 
+fairly stable at about 280 parts per million 
+(ppm). Those levels started to rise at the 
+start of the Industrial Revolution around 
+1860. By 1958, it was up to 315.6 ppm. In 
+February of 2010, CO2 levels topped 390 
+ppm for the first time. 
+Carbon dioxide levels go through an annu-
+al cycle. Every spring, when plants start 
+growing aggressively they take up CO2 and 
+the levels drop until the fall. In the fall, the 
+levels begin to rise again.
+According to the National Oceanic and 
+Atmospheric Administration (NOAA) 
+scientists, there are other natural fluc-
+tuations in climate which influence the 
+carbon budget. Oceans take up and 
+release CO2, and so do soils. Other events 
+like volcanic eruptions and El Ninos can 
+impact CO2 levels. The recent increases 
+are beyond what are considered normal 
+levels. Many believe that this increase will 
+lead to changes in the Earth’s climate, 
+referred to as global warming or global 
+climate change.
+Most increases in carbon dioxide emis-
+sions come from burning fossil fuels to run 
+automobiles, power plants, and industries; 
+however, the second largest CO2 source is 
+land-use change, mainly clearing forests 
+for agriculture or development. In the 19th 
+and earliest part of the 20th century, land-
+use change actually contributed more to 
+greenhouse gas emissions than fossil fuel 
+combustion. Today, this order has flipped 
+dramatically, with approximately 80% of 
+carbon dioxide emissions attributed to fos-
+sil fuel combustion. This switch is mostly 
+because our fossil fuel use has increased 
+dramatically, but also because in some 
+areas such as the northeastern United 
+States, abandoned agriculture fields have 
+reverted to forests, re-absorbing some of 
+the CO2 that was emitted 100 years before.
+­
+Activity
+ 84
+The Global Climate
+Using data collected from Mauna Loa, students will graph changes in atmospheric 
+levels of carbon dioxide (CO2) over a 46-year period, and identify possible reasons for 
+those changes. They will also learn about the relationship between CO2 and the Earth’s 
+climate, and explore ways to reduce the amount of CO2 they generate.
+OBJECTIVES
+n Students will examine and analyze trends in 
+CO2 levels.
+n Students will learn how an increase in tempera-
+ture can affect ecosystems.
+n Students will identify ways to reduce the 
+amount of CO2 they generate.
+ASSESSMENT OPPORTUNITY
+n Give students 60 seconds to write a “minute 
+paper” on what they think the levels of CO2 
+will be in our atmosphere in 20 years and the 
+effects of those levels. Then, have them justify 
+their responses.
+Differentiated Instruction
+Project Learning Tree • PreK–8 Activity Guide
+© Sustainable Forestry Initiative Inc.
+364
+The United States is a highly industrial-
+ized nation and has contributed the 
+largest portion of the world’s green-
+house gases, including about 25 per-
+cent of the world’s atmospheric CO2. 
+In 2000, United States emissions were 
+about 5,762 million metric tons of car-
+bon. Other industrialized countries are 
+also contributing to the atmospheric 
+excess of CO2. In 2000, these included 
+China (3,474 million metric tons), the 
+Russian Federation (1,540 mm tons), 
+Japan (1,225 mm tons), India (1,008 mm 
+tons), Germany (837 mm tons), the 
+United Kingdom (558 mm tons), and 
+Canada (521 mm tons).
+Although developed (industrialized) 
+nations have traditionally produced 
+the greatest percentage of excess 
+greenhouse gases, developing nations 
+are expected to contribute more of 
+these gases as they acquire more cars 
+and other fossil-fuel-burning tech-
+nologies. Carbon dioxide has been 
+produced in the greatest quantity 
+(increasing by estimates of up to 30 
+percent since the beginning of the 
+Industrial Revolution), but there are 
+other significant greenhouse gases. 
+Methane and nitrous oxides are also 
+greenhouse gases, both resulting from 
+a variety of sources, including agricul-
+ture (fertilization and livestock farm-
+ing), landfills, and energy production. 
+At current rates of increase, atmospher-
+ic concentrations of CO2 are expected 
+to double from pre-industrial levels by 
+approximately the year 2060. Some 
+of the reasons for this are: increased 
+fuel consumption for energy and the 
+fact that CO2 can remain in the atmo-
+sphere for a significant period of time. 
+Methane and nitrous oxide—while 
+smaller in quantities than CO2—actual-
+ly trap heat even more effectively than 
+this gas (methane over 20 times and 
+nitrous oxide almost 300 times).
+Some researchers have noted that the 
+rise in greenhouse gases tracks along 
+with rises in overall global tempera-
+tures. The overall global climate has 
+been steadily warming over the last 
+century. According to the United States 
+EPA, the 20th century’s 10 warmest 
+years all occurred in the last 15 years 
+of the century. Of these, 1998 was the 
+warmest year on record. A number of 
+scientists are convinced that the aver-
+age temperature levels on Earth will rise 
+by several degrees Celsius if greenhouse 
+gases are not significantly reduced.
+While these scientists agree that an 
+increase in atmospheric CO2 and other 
+greenhouse gas concentrations will raise 
+average world temperatures, they do not 
+agree on the effect of such global warm-
+ing. Some researchers believe that global 
+warming could disrupt weather patterns 
+worldwide, causing coastal flooding, an 
+increased range of some disease-caus-
+ing organisms, an altering of natural 
+habitats, and the potential extinction of 
+some plants and animals. Others believe 
+that the changes could be beneficial—
+increasing food production, lengthening 
+growing seasons for crops and decreas-
+ing the need for heating in many areas.
+Some scientists don’t believe global 
+warming will happen at all; some 
+point to natural warming and cooling 
+trends that have occurred over the eons. 
+Predicting future warming is difficult 
+because the natural processes that con-
+tribute to climate are complex and, in 
+the past, have been difficult to simulate. 
+However, recent advances in computer 
+modeling technology have strength-
+ened the case for global warming.
+Scientists, industry, citizens, and gov-
+ernmental officials also disagree on 
+what should be done regarding levels of 
+greenhouse gases and possible global 
+climate change. Those who believe 
+that global warming will occur with 
+severe negative effects on the planet 
+argue for actions such as immediately 
+reducing CO2 and other greenhouse 
+gas emissions, planting more trees 
+(which absorb CO2), slowing popula-
+tion growth, and raising the cost of 
+fossil fuels. Others feel that we don’t 
+know enough yet; they advocate a more 
+cautious approach. Some believe that 
+greatly curtailing CO2 emissions, for 
+example, could have serious economic 
+consequences and that we should 
+be more sure of the problem before 
+designing and implementing solutions.
+However, many countries, organiza-
+tions, and individuals around the world 
+are concerned enough about the threat 
+of global warming that they’ve already 
+taken steps to reduce their CO2 and 
+other greenhouse gas emissions. In 
+the 1990s, global efforts were made by 
+countries to discuss and make plans 
+to stabilize or reduce greenhouse gas 
+emissions. These include the United 
+Nation’s Conference on Environment 
+and Development in Rio de Janeiro, 
+Brazil in 1992 and the United Nation’s 
+Conference on Climate Change in Kyoto, 
+Japan in 1997. One outcome of these 
+efforts is the Kyoto Protocol whereby 
+industrial nations would pledge to 
+reduce emissions of greenhouse gases 
+by the year 2012. Developing coun-
+tries, including China, do not have a 
+restriction on emissions under this 
+agreement. As of August 2005, a total 
+of 153 countries have ratified the agree-
+ment (representing over 61% of global 
+emissions of greenhouse gases). As of 
+September 2005, the United States has 
+not ratified the Kyoto Protocol. Canada 
+is hosting a meeting of the Parties 
+to the Kyoto Protocol in Montreal in 
+November of 2005 to discuss the next 
+steps of the agreement. Check 
+http://unfccc.int/2860.php for further 
+information on the meeting.
+Methods to reduce emissions include 
+increasing the efficiency of various 
+appliances, and using different sources 
+of energy that add little or no emissions 
+to the atmosphere (including solar, 
+hydropower, wind, and geothermal 
+energy). Because these different sources 
+of energy each have their own draw-
+backs and limitations, some industries 
+propose to use a “mix” of energy types, 
+which include some fossil fuel use and 
+other energy sources.
+Meanwhile, as scientists, businesses, 
+governments, and citizens continue the 
+debate, we at home can examine our 
+energy use and make efforts to reduce 
+our own contribution to greenhouse 
+gas emissions by being more efficient in 
+our energy use at home and at school.
+365
+The Global Climate
+© Sustainable Forestry Initiative Inc.
+GETTING READY
+Make copies of the student pages. For 
+Part C, ask the students to find out how 
+many kilowatt-hours (kWh) their fam-
+ily used in the last month, or bring in 
+a copy of the school’s or your home’s 
+electric bill.
+DOING THE ACTIVITY
+Part A—CO2 Past, Present, 
+Future
+1. Ask students to name some of the 
+gases that are found in air (nitrogen, 
+oxygen, argon, carbon dioxide, and 
+rare gases such as helium, neon, and 
+radon). Ask them what percentage of 
+air they think nitrogen, oxygen, argon, 
+and carbon dioxide (CO2) make up. (Air 
+is about 78% nitrogen, 20% oxygen, 
+0.9% argon, and 0.03% carbon dioxide. 
+Rare gases, including helium, krypton, 
+neon, xenon and radon together make 
+up 0.07%.) Explain that students will be 
+examining the concentration of CO2 in 
+the atmosphere over time.
+2. Have students read the “Mauna Loa 
+Atmospheric CO2 Concentrations” stu-
+dent page. Help students understand 
+that 300 parts per million (ppm) is 
+equal to 0.03%.
+3. Divide the group into teams and, 
+depending on the number of 
+teams, assign each team a 5- to 10-year 
+period to graph (there are 46 years of 
+data). Give each team a sheet of graph 
+paper or provide access to graphic soft-
+ware and direct the teams to create the 
+x-axis and y-axis so that the graphs will 
+be uniform in scale. The x-axis should 
+show the years the teams will graph, 
+and the y-axis should show values 
+ranging from 300 to 400 ppm.
+4. Have the teams graph the 
+data for May and October in one 
+color, connecting the dots, and then 
+graph the annual average in a dif-
+ferent color. Ask students to share 
+with the whole group their observa-
+tions about their graphs. 
+5. Post the graphs in chronolog-
+ical order, linking them along 
+the x-axis to make one large graph. 
+Discuss:
+n What pattern do you notice in the 
+graph over 10 years? 
+n What pattern do you notice within 
+each year? What could potentially 
+cause this pattern?
+n How do the last five years of data 
+compare to the first five years?
+n The level of CO2 in the year 1750 was 
+approximately 280 ppm. How does 
+the rise from 1750 to 1958 compare to 
+that from 1958 to 2004? 
+n What factors might contribute to 
+these patterns?
+n Do you think the increase in CO2 was 
+caused by human activities or a dif-
+ferent source? Explain.
+n How might the change in CO2 affect 
+the global society?
+n What global societal changes may 
+impact the amount of CO2 in the 
+atmosphere? 
+n What do you predict the CO2 con-
+centration will be in the year 2020? 
+What assumptions did you make 
+to arrive at this prediction? What 
+impact might this have on climatic 
+conditions?
+Part B—Tuning In to Earth 
+& Sky
+1. Ask your students whether they 
+have ever heard of the term “global 
+warming” or “global climate change.” 
+What do these terms mean? What 
+might be the connection between 
+global climate change and CO2 levels 
+in the atmosphere?
+2. Share with students the informa-
+tion from the Background to help them 
+understand the relationship between 
+the levels of CO2 and air temperature. 
+Ask students: What effect might a 
+2-degrees Celsius increase in air tem-
+perature have in our region over time? 
+List their responses on the board. 
+3. Give students copies of the “Earth & 
+Sky” student page. Have students read 
+Climate Study – Part 1. Discuss the pur-
+pose of the study described, the proce- 
+dure used, and what students believe 
+the results of the study might be. 
+4. After discussing Part 1, have 
+students read Climate Study – 
+Part 2. Discuss: 
+n What were the results of the study?
+n Is there anything about the results 
+that surprised you?
+n What conclusions might we draw 
+from the study?
+n What weaknesses can you identify 
+in the study?
+n What might be the impacts of the 
+study?
+n Looking at the list of effects we start-
+ed (in Step 2), what might we add?
+5. For additional stories on Global 
+Climate Change and other environ-
+mental topics, visit the Earth & Sky for 
+Teachers section of the PLT website at 
+www.plt.org (select Special Initiatives/
+Earth & Sky for Teachers).
+Part C—Saving CO2
+Have students brainstorm a list of ways 
+they use energy in a day.
+1. Using information from the 
+Background, help students understand 
+how burning fossil fuels emits CO2 and 
+other greenhouse gases. Point out that 
+people burn fossil fuels directly to drive 
+our cars, heat our homes, and also indi-
+rectly when we use electricity.
+2. Using the information from their 
+family’s electric bill, or from the electric 
+bill you brought in (see Getting Ready), 
+help students calculate the amount of 
+CO2 their family and the class gener-
+ated in a month. Have them use the 
+fact that, on average, power plants in 
+the United States generate 1.24 pounds 
+(0.56 g) of CO2 per kilowatt-hour (kWh). 
+Then have students calculate how 
+much CO2 they generate in a year.
+3. Have students look at the list of 
+energy-using activities they generated 
+in Step 1. Which ones do they think use 
+the most energy? Can they think of 
+anything they could do to reduce the 
+energy they use? 
+READING CONNECTIONS
+Cherry, Lynne and Gary Braasch. How We 
+Know What We Know About Our Changing 
+Climate: Scientists and Kids Explore Global 
+Warming. Dawn Publications. 2008. This 
+book explains the science behind climate 
+change with evidence from flowers, 
+butterflies, birds, frogs, trees, glaciers 
+and more, gathered by scientists around 
+the world with the help of young citizen 
+scientists. Grades 6+. ISBN: 1584691034. 
+Fridell, Ron. Global Warming. Scholastic Library 
+Publishing. 2002. This book looks at current 
+thoughts about global warming. The author 
+carefully describes different sides of the 
+issue and provides a comprehensive view 
+of historical perspectives, current data, and 
+future scenarios. Grades 6+. ISBN: 0531119009.
+McLeisch, Ewan. Energy Resources: Our Impact 
+on the Planet. Raintree Publishers. 2002. 
+From fossil fuels such as coal, oil, and gas to 
+renewable energy sources such as wind and 
+solar power, the book looks at the issues 
+surrounding energy use and sustaining 
+energy use for future generations. Grades 
+5-8. ISBN: 073983178X.
+Parks, Peggy J. Global Warming. Lucent Books. 
+2003. Discusses scientific evidence that 
+indicates Earth’s heat is increasing and 
+the impacts of that warming trend to life, 
+agriculture, and lands. Grades 6+. ISBN: 
+1590183193.
+Smith, Trevor. Renewable Energy Resources. 
+Smart Apple Media. 2004. The book examines 
+different energy sources, how they are used 
+currently, and what the projected use will be. 
+It covers renewable energy sources such as 
+wind, water, and solar energy, and biomass. 
+Grades 6-8. ISBN: 1583403612.
+Stevens, William K. Change in the Weather: 
+People, Weather and the Science of Climate. 
+Bantam Doubleday Dell Publishing Group. 
+1999. The book is for students wishing to 
+find out more about the field of climate 
+research in general and anthropogenic 
+climate change in particular. Grades 5-8. 
+ISBN: 0385320124.
+4. Now pass out copies of the 
+“Saving a Ton of CO2” student 
+page, and go over it with students. 
+You might, for example, ask them 
+which actions will result in the 
+greatest savings of CO2. How many 
+pounds of CO2 could you save in a 
+year by replacing a single 100-watt 
+incandescent light bulb with a more 
+energy efficient compact fluores-
+cent bulb? What actions look like 
+things they could do?
+5. Have students take the student page 
+home to go over with their families. 
+They should identify things they can 
+do to reduce the amount of CO2 they 
+produce. Have students record those 
+things in the blanks on the right side 
+of the page and then add the total CO2 
+they would save in a year. 
+Enrichment
+n Have students investigate the car-
+bon cycle and make a diagram of the 
+different components of the cycle.
+n 
+Have students use Internet 
+resources to research the ice core 
+data from the Law Dome and Vostok, 
+Antarctica. These data provide infor-
+mation on CO2 levels going back 
+about 400,000 years. Students can 
+compare these findings to the levels 
+being measured today.
+n 
+Use an on-line calculator to 
+determine CO2 emissions from 
+major sources: home energy con-
+sumption and transportation by car 
+and plane. See www.safeclimate.net 
+/calculator/ index.php. 
+n Investigate ambient CO2 levels in 
+your region and in your school. 
+Many Public Health offices have 
+CO2 monitoring devices they can 
+loan to schools. You can also pur-
+chase CO2 monitoring devices 
+from science supply vendors.
+n During late winter or early spring 
+in colder climates, have students 
+observe a lake to determine what 
+date the ice breaks up (this is known 
+as “ice off”). Have your students 
+investigate historical data on “ice 
+off” dates in your community and 
+compare them to this year. Continue 
+collecting the data each year.
+Project Learning Tree • PreK–8 Activity Guide
+© Sustainable Forestry Initiative Inc.
+366
+1. 
+The sun’s energy warms the 
+Earth’s surface.
+2. 
+Some of the sun’s energy is radiated 
+from the Earth’s surface, through 
+the atmosphere, and back into 
+space.
+3. 
+When greenhouse gases and water 
+vapor accumulate in the atmosphere, 
+they tend to absorb heat radiated 
+from the Earth’s surface and direct 
+it back toward the Earth. As a result, 
+the temperature of the earth’s sur-
+face may increase.
+Greenhouse Effect
+Student Page
+Since 1958, scientists have measured the amount of CO2 
+in the Earth’s atmosphere from a site on the Mauna Loa 
+volcano in Hawaii. This site is one of the best locations 
+in the world for measuring CO2 because there are no 
+plants or human activities nearby to influence the mea-
+surements. Any volcanic venting of gas may be excluded 
+from the record. The Mauna Loa data are considered to 
+be a precise record of the concentration of atmospheric 
+CO2 in the region. 
+Using the data in the table, graph the concentrations of 
+CO2 for May and October from 1958 to 2016. Using a dif-
+ferent color, graph the annual average for each year.
+Mauna Loa
+Atmospheric CO2 
+Concentrations
+367
+ Activity 84 • The Global Climate
+Project Learning Tree • PreK–8 Activity Guide
+© Sustainable Forestry Initiative Inc.
+Mauna Loa Observatory. National Oceanic 
+and Atmospheric Administration/Earth 
+System Research Laboratory/Global 
+Monitoring Division. 2004.
+Atmospheric CO2 Concentrations 1958–2016
+Year 
+May 
+Oct. 
+Annual 
+1958 
+317.50 
+– 
+– 
+1959 
+318.29 
+313.34 
+315.98 
+1960 
+320.03 
+313.83 
+316.91 
+1961 
+320.58 
+315.31 
+317.65 
+1962 
+321.01 
+315.42 
+318.45 
+1963 
+322.24 
+315.99 
+318.99 
+1964 
+322.23 
+316.87 
+319.62 
+1965 
+322.16 
+317.30 
+320.03 
+1966 
+324.07 
+318.10 
+321.37 
+1967 
+325.00 
+319.39 
+322.18 
+1968 
+325.57 
+320.25 
+323.05 
+1969 
+327.38 
+321.78 
+324.62 
+1970 
+328.07 
+323.07 
+325.68 
+1971 
+328.92 
+323.56 
+326.32 
+1972 
+330.07 
+325.20 
+327.46 
+1973 
+332.48 
+327.18 
+329.68 
+1974 
+333.09 
+327.37 
+330.25 
+1975 
+333.96 
+328.34 
+331.15 
+1976 
+334.87 
+328.94 
+332.15 
+1977 
+336.74 
+331.16 
+333.90 
+1978 
+338.01 
+332.54 
+335.50 
+1979 
+339.47 
+333.86 
+336.85 
+1980 
+341.46 
+336.01 
+338.69 
+1981 
+342.91 
+336.85 
+339.93 
+1982 
+344.13 
+337.86 
+341.13 
+1983 
+345.75 
+339.99 
+342.78 
+1984 
+347.43 
+341.35 
+344.42 
+1985 
+348.93 
+342.80 
+345.90 
+1986 
+350.21 
+344.17 
+347.15 
+1987 
+351.84 
+346.36 
+348.93 
+1988 
+354.22 
+348.88 
+351.48 
+1989 
+355.67 
+349.99 
+352.91 
+1990 
+357.16 
+351.18 
+354.19 
+1991 
+359.34 
+352.21 
+355.59 
+1992 
+359.66 
+353.31 
+356.37 
+1993 
+360.28 
+353.98 
+357.04 
+1994 
+361.68 
+355.99 
+358.88 
+1995 
+363.79 
+357.75 
+360.88 
+1996 
+365.41 
+359.60 
+362.64 
+1997 
+366.79 
+360.77 
+363.76 
+1998 
+369.29 
+364.23 
+366.63 
+1999 
+371.00 
+365.12 
+368.31 
+2000 
+371.82 
+366.73 
+369.48 
+2001 
+374.02 
+368.09 
+371.02 
+2002 
+375.55 
+370.24 
+373.10 
+2003 
+378.35 
+373.00 
+375.64 
+2004 
+380.63 
+374.24 
+377.38 
+2005 
+382.45 
+376.98 
+380.79
+2006 
+384.94 
+379.06 
+382.56
+2007 
+386.54 
+381.15 
+384.60
+2008 
+388.60 
+382.73 
+385.34
+ 2009 
+390.18 
+384.38 
+387.35
+ 2010 
+392.94 
+387.18 
+389.78
+2011 
+394.16 
+388.96 
+391.63 
+ 2012 
+396.79 
+391.01 
+393.82
+ 2013 
+399.76 
+393.66 
+396.48
+2014 
+401.88 
+395.95 
+398.61 
+2015 
+403.94 
+398.29 
+400.84
+2016 
+407.70 
+– 
+–
+CO2 Concentrations expressed in parts per million.
+Source: National Oceanic and Atmospheric
+Administration. Accessed 6/20/16 from http://www.
+esrl.noaa.gov/gmd/ccgg/trends/ and ftp://aftp.cmdl.
+noaa.gov/products/trends/co2/co2_annmean_mlo.txt
+Student Page
+Earth & Sky: Transcripts 
+from the International 
+Science Radio Program
+Climate Study - Part 1 
+Thursday, September 2, 2004
+JB: This is Earth and Sky. John Harte is an ecologist at the 
+University of California, Berkeley. 
+DB: In the mid-1980s, before global warming came to be 
+recognized as fact by most scientists, Dr. Harte wondered 
+how rising temperatures would affect plants. 
+John Harte: ... my idea at that time was, well, the best way 
+to really learn what is going on was to heat up an ecosys-
+tem and see what happens. And the work up to that point 
+involving climate manipulation was really all done in little 
+growth chambers where you would take a potted plant and 
+subject it to different temperatures. And I wanted to look at 
+whole ecosystem processes on a large scale. 
+JB: So Harte and his team went to a sub-alpine meadow in 
+rural Colorado—a place carpeted with flowers each sum-
+mer. The scientists built towers and strung a cat’s cradle of 
+cables between them. Then they hung electric heaters from 
+the cables. In 1990, they flipped a switch and have been 
+heating the meadow ever since. 
+DB: The aim of the study is to mimic a world that’s two 
+degrees Celsius warmer than the world we live in. Many 
+climate scientists predict that Earth will warm by at least 
+this much in the next 50 years. Some findings from the 
+first 14 years of Harte’s experiment—on our next edition of 
+Earth and Sky. 
+JB: Or for more you can visit our website at earthsky.org. 
+Our thanks to the National Science Foundation—where dis-
+coveries begin. We’re Block and Byrd for Earth and Sky.
+Author(s): Marc Airhart 
+© 2004 Byrd & Block Communications Inc. Permission to use, copy and 
+distribute these materials without fee is hereby granted, provided that the 
+above copyright notice appear in all copies and the materials are not redis-
+tributed for profit. 
+Climate Study - Part 2 
+Friday, September 3, 2004
+DB: This is Earth and Sky. We’ve been speaking with 
+John Harte, an ecologist at the University of California at 
+Berkeley. 
+JB: He and his colleagues wanted to know how an increase 
+in air temperature would affect plants and soils in a sub-
+alpine meadow in rural Colorado. For the past 14 years, 
+they’ve used heaters to artificially warm several plots of 
+land in the meadow by two degrees Celsius. 
+DB: In the heated plots, flowering plants are being replaced 
+by sagebrush—a woody shrub that can tolerate more heat 
+and dryness. Sagebrush doesn’t store carbon in the soil as 
+well as flowering plants. So that leaves more carbon in the 
+air in the form of the greenhouse gas carbon dioxide. 
+JB: So an increase in sagebrush could ultimately lead to 
+more heat trapped by Earth’s atmosphere—and a further 
+temperature rise. Also, sagebrush leaves absorb more sun-
+light than the leaves of flowering plants. According to Dr. 
+Harte, both of these feedbacks can make Earth warmer. 
+John Harte: My current belief—based not just on my 
+experiments now but other people’s as well—is that our 
+current global warming models are probably underestimat-
+ing the magnitude of future warming because they ignore 
+these ecological feedbacks. 
+DB: Our thanks to the National Science Foundation—where 
+discoveries begin. We’re Block and Byrd for Earth and Sky.
+Author(s): Marc Airhart 
+© 2004 Byrd & Block Communications Inc. Permission to use, copy and 
+distribute these materials without fee is hereby granted, provided that the 
+above copyright notice appear in all copies and the materials are not redis-
+tributed for profit. 
+ Activity 84 • The Global Climate
+368
+Project Learning Tree • PreK–8 Activity Guide
+© Sustainable Forestry Initiative Inc.
+These radio shows can be found at www.earthsky.org
+The Earth & Sky radio series and website can be found at www.earthsky.org. The programs are produced by a non-profit orga-
+nization committed to describing humans’ work to understand themselves and their relationship to the Earth. The informa-
+tion in the Earth & Sky website, and in the daily radio series, is developed from interviews with scientists. These individuals 
+observe the world and create and test hypotheses. Their finding are checked before publication by other experts, in a process 
+known as “peer review.” These stories were selected for this activity from many that are available on the topic. For additional 
+stories on Climate Change and many other environmental topics visit the Earth & Sky website. Enjoy the interviews.
+Student Page
+Saving a Ton of CO2
+Saving a ton of CO2 from the atmosphere each year will also mean saving $100 or more on your utility bill! Decide 
+which of the following energy-saving actions you can take. (To convert pounds to kilograms, multiply by .454.)
+Energy-Saving Action 
+Possible Annual CO2 Savings Pounds of CO2 You’ll Save 
+Each Year 
+Electricity Simplicity 
+Replace a 100-watt incandescent bulb with 
+142 pounds per bulb 
+a 27-watt compact fluorescent bulb. 
+Replace a 75-watt incandescent bulb with 
+107 pounds per bulb
+an 18-watt compact fluorescent bulb. 
+Turn lights out when we leave the room. 
+107 pounds per room
+Getting into Hot Water 
+Give your water heater a warm-up jacket 
+Electric: 534 pounds 
+of insulation to make it more efficient. 
+Oil: 320 pounds 
+Gas: 231 pounds
+Cool the hot-water heater down by 10 degrees 
+Electric: 587 pounds 
+(but not below 120° Fahrenheit). 
+Oil: 356 pounds 
+Gas: 258 pounds 
+Make your hot water go further with 
+Electric: 819 pounds 
+low-flow showerheads. 
+Oil: 498 pounds 
+Gas: 356 pounds 
+Chill out your washing machine by doing four 
+Electric: 409 pounds 
+out of five laundry loads in cold water. 
+Oil: 249 pounds 
+Gas: 178 pounds 
+Turning Over a New Leaf 
+Plant a tree on the south or west side 
+133 pounds per tree 
+of your home to provide cooling shade. 
+Home Is Where the Heat Is 
+Turn down our thermostat one degree this winter. 
+Electric: 365 pounds 
+Oil: 222 pounds 
+Gas: 160 pounds 
+Turn down the heating system 10 degrees when 
+Electric: 1,842 pounds 
+you’re in bed at night. 
+Oil: 1,121 pounds 
+Gas: 801 pounds 
+Turn up the air conditioner thermostat 
+196 pounds 
+a single degree this summer. 
+Plug leaks around windows and doors with weather 
+Electric: 1,424 pounds 
+stripping—and close the curtains and shades at night. 
+Oil: 890 pounds 
+Gas: 623 pounds 
+Get Annual Tune-Ups 
+Tune up air conditioner. 
+196 pounds
+Tune up furnace. 
+Electric: 917 
+Oil: 579 pounds 
+Gas: 400 pounds 
+Drive Less
+Find ways to combine trips, take public transportation, walk 
+19.6 pounds per gallon of gas 
+or ride a bike instead of driving. To calculate gallons of gas you 
+will save: _______ fewer miles driven ÷ _____ miles per gallon 
+the vehicle uses = gallons of gas saved. 
+TOTAL CO2 YOU WILL SAVE: 
+369
+ Activity 84 • The Global Climate
+Project Learning Tree • PreK–8 Activity Guide
+© Sustainable Forestry Initiative Inc.
+===== FIN DE LA FICHE =====

@@ -1,0 +1,46 @@
+ID: 956
+NOM: Fabriquer un bamboo slit drum
+FICHIER: C:\Users\moina\Dropbox\Animation\Activités v2\Fabriquer un bamboo slit drum\_DESC_Fabriquer un bamboo slit drum.txt (1 page(s), 4022 caractères extraits)
+SCAN_A_LIRE_VISUELLEMENT: non
+DESCRIPTION_BASE (tronquée, à ne pas utiliser pour classer): Les participants fabriquent un tambour à fente en bambou : une section de bambou avec deux fentes longitudinales créant une « langue » vibrante. La largeur de la langue détermine la tonalité. On frappe la langue avec une baguette ou les doigts pour produire un son résonnant.
+ANCIEN (comparaison seulement): lieu=Intérieur/Extérieur ; mois=1,2,3,4,5,6,7,8,9,10,11,12 ; cycles=C2,C3
+AUTRES FICHIERS DU DOSSIER: Fabriquer un bamboo slit drum.mp4
+===== TEXTE INTÉGRAL DE LA FICHE =====
+Voici la description de l'activité pédagogique basée sur la vidéo :
+---
+**Description synthétique de l'activité**
+Cette activité propose de fabriquer un instrument de percussion simple et résonnant à partir d'un segment de bambou, appelé "tambour à fente". Elle permet d'explorer les propriétés sonores des matériaux naturels à travers la découpe, le perçage et la sculpture, menant à la création d'un objet musical unique. Les participants développeront leur habileté manuelle et leur écoute créative.
+**Déroulement étape par étape**
+1. **Préparation du segment de bambou :**
+ * Sélectionner un morceau de bambou d'un diamètre et d'une longueur adaptés à l'instrument souhaité, idéalement avec un nœud à une extrémité qui servira de fond fermé.
+ * Couper la section de bambou à la longueur désirée à l'aide d'une scie.
+2. **Perçage des trous initiaux :**
+ * Percer deux ou trois petits trous alignés sur la paroi du bambou, à environ un tiers de la longueur du segment en partant de l'extrémité fermée (le nœud). Ces trous serviront de points de départ pour les fentes.
+3. **Découpe des fentes vibrantes :**
+ * À l'aide d'un couteau utilitaire ou d'un cutter bien aiguisé, tracer et découper deux fentes parallèles. Elles doivent s'étendre des trous percés vers l'extrémité ouverte du bambou. Les fentes doivent traverser la paroi du bambou, laissant une bande centrale (la "langue") entre elles et une autre bande de chaque côté. La largeur de la "langue" centrale influencera la tonalité.
+4. **Sculpture et affinement des "langues" :**
+ * Évider délicatement l'intérieur du bambou entre les fentes pour isoler davantage les "langues" vibrantes. Retirer l'excédent de matière pour libérer leur vibration.
+5. **Ponçage et finitions :**
+ * Lisser soigneusement toutes les arêtes vives et les surfaces coupées avec du papier de verre pour une manipulation confortable et sûre. Nettoyer l'intérieur et l'extérieur de l'instrument.
+6. **Test et ajustement sonore :**
+ * Utiliser une petite baguette (une branche fine par exemple) pour frapper les "langues" et écouter les sons produits.
+ * Ajuster la longueur ou l'épaisseur des "langues" en grattant ou recoupant très légèrement pour modifier la tonalité : des "langues" plus fines ou plus longues produisent généralement des sons plus graves, tandis que des "langues" plus épaisses ou plus courtes donnent des sons plus aigus.
+**Matériel nécessaire**
+* Segment(s) de bambou (pré-coupé ou à couper)
+* Scie (à bois ou à métaux)
+* Perceuse et mèches (diamètre adapté)
+* Couteau utilitaire / cutter
+* Papier de verre ou petite lime
+* Petite baguette pour jouer de l'instrument
+* (Optionnel) Règle et crayon/marqueur pour les tracés
+**Lieu conseillé**
+Principalement en extérieur en raison de la poussière et des débris générés par la découpe et le ponçage du bambou. Les phases de perçage et de découpe nécessitent un espace de travail stable.
+**Durée estimée**
+Environ 1h30 à 2h par instrument, selon l'expérience des participants et le niveau de finition souhaité.
+**Prolongements ou variantes**
+* **Exploration sonore avancée :** Créer des tambours de différentes tailles ou avec des "langues" de longueurs/largeurs variées pour obtenir une gamme d'instruments et composer un petit ensemble percussif.
+* **Décoration naturelle :** Une fois les instruments secs, les décorer par gravure, pyrogravure, ou avec des peintures naturelles (jus de plantes, argiles colorées).
+* **Connaissance du bambou :** Aborder les propriétés du bambou, son écologie, sa croissance rapide et ses multiples utilisations dans différentes cultures.
+* **Instruments à partir d'autres matériaux :** Appliquer les principes de la résonance et de la découpe pour créer des instruments similaires avec d'autres matériaux naturels disponibles localement (branches creuses, calebasses séchées, etc.).
+* **Séchage :** Si le bambou est frais, prévoir un temps de séchage de plusieurs semaines dans un endroit sec et aéré avant d'entamer les découpes, afin d'éviter les fissures et d'obtenir un son optimal.
+===== FIN DE LA FICHE =====

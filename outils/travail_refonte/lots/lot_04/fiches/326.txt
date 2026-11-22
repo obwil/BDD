@@ -1,0 +1,10 @@
+ID: 326
+NOM: Jeu pour tester l'intuition d'être observé
+FICHIER: C:\Users\moina\Dropbox\Animation\Activités v2\Jeu pour tester l'intuition d'être observé\_DESC_infos.docx (1 page(s), 878 caractères extraits)
+SCAN_A_LIRE_VISUELLEMENT: non
+DESCRIPTION_BASE (tronquée, à ne pas utiliser pour classer): Les participants forment un cercle lâche autour d'une personne au centre, la 'Proie', qui a les yeux bandés et représente un animal caché. Un 'Prédateur' est désigné silencieusement dans le cercle et fixe intensément la Proie, tandis que les autres participants sont des 'Arbres' neutres. La Proie te
+ANCIEN (comparaison seulement): lieu=Intérieur/Extérieur ; mois=1,2,3,4,5,6,7,8,9,10,11,12 ; cycles=C2,C3
+AUTRES FICHIERS DU DOSSIER: 
+===== TEXTE INTÉGRAL DE LA FICHE =====
+Le Traqueur Silencieux Objectif: Explorer l'intuition et la sensation d'être observé. Matériel nécessaire: Un bandeau pour les yeux bien attaché Déroulement: Formez un cercle lâche autour d'un participant au centre. La personne au centre (la "Proie") choisit un animal à représenter, est blindfoldée , et fait semblant d'être cachée. Désignez silencieusement un "Prédateur" parmi le cercle. Tous les autres deviennent des "Arbres" neutres. Le Prédateur lève la main et les yeux, fixant intensément la Proie au centre. Les Arbres restent calmes, bras baissés, observant simplement. La Proie tourne lentement pour scanner avec son "radar corporel" et a trois essais pour pointer le Prédateur. Mélangez les positions entre chaque tour. Variantes: Guidez la Proie avec des indications "froid/tiède/chaud" Utilisez comme introduction aux discussions sur les relations prédateur-proie
+===== FIN DE LA FICHE =====

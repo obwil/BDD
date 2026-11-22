@@ -1,0 +1,24 @@
+ID: 1916
+NOM: Atlas de la biodiversité communale
+FICHIER: C:\Users\moina\Dropbox\Animation\Activités v2\Atlas de la biodiversité communale\_DESC_Atlas de la biodiversité communale.txt (1 page(s), 1130 caractères extraits)
+SCAN_A_LIRE_VISUELLEMENT: non
+DESCRIPTION_BASE (tronquée, à ne pas utiliser pour classer): L'Atlas de la biodiversité communale (ABC) est un outil structuré en sept étapes pour inventorier, cartographier et préserver la biodiversité d'un territoire. Cette démarche mobilise les citoyens dans des inventaires naturalistes, analyse les continuités écologiques et aboutit à un plan d'actions co
+ANCIEN (comparaison seulement): lieu=Intérieur/Extérieur ; mois=1,2,3,4,5,6,7,8,9,10,11,12 ; cycles=C3
+AUTRES FICHIERS DU DOSSIER: OFB_Guide_ABC_A4_BD_PAGE.pdf
+===== TEXTE INTÉGRAL DE LA FICHE =====
+Atlas de la biodiversité communale
+Objectifs
+• Connaître, partager et sauvegarder la biodiversité d'un territoire.
+• Comprendre la démarche d'un Atlas de la biodiversité communale (ABC) et ses étapes.
+• Mobiliser les citoyens dans les inventaires naturalistes.
+Description
+Ressource de référence : le guide de l'Office français de la biodiversité sur l'Atlas de la biodiversité communale ou intercommunale, outil pour agir contre l'érosion de la biodiversité à l'échelle des territoires.
+La démarche ABC poursuit un triple objectif en faveur de la préservation de la biodiversité. Elle se déroule en sept étapes :
+• un premier inventaire des connaissances existantes ;
+• l'établissement d'un plan de prospection à partir des priorités identifiées ;
+• la mobilisation des citoyens dans la mise en œuvre ;
+• le diagnostic : inventaires naturalistes, prise en compte des continuités écologiques (trame verte et bleue) et hiérarchisation des zones à enjeux ;
+• la formalisation des résultats : synthèses et cartographie des enjeux ;
+• le plan d'actions, document clé pour l'après-ABC ;
+• le partage et la valorisation des productions.
+===== FIN DE LA FICHE =====

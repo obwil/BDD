@@ -1,0 +1,10 @@
+ID: 203
+NOM: Doits de sorcière en bogue de faine
+FICHIER: C:\Users\moina\Dropbox\Animation\Activités v2\Doits de sorcière en bogue de faine\_DESC_Doits de sorcière en bogue de faine.png (0 page(s), 0 caractères extraits)
+SCAN_A_LIRE_VISUELLEMENT: OUI
+DESCRIPTION_BASE (tronquée, à ne pas utiliser pour classer): Cette activité créative invite les participants à ramasser des bogues de faînes dans la nature et à les placer au bout de leurs doigts. Cela permet de créer des 'doigts de sorcière' amusants, encourageant l'imagination et le jeu avec des éléments naturels.
+ANCIEN (comparaison seulement): lieu=Extérieur ; mois=9,10,11 ; cycles=C1,C2,C3
+AUTRES FICHIERS DU DOSSIER: 
+===== TEXTE INTÉGRAL DE LA FICHE =====
+
+===== FIN DE LA FICHE =====

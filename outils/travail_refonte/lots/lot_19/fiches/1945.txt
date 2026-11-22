@@ -1,0 +1,25 @@
+ID: 1945
+NOM: Jeu d'orientation sur les préjugés dans le sport
+FICHIER: C:\Users\moina\Dropbox\Animation\Activités v2\Jeu d'orientation sur les préjugés dans le sport\_DESC_Jeu d'orientation sur les préjugés dans le sport.txt (1 page(s), 2124 caractères extraits)
+SCAN_A_LIRE_VISUELLEMENT: non
+DESCRIPTION_BASE (tronquée, à ne pas utiliser pour classer): Jeu d'orientation par équipes visant à collecter des portraits de sportifs et sportives sur le terrain, puis à associer ces portraits à leurs descriptions respectives en salle. L'activité croise un parcours extérieur avec un travail de débreffage approfondi pour déconstruire les stéréotypes liés au 
+ANCIEN (comparaison seulement): lieu=Intérieur/Extérieur ; mois=1,2,3,4,5,6,7,8,9,10,11,12 ; cycles=C3
+AUTRES FICHIERS DU DOSSIER: Carnet de route.pdf; Carnet_de_route.docx; Images; Jeu_dorientation__Stéréotypes_du_sport.pdf; Print; Retour.txt
+===== TEXTE INTÉGRAL DE LA FICHE =====
+Jeu d'orientation sur les préjugés dans le sport
+Objectifs
+• Prendre conscience des stéréotypes liés aux sportifs et sportives (apparence, genre, âge, morphologie...).
+• Interroger les critères sur lesquels on se fonde pour juger quelqu'un.
+• Argumenter ses choix et débattre de leurs conséquences.
+Description
+« Jeu d'orientation – Stéréotypes du sport » : une course d'orientation par équipes sert de phase de collecte. Le travail pédagogique (stéréotypes, critères de jugement, conséquences) se joue ensuite lors du débrief, qui doit durer au moins aussi longtemps que la course.
+Déroulé
+• 8 postes sont répartis sur le terrain ; chacun présente le portrait d'un·e sportif·ve (postes « portrait ») ; des postes « description » donnent des textes.
+• Chaque équipe reçoit un carnet de route avec une grille (une ligne par poste visité). À chaque poste portrait, les enfants recopient le code affiché (par exemple « P-07 ») et notent les indices visuels qui leur semblent importants : posture, caractéristiques physiques, tenue, environnement, émotions, coiffure, accessoires, âge apparent, expression, lieu de la photo.
+• Les postes se visitent dans l'ordre voulu.
+• De retour à la base, on remet aux équipes les 8 descriptions : elles doivent les associer à leurs notes (page « Association ») et expliquer pourquoi elles pensent que ça va ensemble. Pas de correction immédiate : proposer, argumenter.
+Système de collecte
+Les enfants ne repartent jamais avec les fiches originales : la collecte se fait par preuve de passage (recopier le code), pas par prélèvement. Deux options : carnet de route (recommandée, rien à fabriquer en double) ou jetons à décrocher à chaque poste (plus ludique, mais il faut en fabriquer et en recharger).
+Matériel par poste : fiche plastifiée (portrait ou description) fixée de façon visible et résistante (piquet, fil, mousqueton), code du poste lisible en grand, numérotation cohérente avec le plan remis aux équipes.
+Variante : récupérer les intitulés des sports et les palmarès et décrire le sportif correspondant, avec des cases à cocher (couleur de peau, sexe, musculature, taille, âge).
+===== FIN DE LA FICHE =====

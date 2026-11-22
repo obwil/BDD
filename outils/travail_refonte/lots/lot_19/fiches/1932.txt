@@ -1,0 +1,24 @@
+ID: 1932
+NOM: Entretien de la mare
+FICHIER: C:\Users\moina\Dropbox\Animation\Activités v2\Entretien de la mare\_DESC_Entretien de la mare.txt (1 page(s), 2316 caractères extraits)
+SCAN_A_LIRE_VISUELLEMENT: non
+DESCRIPTION_BASE (tronquée, à ne pas utiliser pour classer): L'activité consiste à effectuer des travaux d'entretien d'une mare pour maintenir sa fonctionnalité écologique. Les enfants pratiquent le contrôle de la végétation aquatique, la fauche des abords, le suivi du niveau d'eau et mesurent le profil de la mare pour comprendre l'influence de la profondeur 
+ANCIEN (comparaison seulement): lieu=Extérieur ; mois=6,7,8,9,10,11 ; cycles=C3
+AUTRES FICHIERS DU DOSSIER: Activités et retours.docx; Capture poissons.docx; Contrôle de la végétation aquatique.pdf; Entretien de la mare.docx; Entretien mare.pdf; Formation entretien LPO.docx; Mesurer la profondeur de la mare.pdf; Notice-dentretien-generale-dune-mare.pdf; Picture1 (1).pdf; Picture1.emf; Picture1.jpg; Picture1.pdf; infos.txt; jt-mares-entretien-et-suivi-eden.pdf
+===== TEXTE INTÉGRAL DE LA FICHE =====
+Entretien de la mare
+Objectifs
+• Comprendre qu'une mare doit être entretenue pour rester fonctionnelle pour la biodiversité.
+• Pratiquer les gestes d'entretien : contrôle de la végétation aquatique, fauche des abords, suivi du niveau d'eau.
+• Mesurer le profil de la mare et observer l'influence de la profondeur et de la pente sur la végétation.
+Description
+Actions d'entretien d'une mare (d'après la notice de gestion de la LPO AuRA) :
+• Contrôle de la végétation aquatique : retirer une partie des plantes aquatiques quand la surface d'eau libre est inférieure à 1/3 de la mare. Retrait à la main de septembre à novembre ; les plantes sont déposées au bord de la mare pendant 2 semaines (pour que les animaux retournent à l'eau) avant d'être exportées (potager, compost...). Résultat attendu : eau claire, végétation espacée.
+• Fauche des abords : débroussaillage annuel à 10-15 cm de hauteur sur 2 m de large autour de la mare, de septembre à novembre. Les produits de coupe sont exportés ou stockés en hibernaculum (abri pour amphibiens et petits mammifères) à plus de 2 m de la mare. Pour les mares pédagogiques, des zones d'accès peuvent être entretenues en continu. Résultat attendu : bordures végétalisées sans ligneux.
+• Réalimentation : si le niveau d'eau descend sous 80 cm avant la fin août, réalimenter, pour éviter l'assèchement total tant qu'il reste des larves d'amphibiens (juin à août).
+• Mise en place de plantes aquatiques locales (sans espèces protégées), uniquement pour une mare bâchée.
+Mesurer le profil de la mare
+Le profil influence la flore et la faune : un profil doux accueille plus d'espèces que des berges abruptes. Matériel : 2 piquets, un lest, une corde graduée tous les 20 cm, une perche ou canne à pêche avec ficelle repérée tous les 10 cm, papier millimétré. On tend la corde entre les piquets, on mesure la profondeur tous les 20 cm depuis le bord et on dessine le profil à l'échelle.
+Pêche aux petites bêtes : prévenir les enfants du stress pour les animaux (changement de température et de pression). Ne jamais laisser le bac d'eau prélevée au soleil, garder les individus captifs 5 minutes pour les petits et 15 minutes pour les grands, et éviter de trop remuer le fond.
+Idée : fabriquer des perches avec un crochet pour retirer une partie de la végétation avec les enfants.
+===== FIN DE LA FICHE =====

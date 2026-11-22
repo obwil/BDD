@@ -1,0 +1,62 @@
+ID: 1660
+NOM: Fabriquer un compteur d'eau et comprendre sa consommation
+FICHIER: C:\Users\moina\Dropbox\Animation\Activités v2\Fabriquer un compteur d'eau et comprendre sa consommation\_DESC_Fabriquer un compteur d'eau et comprendre sa consommation.pdf (3 page(s), 2444 caractères extraits)
+SCAN_A_LIRE_VISUELLEMENT: non
+DESCRIPTION_BASE (tronquée, à ne pas utiliser pour classer): Les enfants fabriquent un compteur d'eau fonctionnel avec du carton et une assiette en papier pour comprendre comment les compteurs d'eau mesurent la consommation. L'activité inclut une simulation de consommation d'eau lors d'une douche moyenne et une exploration de la détection des fuites d'eau.
+ANCIEN (comparaison seulement): lieu=Intérieur ; mois=1,2,3,4,5,6,7,8,9,10,11,12 ; cycles=C3
+AUTRES FICHIERS DU DOSSIER: 
+===== TEXTE INTÉGRAL DE LA FICHE =====
+might take? Add up how many gallons of water you use in a day.
+What’s your total?
+TRY THIS! Take a hard look at that list. Can you use less
+water in any way? List some ways you and your family might
+try to conserve fresh water and have a family discussion about
+making some of those changes.
+MAKE A WATER METER
+SUPPLIES
+* cardboard
+* paper plate
+* 2 brad fasteners
+* scissors
+* ruler
+* marker
+Every home that is connected to a town water service has a water
+meter. The water meter keeps track of how much water is used by a
+house or building. The town water company reads the meter to
+charge the owner of the building or home for the water it has used.
+In this activity, we will make a homemade water meter to
+demonstrate how to read a water meter.
+1 Cut one piece of cardboard about 2 inches shorter than the
+radius of the paper plate—the radius is the point in the middle of
+the plate to the edge of the plate. This will be the sweeper: think of
+it like the minute hand on a clock!
+2 Cut another piece of cardboard in a triangle shape that will just
+fit over the head of a brad fastener.
+3 Draw the numbers on the edges of the paper plate to indicate
+how much water is used. See the diagram for a common way water
+meters are numbered.
+WORDS TO KNOW
+radius:
+radius: the distance from the center of a circle to any point
+on the circle.
+MEASURING WATER
+Many water meters show how many cubic feet of water are used.
+This number is then calculated into the number of gallons of
+water used. One cubic foot of water equals 7.48 gallons of water.
+4 Punch the brad fastener through the bottom of the sweeper.
+Then, punch it through the center of the paper plate.
+5 Using the other brad fastener, attach the cardboard triangle to the
+paper plate as it is in the picture.
+6 Alone or with a partner, simulate how the water meter would
+move during an average shower. Hint: The average shower lasts
+around eight minutes and uses 20 gallons of water. A cubic foot of
+water is 7.48 gallons of water. So, a water meter would go through
+just under three revolutions during an average shower!
+TRY THIS! The little triangle on a water meter helps detect
+water leaks. To check your home for a leak, make sure all the
+water is turned off in the house and in the yard. Find the water
+meter (it’s usually in a little metal box near the street). If the
+triangle is moving even with all the water turned off, there is a
+water leak somewhere!
+UNDERSTANDING HABITAT LOSS
+===== FIN DE LA FICHE =====

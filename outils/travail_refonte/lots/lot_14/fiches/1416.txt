@@ -1,0 +1,10 @@
+ID: 1416
+NOM: Apprentissage de la boussole et des points cardinaux
+FICHIER: C:\Users\moina\Dropbox\Animation\Activités v2\Apprentissage de la boussole et des points cardinaux\_DESC_20231124_170209.jpg (0 page(s), 0 caractères extraits)
+SCAN_A_LIRE_VISUELLEMENT: OUI
+DESCRIPTION_BASE (tronquée, à ne pas utiliser pour classer): Cette activité initie à l'utilisation de la boussole pour l'orientation en pleine nature. Elle permet d'apprendre à déterminer les points cardinaux (nord, sud, est, ouest) et à rechercher des points spécifiques du paysage en s'appuyant sur l'indication de leur azimut, ainsi qu'à déterminer l'azimut 
+ANCIEN (comparaison seulement): lieu=Extérieur ; mois=1,2,3,4,5,6,7,8,9,10,11,12 ; cycles=C2,C3
+AUTRES FICHIERS DU DOSSIER: 20231124_164035.jpg; 20231124_170107.jpg; 20231124_170113.jpg; 20231124_170131.jpg; 20231124_170137.jpg; 20231124_170148.jpg; A imprimer; Apprentissage boussole.docx; Jeu de rôle pour apprendre les directions et points cardinaux.pdf; Orientation_boussole.pdf; Séquence 1; pdf_Boussole_azimut_2.pdf
+===== TEXTE INTÉGRAL DE LA FICHE =====
+
+===== FIN DE LA FICHE =====

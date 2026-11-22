@@ -1,0 +1,29 @@
+ID: 284
+NOM: Jeu de dés de la dissémination
+FICHIER: C:\Users\moina\Dropbox\Animation\Activités v2\Jeu de dés de la dissémination\_DESC_Sauvages - Jeu.pdf (2 page(s), 786 caractères extraits)
+SCAN_A_LIRE_VISUELLEMENT: non
+DESCRIPTION_BASE (tronquée, à ne pas utiliser pour classer): Cette activité propose un jeu de plateau pour simuler la dissémination des graines en milieu urbain. Les participants utilisent des dés pour déplacer un pion représentant une graine, explorant ainsi les différentes trajectoires possibles et les chances de survie d'une graine pour se développer en vi
+ANCIEN (comparaison seulement): lieu=Intérieur ; mois=1,2,3,4,5,6,7,8,9,10,11,12 ; cycles=C2,C3
+AUTRES FICHIERS DU DOSSIER: 
+===== TEXTE INTÉGRAL DE LA FICHE =====
+Matériel à prévoir :
+Règle du jeu :
+>
+> Plateau de jeu
+>
+> Haricots secs en guise de pion (1 par groupe)
+>
+> 2 dés par groupe de couleur différente (rouge et bleu dans cet exemple)
+1. Placer la graine dans l’un des pieds d’arbre (nous admettons que celle-ci provient d’une plante qui pousse au pied 
+d’un arbre)
+2. Lancer les deux dés: le dé rouge indique le déplacement de droite à gauche, le dé bleu le déplacement de haut en bas
+3. Déplacer la graine du nombre de cases indiqué, en choisissant la direction de manière à ce qu’elle ne sorte pas de 
+l’image 
+4. Si la graine arrive dans un endroit favorable, elle donnera une nouvelle plante, sinon elle mourra.
+Auteur : Carole Chateil
+Combien de chances pour qu’une 
+graine pousse en ville ?
+Jeu
+Photo © Carole Chateil 
+Plateau de jeu
+===== FIN DE LA FICHE =====

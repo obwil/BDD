@@ -1,0 +1,142 @@
+[
+ {
+  "id": 106,
+  "cycles": {
+   "C1": [
+    560,
+    563,
+    570,
+    490,
+    501
+   ]
+  },
+  "justification": "Retrouver un lieu a partir d'une photo, decrire le chemin, comparer l'endroit selon les saisons (variante cycle 1 de la fiche image).",
+  "doute": "Fiche = capture d'ecran lue visuellement; OK."
+ },
+ {
+  "id": 386,
+  "cycles": {
+   "C1": [
+    526,
+    523,
+    568,
+    501
+   ]
+  },
+  "justification": "Fabrication d'une baguette en batons et elements naturels collectes, choix de materiaux et d'outils, echanges oraux sur les arbres.",
+  "doute": ""
+ },
+ {
+  "id": 844,
+  "cycles": {
+   "C2": [
+    655,
+    665,
+    666,
+    628
+   ]
+  },
+  "justification": "Estimer puis mesurer des durees au chronometre avec taches physiques et comparaison estimation/mesure.",
+  "doute": ""
+ },
+ {
+  "id": 1051,
+  "cycles": {
+   "C1": [
+    489,
+    488,
+    531,
+    524,
+    501
+   ]
+  },
+  "justification": "Projet de classe (1-2H) sur ecogestes: trajet a l'ecole dessine, chauffage, actions concretes, discussion.",
+  "doute": ""
+ },
+ {
+  "id": 1088,
+  "cycles": {
+   "C1": [
+    498,
+    511,
+    472
+   ]
+  },
+  "justification": "Memory de faune alpine: vocabulaire des animaux, variante de lecture de mots en capitales, decouverte de la biodiversite alpine.",
+  "doute": ""
+ },
+ {
+  "id": 1547,
+  "cycles": {
+   "C3": [
+    788,
+    785,
+    784
+   ]
+  },
+  "justification": "Cycle de vie de grenouille et triton, classement Anoures/Urodeles, diversite du vivant.",
+  "doute": ""
+ },
+ {
+  "id": 1672,
+  "cycles": {
+   "C2": [
+    648,
+    606,
+    634
+   ]
+  },
+  "justification": "Jeu d'equipes identifiant les arbres par leurs feuilles avec description en vocabulaire botanique; diversite du vivant.",
+  "doute": ""
+ },
+ {
+  "id": 1708,
+  "cycles": {
+   "C1": [
+    470,
+    565,
+    472,
+    501
+   ]
+  },
+  "justification": "Jeu qui mange qui: regimes alimentaires et besoins des etres vivants, biodiversite du site, mise en commun orale.",
+  "doute": ""
+ },
+ {
+  "id": 1792,
+  "cycles": {
+   "C3": [
+    749,
+    747,
+    725
+   ]
+  },
+  "justification": "Jeu de confiance et de guidage par deux avec echange de roles (conducteur/suiveur), expression corporelle.",
+  "doute": ""
+ },
+ {
+  "id": 1874,
+  "cycles": {
+   "C2": [
+    576,
+    597,
+    643,
+    574
+   ]
+  },
+  "justification": "Projet de plantation d'arbres par la classe: benefices des arbres, action concrete locale, travail de groupe (fiche Grades 1-8).",
+  "doute": ""
+ },
+ {
+  "id": 2000,
+  "cycles": {
+   "C2": [
+    666,
+    607,
+    604
+   ]
+  },
+  "justification": "Presentation courte du rendez-vous meteo et mini-jeu de releves (instruments de mesure) avec echanges oraux; cycles 2 a 4.",
+  "doute": "Rendez-vous court, attendus peu nombreux."
+ }
+]

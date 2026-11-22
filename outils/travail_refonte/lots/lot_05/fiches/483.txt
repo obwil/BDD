@@ -1,0 +1,10 @@
+ID: 483
+NOM: Les fil du plantain
+FICHIER: C:\Users\moina\Dropbox\Animation\Activités v2\Les fil du plantain\_DESC_Les fil du plantain.png (0 page(s), 0 caractères extraits)
+SCAN_A_LIRE_VISUELLEMENT: OUI
+DESCRIPTION_BASE (tronquée, à ne pas utiliser pour classer): Cette activité invite à découvrir les propriétés uniques des feuilles de Grand Plantain. En déchirant la feuille et en tirant sur les nervures, les participants mettent en évidence des 'fils' résistants et élastiques. La fiche mentionne également l'utilisation historique de ces 'fils' comme substitu
+ANCIEN (comparaison seulement): lieu=Extérieur ; mois=4,5,6,7,8,9 ; cycles=C1,C2,C3
+AUTRES FICHIERS DU DOSSIER: 
+===== TEXTE INTÉGRAL DE LA FICHE =====
+
+===== FIN DE LA FICHE =====

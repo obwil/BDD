@@ -1,0 +1,14 @@
+ID: 1182
+NOM: Fabriquer un ocarina en bambou
+FICHIER: C:\Users\moina\Dropbox\Animation\Activités v2\Fabriquer un ocarina en bambou\_DESC_Fabriquer un ocarina en bambou.txt (1 page(s), 1122 caractères extraits)
+SCAN_A_LIRE_VISUELLEMENT: non
+DESCRIPTION_BASE (tronquée, à ne pas utiliser pour classer): Les participants fabriquent un ocarina en bambou (flûte globulaire) en perçant un segment de bambou fermé : un trou d’embouchure en biseau et plusieurs trous de jeu. En soufflant et obturant les trous, ils produisent différentes notes et apprennent une mélodie simple.
+ANCIEN (comparaison seulement): lieu=Intérieur/Extérieur ; mois=1,2,3,4,5,6,7,8,9,10,11,12 ; cycles=C3
+AUTRES FICHIERS DU DOSSIER: Analyse dimensions des vidéos.md; Como fazer uma ocarina de bambu afinada na escala de Dó maior (dó ré mi fá sol lá si dó) [fYa3R-hnG5U].mp4; Como fazer uma ocarina de bambu afinada na escala de Dó maior (dó ré mi fá sol lá si dó) [fYa3R-hnG5U]_transcription; Comparatif ocarinas.xlsx; Creemos una mini Ocarina de bambú juntos ✨️🎶🪈 [BuTTy1XFztk].temp.mp4; Creemos una mini Ocarina de bambú juntos ✨️🎶🪈 [BuTTy1XFztk].temp_transcription; Fabriquer un ocarina en bambou.mp4; Fabriquer un ocarina en bambou.png; Mécaniques de réglage des notes.md; Willy Sax Bambu, Como Construir una UCARINA de Bambu... [O7sS2rNq6Zg].mp4; Willy Sax Bambu, Como Construir una UCARINA de Bambu... [O7sS2rNq6Zg]_transcription; Willy Sax Bambu,Construyendo Una UCARINA Cherokee¡¡¡. [RIgDaYkYY5U].mp4; Willy Sax Bambu,Construyendo Una UCARINA Cherokee¡¡¡. [RIgDaYkYY5U]_transcription
+===== TEXTE INTÉGRAL DE LA FICHE =====
+Fabriquer un ocarina en bambou
+L'ocarina est un instrument à vent de la famille des flûtes globulaires. La version en bambou est fabriquée à partir d'un segment de bambou fermé aux deux extrémités (nœud naturel d'un côté, bouchon de l'autre), dans lequel on perce un trou d'embouchure en biseau et plusieurs trous de jeu. En soufflant dans l'embouchure et en obturant les trous avec les doigts, on produit différentes notes. Les participants fabriquent leur ocarina en perçant et ajustant les trous jusqu'à obtenir des sons clairs, puis apprennent une mélodie simple.
+Objectif : Comprendre le principe acoustique d'une flûte globulaire, développer la précision manuelle et la sensibilité musicale, s'initier à un instrument à vent fabriqué à la main.
+Matériel : Section de bambou avec au moins un nœud naturel, perceuse ou vilebrequin, limes rondes et plates pour affiner les trous, papier de verre, bouchon naturel (liège, cire d'abeille).
+Conditions : Activité réalisable toutes saisons, en intérieur ou extérieur. Nécessite de la précision et de la patience. À partir de 10 ans, avec encadrement adulte pour la découpe.
+===== FIN DE LA FICHE =====

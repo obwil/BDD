@@ -1,0 +1,295 @@
+ID: 1504
+NOM: Comprendre les adaptations hivernales de la faune par jeux et observations
+FICHIER: C:\Users\moina\Dropbox\Animation\Activités v2\Comprendre les adaptations hivernales de la faune par jeux et observations\_DESC_Comprendre les adaptations hivernales de la faune par jeux et observations.pdf (6 page(s), 11733 caractères extraits)
+SCAN_A_LIRE_VISUELLEMENT: non
+DESCRIPTION_BASE (tronquée, à ne pas utiliser pour classer): Plusieurs activités complémentaires sur les adaptations hivernales : jeu de rôle pour trouver à manger selon son régime alimentaire (insectivore, granivore, carnivore...), recherche de représentants des différentes classes animales (insecte, amphibien, reptile, mammifère, oiseau) dans la neige, tabl
+ANCIEN (comparaison seulement): lieu=None ; mois=1,2,3,11,12 ; cycles=C1,C2,C3
+AUTRES FICHIERS DU DOSSIER: 
+===== TEXTE INTÉGRAL DE LA FICHE =====
+Fiche connaissance n°1 : La vulnérabilité de la faune et les rigueurs de l'hiver 
+Le but de cette fiche est de vous proposer plusieurs activités à mettre en place 
+pour comprendre comment se comporte la faune face aux rigueurs de l'hiver : 
+leurs adaptations, leurs stratégies, etc. 
+Mise en situation n°1 
+Objectif : Comprendre qu'en fonction de leur régime alimentaire, les animaux peuvent se trouver sans 
+nourriture en hiver. 
+Déroulement : Donner un rôle à chacun des participants : insectivore, granivore, herbivore, carnivore, … 
+et leur laisser 10 minutes pour ramener une chose à manger. 
+Variante : leur demander de trouver à manger (ce qu'ils veulent) comme si ils étaient des animaux. 
+Retransmission avec le groupe : Analyser ce qu'ils ont rapporté pour tirer des conclusions sur les régimes 
+alimentaires impossibles ou compliqués en hiver. 
+Mise en situation n°2 
+Objectif : Découvrir quels animaux on ne voit jamais l'hiver et pourquoi. 
+Déroulement : Demander, par petits groupes, de trouver un représentant ou un indice de présence de 
+chacune des classes suivantes : insecte, amphibien, reptile, mammifère, oiseaux 
+Les enfants pourront trouver évidemment des empreintes ou des crottes de mammifères, entendre des 
+chants d'oiseaux, mais normalement aucun insecte, reptile, ni amphibien. 
+Retransmission avec le groupe : Essayer de faire deviner où sont passés ces trois groupes d'animaux... 
+sont-ils morts ? Sont-ils partis en migration ? ... 
+Jeu n°1 
+Objectif : Découvrir quels sont les animaux « à sang froid » et « à sang chaud », et les stratégies adoptées 
+par ceux qui ne tombent pas en léthargie pour survivre face à l'hiver 
+Déroulement : Recopier ce tableau, vierge, sur une ardoise. Faire deviner les températures des différents 
+animaux au groupe. 
+Température 
+corporelle 
+en 
+été 
+(Journée à 20°C) 
+Température 
+corporelle 
+en 
+hiver 
+(Journée à 0°C) 
+Être humain 
+37,5°C 
+37,5°C 
+Mouche 
+20°C 
+0°C 
+Chamois 
+39°C 
+39°C 
+Grenouille 
+20°C 
+0°C 
+Mésange 
+42°C 
+42°C 
+Lézard 
+20°C 
+0°C 
+Marmotte 
+37°C 
+5°C 
+Analyse avec le groupe : On comprend aisément le fonctionnement des animaux « à sang froid ». Faire se 
+questionner le public sur les stratégies que peuvent développer les animaux qui doivent réguler leur 
+température corporelle quand ils ont en plus un régime alimentaire non adapté à l'hiver. Leur faire 
+deviner les trois stratégies : changer d'alimentation (ex : mésange), migrer (ex : hirondelle), ou « dormir » 
+(ex : marmotte). 
+Jeu n°2 
+Faire deviner quels sont les 7 hibernants et les 2 hivernants de chez nous. 
+Cahier de terrain n°1 : les traces dans la neige 
+Mises en garde : La détermination des empreintes dans la neige est un exercice qui peut se révéler très 
+compliqué. Entre les formes classiques des pattes et ce que l'on observe sur le terrain, il peut y avoir 
+une extrême différence, il convient donc d'être prudent et modeste dans nos conclusions... 
+Le type de neige (on distinguera mieux les formes dans une neige légèrement humide que dans une 
+neige très pulvérulente), l'enfoncement, l'ancienneté de l'empreinte, etc. sont autant de facteurs qui 
+vont influencer la lisibilité de l'empreinte. 
+Exemple pour des empreintes de renard : 
+Pour faire une détermination rigoureuse, il faut prendre en compte un grand nombre de paramètres : 
+l'allure du déplacement, la taille de l'empreinte et du pas, le milieu dans lequel on est... Et surtout, 
+restez toujours modeste dans vos affirmations ! 
+Les Allures 
+Il y a deux allures principales que l'on peut reconnaître relativement facilement sur le terrain : 
+L'allure classique : au pas ou au trot. 
+Les pattes avant et arrière de l'animal marquent quasiment au même endroit, on 
+peut parfois distinguer les deux. 
+À cette allure, l'espacement entre deux empreintes du même côté vous donne 
+approximativement la taille (longueur) de l'animal (sans compter la tête et la 
+queue). 
+La marche au galop ou par bonds. 
+Les empreintes sont regroupées par 4, chaque patte 
+fait une marque distincte, on peut donc distinguer les 
+avants des arrières. 
+Quasiment tous les animaux peuvent adopter ce 
+rythme, mais la forme est très variable... Pour certains 
+animaux c'est même l'allure unique (par exemple 
+l'écureuil ou le lièvre). 
+Empreinte 
+typique 
+En neige 
+pulvérulente, on ne 
+distingue presque pas 
+les coussinets 
+En neige humide, 
+les pelotes et es 
+griffes ont bien 
+marqué 
+Différents types de 
+galops 
+Marche au pas 
+Les allures typiques : 
+Un peu de vocabulaire : Piste, voie, empreinte... 
+Une empreinte est la marque qu'une patte laisse au sol, une piste est l'ensemble des indices qu'un 
+animal laisse en se déplaçant (succession d'empreintes), et une voie est le groupe des quatre pattes de 
+l'animal (les deux pattes avant et les deux arrières) 
+Une piste peut vous apporter tout un lot d'indications... Son analyse avec un public a pour objectif 
+d'essayer de répondre à toutes ces questions : 
+ Qui est-ce ? → détermination de l'animal 
+ Combien sont-ils ? → combien de pistes se séparent ou arrivent ? 
+ Dans quelle direction allait-il ? → Le sens de déplacement grâce aux empreinte ou à la voie 
+ Quand est-il passé ? → « fraîcheur » des empreintes 
+ A quelle vitesse se déplaçait-il ? → quel mode de déplacement, d'allure ? 
+L'écureuil : Il se déplace 
+systématiquement par bonds, 
+les 
+quatre 
+pattes 
+sont 
+regroupées et forment un « 
+V » avec les pattes avant en 
+bas, et les pattes arrière en 
+haut. 
+La 
+martre : 
+comme 
+la 
+majorité 
+des 
+mustélidés 
+(fouine, hermine, belette, …), 
+elle 
+a 
+un 
+rythme 
+de 
+déplacement par bond très 
+caractéristique : les groupes 
+d'empreintes sont doubles où 
+les pattes avant et arrières 
+sont quasiment confondues. 
+C'est son allure typique bien 
+qu'elle adopte parfois le pas. 
+Le lièvre : lui aussi se déplace 
+exclusivement par bonds, les 
+quatre pattes forment un « Y 
+» de forme variable où les 
+pattes arrière (en haut du « Y 
+») sont nettement plus grandes 
+que les pattes avant. 
+Fiche activité n°1 : les empreintes 
+Photocopiez cette page sur une feuille plastique, vous aurez les silhouettes d'empreintes en transparent, 
+avec les critères de reconnaissance. Outil indispensable sur le terrain ! 
+Ceux qui ont des « ongles » : 
+Les ongulés ont 4 ongles, apparentés à 4 doigts. 2 sur lesquels ils marchent principalement, appelés 
+antérieurs, et 2 plus ou moins hauts sur la patte en fonction des espèces et qui ne marquent souvent 
+que dans des neiges assez profondes. Ces derniers sont les sabots postérieurs. 
+Sabots antérieurs 
+Sabots postérieurs 
+Cerf 
+Critère : La taille. Quand 
+les ongles postérieurs 
+marquent (neige 
+profonde, descente,...), ils 
+sont dans l'axe des 
+antérieurs. 
+Confusion : La taille peut 
+être la même que celle du 
+sanglier, mais ce dernier 
+a les ongles postérieurs 
+désaxés. 
+Chamois 
+Critère : Bord extérieur du sabot 
+effilé. Sabots allongés : rapport 
+d'environ ¼ entre longueur et 
+largeur d'un ongle. 
+Confusion : Éventuellement avec 
+le bouquetin (rarement dans les 
+mêmes milieux), ou le chevreuil 
+(empreinte bien plus petite). 
+Chevreuil 
+Critère : La taille et la forme en « cœur ». Le rapport largeur/longueur est 
+environ de ⅓. 
+Confusion : La petite taille de l'empreinte devrait le distinguer facilement de 
+tous les autres, il peut cependant parfois être confondu avec le chamois. 
+Sanglier 
+Critère : La taille. Les 
+ongles postérieurs 
+marquent quasiment à 
+chaque fois, et ils 
+sont désaxés par 
+rapports aux sabots 
+antérieurs. 
+Confusion : Cerf. 
+Bouquetin 
+Critère : ongles antérieurs 
+présentent une partie recourbée 
+vers l'intérieur à l'avant. 
+Confusion : éventuellement 
+avec le chamois, mais ces deux 
+espèces ne sont pas dans les 
+mêmes milieux l'hiver. 
+Ceux qui ont des pelotes 
+Les oiseaux 
+Lièvre variable 
+Critère : Groupe de 4 empreintes en « Y » avec deux plus longues 
+devant (pattes arrières) lié au déplacement systématique par bonds. 
+Confusion : Empreinte et voie très similaire au lièvre commun, qui a 
+tendance à être plus bas en altitude. Confusions possibles avec 
+d'autres animaux au galop (renard par exemple). 
+Renard 
+Critère : 4 doigts, taille d'environ 4 à 5 
+cm. 
+Confusion : Avec le loup, qui est assez 
+rare et dont l'empreinte et bien plus 
+grosse (environ 10x10cm). Davantage 
+de risque de confusion avec des chiens. 
+Blaireau 
+Critère : 5 doigts. 
+Griffes souvent bien 
+marquées 
+Confusion : 
+éventuellement avec le 
+renard si la neige ne 
+bi
+Ecureuil 
+Critère : Groupes de 4 empreintes avec 
+deux plus longues devant (pattes 
+arrières) lié au déplacement 
+systématique par bonds. 
+Confusion : quasiment aucune. 
+Tétras-Lyre 
+Critère : La taille et le 
+doigt arrière 
+Confusion : Avec le 
+lagopède dont les 
+milieux sont 
+néanmoins rarement 
+similaires 
+Lagopède 
+Critère : Absence de doigt 
+arrière. Empreinte moins « 
+nette » à cause des plumes 
+denses des pattes. 
+Confusion : Avec le Tétras-
+Lyre 
+Fiche jeu n°1 : l’enfoncement 
+Le but de cette fiche est de comprendre d'une part les conséquences de 
+l'enfoncement (déplacement ralenti, dépense énergétique augmentée, …), et 
+d'autre part les stratégies et adaptations des animaux de montagne face à cette 
+problématique. 
+Jeu n°1 : adaptations morphologiques 
+Nous le savons, le Lagopède alpin et le Tétras-Lyre sont de la même famille que 
+notre poule domestique. Pourtant, ils ne vivent pas dans les mêmes milieux, et 
+n'ont donc pas les mêmes contraintes de déplacement... surtout en hiver ! 
+Servez-vous des photos suivantes pour comparer les pattes de notre gallinacé domestique par rapport à 
+ceux de montagne... Laquelle appartient à qui ? 
+Pour comprendre les adaptations, il est nécessaire de savoir que les poids de ces trois animaux sont 
+quasiment les mêmes. Sur les empreintes, on voit que le Tétras-Lyre a une patte deux fois plus grande, il 
+est mieux adapté au déplacement sur la neige (faire l'analogie avec les raquettes à neige pour les 
+randonneurs), et de plus, il a des écailles sur le bord des doigts, toujours pour augmenter sa surface 
+d'appui. Sur les photos, on observe la forte présence de poils (en fait, ce sont des plumes bien sûr!) chez 
+le Lagopède. C'est une adaptation au froid bien entendu, mais cela lui permet, à lui aussi, d'augmenter sa 
+surface d'appui sur la neige, et donc de moins s'enfoncer. 
+Jeu n°2 : l’enfoncement 
+Matériel : planches de plexiglas, règle, marqueurs effaçables, calculatrice. 
+Le but est de comprendre les différences d'enfoncement des différents animaux sauvages dans la neige, 
+et de voir qu'ils ne sont pas égaux face à cette difficulté de déplacement. 
+Vous pourrez reproduire le jeu présenté dans la fiche thématique n°1 : les participants partiront à la 
+recherche d'une empreinte que vous pourrez déterminer à l'aide de la fiche terrain et de la fie activité 
+n°1. Grâce aux cadres en plexiglas, ils devront retracer l'empreinte par transparence. 
+Vous pourrez ensuite, à l'aide de la règle, la calculatrice et du tableau des poids de la fiche thématique, 
+calculer la pression des différents animaux. Amusez-vous à les comparer à celle d'un Homme (ou d'un 
+enfant) en raquette, à pieds... 
+Jeu n°3 : l’enfoncement (variante pour les plus jeunes) 
+Si votre public est trop jeune pour le jeu précèdent, vous pouvez illustrer le sujet d'une manière plus 
+simple et plus ludique : 
+Formez deux groupes. L'un représentera les Chevreuils, l'autre les Renards. Pour lier leur rôle à leur 
+déplacement sur la neige, le groupe des Renards aura des raquettes, le groupe des Chevreuils restera en 
+chaussures. Faites un jeu de « chat » ou les renards doivent attraper les Chevreuils. Le déséquilibre et 
+l'inégalité seront certainement bien vite compris et assimilés... 
+Poule ou Tétras-Lyre ? 
+Poule ou lagopède ? 
+© Nicolas Marie-Geneviève
+===== FIN DE LA FICHE =====

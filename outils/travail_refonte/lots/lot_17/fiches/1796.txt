@@ -1,0 +1,17 @@
+ID: 1796
+NOM: jeu du parachute courir en rond à une main
+FICHIER: C:\Users\moina\Dropbox\Animation\Activités v2\jeu du parachute courir en rond à une main\_DESC_jeu du parachute courir en rond à une main.txt (1 page(s), 476 caractères extraits)
+SCAN_A_LIRE_VISUELLEMENT: non
+DESCRIPTION_BASE (tronquée, à ne pas utiliser pour classer): Activité ludique où les enfants courent en cercle autour d'un parachute en le tenant d'une seule main, alternant les directions et les mains pour maintenir l'équilibre. La musique peut servir de signal pour les changements de direction.
+ANCIEN (comparaison seulement): lieu=Extérieur ; mois=1,2,3,4,5,6,7,8,9,10,11,12 ; cycles=C1,C2,C3
+AUTRES FICHIERS DU DOSSIER: 
+===== TEXTE INTÉGRAL DE LA FICHE =====
+NOM : Course à une main (parachute)
+CATÉGORIE : Jeux avec le parachute
+ÂGE : Dès 3 ans
+LIEU : Extérieur (ou grande salle)
+PARTICIPANTS : 20 à 30
+MATÉRIEL : Parachute, musique (optionnel)
+DÉROULEMENT :
+Demandez à chaque enfant de tenir le parachute d'une seule main en tendant l'autre pour garder l'équilibre. Courez en rond dans une direction, puis changez de main et courez dans l'autre direction. On peut utiliser une pièce de musique comme signal pour changer de direction.
+===== FIN DE LA FICHE =====

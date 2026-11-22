@@ -1,0 +1,10 @@
+ID: 37
+NOM: Lecture de paysage
+FICHIER: C:\Users\moina\Dropbox\Animation\Activités v2\Lecture de paysage\_DESC_Capture d'écran 2024-03-26 203702.png (0 page(s), 0 caractères extraits)
+SCAN_A_LIRE_VISUELLEMENT: OUI
+DESCRIPTION_BASE (tronquée, à ne pas utiliser pour classer): L'activité « Lecture de paysage » invite les participants à observer et à analyser un paysage pour en comprendre les différentes composantes, qu'elles soient naturelles ou anthropiques. À travers diverses approches (esthétique, analytique, synthétique, dynamique et imaginative), elle vise à décrypte
+ANCIEN (comparaison seulement): lieu=Extérieur ; mois=1,2,3,4,5,6,7,8,9,10,11,12 ; cycles=C2,C3
+AUTRES FICHIERS DU DOSSIER: Lecture de paysage - corridors; desktop.ini
+===== TEXTE INTÉGRAL DE LA FICHE =====
+
+===== FIN DE LA FICHE =====

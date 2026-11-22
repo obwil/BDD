@@ -1,0 +1,18 @@
+ID: 1785
+NOM: jeu du ballon lune rattrapé par le ballon soleil en cercle
+FICHIER: C:\Users\moina\Dropbox\Animation\Activités v2\jeu du ballon lune rattrapé par le ballon soleil en cercle\_DESC_jeu du ballon lune rattrapé par le ballon soleil en cercle.txt (1 page(s), 559 caractères extraits)
+SCAN_A_LIRE_VISUELLEMENT: non
+DESCRIPTION_BASE (tronquée, à ne pas utiliser pour classer): Un jeu de poursuite en cercle où un petit ballon (la lune) circule entre les participants tandis qu'un gros ballon (le soleil) tente de le rattraper. Les joueurs restent face vers l'extérieur et se passent les ballons de main en main. C'est une activité calme et ludique idéale pour les temps d'atten
+ANCIEN (comparaison seulement): lieu=Intérieur/Extérieur ; mois=1,2,3,4,5,6,7,8,9,10,11,12 ; cycles=C1,C2
+AUTRES FICHIERS DU DOSSIER: 
+===== TEXTE INTÉGRAL DE LA FICHE =====
+NOM : La poursuite de la lune et du soleil
+CATÉGORIE : Jeux calmes
+ÂGE : Tout âge
+LIEU : Intérieur / Extérieur
+PARTICIPANTS : 10 à 15
+MATÉRIEL : Un gros ballon et un petit ballon
+DÉROULEMENT :
+Les jeunes sont placés en cercle, face vers l'extérieur. Le moniteur donne le signal du départ pour le petit ballon (lune) qui se promène de jeune en jeune. Ensuite, le gros ballon (soleil) part dans la même direction et doit tenter de rattraper la lune.
+Ce jeu n'a pas de fin, c'est à l'animateur d'y mettre fin. Utile pour les temps d'attente entre deux activités.
+===== FIN DE LA FICHE =====

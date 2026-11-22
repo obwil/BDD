@@ -1,0 +1,61 @@
+ID: 1190
+NOM: Fabriquer une canera
+FICHIER: C:\Users\moina\Dropbox\Animation\Activités v2\Fabriquer une canera\_DESC_Fabriquer une canera.txt (1 page(s), 5202 caractères extraits)
+SCAN_A_LIRE_VISUELLEMENT: non
+DESCRIPTION_BASE (tronquée, à ne pas utiliser pour classer): Les participants découpent 7 morceaux de bambou percés et les enfilent sur une corde pour créer une canéra. Un racleur en bambou fendu fendé en lamelles est frotté contre les pièces assemble pour produire un son rythmique vibrant.
+ANCIEN (comparaison seulement): lieu=Intérieur/Extérieur ; mois=1,2,3,4,5,6,7,8,9,10,11,12 ; cycles=C2,C3
+AUTRES FICHIERS DU DOSSIER: Fabriquer une canera.mp4
+===== TEXTE INTÉGRAL DE LA FICHE =====
+Voici la description de l'activité pédagogique :
+**Description synthétique de l'activité**
+Cette activité propose la fabrication d'une "canera", un instrument de musique à percussion traditionnellement appelé aussi "rasca-tripas", "ginebra" ou "bandurria" dans certaines régions. Elle consiste à assembler plusieurs morceaux de bambou sur une corde pour créer un instrument rythmique, accompagné d'un racleur pour le faire vibrer. Cette création permet d'explorer la sonorité des matériaux naturels.
+**Déroulement étape par étape**
+1. **Préparation des morceaux de bambou :**
+ * Découper 7 morceaux de canne de bambou d'une longueur d'environ une paume (environ 15-20 cm chacun).
+ * Percer un trou à chaque extrémité des 7 morceaux, en veillant à ce qu'ils soient alignés.
+2. **Fabrication du racleur :**
+ * Sélectionner un morceau de bambou plus long (environ 30 cm) présentant un nœud au centre.
+ * À l'aide d'un couteau et potentiellement d'un marteau, réaliser 4 à 6 fentes longitudinales sur l'une des moitiés du bambou, en partant de l'extrémité jusqu'au nœud central. Ces fentes permettront de créer la vibration sonore.
+ * Lisser les bords des fentes avec du papier de verre si nécessaire.
+3. **Préparation de la corde d'assemblage :**
+ * Couper environ 3 mètres de corde naturelle (type ficelle de chanvre ou de lin).
+ * Pour faciliter le passage de la corde dans les trous du bambou, enrouler fermement l'une des extrémités avec un petit morceau de ruban adhésif, pour former une "aiguille" rigide.
+ * Plier la corde en deux pour trouver son milieu et y faire un premier nœud.
+ * À environ 20-30 cm de ce premier nœud (la distance doit permettre de passer l'instrument autour du cou), faire un second nœud sur l'un des brins. Répéter l'opération pour le deuxième brin, à la même distance du nœud central. Ces deux nœuds serviront de point d'attache pour le cou.
+4. **Assemblage de la canera :**
+ * Prendre un premier morceau de bambou. Faire passer l'un des brins de la corde dans l'un des trous.
+ * Faire un nœud pour bloquer le bambou à la position désirée sur le brin.
+ * Répéter l'opération avec l'autre brin de la corde et l'autre trou du même morceau de bambou, en veillant à ce que le nœud bloque le bambou à la même hauteur.
+ * Faire un autre nœud sur chaque brin, juste après le morceau de bambou, pour créer un espace avant le morceau suivant. La distance entre les morceaux est laissée au choix.
+ * Continuer ainsi avec les 6 autres morceaux de bambou, en les enfilant et en faisant des nœuds pour les maintenir espacés.
+ * Une fois tous les bambous en place, faire un nœud final à l'extrémité basse des deux brins pour maintenir la structure.
+5. **Pratique de l'instrument :**
+ * Passer la canera autour du cou.
+ * Utiliser le racleur (ou d'autres objets comme une cuillère en bois, une castagnette) pour frotter les fentes du racleur sur les morceaux de bambou.
+ * Expérimenter différentes techniques : frotter rapidement, lentement, avec plus ou moins de pression.
+ * Essayer de tenir la canera plus ou moins près du corps (de la "tripa") pour modifier la résonance.
+ * Jouer avec le racleur sur les parties non fendues des bambous pour obtenir des sons différents (percussifs).
+**Matériel nécessaire**
+* Cannes de bambou (environ 8-10 morceaux, de diamètre adapté à la prise en main)
+* Scie (pour la découpe des bambous)
+* Perceuse (avec une mèche adaptée au diamètre de la corde)
+* Couteau (pour les entailles du racleur)
+* Papier de verre (grain moyen et fin, pour lisser)
+* Corde naturelle (chanvre, lin, coton - environ 3 mètres)
+* Ciseaux
+* Ruban adhésif (type masquage ou électricien, pour la "pointe" de la corde)
+* (Facultatif) Étau ou serre-joint (pour maintenir les bambous lors des découpes et perçages)
+**Lieu conseillé**
+Cette activité peut être réalisée dans un atelier équipé pour les étapes de découpe et de perçage (nécessitant des outils et un espace sécurisé). L'assemblage, la décoration et la pratique de l'instrument peuvent se faire en intérieur ou en extérieur, dans un cadre propice à la créativité et à l'écoute des sons.
+**Durée estimée**
+Préparation des matériaux et fabrication du racleur : 1h30 à 2h.
+Assemblage de la canera : 1h à 1h30.
+Pratique et exploration sonore : 30 min et plus.
+**Durée totale estimée : 3 à 4 heures**, modulable selon le degré de finition et le nombre de participants.
+**Prolongements ou variantes**
+* **Exploration sonore :** Utiliser des bambous de différents diamètres et longueurs pour créer des gammes de sons variées.
+* **Création de rythmes :** Apprendre des rythmes traditionnels ou en inventer de nouveaux, éventuellement en accompagnement de chants ou d'autres instruments.
+* **Décoration :** Personnaliser les bambous en les peignant avec des pigments naturels, en les gravant, ou en y attachant des éléments végétaux secs.
+* **Racleurs alternatifs :** Tester d'autres objets naturels comme racleurs (coquillages, pommes de pin, morceaux de bois noueux) pour découvrir de nouvelles textures sonores.
+* **Ensemble musical :** Fabriquer plusieurs caneras et d'autres instruments à partir de matériaux naturels (maracas avec des calebasses, bâtons de pluie avec des roseaux) pour former un petit orchestre nature.
+===== FIN DE LA FICHE =====

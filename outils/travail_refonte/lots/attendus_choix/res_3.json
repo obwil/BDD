@@ -1,0 +1,126 @@
+[
+ {
+  "id": 365,
+  "cycles": {
+   "C1": [
+    470,
+    501
+   ]
+  },
+  "justification": "Fiche WWF cycles 1-2 : observer et expliquer le comportement des cônes selon l'humidité (expérimentation, oral).",
+  "doute": "Peu d'attendus C1 EDD/scientifiques adaptés."
+ },
+ {
+  "id": 694,
+  "cycles": {
+   "C3": [
+    738,
+    739,
+    746,
+    745
+   ]
+  },
+  "justification": "Jeu nocturne de furtivité sur route : déplacement dans un environnement inhabituel (nuit), sécurité, respect des partenaires, engagement moteur.",
+  "doute": ""
+ },
+ {
+  "id": 1039,
+  "cycles": {
+   "C3": [
+    717,
+    716,
+    757,
+    754
+   ]
+  },
+  "justification": "Méthode coopérative de révision où un élève tiré au sort explique à la classe : échanges en groupe, présentation orale, écoute, rôle dans la collectivité.",
+  "doute": "Fiche centrée collège (maths), attendus transversaux seulement."
+ },
+ {
+  "id": 1083,
+  "cycles": {
+   "C1": [
+    487,
+    522,
+    551
+   ]
+  },
+  "justification": "Jeu de rôle PER 1-2H sur l'accès inégal aux ressources : risques liés à l'usage des ressources, coopération par rôles, comparaison de quantités d'eau.",
+  "doute": "551 est un rapprochement approximatif."
+ },
+ {
+  "id": 1391,
+  "cycles": {
+   "C2": [
+    639,
+    649,
+    666,
+    665
+   ]
+  },
+  "justification": "Investigation comparative dedans/dehors : émotions et humeur, comportements favorables à la santé, mesure de fréquence cardiaque et de durées.",
+  "doute": ""
+ },
+ {
+  "id": 1668,
+  "cycles": {
+   "C1": [
+    471,
+    489,
+    572
+   ]
+  },
+  "justification": "Identification de sources de pollution (partie B pré-maternelle-2) : interactions humain/vivant, écogestes, respect des lieux.",
+  "doute": ""
+ },
+ {
+  "id": 1702,
+  "cycles": {
+   "C2": [
+    626,
+    634,
+    636,
+    637
+   ]
+  },
+  "justification": "Jeu de poursuite chat/proie : courir, s'engager dans un jeu collectif avec règles, connaître le but, reconnaître partenaires et adversaires.",
+  "doute": ""
+ },
+ {
+  "id": 1783,
+  "cycles": {
+   "C3": [
+    738,
+    739,
+    750,
+    746
+   ]
+  },
+  "justification": "Voitures aveugles (CP-CM) : déplacement yeux bandés avec parcours, sécurité du partenaire, gestion de l'angoisse et confiance, respect du partenaire.",
+  "doute": ""
+ },
+ {
+  "id": 1868,
+  "cycles": {
+   "C1": [
+    475,
+    565,
+    517,
+    522
+   ]
+  },
+  "justification": "Jeu de rôle et relais pour 5-8 ans sur la photosynthèse : besoins des végétaux, courir, coopération en équipe-arbre.",
+  "doute": ""
+ },
+ {
+  "id": 1990,
+  "cycles": {
+   "C3": [
+    788,
+    717
+   ]
+  },
+  "justification": "Enquête sur la chute des feuilles en groupes : cycle de vie/saisonnalité de l'arbre, échanges constructifs en groupe.",
+  "doute": "Aucun attendu C3 vraiment précis sur la phénologie des arbres ; 788 est un rapprochement."
+ }
+]

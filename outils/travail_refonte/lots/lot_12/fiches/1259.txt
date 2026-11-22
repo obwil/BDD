@@ -1,0 +1,35 @@
+ID: 1259
+NOM: Sentir les feuilles d'épiaire à l'odeur de cèpe
+FICHIER: C:\Users\moina\Dropbox\Animation\Activités v2\Sentir les feuilles d'épiaire à l'odeur de cèpe\_DESC_Sentir les feuilles d'épiaire à l'odeur de cèpe.txt (1 page(s), 3326 caractères extraits)
+SCAN_A_LIRE_VISUELLEMENT: non
+DESCRIPTION_BASE (tronquée, à ne pas utiliser pour classer): Les participants cherchent l’épiaïre des bois (Stachys sylvatica) en sous-bois en s’appuyant sur ses caractéristiques : tige carrée, feuilles opposées et velues. Ils frottent les feuilles entre leurs doigts pour libérer leur surprenante odeur de cèpe et discutent de leurs usages culinaires.
+ANCIEN (comparaison seulement): lieu=Extérieur ; mois=5,6,7,8,9,10 ; cycles=C1,C2,C3
+AUTRES FICHIERS DU DOSSIER: Sentir les feuilles d'épiaire à l'odeur de cèpe.mp4
+===== TEXTE INTÉGRAL DE LA FICHE =====
+Voici une description d'activité pédagogique basée sur la vidéo :
+---
+### Description de l'activité : Découverte sensorielle de l'Épiaire des bois
+Cette activité invite à une exploration multisensorielle de l'Épiaire des bois (*Stachys sylvatica*), une plante commune des sous-bois au profil aromatique surprenant. Elle vise à développer les capacités d'observation, de reconnaissance et de différenciation des plantes par le toucher et l'odorat, notamment pour découvrir son étonnante odeur de champignon cèpe.
+#### Déroulement étape par étape :
+1. **Introduction et mystère :** Commencer par présenter le concept de "plante qui sent le champignon cèpe" sans révéler son nom immédiatement, afin d'attiser la curiosité.
+2. **Identification et observation visuelle :** Guider la recherche de la plante, en mettant l'accent sur ses caractéristiques distinctives :
+ * Sa tige carrée.
+ * Ses feuilles opposées, typiques de la famille des Lamiacées.
+ * La forme générale de ses feuilles.
+ * Ses fleurs en "gueule de loup" d'un beau bordeaux si la saison le permet.
+3. **Exploration tactile :** Inviter à toucher délicatement les feuilles. Les participants remarqueront leur texture douce et velue, due à de fins poils. Demander de la différencier de l'ortie (qui pique).
+4. **Découverte olfactive - Phase aromatique :** Frotter délicatement une feuille entre les doigts et la sentir. Discuter des arômes perçus, qui peuvent rappeler des notes herbacées ou légèrement mentholées. Expliquer que ces arômes peuvent être utilisés pour des infusions.
+5. **Découverte olfactive - Phase "cèpe" :** Demander d'écraser fermement une feuille (ou plusieurs) pour en libérer le jus. Sentir l'odeur qui se dégage. Insister sur le fait que l'écrasement est crucial pour révéler l'odeur caractéristique de champignon cèpe.
+6. **Discussion et usages :** Échanger sur les sensations olfactives et gustatives imaginées. Expliquer que cette plante peut être utilisée en cuisine pour apporter un goût de cèpe à des préparations comme des veloutés, sans avoir recours aux champignons. Reconfirmer l'identification (Épiaire des bois).
+#### Matériel nécessaire :
+* Aucun matériel spécifique, seulement la plante elle-même.
+#### Lieu conseillé :
+* Extérieur : Forêts, sous-bois, lisières de chemins forestiers, zones ombragées et humides où l'Épiaire des bois est présente.
+#### Durée estimée :
+* Environ 15 à 30 minutes, selon l'interaction et le nombre de participants.
+#### Prolongements ou variantes :
+* **Approfondissement botanique :** Comparer l'Épiaire des bois avec d'autres plantes de la famille des Lamiacées présentes aux alentours pour renforcer l'identification des caractéristiques de cette famille (tige carrée, feuilles opposées, etc.).
+* **Expérience culinaire :** Si le contexte le permet et après avoir validé l'identification avec un expert, ramasser une petite quantité de feuilles pour une démonstration ou une dégustation (par exemple, un bouillon simple infusé ou une toute petite quantité intégrée à une préparation).
+* **Exploration sensorielle enrichie :** Proposer une exploration à l'aveugle pour se concentrer uniquement sur le toucher et l'odorat, puis révéler visuellement la plante.
+* **Journal de nature :** Inciter à dessiner la plante et à décrire par écrit les sensations ressenties (visuelles, tactiles, olfactives).
+===== FIN DE LA FICHE =====

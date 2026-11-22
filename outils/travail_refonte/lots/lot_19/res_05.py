@@ -1,0 +1,73 @@
+R=[]
+def r(id,th,thj,ty,ty2,tyj,fa,faj,mi,mij,mois,moisj,lieu,lieuj,cyc,cycj,ver):
+    R.append(dict(id=id,th=th,thj=thj,ty=ty,ty2=ty2,tyj=tyj,fa=fa,faj=faj,mi=mi,mij=mij,mois=mois,moisj=moisj,lieu=lieu,lieuj=lieuj,cyc=cyc,cycj=cycj,ver=ver))
+r(1976,"T023","L'activité explique pourquoi le jour dure un peu plus de 12 h aux équinoxes : c'est le sujet des saisons et de l'orbite terrestre.",
+  "TY02","TY11","Les enfants calculent des durées à partir de relevés d'horaires et confrontent une idée reçue aux mesures (enquête de données, bilan par débat).",
+  "FA2","Une question de contrôle est possible (« à l'équinoxe, le jour dure-t-il exactement 12 h ? »).",
+  "MI00","Lieu Intérieur/Extérieur sans milieu cité : valeur par défaut.",
+  "3,9","Besoin : l'équinoxe lui-même ; la fiche indique « mars et septembre, autour de l'équinoxe » ; retenu : mars et septembre.",
+  "","Lieu actuel Intérieur/Extérieur cohérent : salle avec temps dehors pour observer l'ombre ou le ciel.",
+  "C3,C4","La fiche annonce « cycle 3 et cycle 4 » alors que la base n'a que C3.","")
+r(1977,"T025","Une étoile filante est un grain de poussière qui brûle dans l'atmosphère : on observe et compte des météores, objets du système solaire.",
+  "TY01","TY10","Observation du ciel par groupes, avec comptage et notation (couleur, direction, histogramme) par tranches de 15 minutes.",
+  "FA2","On peut poser une question de contrôle (« qu'est-ce qu'une étoile filante ? »), la fiche vise à comprendre sa nature.",
+  "MI00","Site dégagé loin des lampadaires, aucun milieu précis cité.",
+  "1,4,7-8,10-12","Besoin : une pluie d'étoiles filantes ; la fiche cite six pics (janvier, fin avril, mi-août, fin octobre, mi-novembre, mi-décembre) ; retenu : 1, 4, 8 (avec 7 pour l'activité des Perséides), 10, 11, 12.",
+  "","Lieu actuel Extérieur : observation de nuit sur un site dégagé.",
+  "C2,C3,C4","La fiche annonce « cycles 2 à 4 » alors que la base n'a que C2 et C3.","")
+r(1978,"T025","Les cratères servent à comprendre l'effet de la vitesse d'un météore qui entre dans l'atmosphère : sujet des corps du système solaire.",
+  "TY02","","On fait varier un seul paramètre (hauteur, taille de bille), on mesure les cratères et on trace une courbe.",
+  "FA2","Une question de contrôle est possible (« qu'est-ce qui explique la lumière d'un météore : vitesse ou taille ? »).",
+  "","Lieu Intérieur : aucun milieu.",
+  "","Expérience de salle sans matériau saisonnier ; la fiche dit « toute l'année ».",
+  "","Salle, table protégée, matériel fragile (farine) : Intérieur correct.",
+  "C2,C3,C4","La fiche annonce « cycles 2 à 4 » alors que la base n'a que C2 et C3.","")
+r(1979,"T025,T020","Les six pluies d'étoiles filantes (comètes, poussières, orbites) relèvent du système solaire ; la frise relie aussi chaque pluie à sa constellation d'origine.",
+  "TY10","TY11","Les enfants placent des données de fiches sur une frise de l'année et planifient une nuit d'observation (organisation de l'information), avec un temps d'explication.",
+  "FA2","Une question de contrôle est possible (« pourquoi une pluie revient-elle à date fixe ? »).",
+  "","Lieu Intérieur (salle) : aucun milieu.",
+  "","La fiche dit « Période : toute l'année » ; les dates des pluies sont le contenu à placer, pas une contrainte.",
+  "","Activité de salle autour d'une frise : Intérieur correct.",
+  "C3,C4","La fiche annonce « cycle 3 et cycle 4 » alors que la base n'a que C3.","")
+r(1980,"T047","La frise montre quelles plantes nourrissent abeilles et butineurs à chaque mois : relation écologique plante-pollinisateur.",
+  "TY10","TY11","On place des plantes sur une frise des 12 mois, on compte les fleurs par mois et on propose des plantes pour combler les creux.",
+  "FA2","Une question de contrôle est possible (« que trouve une abeille à manger en février ? »).",
+  "","Lieu Intérieur (salle) : aucun milieu.",
+  "","Le sujet est la succession des floraisons sur toute l'année ; la fiche dit « toute l'année ».",
+  "","Activité de salle autour d'une frise : Intérieur correct.",
+  "C2,C3,C4","La fiche annonce « cycles 2 à 4 » alors que la base n'a que C2 et C3.","")
+r(1981,"T008,T020","La mesure de la pollution lumineuse (Globe at Night) est le sujet principal ; la constellation repère sert au protocole.",
+  "TY02","TY10","Les enfants appliquent un protocole de mesure (cartes de magnitude) et envoient leurs résultats à un programme de sciences participatives.",
+  "FA2","Une question de contrôle est possible (« que dit le nombre d'étoiles visibles sur la qualité du ciel ? »).",
+  "MI00","Plusieurs lieux à comparer (cour, place, champ) cités en exemples, sans milieu imposé.",
+  "1-3,10","Besoin : la constellation de la campagne ; la fiche écrit « janvier à mars » (Orion, Globe at Night) et « octobre » (Jour de la nuit) ; retenu : 1 à 3 et 10.",
+  "","Lieu actuel Extérieur : observation de nuit.",
+  "C3,C4","La fiche annonce « cycle 3 et cycle 4 » alors que la base n'a que C3.","")
+r(1982,"T043,T096","Mesurer la décomposition de sachets de thé enterrés renseigne sur le recyclage de la matière et sur la vitesse de décomposition du sol.",
+  "TY02","","Protocole expérimental sur trois mois : pesées avant et après, calcul de pourcentage, comparaison des emplacements.",
+  "FA2","Une question de contrôle est possible (« où la décomposition est-elle la plus rapide et pourquoi ? »).",
+  "MI00","Pelouse, sous-bois, compost ou potager cités comme emplacements possibles, aucun milieu imposé.",
+  "4-7","Besoin : trois mois d'enfouissement ; la fiche écrit « avril » pour enterrer et « juillet » pour récupérer ; retenu : avril à juillet.",
+  "","Lieu actuel Extérieur : on enterre les sachets dans le sol du site.",
+  "C3,C4","La fiche annonce « cycles 3 et 4 » alors que la base n'a que C3.","")
+r(1983,"T046","Reconnaître une zone humide par plusieurs indices (plantes, sol, eau, odeur) relève de l'identification d'un écosystème.",
+  "TY01","","Enquête de terrain : les enfants cherchent des indices, creusent un trou, observent le sol et dessinent la limite de la zone.",
+  "FA2","Une question de contrôle est possible (« quels indices montrent une zone humide ? »).",
+  "MI04","La fiche prévoit une prairie humide, une mare, un bord de ruisseau ou un marais : l'activité est construite autour des zones humides.",
+  "2,4-9","Besoin : plantes identifiables ; la fiche écrit « février » (Journée mondiale des zones humides) et « d'avril à septembre pour reconnaître les plantes » ; retenu : 2 et 4 à 9.",
+  "","Lieu actuel Extérieur : 1 h 30 sur le terrain.",
+  "C3,C4","La fiche annonce « cycle 3 et cycle 4 » alors que la base n'a que C3.","")
+r(1984,"T054,T069","On reconstitue le régime alimentaire d'une chouette à partir de ses pelotes : os et crânes de petits mammifères.",
+  "TY01","TY10","On ouvre les pelotes, trie les os, identifie les crânes avec une clé et compte les proies.",
+  "FA2","Une question de contrôle est possible (« que mange la chouette de notre région ? »).",
+  "","Lieu Intérieur : aucun milieu.",
+  "","La fiche dit « toute l'année » ; la Nuit de la chouette est un temps fort mais pas une condition.",
+  "","Salle avec tables et pelotes prêtes à l'emploi : Intérieur correct.",
+  "C2,C3,C4","La fiche annonce « cycles 2 à 4 » alors que la base n'a que C2 et C3.","")
+r(1985,"T061","Le brame est un cri qui porte pour attirer les biches et impressionner les rivaux : communication animale, testée avec un cornet.",
+  "TY02","","On mesure la portée du son avec et sans cornet, et on compare dans un tableau.",
+  "FA2","Une question de contrôle est possible (« que fait le cornet à la voix ? »).",
+  "MI00","Grand espace dégagé sans milieu précis.",
+  "9-10","Besoin : lien avec le brame ; la fiche écrit « Période : septembre-octobre, pendant la saison du brame » (mi-septembre à mi-octobre).",
+  "","Lieu actuel Extérieur : un grand espace dégagé est nécessaire pour mesurer la portée.",
+  "","Public « cycles 2 et 3 » cohérent avec la base (C2,C3).","")

@@ -1,0 +1,393 @@
+ID: 1611
+NOM: Exploration des ressources et cycles de vie des produits
+FICHIER: C:\Users\moina\Dropbox\Animation\Activités v2\Exploration des ressources et cycles de vie des produits\_DESC_Exploration des ressources et cycles de vie des produits.pdf (5 page(s), 12382 caractères extraits)
+SCAN_A_LIRE_VISUELLEMENT: non
+DESCRIPTION_BASE (tronquée, à ne pas utiliser pour classer): Les élèves explorent les cycles de vie des produits en analysant les ressources naturelles qui les composent, en utilisant le crayon comme exemple concret. Ils apprennent comment les matériaux sont extraits, transformés, transportés et distribués à travers le monde, puis recherchent les sources de c
+ANCIEN (comparaison seulement): lieu=Intérieur/Extérieur ; mois=1,2,3,4,5,6,7,8,9,10,11,12 ; cycles=C3
+AUTRES FICHIERS DU DOSSIER: 
+===== TEXTE INTÉGRAL DE LA FICHE =====
+355
+ Resource-Go-Round 
+© Sustainable Forestry Initiative Inc.
+Levels
+Grades 4-8
+Subjects
+Science, Social Studies
+Concepts
+n Human societies and cul-
+tures throughout the world 
+interact with each other and 
+affect natural systems upon 
+which they depend. (2.8)
+n Consumers “drive” the mar-
+ketplace with their demands 
+for goods and services. Such 
+demands shift with time and 
+may have positive or nega-
+tive effects on the availabil-
+ity of natural resources and 
+environmental quality. (5.9)
+n Industries usually respond to 
+consumer demand for recy-
+clable, recycled, or otherwise 
+environmentally friendly 
+products. (5.10)
+Skills
+Observing, Researching, 
+Organizing Information, 
+Analyzing
+Higher Order Thinking, Oral/
+Reading/Writing Skills
+Technology Connections 
+Internet Resources, Graphic 
+Organizer Software, Presentation 
+Software
+Materials
+Pencils, colored markers, post-
+er or chart paper for “Cycle of 
+Life” diagrams, large world 
+map, copies of student pages
+Time Considerations
+Preparation: 45 minutes
+Activity: Part A: 45 minutes
+Part B: 45 minutes
+Related Activities
+Renewable or Not?; We All 
+Need Trees; A Forest of Many 
+Uses; A Peek at Packaging; 
+Reduce, Reuse, Recycle
+BACKGROUND
+Most of the products we use every day are 
+actually composed of a variety of materi-
+als. The pencil is an example of a product 
+that uses resources from many places 
+around the world. A single pencil may 
+have incense cedar from California, pum-
+ice from Italy, rubber from Brazil, cop-
+per from Canada, and graphite from Sri 
+Lanka. The cycle of producing, distribut-
+ing, and disposing of a product like a pen-
+cil requires natural resources and energy 
+each step of the way.
+In our decisions as consumers and citi-
+zens, we should be aware of the cycle of 
+natural and/or human resources and the 
+flow of energy throughout the environ-
+ment. From pencils to airplanes, from 
+school lunch bags to television sets, 
+every material and every form of energy 
+used to make a product comes from a 
+renewable or nonrenewable resource. 
+Renewable resources—like trees for shel-
+ter, animals for food and clothing, and 
+plants for medicines—can all be replen-
+ished through natural and/or human 
+processes. On the other hand, nonrenew-
+able resources—like graphite for pencils, 
+gold for jewelry, aluminum for automo-
+biles—are finite and cannot be replen-
+ished naturally. Once these materials are 
+mined or taken from their points of ori-
+gin, they cannot grow again naturally or 
+replace themselves. 
+The energy needed to make the prod-
+ucts we use—or to light, heat and cool 
+our homes, to pump water to the tap, 
+operate our MP3 players, and power our 
+cars—also begins in the form of renew-
+able or nonrenewable resources. Fossil 
+fuels, like coal and oil used to generate 
+electricity or burn as gasoline in engines, 
+are nonrenewable resources. Likewise, 
+selenium and cadmium used in batter-
+ies are nonrenewable resources. There 
+are limited supplies of these minerals 
+and elements in the Earth’s crust. On the 
+other hand, the sun, wind and geother-
+mal sources (super hot steam from deep 
+underground) are perpetual, renewable 
+resources, and can supply us with a near-
+ly endless supply of energy. 
+Energy is required to produce the mate-
+rials that go into a product. The engine 
+powering a steam shovel used to mine 
+a metal consumes energy in the form 
+of gasoline. The equipment used to fell 
+a tree, whether powered by hand or by 
+engine, consumes energy. The process 
+of transporting the metal-bearing ore 
+to a refining plant or milling the tree 
+Activity
+ 82
+Resource-Go-Round 
+This activity gives students the opportunity to explore a variety of natural resources and 
+products that people depend on every day. They learn about product life cycles, using a 
+pencil as an example, and then research a specific product to find out the sources of its 
+various components. 
+OBJECTIVE
+n Students will gain insight into the various 
+sources of natural resources, the processes by 
+which natural resources are turned into prod-
+ucts, and the energy needed to make the prod-
+ucts we use.
+ASSESSMENT OPPORTUNITY
+n In examining the students’ lifecycle and 
+maps, look for the following:
+n Includes at least three natural resources 
+used to produce the product.
+n Shows where energy is used to produce 
+the product.
+n Shows sources of raw materials.
+n Shows how the product is recycled back to 
+nature, into a new product, or becomes waste.
+n Shows which energies are renewable or not.
+n Shows how products or resources used 
+could be conserved.
+Differentiated Instruction
+Project Learning Tree • PreK–8 Activity Guide
+© Sustainable Forestry Initiative Inc.
+356
+requires energy to power the machin-
+ery. Combining the processed metal 
+and wood with other raw material 
+to make a finished product—like the 
+pencil in this activity—draws on even 
+more energy. Producing packaging 
+for the product, shipping the product, 
+even selling the product and using the 
+product requires energy every step of 
+the way. Finally, disposing of the used 
+product, or recycling it if possible, com-
+pletes the resource and energy cycle, 
+but it will never return 100% of either 
+the resource consumed or the energy 
+consumed back to nature. Nothing can 
+be created or used without expending 
+energy in the process.
+To make a pencil, an incense cedar log 
+is cut into 7-inch long slats. A machine 
+cuts grooves into the slats. Into each 
+groove is glued a writing core, which is 
+what we call the lead, but that is actu-
+ally a mixture of graphite and clay. A 
+second grooved slat is glued onto the 
+top of the core-filled slat, making a 
+“sandwich.” A machine shapes each 
+side of the slat sandwich and then 
+cuts it into individual pencils. After 
+being sanded smooth, each pencil is 
+painted, and a recess is cut into one 
+end to accept the “ferrule,” the metal 
+ring that holds the eraser to the pencil. 
+The eraser may be made from rubber, 
+gum, or synthetic rubber (from petro-
+leum) and blended with pumice. Both 
+the ferrule and the eraser are attached 
+to the end.
+No matter where the materials are 
+found for a given product, they all are 
+a part of the Earth’s resources and 
+energy cycles. How wisely we choose 
+and use the products determines the 
+outcome of these cycles.
+GETTING READY
+Set up a board or poster paper on 
+which to draw a large diagram. Display 
+a large world map. Copy student pages. 
+Arrange time in the library or media 
+center for student research.
+DOING THE ACTIVITY
+Part A—Making the 
+Global Pencil
+1. Begin the activity by having each 
+student handle and observe a pencil. 
+Challenge students to identify all the 
+materials that make up the pencil, 
+along with the natural resources from 
+which they are derived. Ask where 
+these natural resources might have 
+come from. Using the Background 
+information, discuss possible origins of 
+these resources and locate these areas 
+on a world map.
+2. A cycle is defined as a course of 
+events or operations that recur regu-
+larly and that usually lead back to a 
+starting point. Have students describe 
+a cycle that occurs in their own lives 
+(i.e., the school year may consist of buy-
+ing supplies, attending classes, taking 
+tests, going on vacation, attending 
+classes, taking tests, receiving report 
+cards, having summer break, and start-
+ing again). 
+3. Have the students consider the life-
+cycle of a pencil. With students’ help, 
+draw and label a large diagram of “A 
+Pencil’s Life Cycle” on the board. Refer 
+to the diagram on the first student 
+page. (You may want to make a trans-
+parency of the diagram and use an 
+overhead projector to present it.)
+4. Discuss the pathways of natural 
+resources and materials that go into 
+the finished pencil. By what means 
+were they transported? Identify the 
+energy required to extract, process, 
+manufacture, and distribute the 
+resource. What could be done to make 
+those steps more energy efficient? 
+What could be done to lessen the envi-
+ronmental impact of each step?
+357
+ Resource-Go-Round 
+© Sustainable Forestry Initiative Inc.
+5. You can also trace the lifecycle of one 
+or more of the pencil’s raw materials. 
+This can be shown as a smaller concen-
+tric circle or as a separate circle. 
+Part B—Researching Other 
+Cycles
+1. Ask each student to think of (or bring 
+to class) an item that is in some way a 
+product of a forest ecosystem. Consider 
+wood products from different cultures 
+along with commonly found wood 
+products from your area. You may 
+instead provide a box of various items 
+and have the students choose one. 
+2. For the item they choose, 
+each student should identify the 
+steps necessary to produce the fin-
+ished product from its natural 
+resources, and the steps necessary 
+to recycle it back to nature or into a 
+new product. The steps can be 
+drawn and labeled in a “Cycle of 
+Life” diagram similar to the pencil 
+diagram. Students should also trace 
+the lifecycle of the item’s raw mate-
+rials and show this as smaller con-
+centric circles or separate circles.
+Students may use graphic organizer 
+or presentation software to create 
+their product life cycles (see www.plt.
+org for an example).
+3. Give students time to research 
+their product using the Internet or 
+other resources, and then fill in the 
+map on the student page, which traces 
+the product’s components from their 
+various sources. They should connect 
+all the regions with lines, and label 
+each connection with the type of trans-
+portation most likely used to 
+move the product from one 
+location to another.
+4. Upon completion, 
+have students explain 
+the steps where energy 
+was used to manufac-
+ture or transport the 
+product or its raw mate-
+rials, and where pollution 
+might result. Was the energy 
+source renewable? Could a renew-
+able energy source be used? Discuss 
+the consumer’s dependence on energy 
+to produce and to transport raw mate-
+rials and finished products.
+READING CONNECTIONS
+Gibbons, Gail. Recycle: A Handbook For Kids. 
+Little, Brown, and Co. 1992. Explains the 
+process of recycling from start to finish and 
+discusses what happens to paper, glass, 
+aluminum cans, and plastic when they are 
+recycled into new products. Grades K-3. 
+ISBN: 0316309435.
+Parker, Steve. Wood. Gareth Stevens 
+Publishing. 2002. Explores the many uses 
+of wood, from paper and cloth to chemicals 
+to works of art. Discusses how wood is 
+processed for these different purposes 
+and how we can help protect this natural 
+resource. Grades 4-6. ISBN: 0836830873.
+Taback, Simms. Joseph Had A Little Overcoat. 
+Viking Children’s Books. 1999. Caldecott 
+Winner. What do you do with an overcoat 
+that is torn and worn but that is so dear 
+that you can’t toss it out? Cut it down, trim 
+it and turn it into something else. Grades 
+PreK-5. ISBN: 0670878553.
+Woods, Samuel G. Chocolate: From Start to 
+Finish. Blackbirch Press. 1999. Begins with 
+the cacao tree and harvesting of beans, 
+including blending, coating, packaging, and 
+new product development. Sidebars are 
+included on the history of chocolate with 
+different civilizations including the Mayans, 
+and Aztecs of Meso America. Grades 4-6. 
+ISBN: 1567113915.
+Student Page
+A Pencil’s Life Cycle
+Materials that go into a Pencil
+Wood
+Cedar tree harvested; trucker hauls tree to mill; 
+prepares lumber; lumber shipped to factory. 
+Lead and Eraser
+Graphite mined and shipped to 
+ factory; clay collected and shipped 
+ to factory, gums tapped, prepared 
+ and shipped to factory.
+Pencils manufactured.
+Trucker hauls pencils to 
+warehouse or railroad.
+Trucker hauls pencils to 
+wholesale dealers.
+Trucker hauls pencils 
+to retail stores.
+Customer drives to 
+store to buy pencils.
+Customer uses, then 
+discards pencil.
+Discarded pencils can be 
+donated to a school/nature 
+center for craft projects.
+Pencil hauled to landfill or incinerator.
+Pencil eventually discarded.
+New tree planted 
+or regenerated
+ Activity 82 • Resource-Go-Round
+358
+Project Learning Tree • PreK–8 Activity Guide
+© Sustainable Forestry Initiative Inc.
+COPPER,
+Canada
+INCENSE 
+CEDAR
+(WOOD),
+California
+GUM
+(TREE SAP),
+Mexico
+CLAY,
+Mississippi
+RUBBER
+(TREE SAP),
+Brazil
+PUMICE,
+Italy
+ZINC,
+Poland
+PETROLEUM,
+Saudi Arabia
+GRAPHITE,
+Sri Lanka
+Student Page
+Materials for Your Product
+Cycle of Life for Your Product
+359
+ Activity 82 • Resource-Go-Round
+Project Learning Tree • PreK–8 Activity Guide
+© Sustainable Forestry Initiative Inc.
+===== FIN DE LA FICHE =====

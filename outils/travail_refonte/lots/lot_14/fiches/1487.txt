@@ -1,0 +1,16 @@
+ID: 1487
+NOM: Cache cache conté
+FICHIER: C:\Users\moina\Dropbox\Animation\Activités v2\Cache cache conté\_DESC_Cache cache conté.txt (1 page(s), 271 caractères extraits)
+SCAN_A_LIRE_VISUELLEMENT: non
+DESCRIPTION_BASE (tronquée, à ne pas utiliser pour classer): Jeu d'écoute active en nature : l'animateur raconte une histoire, et à chaque fois que les enfants entendent le 'mot défendu', ils doivent se cacher instantanément. Tout enfant repéré debout est 'ensorcelé'. Le jeu combine écoute attentive, réactivité corporelle et immersion dans un récit.
+ANCIEN (comparaison seulement): lieu=None ; mois=4,5,6,7,8,9,10 ; cycles=C1,C2,C3
+AUTRES FICHIERS DU DOSSIER: 
+===== TEXTE INTÉGRAL DE LA FICHE =====
+CACHE CACHE CONTE
+Nombre : min 6
+Age : 6-16
+Objectif : développer la réactivité
+But : se cacher
+Matériel : aucun
+DEROULEMENT : l’anim raconte une histoire, à chaque fois que le groupe entend le mot défendu, chaque individu doit se cacher au risque de se faire ensorceler.
+===== FIN DE LA FICHE =====

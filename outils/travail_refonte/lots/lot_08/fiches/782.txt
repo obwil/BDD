@@ -1,0 +1,45 @@
+ID: 782
+NOM: Jeu des 7 familles sur les milieux
+FICHIER: C:\Users\moina\Dropbox\Animation\Activités v2\Jeu des 7 familles sur les milieux\_DESC_Jeu des 7 familles sur les milieux2.pdf (1 page(s), 1423 caractères extraits)
+SCAN_A_LIRE_VISUELLEMENT: non
+DESCRIPTION_BASE (tronquée, à ne pas utiliser pour classer): Cette activité est un jeu de 7 familles basé sur les milieux naturels et aménagés. Les familles de cartes représentent différents milieux (forêt, prairie, mare, haie, etc.) et les cartes illustrent des animaux et des plantes typiques de ces environnements. Le but du jeu est de regrouper le plus gran
+ANCIEN (comparaison seulement): lieu=Intérieur/Extérieur ; mois=1,2,3,4,5,6,7,8,9,10,11,12 ; cycles=C2,C3
+AUTRES FICHIERS DU DOSSIER: Jeu des 7 familles sur les milieux.pdf
+===== TEXTE INTÉGRAL DE LA FICHE =====
+L'écologie du quartier
+A1 - Jeu des 7 milieux
+Objectif :
+Découvrir les milieux de vie des animaux et des plantes ainsi que les aménagements possibles
+pour les accueillir au jardin.
+Matériel :
+Jeu de 42 cartes contenant 7 familles de milieux,
+comportant chacune 6 cartes :
+> Le muret
+> La forêt
+> La prairie
+> Le bâti
+> La mare
+> La rivière
+> La haie
+Règle du jeu :
+Ce jeu est une variante du jeu des 7 familles. Le but est de
+regrouper le plus grand nombre de familles possible.
+Un joueur distribue 6 cartes à chaque participant. Le reste
+constitue la pioche. Le joueur placé à la gauche du donneur
+parle le premier. Après avoir constaté qu’il possède au
+moins une carte d’une famille, il cherche à compléter cette
+famille en demandant à n’importe quel joueur et de façon
+précise la carte manquante qu’il souhaite obtenir en disant par
+exemple : "Dans la famille forêt, je demande l'écureuil". Si
+l'autre joueur possède la carte, il doit la lui donner. Si le
+demandeur obtient la carte souhaitée, il peut rejouer. S'il ne
+l'obtient pas, il prend une carte dans la pioche. Si la carte
+piochée est la carte demandée, le joueur peut rejouer, sinon c'est
+au tour du joueur à sa gauche de jouer.
+Dès qu’un joueur réunit une famille, il la pose devant lui et c'est au tour
+du joueur suivant. Le gagnant est le joueur qui obtient le plus de familles
+complètes.
+Remarque : Ce jeu peut être joué par équipes de 2 joueurs.
+15-30min
+9
+===== FIN DE LA FICHE =====

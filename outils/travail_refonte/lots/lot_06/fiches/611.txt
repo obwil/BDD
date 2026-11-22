@@ -1,0 +1,11 @@
+ID: 611
+NOM: Jeu sur les animaux de la forêt
+FICHIER: C:\Users\moina\Dropbox\Animation\Activités v2\Jeu sur les animaux de la forêt\_DESC_Infos.txt (1 page(s), 290 caractères extraits)
+SCAN_A_LIRE_VISUELLEMENT: non
+DESCRIPTION_BASE (tronquée, à ne pas utiliser pour classer): Les enfants reçoivent des images d’animaux et doivent les associer au type de forêt qui leur correspond ainsi qu’à la bonne taille de forêt. L’activité permet de comprendre les besoins spécifiques de chaque espèce et ce qu’on peut trouver dans les forêts de proximité.
+ANCIEN (comparaison seulement): lieu=Intérieur ; mois=1,2,3,4,5,6,7,8,9,10,11,12 ; cycles=C1,C2,C3
+AUTRES FICHIERS DU DOSSIER: forêt boréale; forêt tempérée; forêt tropicale; print
+===== TEXTE INTÉGRAL DE LA FICHE =====
+Les enfants ont plusieurs images d'animaux, et ils doivent les associer à la forêt qui leur correspond, ainsi qu'à la bonne taille de forêt
+Cela leur permet de comprendre ce qu'ils peuvent trouver dans les forêts à proximité de chez eux, et ce cerner les besoins de certains animaux connus.
+===== FIN DE LA FICHE =====

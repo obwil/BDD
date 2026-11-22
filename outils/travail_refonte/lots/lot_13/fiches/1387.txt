@@ -1,0 +1,44 @@
+ID: 1387
+NOM: Expérience pour comprendre l'effet Doppler et le radar météo
+FICHIER: C:\Users\moina\Dropbox\Animation\Activités v2\Expérience pour comprendre l'effet Doppler et le radar météo\_DESC_Expérience pour comprendre l'effet Doppler et le radar météo.pdf (2 page(s), 2225 caractères extraits)
+SCAN_A_LIRE_VISUELLEMENT: non
+DESCRIPTION_BASE (tronquée, à ne pas utiliser pour classer): Cette activité propose une expérience simple pour comprendre l'effet Doppler, un principe physique qui explique le changement de tonalité d'un son en mouvement. En enregistrant un objet sonore qui s'approche puis s'éloigne, les participants perçoivent ce phénomène. L'expérience illustre ensuite comm
+ANCIEN (comparaison seulement): lieu=Intérieur ; mois=1,2,3,4,5,6,7,8,9,10,11,12 ; cycles=C3
+AUTRES FICHIERS DU DOSSIER: 
+===== TEXTE INTÉGRAL DE LA FICHE =====
+FOURNITURES
+rasoir  à  piles  ou  tout  autre  objet  émettant  un  son  ou  un  bourdonnement  constant
+Les  prévisions  se  vérifient  généralement.  Ne  vous  découragez  pas  si  vous  en  ratez  quelques­
+unes :  même  les  météorologues  professionnels  se  trompent  parfois !
+Le  lendemain,  notez  ce  qui  s'est  réellement  passé  dans  la  colonne  « Météo  réelle ».  A­t­il  
+vraiment  plu ?  Avez­vous  manqué  un  panneau  météorologique  ou  aviez­vous  vu  juste ?
+diapason  (facultatif)  corde  
+(facultatif)
+L'enregistrement  devrait  sonner  normalement.
+Le  radar  Doppler  fonctionne  en  mesurant  les  variations  du  signal  sonore  renvoyé  après  
+avoir  heurté  un  objet.  Vous  pouvez  observer  son  fonctionnement  grâce  à  cette  expérience  
+simple.
+appareil  d'enregistrement,  tel  qu'un  ordinateur,  un  smartphone  ou  un  enregistreur  vocal  
+numérique
+Allumez  le  rasoir  ou  l'objet  et  enregistrez­le.  Ensuite,  écoutez  l'enregistrement.
+Rallumez  l'objet  et  enregistrez­le  une  seconde  fois.  Cette  fois­ci,  rapprochez­le  de  
+l'enregistreur,  puis  éloignez­le  progressivement  pendant  l'enregistrement.
+2
+1
+4
+5  Continuez  ainsi  pour  le  reste  de  la  semaine  et  observez  comment  évolue  la  météo.
+EXPÉRIENCE  SUR  L'EFFET  DOPPLER
+Machine Translated by Google
+La  salle  de  musique  ou  de  sciences  de  l'école  possède  des  diapasons.  Demandez  à  quelqu'un  de  
+faire  vibrer  le  diapason.  Écoutez  d'abord  le  son  normalement.  Ensuite,  demandez  à  la  même  
+personne  de  le  faire  vibrer  à  nouveau  en  le  faisant  tourner  au­dessus  de  sa  tête.  Vous  entendrez  le  
+son  changer  de  hauteur  à  mesure  qu'il  tourne.
+Réécoutez  le  son.  Vous  devriez  entendre  le  son  changer  de  tonalité :  il  semble  devenir  plus  
+aigu  à  mesure  que  l'objet  se  rapproche  et  plus  grave  lorsqu'il  s'éloigne.  C'est  l'un  des  principes  de  
+fonctionnement  du  radar  Doppler.  Il  mesure  la  différence  de  fréquence  sonore  pour  déterminer  si  un  
+objet  se  rapproche  ou  s'éloigne.
+Vous  pouvez  aussi  attacher  une  corde  à  un  diapason,  si  vous  en  avez  un.  Parfois.
+4
+3
+Machine Translated by Google
+===== FIN DE LA FICHE =====

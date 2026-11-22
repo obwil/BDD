@@ -1,0 +1,73 @@
+R=[]
+def r(id,th,thj,ty,ty2,tyj,fa,faj,mi,mij,mois,moisj,lieu,lieuj,cyc,cycj,ver):
+    R.append(dict(id=id,th=th,thj=thj,ty=ty,ty2=ty2,tyj=tyj,fa=fa,faj=faj,mi=mi,mij=mij,mois=mois,moisj=moisj,lieu=lieu,lieuj=lieuj,cyc=cyc,cycj=cycj,ver=ver))
+r(1818,"T076","Les jeunes reconnaissent un arbre précis par l'écorce, la forme, le diamètre et l'odeur des feuilles : découverte des arbres, donc Règne végétal.",
+  "TY09","TY03","Les yeux bandés, on explore l'arbre avec tous les sens sauf la vue (sensoriel), en binômes avec un jeu de reconnaissance (jeu collectif secondaire).",
+  "FA1","L'enjeu est de ressentir l'arbre par le toucher et l'odorat ; sans aucun fait retenu, le but sensoriel serait atteint.",
+  "MI01,MI09","Lieu indiqué : « forêt dégagée, terrain boisé, parc ».",
+  "","Besoin : un arbre, des feuilles et une écorce à toucher ; la fiche ne fixe aucune saison et les arbres existent toute l'année (feuilles persistantes ou écorce en hiver) : pas de restriction.",
+  "","Lieu actuel Extérieur cohérent : forêt, terrain boisé ou parc.",
+  "","Public 6-12 ans, cohérent avec C2,C3.","")
+r(1819,"T067,T051","Jeu de plateau où l'on incarne un insecte de l'œuf à l'adulte face aux menaces : Arthropodes et développement (cycle de vie).",
+  "TY04","TY05","Le support principal est un plateau avec dés, pions et cartes d'action ; la fiche demande aussi de construire le plateau et d'y placer les cartes par habitat.",
+  "FA2","Le jeu est fait pour apprendre le cycle de vie et les causes de mortalité des insectes (jeu d'apprentissage = Connaître).",
+  "MI00","Plateau posé au sol ou sur table ; les habitats sont seulement ceux dessinés sur le plateau, aucun milieu réel exigé.",
+  "","Jeu de plateau et cycle de vie, sans matériau saisonnier : toute l'année.",
+  "","Plateau sur table ou au sol : Intérieur/Extérieur conservé.",
+  "","La fiche ne donne pas de public ; C3 conservé.","")
+r(1820,"T033","Les jeux de cercle visent à reconnaître sa valeur et à se faire des compliments : Estime de soi (la cohésion de groupe n'a pas de feuille adaptée).",
+  "TY03",""," Jeux à plusieurs avec un ballon et des règles d'équipe, sans plateau ni cartes.",
+  "FA1","L'enjeu est relationnel et émotionnel (se sentir valorisé, apprendre les noms) ; aucun fait sur la nature n'est à retenir.",
+  "MI00","Seule indication : jeux « réalisables en extérieur », sans milieu précis.",
+  "","Jeux de cercle sans matériau saisonnier : toute l'année.",
+  "","Extérieur conservé : la fiche dit que les jeux « se prêtent à être réalisés en extérieur ».",
+  "","KS1-KS2 (environ 5-11 ans) cohérent avec C2,C3.","Hors nature : aucun contenu sur le vivant, thématique Estime de soi et famille Connexion donnés faute de mieux.")
+r(1821,"-:Jeux de souffle et respiration","Cinq jeux de souffle avec du papier léger et des marches respirées, sans lien avec le vivant ni les éléments naturels étudiés.",
+  "TY03","TY09","Jeux d'équipes et de binômes avec règle commune (jeu collectif), avec un volet de respiration consciente (sensoriel).",
+  "FA4","Le corps (souffle, marche respirée) est l'enjeu principal de l'activité.",
+  "MI00","Lieu proposé : salle, gymnase ou cour, sans milieu naturel exigé.",
+  "","Jeux de souffle avec papier à cigarette, sans besoin saisonnier : toute l'année.",
+  "","Lieu intérieur ou cour (« salle, gymnase, cour ») : Intérieur/Extérieur conservé.",
+  "","Public de la maternelle au CM, cohérent avec C1,C2,C3.","Hors nature. Consigne de sécurité dans la fiche : ne pas prolonger les jeux de souffle (risque d'hyperoxygénation).")
+r(1822,"T080","Les samares d'érable sont des graines ailées qui voyagent par le vent ; la fiche explique leur rôle dans la multiplication de l'arbre à distance : Dispersion végétale.",
+  "TY03","TY06","Jeux de lancer de samares dans une cible (jeu à règle) puis bracelets et colliers peints (création).",
+  "FA5","L'enfant repart avec des colliers de bois peints et a joué avec les samares ; la production est la finalité principale.",
+  "MI00","Seule mention : « sous les érables », un arbre isolé ne suffit pas pour retenir la forêt.",
+  "9-11","La fiche indique « Quand ? Automne » : les samares tournoient et se ramassent à cette saison.",
+  "","Extérieur conservé : ramassage et jeux de cible sous les érables.",
+  "","Fiche jeunes enfants et enfants, cohérent avec C1,C2,C3.","")
+r(1823,"T072,T061","Technique du couinement et du « pssh » pour attirer oiseaux et petits animaux, et apprendre à reconnaître leurs chants et appels : Oiseaux et Communication animale.",
+  "TY01","","Observer davantage d'animaux en restant caché, immobile et silencieux : observation directe du réel.",
+  "FA1","La fiche vise à « changer la façon dont on vit la nature » par patience, immobilité et écoute plus que par un fait à retenir.",
+  "MI00","Bois, champs et haies sont cités comme exemples de terrain, aucun milieu n'est exigé.",
+  "","La technique marche surtout au printemps et à l'automne mais reste utilisable en été ; la saison est une nuance, pas une condition.",
+  "","Extérieur conservé : sortie nature avec dissimulation.",
+  "","Public non précisé ; C2,C3 conservé.","Texte d'un auteur nord-américain : espèces citées (moqueur, tohi, colibri...) absentes de France, appels à adapter aux oiseaux français.")
+r(1824,"T047,T055","Les enfants-papillons butinent et transportent le pollen : pollinisation (interaction insectes-fleurs) et reproduction des fleurs.",
+  "TY03","","Course-relais en rôles de papillons avec pailles et fleurs de bouteilles : jeu de rôle collectif sans plateau ni cartes.",
+  "FA2","Le jeu sert à comprendre la pollinisation et à répondre à des questions de réflexion en fin d'activité.",
+  "MI00","Lieu « extérieur nature » sans milieu imposé (bois plat ou prairie cités seulement pour l'activité voisine).",
+  "","Fleurs artificielles de ballons, bouteilles et farine : aucun besoin saisonnier.",
+  "","Extérieur conservé : lieu indiqué « extérieur nature ».",
+  "","Public 5-10 ans, compatible avec C2,C3 ; C1 possible pour 5 ans.","La fiche contient aussi « Pollen à tout prix ! » (dès 8 ans, 18 enfants) et mentionne « Petites bêtes des bois » ; classement fait sur « Les papillons gourmands ».")
+r(1825,"T005,T046","Prévention et gestion des feux de forêt, triangle du feu, interface forêt-urbanisation, rôle du feu dans les écosystèmes : impacts humains (prévention), avec Ecosystèmes en second.",
+  "TY02","TY03","Démonstrations et essais d'allumage avec bougie et seaux de combustibles à prédire et constater (expérience), puis jeu « Fire Tag » (jeu de rôle).",
+  "FA2","Le but est de comprendre les trois éléments du feu et d'en déduire prévention et gestion (question de contrôle possible).",
+  "MI01","Les incendies de forêt sont le sujet ; les démonstrations se font en seaux à l'extérieur.",
+  "","Feu et combustibles ; les saisons des feux ne sont que du contexte et les démonstrations se font en classe ou à l'extérieur : toute l'année.",
+  "","Intérieur/Extérieur conservé : classe et seaux à l'extérieur.",
+  "C1,C2,C3,C4","Parties A et B : 4e à 8e année (environ 9-14 ans, C3,C4) et partie C : maternelle-2e année (C1,C2) ; C3 seul est incomplet.","Sécurité : allumettes, bougie, seaux enflammés, extincteur et pompier à prévoir. Thématique de repli (aucune feuille sur le feu). Contenu américain (Wisconsin, Smokey l'Ours), à adapter.")
+r(1826,"T089,T046","Frise chronologique de l'histoire locale (peuples, communauté, paysage, faune, mode de vie) : Patrimoine et Ecosystèmes (changements de végétation et de faune).",
+  "TY10","TY06","Les élèves recherchent des informations (musée, entretiens, bibliothèque, Internet), puis composent une fresque (création secondaire).",
+  "FA2","Le but est de comprendre les changements de l'environnement local, leurs causes et leurs tendances.",
+  "MI00","Recherche en classe, musée et auprès d'habitants ; aucun milieu naturel précis.",
+  "","Travail documentaire et fresque sans besoin saisonnier : toute l'année.",
+  "","Intérieur/Extérieur conservé : recherche en classe, musée et entretiens.",
+  "","Maternelle-8e année (parties 3e-8e), C3 conservé.","")
+r(1827,"T057,T020","Marche nocturne pour découvrir les animaux nocturnes, avec observation des constellations en fin de parcours : Règne animal et Constellations.",
+  "TY01","TY09","Randonnée en forêt ou champ pour observer et écouter la nuit (observation), avec lumière éteinte, silence et écoute (sensoriel).",
+  "FA1","Le but est de vivre la nuit, apprivoiser la peur et écouter ; l'expérience prime sur les connaissances.",
+  "MI01,MI02","La fiche propose une randonnée « en forêt ou dans un champ ».",
+  "","La nuit existe toute l'année et aucun animal ni phénomène précis n'est requis ; l'activité est prévue pendant un séjour sans saison imposée.",
+  "","Extérieur conservé : marche nocturne en milieu naturel.",
+  "","Public 8-12 ans, cohérent avec C3.","")

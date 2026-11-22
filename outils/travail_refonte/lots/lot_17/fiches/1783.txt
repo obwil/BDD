@@ -1,0 +1,31 @@
+ID: 1783
+NOM: jeu des voitures aveugles guidées par un conducteur par signaux tactiles
+FICHIER: C:\Users\moina\Dropbox\Animation\Activités v2\jeu des voitures aveugles guidées par un conducteur par signaux tactiles\_DESC_jeu des voitures aveugles guidées par un conducteur par signaux tactiles.txt (1 page(s), 2956 caractères extraits)
+SCAN_A_LIRE_VISUELLEMENT: non
+DESCRIPTION_BASE (tronquée, à ne pas utiliser pour classer): Jeu de binôme où un enfant « conducteur » guide un enfant « voiture » ayant les yeux bandés en utilisant un code de signaux tactiles (toucher le dos pour avancer, la tête pour arrêter, les mains pour tourner). L'activité se déroule dans un espace dégagé et peut inclure des parcours avec obstacles ou
+ANCIEN (comparaison seulement): lieu=Intérieur ; mois=1,2,3,4,5,6,7,8,9,10,11,12 ; cycles=C1,C2
+AUTRES FICHIERS DU DOSSIER: 
+===== TEXTE INTÉGRAL DE LA FICHE =====
+NOM : Les voitures aveugles (jeu n°32)
+SOURCE : 40 jeux pour l'expression corporelle à l'école, Anne-Marie Venner, Éditions Retz
+CATÉGORIE : Expression corporelle – confiance, guidage tactile
+ÂGE / NIVEAU : CP → CM
+LIEU : Salle ou gymnase avec espace dégagé
+NOMBRE DE PARTICIPANTS : Classe entière, par deux
+MATÉRIEL : Un foulard pour deux enfants
+DÉROULEMENT :
+Les enfants sont par deux : un conducteur et une « voiture ». Chaque conducteur, placé à l'arrière de la voiture, convient avec son partenaire d'un code pour indiquer le déplacement avant, l'arrêt, le déplacement à droite et à gauche. Les voitures ont toutes les yeux fermés ou un foulard qui leur bande les yeux.
+Le code choisi doit être simple pour être efficace. Exemple : pour aller à droite, toucher la main droite de la voiture ; pour aller à gauche, la main gauche ; pour avancer, toucher le dos ; pour stopper, le sommet de la tête.
+Tous les conducteurs sont en dispersion dans l'espace, placés chacun derrière leur voiture. Au signal du maître, tous les conducteurs dirigent leur voiture vers un endroit convenu au départ.
+Avec de jeunes enfants, on limitera les évolutions à des petits groupes. Le conducteur place ses mains sur les épaules de son partenaire et le déplacement de la voiture se fait par contact tactile et guidage permanent. On peut aussi envisager de petits parcours : slaloms entre des bornes, passages au-dessus de lattes posées au sol…
+OBJECTIFS :
+- Pour la voiture : exercice de confiance.
+- Pour le conducteur : exercice de précision et de rapidité (ordres à donner, sécurité de la voiture à garantir).
+OBSERVATIONS :
+La situation yeux bandés est angoissante pour certains enfants. Les déplacements yeux fermés sont plus ou moins hésitants, selon le degré de confiance de la voiture à l'égard du conducteur. Pour d'autres enfants, il est amusant de se « rentrer dedans ». Il faut alors intervenir et introduire une règle : l'élimination des voitures responsables de carambolages.
+Certains enfants se tiennent très éloignés de la voiture : leur rappeler que les conducteurs sont garants de la sécurité et de l'intégrité des voitures.
+Certains enfants parlent sans cesse : leur rappeler que le code gestuel doit être suffisant pour diriger la voiture.
+TÂCHE 1 : Le maître délimite un « parking » dès que les « voitures » ont les yeux bandés. La cible est donc fixe. Les conducteurs doivent enchaîner des déplacements d'esquive pour amener les voitures à bon port.
+TÂCHE 2 : Le maître est la « cible » que les conducteurs doivent viser. Les voitures doivent parvenir à sa hauteur rapidement. Le maître est une cible mobile qui se déplace sans arrêt, obligeant les voitures à des changements de direction nombreux et permanents et les conducteurs à des traitements d'informations multiples et multidirectionnelles.
+Observations : la peur de se faire éliminer ou la difficulté à suivre une cible mobile amènent les enfants à davantage de concentration et d'attention.
+===== FIN DE LA FICHE =====

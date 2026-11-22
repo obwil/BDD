@@ -1,0 +1,228 @@
+ID: 68
+NOM: Mesurer la vitesse du vent
+FICHIER: C:\Users\moina\Dropbox\Animation\Activités v2\Mesurer la vitesse du vent\_DESC_beaufort-scale-matching-cards.pdf (19 page(s), 4022 caractères extraits)
+SCAN_A_LIRE_VISUELLEMENT: non
+DESCRIPTION_BASE (tronquée, à ne pas utiliser pour classer): Cette activité pédagogique propose aux participants de comprendre et de mesurer le vent. Elle inclut la construction d'une girouette pour déterminer la direction du vent, ainsi que l'utilisation de l'échelle de Beaufort pour estimer sa force en se basant sur des observations concrètes des effets du 
+ANCIEN (comparaison seulement): lieu=Intérieur/Extérieur ; mois=1,2,3,4,5,6,7,8,9,10,11,12 ; cycles=C2,C3
+AUTRES FICHIERS DU DOSSIER: Fabriquer un anémomètre; Fabriquer une manche à air; beaufort-scale-matching-cards; beaufort-scale-matching-cards.zip; desktop.ini
+===== TEXTE INTÉGRAL DE LA FICHE =====
+Beaufort Wind Force Scale – matching activity 
+Here are the 13 levels of the Beaufort Scale, which can be printed and 
+cut up, to use as cards to match up. 
+For younger participants, you may wish to restrict them to just the 
+lower end of the scale, to avoid having too many cards to sort. 
+The levels have been grouped in this document into Force 0-7 and 
+Force 8-12, for ease of printing. You may wish to print Force8-12 on a 
+different colour card, so that it is easy to extract the higher levels and 
+very quickly make the task a smaller one. 
+There are 7 different types of information, although you may wish to 
+keep the first three together (i.e. not cut them up), to make the task 
+easier, or not include certain types: 
+ Force number 
+ Speed 
+ Description 
+ Conditions at Sea and on Land 
+ Diagram 
+ Flag (for F0-F7 only) 
+ Waves (for F0-F7 only) 
+ 
+The answer grid rubrics are also given, at the end of this file. 
+Diagrams credits: 
+Stephen Pearce, National Maritime Museum; Howtoons.com; David Seidman “The Complete Sailor” 
+For the Word file, contact robertchaney1971@gmail.com , 1st Kilkenny Beaver Scouts 
+Admiral Francis Beaufort 
+ born in Navan, Co. Meath in 
+1774 – 240 years ago 
+ invented the Beaufort Wind 
+Force Scale for indicating wind 
+speed 210 years ago 
+ Royal Navy officer 
+ relates wind speed to observed 
+conditions at sea or on land 
+ Scale goes from 
+0 (Calm) up to 12 (Hurricane) 
+Force 
+0 
+Speed 
+0 knots 
+0 km/h 
+Calm 
+Force 
+1 
+Speed 
+2 knots 
+3 km/h 
+Light 
+Air 
+Force 
+2 
+Speed 
+5 knots 
+9 km/h 
+Light 
+Breeze 
+Force 
+3 
+Speed 
+9 knots 
+15 km/h 
+Gentle 
+Breeze 
+Force 
+4 
+Speed 
+13 knots 
+25 km/h 
+Moderate 
+Breeze 
+Force 
+5 
+Speed 
+19 knots 
+35 km/h 
+Fresh 
+Breeze 
+Force 
+6 
+Speed 
+24 knots 
+45 km/h 
+Strong 
+Breeze 
+Force 
+7 
+Speed 
+30 knots 
+56 km/h 
+Moderate 
+Gale 
+SEA 
+ No wind 
+ Sea like a mirror 
+LAND 
+ Smoke rises straight up 
+SEA 
+ ripples 
+ no foam crests 
+LAND 
+ direction of wind shown by smoke, but not by 
+wind vanes 
+ smoke drifts gently 
+SEA 
+ small wavelets 
+ crests have glassy appearance 
+LAND 
+ wind felt on face 
+ leaves rustle 
+ ordinary weather vane moved by wind 
+SEA 
+ large wavelets 
+ crests begin to break 
+LAND 
+ leaves and small twigs on trees move 
+SEA 
+ small waves 
+ fairly frequent white horses 
+LAND 
+ dust and paper blows on the ground 
+ small branches move 
+SEA 
+ moderate waves 
+ many white horses are formed 
+LAND 
+ small trees start to sway 
+ wavelets form on inland waters 
+SEA 
+ large waves begin to form 
+ white foam crests are everywhere 
+LAND 
+ large branches move 
+SEA 
+ sea heaps up 
+ white foam from breaking waves 
+LAND 
+ whole trees sway 
+ hard to walk 
+ umbrellas discarded 
+Flag hangs limp 
+Flag occasionally extends 
+Flag snaps 
+Flag hangs limp 
+Flag flaps 
+Flag extended 
+Flag stirs 
+Flag ripples 
+Flat 
+Large wavelets 
+Larger waves 
+Ripples 
+Small waves 
+Sea heaps up; white foam 
+Small wavelets 
+Moderate waves 
+The following Force 8 to Force 12 descriptions could be printed on a different 
+colour card, so that they could be included or left out, depending on the age 
+and capabilities of the scouts completing the matching activity: 
+SEA 
+ moderate high waves 
+ edges of crests begin to break 
+LAND 
+ breaks twigs off trees 
+ very hard to walk 
+SEA 
+ high waves 
+ crests of waves begin to tumble 
+LAND 
+ branches break 
+ slight structural damage occurs 
+ chimney pots and slates removed 
+SEA 
+ very high waves 
+ surface of sea takes on a white appearance 
+LAND 
+ trees blown down 
+ houses damaged 
+SEA 
+ exceptionally high waves 
+ sea covered with long white patches of foam 
+LAND 
+ widespread damage 
+SEA 
+ huge waves; air filled with spray 
+ sea white horses with driving spray 
+LAND 
+ countryside is devastated 
+Force 
+8 
+Speed 
+37 knots 
+68 km/h 
+Fresh 
+Gale 
+Force 
+9 
+Speed 
+44 knots 
+81 km/h 
+Strong 
+Gale 
+Force 
+10 
+Speed 
+51 knots 
+98 km/h 
+Storm 
+Force 
+11 
+Speed 
+59 knots 
+110 km/h 
+Violent 
+Storm 
+Force 
+12 
+Speed 
+19 knots 
+118 km/h 
+Hurricane
+===== FIN DE LA FICHE =====

@@ -1,0 +1,44 @@
+ID: 1246
+NOM: Panier en feuille
+FICHIER: C:\Users\moina\Dropbox\Animation\Activités v2\Panier en feuille\_DESC_Panier en feuille.txt (1 page(s), 3995 caractères extraits)
+SCAN_A_LIRE_VISUELLEMENT: non
+DESCRIPTION_BASE (tronquée, à ne pas utiliser pour classer): Les participants collectent des feuilles longues et souples, puis les tressent selon une technique de vannerie simple pour réaliser un petit panier avec anse. La base carrée est formée en croisant les bandes, les parois montées en tressant, et les bords finis en rabattant les extrémités.
+ANCIEN (comparaison seulement): lieu=Intérieur/Extérieur ; mois=4,5,6,7,8,9,10 ; cycles=C1,C2,C3
+AUTRES FICHIERS DU DOSSIER: Panier en feuille.mp4
+===== TEXTE INTÉGRAL DE LA FICHE =====
+Voici la description de l'activité pédagogique "Panier en feuille" :
+**Description synthétique de l'activité**
+Cette activité propose de réaliser de petits paniers tressés à partir de feuilles végétales. Elle permet de développer la dextérité fine, la patience et l'observation des matériaux naturels. Une fois confectionnés, ces mini-paniers peuvent servir à contenir de petits trésors glanés dans la nature.
+**Déroulement étape par étape**
+1. **Collecte des matériaux :** Rechercher des feuilles longues, souples et résistantes, ainsi que de fines tiges d'herbe ou des brins de feuilles pour les anses des paniers.
+2. **Préparation des feuilles :** S'assurer que les feuilles sont de largeur et de longueur adaptées à la taille du panier souhaité. Le tressage commence idéalement avec des bandes de feuilles d'environ 1 à 2 cm de large.
+3. **Base du panier (début du tressage) :**
+ * Placer deux bandes de feuilles en croix, l'une sur l'autre, en veillant à ce qu'elles se croisent en leur milieu.
+ * Ajouter une troisième bande de feuille en la passant alternativement sur et sous les deux premières pour former un petit carré central.
+ * Continuer d'ajouter des bandes de feuilles de chaque côté des bandes initiales, en les tressant de manière perpendiculaire (une bande passe sous puis sur, l'autre sur puis sous) afin de créer la base carrée du panier.
+4. **Montée des bords :** Une fois la base de la taille désirée (environ 4 bandes par côté dans la vidéo), relever verticalement les extrémités des bandes de feuilles.
+5. **Tressage des parois :**
+ * Prendre l'une des bandes de feuilles relevées.
+ * Replier une autre bande adjacente par-dessus la première et la faire passer dans la bande suivante. Répéter cette opération pour tresser les quatre parois du panier, en faisant le tour de la structure.
+ * Continuer de tresser couche par couche jusqu'à obtenir la hauteur souhaitée pour le panier.
+6. **Finition :**
+ * Une fois la hauteur atteinte, couper l'excédent des bandes de feuilles à environ 2-3 cm du bord.
+ * Rabattre ces extrémités à l'intérieur du panier et les glisser sous le tressage pour les fixer solidement.
+7. **Ajout de l'anse :** Prendre une fine tige d'herbe ou une fine bande de feuille et la fixer de chaque côté du panier en la piquant à travers le tressage pour former une anse.
+8. **Décoration et utilisation :** Le panier est prêt à être décoré ou rempli de petites fleurs, de graines, ou d'autres trouvailles naturelles.
+**Matériel nécessaire**
+* Des feuilles longues, souples et résistantes (par exemple, des feuilles d'iris, de phormium, ou certaines grandes herbes).
+* Des ciseaux (facultatif, pour couper les feuilles à la bonne taille et pour les finitions).
+* De fines tiges d'herbe ou des brins de feuilles pour les anses.
+* De petits éléments naturels pour remplir les paniers (fleurs sauvages, feuilles, graines, petits cailloux, etc.).
+**Lieu conseillé**
+Cette activité peut être réalisée en **extérieur** pour la collecte des matériaux et le tressage, ou en **intérieur** une fois les matériaux collectés.
+**Durée estimée**
+Environ 30 à 60 minutes par panier, en fonction de la dextérité et de la taille du panier.
+**Prolongements ou variantes**
+* **Exploration des matériaux :** Tester différentes espèces de feuilles pour observer leurs propriétés de tressage (souplesse, résistance, largeur).
+* **Variations de forme :** Essayer de tresser des paniers de formes différentes (rectangulaires, triangulaires) ou avec des techniques de tressage différentes.
+* **Petits trésors :** Utiliser les paniers pour une chasse aux trésors naturels, où chaque participant doit remplir son panier d'éléments spécifiques (ex: 3 choses rugueuses, 2 choses colorées, 1 plume...).
+* **Sensibilisation à l'environnement :** Discuter de la manière de collecter les feuilles sans nuire à la plante et de l'importance de préserver la nature.
+* **Création de mobiles :** Assembler plusieurs paniers miniatures à une branche ou une tige pour créer un mobile décoratif.
+===== FIN DE LA FICHE =====

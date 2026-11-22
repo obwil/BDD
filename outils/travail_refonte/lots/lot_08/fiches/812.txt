@@ -1,0 +1,10 @@
+ID: 812
+NOM: Fabriquer une toile d'araignée
+FICHIER: C:\Users\moina\Dropbox\Animation\Activités v2\Fabriquer une toile d'araignée\_DESC_Fabriquer une toile d'araignée.docx (1 page(s), 653 caractères extraits)
+SCAN_A_LIRE_VISUELLEMENT: non
+DESCRIPTION_BASE (tronquée, à ne pas utiliser pour classer): Cette activité manuelle propose aux participants de fabriquer une toile d'araignée en utilisant différents fils colorés. Ils apprennent à identifier et à reproduire les diverses parties de la toile, telles que la structure de base, le cadre porteur, les rayons, le moyeu, la zone libre et la spirale 
+ANCIEN (comparaison seulement): lieu=Intérieur/Extérieur ; mois=1,2,3,4,5,6,7,8,9,10,11,12 ; cycles=C2,C3
+AUTRES FICHIERS DU DOSSIER: constructiontoile.jpg; main-qimg-23f6954044813bea255421b9c691fa61.jpg; main-qimg-ff6fb0837f925a23eaa97716b150b64d.jpg; types de toiles.pdf
+===== TEXTE INTÉGRAL DE LA FICHE =====
+La toile d’araignée ACTIVITÉ MANUELLE : dernière activité liée au thème de ces derniers jours : fabrication d'une toile d'araignée, avec différentes couleurs de fil pour identifier les différentes parties de la toile : la structure de base (en Y), le cadre porteur avec les rayons, le moyeu au centre, la zone libre, et la spirale gluante... L'araignée commence par tisser la structure de base (en Y), avec une soie très résistante... Puis le cadre, avec les rayons... Au centre : le moyeu (place de l'araignée), tissé avec une soie non gluante... Et enfin, la spirale gluante (avec, entre le moyeu et la spirale : la zone libre) Les soies de l’araignée
+===== FIN DE LA FICHE =====

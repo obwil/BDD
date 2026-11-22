@@ -1,0 +1,10 @@
+ID: 347
+NOM: Pistolet de plantain
+FICHIER: C:\Users\moina\Dropbox\Animation\Activités v2\Pistolet de plantain\_DESC_Pistolet de plantain.png (0 page(s), 0 caractères extraits)
+SCAN_A_LIRE_VISUELLEMENT: OUI
+DESCRIPTION_BASE (tronquée, à ne pas utiliser pour classer): Cette activité consiste à fabriquer un « pistolet » en utilisant la tige et la fleur d'un plantain. En pliant la tige sur elle-même et en tirant d'un coup sec, la fleur est propulsée, permettant de "bombarder" ses amis. L'activité mentionne aussi l'utilisation du plantain comme remède contre les piq
+ANCIEN (comparaison seulement): lieu=Extérieur ; mois=4,5,6,7,8,9 ; cycles=C2,C3
+AUTRES FICHIERS DU DOSSIER: 
+===== TEXTE INTÉGRAL DE LA FICHE =====
+
+===== FIN DE LA FICHE =====

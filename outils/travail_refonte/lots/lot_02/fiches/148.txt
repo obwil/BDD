@@ -1,0 +1,10 @@
+ID: 148
+NOM: Ecrire les pensées et émotions en nature
+FICHIER: C:\Users\moina\Dropbox\Animation\Activités v2\Ecrire les pensées et émotions en nature\_DESC_FR_infos.docx (1 page(s), 367 caractères extraits)
+SCAN_A_LIRE_VISUELLEMENT: non
+DESCRIPTION_BASE (tronquée, à ne pas utiliser pour classer): L'activité invite à s'asseoir seul en pleine nature pour un moment d'introspection. La personne note sur une feuille ses pensées et ses émotions dans deux colonnes distinctes. Elle est ensuite encouragée à réfléchir sur ces listes, notamment sur leur longueur, la facilité d'écriture et la distinctio
+ANCIEN (comparaison seulement): lieu=Extérieur ; mois=1,2,3,4,5,6,7,8,9,10,11,12 ; cycles=C2,C3
+AUTRES FICHIERS DU DOSSIER: 
+===== TEXTE INTÉGRAL DE LA FICHE =====
+Sors et assieds-toi seul un instant. Sur une feuille de papier, écris le mot « pensées » en haut d'une colonne et le mot « émotions » dans une autre colonne. Sous chaque titre, écris les pensées et les émotions que tu ressens. Quelle liste était la plus longue ? Quelle liste était la plus facile à écrire ? Était-il difficile de distinguer les pensées des émotions ?
+===== FIN DE LA FICHE =====

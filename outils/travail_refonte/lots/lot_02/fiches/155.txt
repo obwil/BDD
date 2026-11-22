@@ -1,0 +1,95 @@
+ID: 155
+NOM: Eprouver la technique d'archimède à Syracuse - chauffage solaire
+FICHIER: C:\Users\moina\Dropbox\Animation\Activités v2\Eprouver la technique d'archimède à Syracuse - chauffage solaire\_DESC_Eprouver la technique d'archimède à Syracuse - chauffage solaire.pdf (4 page(s), 5350 caractères extraits)
+SCAN_A_LIRE_VISUELLEMENT: non
+DESCRIPTION_BASE (tronquée, à ne pas utiliser pour classer): Cette activité permet aux enfants de découvrir la légende d'Archimède et son utilisation des miroirs pour défendre Syracuse. Ils modélisent ensuite l'expérience pour comprendre comment la lumière du soleil peut être concentrée pour générer de la chaleur, puis transforment cette énergie en électricit
+ANCIEN (comparaison seulement): lieu=Intérieur/Extérieur ; mois=1,2,3,4,5,6,7,8,9,10,11,12 ; cycles=C3
+AUTRES FICHIERS DU DOSSIER: 
+===== TEXTE INTÉGRAL DE LA FICHE =====
+Conception et réalisation : Martine DEMIRAS - Marie-Pierre DELTEIL - Alexandre NICOLAS
+Conception et réalisation : Martine DEMIRAS - Alexandre NICOLAS
+Lumière source d’énergie
+concentration et transformation d’une énergie
+Présentation
+Public : 9 à 11 ans
+Durée : 2h
+OBJECTIFS : 
+• Savoir que la lumière est une source d’énergie.
+• Savoir qu’un rayon lumineux se déplace en ligne droite et peut être 
+réfléchi.
+• Savoir que l’énergie lumineuse peut être transformée en électricité.
+Contenu de l’outil : un déroulement - une fiche illustrée sur la légende de la défense de 
+Syracuse par Archimède - une image de galère romaine - une fiche de montage d’un 
+chauffe-verre solaire - un livret d’accompagnement et sa solution
+Déroulement
+1. La légende d’Archimède à Syracuse (20 min) :
+L’animateur distribue la fiche sur la légende d’Archimède sur la défense de Syracuse, 
+un enfant la lit à haute voix.
+Les élèves doivent imaginer la fin car l’histoire n’est pas terminée (l’illustration peut les 
+aider). L’animateur recueille les différentes hypothèses.
+La légende se termine normalement par : « sous les rayons convergents, les voiles 
+s’enflammèrent et la ville de Syracuse fut momentanément sauvée de l’invasion 
+romaine. » 
+Un élève vient au tableau faire un schéma du dispositif mis en place par Archimède 
+d’après la légende.
+À partir de là, l’animateur pose différentes questions :
+• Quelle est l’énergie utilisée par Archimède ? Est-elle toujours à disposition ?
+• Peut-on transformer une énergie en une autre énergie ? Exemples ?
+Des réponses sont apportées par les enfants et reformulées par l’animateur si nécessaire.
+L’animateur propose d’essayer de reproduire l’expérience d’Archimède. Compléter la 
+première page du livret.
+2. Modélisation de l’expérience d’Archimède (20 min) :
+En extérieur par un temps ensoleillé les enfants vont tester si la concentration de 
+lumière en un même point fait augmenter la température de ce point. 
+Matériel à prévoir : des petits miroirs (un par enfant) - un thermomètre à sonde - un 
+support pour fixer l’image de la galère - du carton - des cutters - des règles - des équerres 
+- des crayons - des gommes - du papier aluminium - de la colle - des pinceaux - une 
+boussole - des mini-capteurs photovoltaïques (0,5 V) - des fils électriques (avec pinces 
+crocodiles de préférence) - des petits moteurs électriques 
+Conception et réalisation : Martine DEMIRAS - Marie-Pierre DELTEIL - Alexandre NICOLAS
+Conception et réalisation : Martine DEMIRAS - Alexandre NICOLAS
+Lumière source d’énergie
+concentration et transformation d’une énergie
+On place une image de galère romaine sur une boite en carton à 1 m du sol environ.
+À l’aide de ruban adhésif, on fixe la sonde d’un thermomètre numérique sur le mât 
+de la galère. Cette installation est placée à l’ombre pour mieux visualiser les rayons 
+lumineux.
+Un arc de cercle est tracé sur le sol par l’animateur, face à l’image de la galère. Le 
+groupe d’enfants se répartit sur cette ligne.
+Un enfant sans miroir, se positionne à côté de la boîte où la galère est fixée et met en 
+marche le thermomètre à sonde. Avec leur miroir, les enfants essaient de concentrer 
+les reflets du Soleil sur l’image de la galère. L’enfant près du thermomètre annonce 
+l’évolution de la température.
+Compléter le livret avec le schéma du dispositif et indiquer la température maximale 
+obtenue.
+On peut conclure que les rayons lumineux du Soleil fournissent de la chaleur et que 
+leur concentration fait augmenter la température. 
+3. Construction d’un chauffe-verre (50 min) :
+En se basant sur le procédé de concentration des rayons lumineux vu précédemment, 
+l’animateur explique que l’on va essayer de fabriquer un objet simple qui doit 
+permettre de chauffer plus rapidement grâce au Soleil l’eau contenue dans un 
+verre.
+Les enfants font des propositions et une discussion s’engage. 
+Puis l’animateur présente le chauffe-verre. Il est analysé pour comprendre son 
+fonctionnement et déterminer le matériel qui sera nécessaire à sa fabrication. 
+Conception et réalisation : Martine DEMIRAS - Marie-Pierre DELTEIL - Alexandre NICOLAS
+Conception et réalisation : Martine DEMIRAS - Alexandre NICOLAS
+Lumière source d’énergie
+concentration et transformation d’une énergie
+Archimède s’allie avec le Soleil
+Archimède de Syracuse était un grand scientifique Grec de Sicile. Il vivait durant l'Antiquité 
+(3ème siècle avant J-C.) et était à la fois, physicien, mathématicien et ingénieur. À cette 
+époque l’île de Sicile était sous domination grecque mais elle était convoitée par les 
+Romains.
+Une légende raconte que lors de l'attaque de Syracuse par la flotte romaine, Archimède 
+demanda qu’on fonde à la hâte des miroirs de bronze poli et qu’on nettoie au mieux les 
+boucliers des soldats pour qu’ils brillent de mille feux. Il ordonna ensuite qu’au même 
+moment les reflets des miroirs et boucliers soient orientés vers les voiles des navires. Au 
+bout de quelques minutes...
+Imagine ce qui s’est passé ensuite et explique pourquoi.
+Lumière source d’énergie
+concentration et transformation d’une énergie
+Conception et réalisation : Martine DEMIRAS - Alexandre NICOLAS
+Reproduis la légende de la défense de Syracuse en concentrant les rayons lumineux sur la voile de la galère.
+Pendant l’expérience, place la sonde d’un thermomètre au centre de la voile et relève la température.
+===== FIN DE LA FICHE =====

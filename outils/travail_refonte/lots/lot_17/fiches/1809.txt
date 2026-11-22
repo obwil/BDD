@@ -1,0 +1,16 @@
+ID: 1809
+NOM: jeu du prénom en geste répété en écho par le groupe
+FICHIER: C:\Users\moina\Dropbox\Animation\Activités v2\jeu du prénom en geste répété en écho par le groupe\_DESC_jeu du prénom en geste répété en écho par le groupe.txt (1 page(s), 383 caractères extraits)
+SCAN_A_LIRE_VISUELLEMENT: non
+DESCRIPTION_BASE (tronquée, à ne pas utiliser pour classer): Un jeu de présentation où chaque participant dit son prénom avec un geste ou un mouvement original. Le groupe répète ensuite en chœur le prénom accompagné du même geste, créant une dynamique collective et mémorable.
+ANCIEN (comparaison seulement): lieu=Intérieur/Extérieur ; mois=1,2,3,4,5,6,7,8,9,10,11,12 ; cycles=C1,C2,C3
+AUTRES FICHIERS DU DOSSIER: 
+===== TEXTE INTÉGRAL DE LA FICHE =====
+NOM : Name Echo
+CATÉGORIE : Jeux de connaissance
+ÂGE : Tout âge
+LIEU : Intérieur / Extérieur
+PARTICIPANTS : 6 à 20
+DÉROULEMENT :
+Placez-vous en cercle. Il s'agit de dire son prénom d'une manière originale en associant la parole avec un mouvement ou un geste. Tour à tour les participants se présentent. Pour chaque prénom, le groupe répète à l'unisson en copiant la manière utilisée.
+===== FIN DE LA FICHE =====

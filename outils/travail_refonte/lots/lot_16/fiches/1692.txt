@@ -1,0 +1,18 @@
+ID: 1692
+NOM: jeu d'être touché par la balle et ramper comme un crocodile
+FICHIER: C:\Users\moina\Dropbox\Animation\Activités v2\jeu d'être touché par la balle et ramper comme un crocodile\_DESC_jeu d'être touché par la balle et ramper comme un crocodile.txt (1 page(s), 502 caractères extraits)
+SCAN_A_LIRE_VISUELLEMENT: non
+DESCRIPTION_BASE (tronquée, à ne pas utiliser pour classer): Un jeu dynamique où les participants se lancent une balle pour se toucher mutuellement. Lorsqu'un participant est touché, il devient crocodile et doit ramper au sol pour tenter de toucher les autres debout ou d'attraper la balle en vol. Le jeu continue jusqu'à ce que tous les joueurs soient transfor
+ANCIEN (comparaison seulement): lieu=Intérieur/Extérieur ; mois=1,2,3,4,5,6,7,8,9,10,11,12 ; cycles=C1,C2,C3
+AUTRES FICHIERS DU DOSSIER: 
+===== TEXTE INTÉGRAL DE LA FICHE =====
+NOM : Balle crocodile
+CATÉGORIE : Jeux dynamiques
+ÂGE : Tout âge
+LIEU : Extérieur / Intérieur
+PARTICIPANTS : 10 à 15
+MATÉRIEL : Une balle
+DÉROULEMENT :
+Une balle est lancée parmi les participants. Lorsque l'on a la balle, on peut la lancer pour toucher les autres. Une fois touché, le participant devient crocodile. Les crocodiles rampent au sol et tentent soit de toucher ceux qui sont debout, soit d'attraper une balle passante ; dans les deux cas ils sont libérés.
+Ce jeu peut durer très longtemps !
+===== FIN DE LA FICHE =====

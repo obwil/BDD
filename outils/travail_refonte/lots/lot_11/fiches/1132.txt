@@ -1,0 +1,243 @@
+ID: 1132
+NOM: Mener un diagnostic d’éclairage au sein de sa structure
+FICHIER: C:\Users\moina\Dropbox\Animation\Activités v2\Mener un diagnostic d’éclairage au sein de sa structure\_DESC_Mener un diagnostic d’éclairage au sein de sa structure.pdf (2 page(s), 7673 caractères extraits)
+SCAN_A_LIRE_VISUELLEMENT: non
+DESCRIPTION_BASE (tronquée, à ne pas utiliser pour classer): Cette activité propose de réaliser un diagnostic de l'éclairage et de la consommation électrique au sein d'une structure (centre de loisirs, école). Les participants mènent une enquête type « rallye énergie » pour identifier et analyser les usages de l'électricité. Il s'agit ensuite d'évaluer leur i
+ANCIEN (comparaison seulement): lieu=Intérieur/Extérieur ; mois=1,2,3,4,5,6,7,8,9,10,11,12 ; cycles=C3
+AUTRES FICHIERS DU DOSSIER: 
+===== TEXTE INTÉGRAL DE LA FICHE =====
+49
+IV 5 Un diagnostic au sein 
+de sa structure
+Hervé PREVOST (FRANCAS)
+Ressources web
+• Planète enjeux du WWF et de la Ligue de l’en-
+seignement pour jouer et comprendre l’empreinte 
+écologique : http://www.planeteenjeux.com
+• Fichier Jeux Francas Astronomie, Espace, Nature : 
+www.francas.asso.fr 
+• Eco Enquête de Planète Sciences : 
+mediterranee@planete-sciences.org
+Et : http://www.planete-sciences.org/mediterra-
+nee/content/view/36/47/
+• Outils sur les agendas 21 : 
+www.comite21.org
+• Vinz et Lou, dessins animés et fiches pédagogi-
+ques : http://www.vinzetlou.net/vinz-et-lou-
+veillent-au-grain/educateurs
+Au croisement entre astronomie et écologie, la 
+Nuit évoquée et choyée dans ce livret pédagogique 
+nous montre que ces deux domaines scientifiques 
+partagent les mêmes objectifs, les mêmes besoins, 
+la même nécessité de connaître et de protéger la 
+Nature au sens large.
+Ces activités pédagogiques doivent nous 
+aider, enfants comme adultes, à en prendre 
+conscience. Mais une fois ces animations termi-
+nées, pouvons-nous les prolonger par des actions 
+complémentaires ? 
+La notion d’empreinte écologique nous a semblé 
+offrir une proposition intéressante pour aller 
+dans ce sens.
+Cette fiche de conclusion donne donc quelques 
+pistes autour de la Nuit, pour amorcer un projet 
+sur d’actions dans le centre d’activités, qu’il s’agisse 
+d’un centre de loisirs, d’un centre de vacances, 
+d’un établissement scolaire ou de toute autre 
+structure d’accueil permanent ou temporaire.
+L’empreinte écologique ?
+L’empreinte écologique est un indicateur qui 
+permet de mesurer l’impact de nos modes de vie 
+sur la planète. Elle calcule également de combien 
+notre demande en ressources naturelles dépasse, 
+ou non, la capacité de la Terre à renouveler ces 
+ressources. En outre, on peut aussi comparer la 
+différence très importante de l’empreinte écologi-
+que entre les différents continents, les différents 
+pays, selon les différents modes de vie, économes 
+ou dispendieux qui les caractérisent.
+L’empreinte écologique mesure donc en équivalent 
+“surface de planète Terre nécessaire” ce que coûtent 
+nos choix quotidiens, qu’il s’agisse de la manière 
+dont nous mangeons, dont nous nous habillons, 
+dont nous habitons, dont nous nous déplaçons, etc.
+L’empreinte écologique est quantifiable, mais pas 
+de manière indiscutable. Ce qui est intéressant, 
+c’est plutôt sa méthode de réflexion et l’occasion 
+qu’elle nous offre de faire comprendre que tout acte 
+quotidien est redevable à la Nature et en même 
+temps a une conséquence sur la Nature.
+Pour prendre un exemple, l’électricité consommée 
+pour allumer un projecteur extérieur provient, 
+quelle que soit sa source de production, de la 
+Nature (l’eau, le vent, le pétrole, l’uranium, etc.) et 
+en même temps, sa production et son utilisation 
+impactent (la Nature) par un dégagement de 
+chaleur plus ou moins forte, un éclairage plus 
+ou moins intempestif, des déchets plus ou moins 
+dégradables, des activités humaines, etc.
+Dans le centre de loisirs, dans 
+l’école…
+• La première étape est d’établir un diagnostic 
+du centre. Un diagnostic qui doit être pédago-
+gique et ludique, car il ne s’agit pas de trans-
+former les enfants et les jeunes en experts. Il 
+suffit pour cela d’utiliser une forme très connue 
+en animation : le rallye.
+A partir d’un plan du centre et de matériel d’ob-
+servation (appareil photo, dessins, …), il sera 
+proposé aux jeunes de partir à la découverte des 
+lieux, des objets ayant un rapport avec le thème 
+du rallye (ici l’électricité). Plusieurs parcours 
+auront été déterminés par l’animateur ou l’ensei-
+gnant. A l’issue du parcours, les sujets récoltés 
+devront être commentés (Qu’est ce que c’est ? 
+Quel est le nom ? A quoi ça sert ? Combien ça 
+consomme ? Est-ce indispensable ? ... Et tout autre 
+commentaire que vous jugerez utile).
+La fin du rallye se concrétise par une synthèse des 
+groupes, puis par exemple par un affichage in situ 
+des commentaires jugés les plus pertinents. Cela 
+offre un support de discussion avec les parents, 
+les autres enfants etc.
+Voilà comment le rallye énergie participe à l’objectif 
+de réalisation d’un état des lieux (pour d’autres sujets, 
+on pourra mettre en œuvre un rallye eau, un rallye 
+alimentation, un rallye consommation, etc….).
+• Une fois cela terminé, arrive une phase réflexive : 
+notre centre est-il finalement économe dans tous 
+ces domaines ? Qu’est-ce qui est indispensable et 
+qu’est-ce qui ne l’est pas ? Et quels sont, pour les 
+points les plus importants, les impacts sur la Nature 
+mais aussi sur la santé, sur la qualité de vie ?
+A partir des résultats du rallye, on passe donc à 
+une analyse qui nécessitera cette fois un peu de 
+manipulation de données (il faudra pour cela 
+s’approprier les unités, mesurer l’énergie utilisée, 
+convertir l’énergie utilisée en argent dépensé, 
+comprendre une facture d’électricité, comparer 
+avec d’autres données, se renseigner auprès d’un 
+point info énergie, etc…).
+• C’est à l’issue de cette deuxième phase, que pourra 
+se mettre en place la partie peut être la plus impor-
+tante : celle de l’échange et de la proposition collec-
+tive : nous avons calculé notre empreinte ou notre 
+impact, nous avons classé les indispensables et 
+les superflus, pensons maintenant à des solutions 
+alternatives et à des objectifs clairs (diminuer 
+de xx% la consommation électrique, adapter et 
+diminuer l’éclairage extérieur et faciliter ainsi le 
+retour de la faune nocturne et … des étoiles….).
+Ces solutions alternatives ne seront pas néces-
+sairement énormes pour commencer, il fau-
+dra, en revanche les formaliser pour les faire 
+entendre aux parents, aux élus de la Ville, 
+aux habitants du quartier. 
+Certains parlent alors de la mise en place d’un 
+agenda 21 (comme 21° siècle pour améliorer en 
+particulier l’impact environnemental, social et 
+culturel des actions).
+… des nuits remplies d’étoiles
+L’énergie, la Nuit et la biodiversité nocturne abor-
+dées dans ce livret offrent une porte d’entrée très 
+intéressante pour se lancer dans cette démarche. 
+Essayons ! Et rêvons, pourquoi pas, de créer des 
+pôles de nuits noires remplies d’étoiles et d’animaux 
+autour des milliers de centres de loisirs !
+Livret pédagogique Songe d’une Nuit étoilée
+Un outil pour mesurer 
+la “noirceur” du ciel
+AFA
+Information
+La première donnée correspond 
+à la densité par plage, 
+la seconde donnée à l’équivalence 
+en % de l’aplat (noir).
+Pour en savoir 
+plus et aller plus 
+loin
+Ouvrages
+• La nuit et son univers
+Textes et documents pour la 
+classe (1975) n° 878
+Web 
+• Cartes et atlas de la qualité de 
+ciel 
+http://avex.org.free.fr/cartes-
+pl/france/visuel/visuel.html
+• Infos juridiques, conseils, état 
+des lieux 
+www.anpcen.fr
+• Le Jour de la Nuit 
+www.lejourdelanuit.org
+Par une nuit sans Lune et ciel clair, plus la plage de noir sera grande plus votre ciel sera de meilleure qualité. 
+C’est un outil pour mesurer la “noirceur” des ciels que vous rencontrerez, mais aussi un moyen de convaincre ou de sensibiliser 
+vos amis, votre entourage, sur la disparition du ciel nocturne sous l’éclairage urbain entre autres… 
+Cette gamme de gris peut aussi vous permettre de tester la fidélité de votre chaîne graphique (en photographiant la gamme 
+de gris et en la comparant à son résultat sur l’écran ou un tirage papier).
+Cette gamme de gris doit 
+permettre d’apprécier la qualité 
+du ciel nocturne et de 
+la comparer, avec d’autres sites, 
+à partir d’une même référence. 
+A
+1,41
+0,67
+0
+100%
+82%
+0%
+B
+1,43
+1,08
+0,80
+0,56
+0,30
+0
+100%
+96%
+88%
+75%
+52%
+0%
+C
+1,45
+1,29
+1,13
+1,00
+0,88
+0,77
+0,68
+0,55
+0,42
+0,29
+0,16
+0
+100%
+99%
+96%
+94%
+90%
+86%
+81%
+74%
+63%
+49%
+30%
+0%
+A
+B
+C
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+12
+===== FIN DE LA FICHE =====

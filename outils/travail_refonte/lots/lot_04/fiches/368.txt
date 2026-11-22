@@ -1,0 +1,45 @@
+ID: 368
+NOM: Mesurer la turpidité de la mare
+FICHIER: C:\Users\moina\Dropbox\Animation\Activités v2\Mesurer la turpidité de la mare\_DESC_Mesurer la turpidité de la mare - disque de secchi.pdf (1 page(s), 1114 caractères extraits)
+SCAN_A_LIRE_VISUELLEMENT: non
+DESCRIPTION_BASE (tronquée, à ne pas utiliser pour classer): Cette activité invite à fabriquer un disque de Secchi pour mesurer la limpidité (ou turbidité) de l'eau d'une mare. En immergeant le disque et en notant la profondeur à laquelle il disparaît, les participants évaluent la qualité de l'eau et son impact sur la vie aquatique. Les mesures sont répétées 
+ANCIEN (comparaison seulement): lieu=Extérieur ; mois=3,4,5,6,7,8,9,10 ; cycles=C2,C3
+AUTRES FICHIERS DU DOSSIER: 
+===== TEXTE INTÉGRAL DE LA FICHE =====
+82
+Le disQUe de seCCHi
+à quoi ça sert ?
+étudier la limpidité de l’eau de la mare et en déduire son état de santé. 
+réalisati on
+Tracer sur le disque 8 portions égales et les peindre alternativement 
+en noir et en blanc.
+Percer 3 trous à 2 cm du bord.
+Graduer la corde tous les 10 cm à l’aide de repères colorés ou de nœuds. Faire passer dans chaque trou du 
+disque une ficelle de 60 cm de long.
+Nouer une des extrémités à la pierre, l’autre à la corde graduée.
+Uti lisati on
+Choisir un endroit assez profond sans trop de végétation.
+Immerger lentement le disque jusqu’à ne plus le distinguer.
+Remonter lentement le disque et compter les repères.
+Noter sur le livret « sur mesure » les mesures relevées et déterminer la limpidité ou à l’inverse la turbidité 
+de l’eau de la mare. 
+L’EAU DE LA MARE EST…
+Pas limpide
+Peu limpide
+Limpide
+Très limpide
+MATÉRIEL
+Disque de bois de 15cm de 
+diamètre et 5mm d’épaisseur
+Corde de 2m
+3 ficelles de 60cm
+1 pierre
+Source : Sortons la mare de l’oubli, WWF
+ outi ls
+la corde graduée.
+LE DISqUE N’EST PLUS VISIbLE …
+à - de 20 cm 
+entre 20 et 30 cm 
+entre 30 et 50 cm 
+à + de 50 cm
+===== FIN DE LA FICHE =====

@@ -1,0 +1,50 @@
+ID: 1244
+NOM: Observer les différents types de champignons
+FICHIER: C:\Users\moina\Dropbox\Animation\Activités v2\Observer les différents types de champignons\_DESC_Observer les différents types de champignons.txt (1 page(s), 4144 caractères extraits)
+SCAN_A_LIRE_VISUELLEMENT: non
+DESCRIPTION_BASE (tronquée, à ne pas utiliser pour classer): En forêt, les participants cherchent des champignons et observent leur substrat pour distinguer les mycorhiziens (base propre, liés aux racines des arbres) des saprotrophes de litière (débris attachés au pied) et des saprotrophes du bois (sur troncs ou branches mortes). Ils classent leurs observatio
+ANCIEN (comparaison seulement): lieu=Extérieur ; mois=8,9,10,11 ; cycles=C2,C3
+AUTRES FICHIERS DU DOSSIER: Observer les différents types de champignons.mp4
+===== TEXTE INTÉGRAL DE LA FICHE =====
+Voici une description d'activité pédagogique basée sur la vidéo :
+---
+### Observer les différents types de champignons
+**Description synthétique de l'activité :**
+Cette activité invite à explorer les différents modes de vie des champignons en forêt ou dans un espace boisé. En observant attentivement leur environnement et la manière dont ils s'accrochent à leur substrat, les participants apprendront à distinguer les champignons mycorhiziens (en symbiose avec les arbres) des champignons saprotrophes (se nourrissant de litière ou de bois mort). L'objectif est de comprendre leur rôle essentiel dans l'écosystème.
+**Déroulement étape par étape :**
+1. **Introduction aux champignons et leurs rôles :**
+ * Présenter les champignons comme des acteurs clés de la nature, responsables de la décomposition et essentiels pour la santé des forêts.
+ * Expliquer qu'il existe différentes façons pour les champignons de se nourrir, et que l'activité permettra de les reconnaître.
+2. **Recherche et observation initiale :**
+ * Inviter les participants à se disperser dans la zone d'activité et à trouver différents types de champignons.
+ * Demander d'observer *où* pousse le champignon : sur la terre, sur des feuilles mortes, sur une branche ou un tronc, sur un arbre vivant ?
+3. **Observation du substrat (avec manipulation délicate et respectueuse) :**
+ * **Pour les champignons poussant au sol :**
+ * Expliquer qu'avec précaution et seulement si la cueillette est autorisée et que le champignon est courant (sans l'intention de le consommer), on peut le prélever délicatement.
+ * Observer la base du pied :
+ * Si de nombreuses feuilles mortes, brindilles, et autres débris de litière sont fermement attachés au pied, il s'agit d'un champignon **saprotrophe de la litière**. Il se nourrit de la matière organique en décomposition au sol.
+ * Si la base du pied est relativement propre, avec seulement un peu de terre et éventuellement de fines racines apparentes, c'est un champignon **mycorhizien**. Il vit en symbiose avec les racines des arbres, échangeant nutriments et eau.
+ * **Pour les champignons poussant sur le bois :**
+ * Observer les champignons qui poussent directement sur des troncs d'arbres (vivants ou morts), des branches tombées ou des souches.
+ * Expliquer que ces champignons sont des **saprotrophes du bois**, ils décomposent la matière ligneuse.
+4. **Discussion et classification :**
+ * Rassembler les participants et leurs observations.
+ * Discuter des différents champignons trouvés et les classer ensemble selon les trois catégories : mycorhizien, saprotrophe de la litière, saprotrophe du bois.
+ * Synthétiser les différences observées et les rôles écologiques de chaque type.
+ * Insister sur le fait que cette observation ne permet en aucun cas de déterminer la comestibilité d'un champignon et qu'il ne faut jamais consommer un champignon sauvage sans l'avis d'un expert mycologue.
+**Matériel nécessaire :**
+* Bloc-notes et crayons pour les observations
+* Loupes (facultatif, pour une observation plus détaillée de la base)
+* Petits paniers ou sacs en tissu (si des prélèvements sont effectués pour étude et transport)
+* Gants (facultatif, pour ceux qui ne souhaitent pas toucher les champignons directement)
+**Lieu conseillé :**
+Extérieur : Forêt, bois, parc boisé, ou tout espace naturel riche en arbres, feuilles mortes et bois au sol.
+**Durée estimée :**
+45 minutes à 1 heure 30, selon la richesse du site et le niveau d'approfondissement souhaité.
+**Prolongements ou variantes :**
+* **Création de fiches d'identité :** Les participants peuvent dessiner ou décrire les champignons observés, notant leur type de nutrition et leur localisation.
+* **Jeu de rôle :** Simuler la relation symbiotique entre un champignon mycorhizien et un arbre, ou le rôle de décomposeur des saprotrophes.
+* **Approfondissement :** Rechercher quels arbres sont associés à quels champignons mycorhiziens spécifiques dans la région (ex: chênes et cèpes).
+* **Sensibilisation à la biodiversité :** Discuter de l'importance de préserver la litière et le bois mort en forêt pour soutenir la vie des champignons et l'équilibre de l'écosystème.
+---
+===== FIN DE LA FICHE =====

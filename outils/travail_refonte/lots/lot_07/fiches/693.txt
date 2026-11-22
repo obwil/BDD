@@ -1,0 +1,10 @@
+ID: 693
+NOM: Petits jeux sportifs de bâtons
+FICHIER: C:\Users\moina\Dropbox\Animation\Activités v2\Petits jeux sportifs de bâtons\_DESC_Petits jeux sportifs de bâtons.docx (1 page(s), 426 caractères extraits)
+SCAN_A_LIRE_VISUELLEMENT: non
+DESCRIPTION_BASE (tronquée, à ne pas utiliser pour classer): Cette activité propose des jeux sportifs basés sur l'utilisation de bâtons, où les participants doivent tenir et lâcher des bâtons pour passer d'un plot à un autre. Le jeu peut être structuré comme une compétition entre équipes, avec la possibilité d'augmenter la difficulté en éloignant progressivem
+ANCIEN (comparaison seulement): lieu=Extérieur ; mois=1,2,3,4,5,6,7,8,9,10,11,12 ; cycles=C1,C2,C3
+AUTRES FICHIERS DU DOSSIER: bb270e769d86113ebd28c7c8e5f953cb.jpg; ea71a25c97d86231c81d8c712c6d2901.jpg
+===== TEXTE INTÉGRAL DE LA FICHE =====
+Pour le jeu où il faut tenir les bâtons et les lâcher pour prendre le suivant, il faut un point central et une forme qui sépare le cercle en 3 angles égaux. A partir de ces lignes d’angle, on utilise un bâton de longueur et on place un nouveau plot à la distance de longueur du bâton. On peut faire de la compétition entre équipes, et faire augmenter le niveau en éloignant de la longueur d’un bâton les plots à chaque manche.
+===== FIN DE LA FICHE =====

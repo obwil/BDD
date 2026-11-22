@@ -1,0 +1,123 @@
+R=[]
+def r(id,th,thj,ty,ty2,tyj,fa,faj,mi,mij,mois,moisj,lieu,lieuj,cyc,cycj,ver):
+    R.append(dict(id=id,th=th,thj=thj,ty=ty,ty2=ty2,tyj=tyj,fa=fa,faj=faj,mi=mi,mij=mij,mois=mois,moisj=moisj,lieu=lieu,lieuj=lieuj,cyc=cyc,cycj=cycj,ver=ver))
+
+r(975,"T046,T008",
+  "Le dossier explore le biotope du ruisseau (habitats, petits animaux) et mesure l'effet des activités humaines sur la qualité de l'eau et la naturalité du cours d'eau.",
+  "TY02","TY01",
+  "Le "+""+""+"coeur du dossier est "+"« l'expérimentation autour du ruisseau » (mesures de largeur, profondeur, courant, température, indicateurs biologiques), complétée par de l'exploration sensorielle.",
+  "FA2","Les élèves apprennent à évaluer la qualité de l'eau et la naturalité du ruisseau : on peut poser des questions de contrôle (bio-indicateurs, effets des aménagements).",
+  "MI05","Toute l'activité se déroule dans et au bord d'un ruisseau (tronçon d'au moins 50 m, marche dans l'eau, tamisage sous les pierres).",
+  "4-10",
+  "Besoins : eau libre et petits animaux aquatiques à capturer, marche dans l'eau en bottes ou pieds nus, mesure de température ; hiver : gel, eau trop froide et faune peu accessible ; retenu : avril à octobre (repère de la pêche des petites bêtes de rivière).",
+  "","Lieu actuel Extérieur cohérent : la fiche propose une alternative en bac à sable seulement pour la crue, le reste exige un ruisseau.",
+  "","Public 5 à 14 ans (degrés HarmoS 1 à 11) : les cycles actuels C1 à C3 couvrent l'essentiel, pas d'incohérence nette.",
+  "")
+
+r(976,"T093,T088",
+  "La fiche traite de la recherche de l'eau souterraine (nappe, sources, indices du sous-sol) et du métier traditionnel de sourcier avec sa baguette de coudrier.",
+  "TY01","TY11",
+  "L'activité repose sur la lecture d'indices naturels (flaques, végétation de zones humides, vers de terre, crapauds, buées) puis sur la discussion de la baguette face à la démarche scientifique.",
+  "FA2","On apprend à repérer les signes de la présence d'eau et à distinguer pratique empirique et démarche scientifique : des questions de contrôle sont possibles.",
+  "MI00","Les indices cités (jonc, saule, flaques, buées) servent d'exemples sur n'importe quel terrain, aucun milieu précis n'est imposé.",
+  "",
+  "Aucun matériau saisonnier indispensable : les flaques d'hiver et de printemps ne sont citées que comme exemples d'indices, la baguette de coudrier se prélève toute l'année.",
+  "","Lieu Extérieur conservé : la recherche d'indices se fait sur le terrain.",
+  "","Public non précisé dans la fiche, le cycle 3 actuel reste plausible.",
+  "Contenu pseudo-scientifique (radiesthésie, baguette) : la fiche confronte les pratiques à la démarche scientifique, à garder en tête pour la formulation.")
+
+r(977,"T093,T089",
+  "L'activité part du puits (captage de l'eau souterraine) et du métier de puisatier, un savoir-faire du patrimoine.",
+  "TY05","TY01",
+  "Les enfants reconstruisent un puits miniature (seau, tube PVC, treuil, corde) en s'appuyant sur l'analyse du puits réel du parc.",
+  "FA2","La construction et la visite servent à comprendre les éléments d'un puits et le métier, avec remise des mots sur le schéma : le but est un apprentissage.",
+  "MI09","Une partie de l'activité se déroule au puits du parc de la commune, analysé sur place.",
+  "",
+  "Aucun matériau ni phénomène saisonnier : fabrication en classe avec seau, PVC, bois et ficelle, visite du puits possible toute l'année.",
+  "","Lieu Intérieur/Extérieur cohérent : travail en classe et visite du puits dehors.",
+  "","Public non précisé (classe), cycles 2 et 3 plausibles.",
+  "")
+
+r(978,"T067,T047",
+  "Le dossier porte sur les abeilles sauvages et domestiques (morphologie, mode de vie) et sur leur rôle de pollinisateur dans les interdépendances entre êtres vivants.",
+  "TY05","TY12",
+  "Les activités les plus longues sont le bricolage (abeille-marionnette, hôtel à abeilles, pot de fleurs sauvages) ; l'hôtel et les bacs sont ensuite installés à l'école.",
+  "FA2","Les objectifs affichés sont de comprendre la pollinisation, la biodiversité et les menaces : des questions de contrôle sont possibles, l'action n'est qu'un prolongement.",
+  "MI00","L'hôtel et les bacs s'installent sur le rebord de fenêtre ou dans la cour, aucun milieu précis n'est requis.",
+  "3-10",
+  "Besoins : abeilles en vol et fleurs ouvertes (expérience du tulle, semis de fleurs sauvages, observation de l'hôtel) ; hiver : abeilles inactives (« elles ne peuvent voler que quand il fait chaud ») ; retenu : mars à octobre (repère pollinisateurs actifs).",
+  "","Lieu Intérieur/Extérieur cohérent : activités de classe (memory, fiches) et installations extérieures.",
+  "C1,C2,C3","La fiche prévoit un coloriage « pour les petits (4-6 ans) » (cycle 1) en plus des plus grands : C1 manquait.",
+  "")
+
+r(979,"T067,T015",
+  "L'activité porte sur la coccinelle, insecte observé au jardin, décrite comme alliée du jardinier car elle mange les pucerons.",
+  "TY01","",
+  "On part à la recherche de coccinelles dans un jardin et on observe leur aspect, leurs points et leur déplacement, sans rien rapporter.",
+  "FA2","Les questions posées (toutes les coccinelles se ressemblent-elles ? même nombre de points ?) visent à faire constater des faits sur l'insecte.",
+  "MI08","La fiche dit « get your kids outdoors and into a garden in search of real ladybugs ».",
+  "6-8",
+  "Besoins : coccinelles visibles dans le jardin ; la fiche est une page de livre titrée « Summer » (saison explicite) ; retenu : juin à août.",
+  "Extérieur","La fiche envoie les enfants dans un jardin chercher des coccinelles : l'activité se fait dehors, l'ancienne valeur Intérieur/Extérieur n'est pas nécessaire.",
+  "","Public non précisé (enfants), les cycles 1 à 3 actuels sont plausibles.",
+  "Fiche très courte et en anglais (extrait de livre) ; le résumé de la base parle de stades larvaires et de cycle de vie, absents de la fiche : à confirmer.")
+
+r(980,"T047,T067",
+  "Le dossier explique la pollinisation (fleurs, pollen, papillons) et suit l'élevage de chenilles jusqu'au papillon.",
+  "TY01","TY02",
+  "Les enfants observent fleurs et chenilles (dessin, tableau de suivi quotidien, clé de détermination) et expérimentent le transport du pollen avec la craie et le tissu.",
+  "FA2","Chaque fiche pose une question d'apprentissage (différences entre fleurs, rôle du pollen, pollinisation, devenir de la fleur) avec jeu de questions-réponses.",
+  "MI00","La cueillette de fleurs (pissenlits) et le lâcher des papillons se font dans n'importe quel espace fleuri proche, sans milieu imposé.",
+  "5-9",
+  "Besoins : fleurs de pissenlit fraîches, chenilles du kit d'élevage, papillons relâchés dehors ; hiver : fleurs et papillons absents ; retenu : mai à septembre (pissenlits dès avril, mais lâcher de papillons en plein air).",
+  "","Lieu Intérieur/Extérieur cohérent : cueillette et lâcher dehors, observation et élevage en classe.",
+  "","Public primaire (3e à 6e) avec versions pour les petits : cycles 1 à 3 actuels cohérents.",
+  "Période du kit d'élevage de chenilles et du lâcher non sourcée dans la fiche : mois déduits des repères.")
+
+r(981,"-:Jeu d'imagination et de narration",
+  "Les dés illustrés servent seulement à inventer des histoires, sans contenu sur la nature.",
+  "TY07","",
+  "Les participants lancent des dés et racontent une histoire en intégrant chaque image.",
+  "FA5","L'enfant invente un récit : c'est une production d'histoire inventée.",
+  "MI00","Aucun milieu cité, le jeu se joue n'importe où.",
+  "",
+  "Jeu de narration sans matériau ni phénomène saisonnier.",
+  "","Lieu Intérieur/Extérieur conservé : un jeu de dés peut se jouer dedans ou dehors.",
+  "","Fiche sans public précis (« selon l'âge de votre enfant »), cycles 1 à 3 plausibles.",
+  "Hors nature : aucun lien avec la nature dans la fiche.")
+
+r(982,"T086",
+  "Le bâton de parole est un objet symbolique dont le bois, les couleurs et les espèces choisies portent un sens dans diverses cultures (chêne, geai, renard...).",
+  "TY05","TY10",
+  "Les enfants fabriquent un bâton de parole en l'ornant d'éléments naturels choisis pour leur symbolique, après les avoir cherchés.",
+  "FA5","Chacun repart avec son bâton personnel, fabriqué à partir d'éléments naturels symboliques.",
+  "MI00","Les éléments naturels se cherchent sans milieu imposé (branche, bois flotté, plumes).",
+  "",
+  "Branches, bois flotté et éléments naturels se trouvent toute l'année, aucune saison n'est exigée.",
+  "","Lieu Intérieur/Extérieur cohérent : recherche d'éléments dehors, fabrication dedans ou dehors.",
+  "","Public non précisé (« les enfants »), le cycle 3 actuel est plausible.",
+  "")
+
+r(983,"T069",
+  "La fiche décrit le castor d'Europe : détermination, régime alimentaire, activité, indices de présence, reproduction et milieu de vie.",
+  "TY01","",
+  "La fiche sert à repérer le castor et ses indices (coupes, réfectoires, huttes, barrages, empreintes) lors d'une sortie.",
+  "FA2","Contenu de connaissance sur une espèce (critères de détermination, confusions avec le ragondin) permettant des questions de contrôle.",
+  "MI05","Le castor vit au bord des ruisseaux et fleuves et ses indices se cherchent sur les berges et dans l'eau.",
+  "",
+  "Les indices (coupes, huttes, barrages) sont visibles toute l'année ; rut et naissances ne sont que des informations de fiche, pas des besoins.",
+  "","Lieu Extérieur cohérent : recherche d'indices au bord d'un cours d'eau.",
+  "","Fiche sans public précis, le cycle 3 actuel est plausible.",
+  "")
+
+r(984,"T032",
+  "Les cartes servent à reconnaître, exprimer et gérer ses émotions et ses besoins, y compris dans un conflit.",
+  "TY11","TY04",
+  "La parole partagée autour des cartes (situations, ressentis, conflits, météo des émotions) est le coeur ; les cartes Émotions et Besoins sont le support.",
+  "FA1","L'enjeu est de ressentir et d'exprimer ses émotions, pas de retenir des faits.",
+  "MI00","Aucun milieu cité, jeu en cercle utilisable partout.",
+  "",
+  "Aucun besoin saisonnier : cartes et discussion.",
+  "","Lieu Intérieur/Extérieur conservé : un cercle de parole peut se faire dedans comme dehors.",
+  "","La fiche vise « enfants + ados + adultes » ; les cycles 1 à 3 actuels couvrent les enfants, ajout du cycle 4 possible mais non nécessaire.",
+  "Peu de lien avec la nature : support de scoutisme sur les émotions, thématique Émotions retenue faute de mieux.")

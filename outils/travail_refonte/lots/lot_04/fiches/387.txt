@@ -1,0 +1,11 @@
+ID: 387
+NOM: Essayer d'être un sourcier
+FICHIER: C:\Users\moina\Dropbox\Animation\Activités v2\Essayer d'être un sourcier\_DESC_activité.txt (1 page(s), 206 caractères extraits)
+SCAN_A_LIRE_VISUELLEMENT: non
+DESCRIPTION_BASE (tronquée, à ne pas utiliser pour classer): L'activité invite les participants à fabriquer leur propre baguette de sourcier à partir d'une branche de noisetier. Ils sont ensuite initiés à la pratique de la sourcellerie en utilisant leur baguette pour tenter de localiser des points d'eau ou la direction d'une mare, parfois les yeux bandés pour
+ANCIEN (comparaison seulement): lieu=Extérieur ; mois=1,2,3,4,5,6,7,8,9,10,11,12 ; cycles=C2,C3
+AUTRES FICHIERS DU DOSSIER: 
+===== TEXTE INTÉGRAL DE LA FICHE =====
+on couvre les yeux des enfants, on les fait tourner, puis on leur file une baguette de sourcier et ils doivent retrouver la direction de la mare
+au préalable on leur fait fabriquer des baguettes de sourcier
+===== FIN DE LA FICHE =====

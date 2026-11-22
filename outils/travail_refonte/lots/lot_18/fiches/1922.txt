@@ -1,0 +1,26 @@
+ID: 1922
+NOM: Créer un abri à crapaud
+FICHIER: C:\Users\moina\Dropbox\Animation\Activités v2\Créer un abri à crapaud\_DESC_Créer un abri à crapaud.txt (1 page(s), 1590 caractères extraits)
+SCAN_A_LIRE_VISUELLEMENT: non
+DESCRIPTION_BASE (tronquée, à ne pas utiliser pour classer): Activité de construction d'un abri spécialement conçu pour accueillir les crapauds et autres petits amphibiens. Les participants fabriquent une structure adaptée (tuile, pot ou bois) avec les bonnes dimensions et matériaux, puis l'installent dans un endroit approprié du jardin ou de la nature. L'act
+ANCIEN (comparaison seulement): lieu=Extérieur ; mois=3,4,5,6,7,8,9,10 ; cycles=C2,C3
+AUTRES FICHIERS DU DOSSIER: Abri pour les grenouilles et crapauds.pdf; Capture d’écran 2026-07-21 132449.jpg; Créer un abri à crapaud.pdf; Espèces - Version propre.docx; Espèces.docx; Guide création abri à crapaud.docx; Les amphibiens en forêt – à l’abri sous la canopée - waldwissen.net.pdf; Retour d'activité.docx; www-salamandre-org-une-activite-erigez-un-palais-pour-votre-crapaud.pdf
+===== TEXTE INTÉGRAL DE LA FICHE =====
+Créer un abri à crapaud
+Objectifs
+• Comprendre les besoins du crapaud (refuge frais et humide le jour, site d'hivernage) et son rôle d'auxiliaire du jardin (grand consommateur de limaces).
+• Fabriquer un abri adapté aux amphibiens et à la petite faune.
+• Choisir un bon emplacement et assurer le suivi de l'abri dans le temps.
+Description
+Les crapauds sont nocturnes et se mettent à l'abri le jour dans des endroits humides et frais, souvent sous des feuilles mortes, à l'ombre. Un abri leur offre un refuge pendant la saison active et un site d'hivernage.
+Caractéristiques de l'abri
+• Ouverture de 3 à 5 cm de hauteur : elle laisse passer le crapaud mais pas les prédateurs plus gros. Idéalement deux ouvertures pour permettre la fuite.
+• Volume intérieur : au minimum 20 à 30 cm de profondeur.
+• Matériaux : tuile faîtière (recommandée), pot en terre cuite retourné, planche en bois avec pierres latérales, ou morceaux d'écorce épaisse (moins durable).
+• Intérieur : terre meuble mélangée à du compost, quelques feuilles mortes et brindilles pour garder l'humidité.
+• Étanchéité : le toit doit être imperméable (boucher le fond de la tuile ou du pot avec de la terre, recouvrir de branches et de feuilles mortes, vérifier après une pluie, prévoir un léger drainage).
+Installation
+Humidifier la terre sous l'abri, puis l'installer au sol dans un endroit frais et ombragé, si possible près d'une mare ou d'un fossé. Ré-humidifier en période sèche.
+Habitants possibles
+Crapaud commun, crapaud calamite, alyte accoucheur et autres amphibiens de la région (voir les fiches espèces du dossier).
+===== FIN DE LA FICHE =====

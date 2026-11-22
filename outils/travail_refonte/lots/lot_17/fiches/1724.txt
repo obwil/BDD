@@ -1,0 +1,28 @@
+ID: 1724
+NOM: jeu de la marionnette qui mémorise et retrouve sa posture initiale sans fils
+FICHIER: C:\Users\moina\Dropbox\Animation\Activités v2\jeu de la marionnette qui mémorise et retrouve sa posture initiale sans fils\_DESC_jeu de la marionnette qui mémorise et retrouve sa posture initiale sans fils.txt (1 page(s), 2191 caractères extraits)
+SCAN_A_LIRE_VISUELLEMENT: non
+DESCRIPTION_BASE (tronquée, à ne pas utiliser pour classer): Un jeu d'expression corporelle en binôme où un enfant « marionnette » mémorise une posture initiale, puis reconstruit progressivement cette position en bougeant un segment corporel à la fois toutes les 15 secondes, tandis que l'autre enfant « marionnettiste » guide avec des fils invisibles.
+ANCIEN (comparaison seulement): lieu=Intérieur ; mois=1,2,3,4,5,6,7,8,9,10,11,12 ; cycles=C1,C2,C3
+AUTRES FICHIERS DU DOSSIER: 
+===== TEXTE INTÉGRAL DE LA FICHE =====
+NOM : La marionnette sans fils (jeu n°34)
+SOURCE : 40 jeux pour l'expression corporelle à l'école, Anne-Marie Venner, Éditions Retz
+CATÉGORIE : Expression corporelle – équilibre, mémoire, relation
+ÂGE / NIVEAU : CP → CM
+LIEU : Salle ou gymnase
+NOMBRE DE PARTICIPANTS : Classe entière, par deux
+MATÉRIEL : Aucun
+DÉROULEMENT :
+Les enfants sont deux par deux : une marionnette et un marionnettiste. Le marionnettiste se tient à distance de la marionnette et imagine qu'il tient des fils invisibles, reliés aux différents segments corporels qu'il souhaite manier. Il essaie de donner une position la plus originale possible à sa marionnette.
+Quand celle-ci est dans la posture finale, le marionnettiste se place face à elle et compte quinze secondes à haute voix. Au bout de ces 15 secondes, la marionnette peut bouger un segment, un bras, une jambe, le buste, etc. Le marionnettiste compte à nouveau 15 secondes, et la marionnette bouge un autre segment corporel. Comptage à nouveau à la troisième reprise : la marionnette doit retrouver la position initiale qu'elle avait avant les différentes transformations.
+OBJECTIFS :
+Pour les deux joueurs : mémoriser la position initiale.
+Pour la marionnette : tenir en équilibre à partir d'appuis plus ou moins instables.
+OBSERVATIONS :
+Les enfants se prennent au jeu. Certains, perplexes, regardent les autres avant d'entrer en action. Les marionnettes font remarquer aux marionnettistes la difficulté d'exécuter leurs indications quand ils sont placés derrière elles. Ce travail se réalise dans le calme (nécessité de concentration, d'attention soutenue). Les uns et les autres font part de la grande difficulté à être la marionnette qui, à l'opposé du jeu « Les marionnettes avec des fils » (n°11), est ici très active (mémorisation, équilibres variés).
+TÂCHE 1 : Le marionnettiste pourra être placé :
+- dans le champ visuel de la marionnette
+- hors de son champ visuel, derrière elle
+Observations tâche 1 : le marionnettiste placé hors du champ visuel de la marionnette doit établir une communication autre que visuelle, mais toujours sans contact avec la marionnette. La marionnette doit « sentir » la présence et les intentions du marionnettiste.
+===== FIN DE LA FICHE =====

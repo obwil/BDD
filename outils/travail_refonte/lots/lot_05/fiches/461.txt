@@ -1,0 +1,10 @@
+ID: 461
+NOM: Retrouver une constellation
+FICHIER: C:\Users\moina\Dropbox\Animation\Activités v2\Retrouver une constellation\_DESC_Retrouver une constellation.txt (1 page(s), 207 caractères extraits)
+SCAN_A_LIRE_VISUELLEMENT: non
+DESCRIPTION_BASE (tronquée, à ne pas utiliser pour classer): Les participants dessinent une constellation sur une feuille transparente. Ensuite, ils utilisent ce guide pour identifier et retrouver la même constellation dans le ciel nocturne.
+ANCIEN (comparaison seulement): lieu=Extérieur ; mois=1,2,3,4,5,6,7,8,9,10,11,12 ; cycles=C2,C3
+AUTRES FICHIERS DU DOSSIER: 
+===== TEXTE INTÉGRAL DE LA FICHE =====
+Dessiner sur feuille transparente ue constellation d'étoiles, avec un marqueur suffisamment visible en pleine nuit? Puis demander aux enfants de replacer le cadre par dessus la constellation au-dessus d'eux.
+===== FIN DE LA FICHE =====

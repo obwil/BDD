@@ -1,0 +1,62 @@
+ID: 971
+NOM: Fabriquer un hautbois primitif
+FICHIER: C:\Users\moina\Dropbox\Animation\Activités v2\Fabriquer un hautbois primitif\_DESC_Fabriquer un hautbois primitif.txt (1 page(s), 5310 caractères extraits)
+SCAN_A_LIRE_VISUELLEMENT: non
+DESCRIPTION_BASE (tronquée, à ne pas utiliser pour classer): Les participants fabriquent un hautbois primitif (flauta de capoya) en creusant et perçant une branche de pin, puis confectionnent une anche à partir de matériaux naturels. Le travail combine taille du bois, perçage longitudinal et ajustement acoustique.
+ANCIEN (comparaison seulement): lieu=Intérieur/Extérieur ; mois=1,2,3,4,5,6,7,8,9,10,11,12 ; cycles=C3
+AUTRES FICHIERS DU DOSSIER: Cuerno de toro y madera de pino para elaborar una FLAUTA O GAITA DE PASTOR artesanal.mp4
+===== TEXTE INTÉGRAL DE LA FICHE =====
+Voici la description de l'activité pédagogique :
+---
+**Description synthétique de l'activité**
+Cette activité propose de découvrir et de pratiquer la fabrication traditionnelle d'un instrument de musique ancestral : la "flauta de capoya" ou "gaita de pastor", un hautbois primitif. Elle implique le travail du bois pour creuser, façonner et percer le corps de la flûte, ainsi que la confection d'une anche à partir d'une corne de taureau. Les participants apprendront des techniques artisanales pour créer un instrument fonctionnel en utilisant des matériaux naturels.
+**Déroulement étape par étape**
+1. **Sélection et préparation du bois :**
+ * Choisir une branche de pin de la "capoya" (partie supérieure et plus fine de l'arbre), tendre et sans nœuds pour faciliter le travail.
+ * Caler fermement la branche horizontalement dans un interstice d'un mur en pierre ou un support stable.
+2. **Perçage longitudinal du fût :**
+ * Utiliser une tarière à main (ou plusieurs de diamètres croissants) pour percer un trou à travers le cœur du bois, d'une extrémité à l'autre. L'objectif est d'obtenir un orifice qui se rétrécit progressivement en profondeur.
+ * S'assurer de suivre l'axe central du bois pendant le perçage.
+ * Nettoyer régulièrement les copeaux de bois.
+3. **Façonnage de la bouche en forme de cloche :**
+ * Une fois le trou traversant réalisé, scier l'excédent de bois à l'extrémité la plus large du fût.
+ * Évider et sculpter la partie interne de cette extrémité avec un couteau pour lui donner une forme évasée, comme une cloche, afin d'améliorer la résonance.
+4. **Sculpture et lissage extérieur :**
+ * Utiliser le couteau pour affiner l'extérieur de la flûte, lui donnant sa forme conique caractéristique, plus large vers la bouche et plus étroite vers l'extrémité opposée.
+ * Poncer la surface du bois avec du papier de verre pour la rendre lisse.
+5. **Perçage des trous mélodiques :**
+ * Marquer les emplacements des trous mélodiques (doigts) sur la surface de la flûte à l'aide d'une pointe ou d'un petit foret, en se basant sur une expérience ou des gabarits.
+ * Percer les trous marqués (généralement 6 sur le dessus, 2 sur le côté et 1 en dessous).
+6. **Fabrication des anches :**
+ * Prélever de fines lamelles d'une corne de taureau (la corne doit avoir été traitée au préalable, par cuisson ou en la laissant s'enterrer dans du fumier quelques jours, pour en faciliter le travail).
+ * Affiner les lamelles avec un couteau pour en faire des anches fines et souples.
+ * Assembler deux lamelles d'anche et les lier fermement avec du fil épais pour former une double anche. S'assurer qu'elles sont correctement ajustées pour permettre le passage de l'air et la vibration.
+7. **Assemblage final et essai :**
+ * Insérer l'anche préparée dans l'extrémité la plus étroite de la flûte.
+ * Tester l'instrument en soufflant dedans et en manipulant les trous pour vérifier le son et l'accord.
+8. **Finition (optionnel) :**
+ * Vernir la flûte pour protéger le bois et améliorer son acoustique.
+**Matériel nécessaire**
+* Branche de pin fraîchement coupée (environ 30-40 cm de long, diamètre adapté à une flûte).
+* Mur en pierre stable ou support en bois pour caler la branche.
+* Maillet en bois.
+* Tarières à main de différents diamètres (pour le perçage longitudinal).
+* Scie à archet ou petite scie à bois.
+* Couteau de type canif ou couteau de berger.
+* Corne de taureau (pré-traitée).
+* Fil de couture épais et résistant.
+* Papier de verre.
+* Pointe ou petit foret pour marquer et percer les trous mélodiques.
+* (Optionnel) Vernis pour bois.
+**Lieu conseillé**
+Cette activité peut être réalisée en **extérieur**, profitant d'un environnement naturel. La présence d'un mur en pierre est un avantage pour certaines étapes. Certaines parties du façonnage et de la fabrication des anches peuvent être déplacées en **intérieur** si nécessaire, pour plus de confort ou en cas de mauvais temps.
+**Durée estimée**
+La fabrication complète de cet instrument demande beaucoup de patience et de minutie. Pour une activité pédagogique, il est recommandé de prévoir **plusieurs heures à une journée complète**, ou de pré-préparer certaines étapes (par exemple, avoir des bois déjà évidés ou des anches pré-découpées) afin de se concentrer sur les aspects les plus formateurs.
+**Prolongements ou variantes**
+* **Fabrication simplifiée :** Proposer la création de flûtes plus simples (type flûte de Pan en bambou, flûte à encoche en sureau) pour une initiation rapide aux principes acoustiques et au travail du bois.
+* **Exploration des matériaux :** Utiliser différentes essences de bois locales ou des matériaux alternatifs pour les anches (bambou, roseau) pour comparer les sons.
+* **Décoration :** Une fois la flûte terminée, les participants peuvent la décorer avec des motifs naturels, des gravures ou de la pyrogravure.
+* **Atelier musical :** Apprendre à jouer des mélodies simples ou des chants traditionnels associés aux bergers une fois l'instrument réalisé.
+* **Contexte culturel et historique :** Rechercher l'histoire des instruments de musique pastoraux dans différentes cultures, leur rôle dans la vie des bergers et leur évolution.
+* **Découverte sensorielle :** Réaliser l'activité les yeux bandés ou se concentrer sur l'écoute des sons de la nature pendant le travail, comme le ferait un berger.
+===== FIN DE LA FICHE =====

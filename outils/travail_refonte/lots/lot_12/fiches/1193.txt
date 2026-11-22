@@ -1,0 +1,39 @@
+ID: 1193
+NOM: Fabriquer une chenille qui bouge sur une feuille
+FICHIER: C:\Users\moina\Dropbox\Animation\Activités v2\Fabriquer une chenille qui bouge sur une feuille\_DESC_Fabriquer une chenille qui bouge sur une feuille.txt (1 page(s), 3253 caractères extraits)
+SCAN_A_LIRE_VISUELLEMENT: non
+DESCRIPTION_BASE (tronquée, à ne pas utiliser pour classer): Les participants fabriquent une feuille en papier plié en accordéon et une chenille articulée en tube de papier froisé. La chenille est fixée sur une tige au dos de la feuille, lui permettant de glisser et de simuler son mouvement.
+ANCIEN (comparaison seulement): lieu=Intérieur ; mois=1,2,3,4,5,6,7,8,9,10,11,12 ; cycles=C1,C2,C3
+AUTRES FICHIERS DU DOSSIER: Fabriquer une chenille qui bouge sur une feuille.mp4
+===== TEXTE INTÉGRAL DE LA FICHE =====
+Voici une description d'activité pédagogique basée sur la vidéo :
+---
+**Activité : Fabriquer une chenille articulée sur sa feuille**
+Cette activité manuelle propose de créer un modèle de chenille mobile sur une feuille en papier. Elle permet d'aborder de manière ludique l'anatomie des chenilles et la structure des feuilles, tout en développant la motricité fine et la créativité.
+**Déroulement étape par étape :**
+1. **Préparation de la feuille :** Plier une feuille de papier vert en deux dans le sens de la longueur. Dessiner la forme d'une demi-feuille sur le pli, puis découper. Déplier la feuille.
+2. **Plis de la feuille :** Plier la feuille découpée en accordéon, en créant des plis réguliers dans le sens de la largeur. Cela donnera du relief à la feuille, simulant ses nervures.
+3. **Création de la tige :** Rouler une petite bande de papier vert en un tube fin pour former une tige. Coller cette tige à l'arrière de la feuille, le long de la nervure centrale, en laissant dépasser une petite partie qui servira de support pour la chenille.
+4. **Fabrication de la chenille :** Couper une bande de papier absorbant (type essuie-tout ou papier toilette). Rouler-la fermement autour d'une fine baguette (par exemple, une brochette en bois ou un cure-dent). Coller l'extrémité pour fixer le tube. Retirer délicatement la baguette.
+5. **Texturisation de la chenille :** Froisser légèrement le tube de papier obtenu pour créer des segments, ce qui donnera à la chenille un aspect plus réaliste et malléable.
+6. **Coloriage de la chenille :** Utiliser des feutres ou marqueurs pour décorer la chenille. On peut s'inspirer de véritables chenilles en ajoutant des bandes, des points, et en coloriant une tête.
+7. **Assemblage :** Déposer quelques points de colle le long de la tige en papier de la feuille. Fixer la chenille sur cette tige, en veillant à ce qu'elle puisse glisser le long de celle-ci pour simuler le mouvement.
+**Matériel nécessaire :**
+* Papier de couleur verte (feuilles, petites bandes pour la tige)
+* Ciseaux
+* Crayon à papier
+* Colle (liquide ou en bâton)
+* Papier absorbant (essuie-tout, papier toilette)
+* Une fine baguette (cure-dent, brochette en bois)
+* Feutres ou marqueurs de différentes couleurs (vert, jaune, noir sont utilisés dans la vidéo, mais d'autres couleurs peuvent être explorées).
+**Lieu conseillé :**
+Intérieur ou extérieur (sur une surface plane et stable).
+**Durée estimée :**
+Environ 30 à 45 minutes.
+**Prolongements ou variantes :**
+* **Observation préalable :** Avant de commencer l'activité, observer de vraies feuilles et, si possible, des chenilles dans leur environnement naturel pour s'inspirer des formes, des couleurs et des textures.
+* **Cycle de vie :** Créer d'autres éléments pour représenter le cycle de vie complet de la chenille : l'œuf, la chrysalide et le papillon.
+* **Autres insectes :** Adapter la technique pour fabriquer d'autres petits insectes ou animaux de la nature.
+* **Histoires et contes :** Inventer une histoire ou un petit conte autour de la chenille et de son parcours sur la feuille, ou de sa transformation.
+* **Matériaux naturels :** Expérimenter en utilisant de vraies feuilles d'arbres (séchées et pressées) comme support pour la chenille, si la robustesse le permet.
+===== FIN DE LA FICHE =====

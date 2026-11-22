@@ -1,0 +1,80 @@
+ID: 273
+NOM: Mesurer la hauteur d'un arbre
+FICHIER: C:\Users\moina\Dropbox\Animation\Activités v2\Mesurer la hauteur d'un arbre\_DESC_Activité pratique de maths pour mesurer des arbres.pdf (2 page(s), 2751 caractères extraits)
+SCAN_A_LIRE_VISUELLEMENT: non
+DESCRIPTION_BASE (tronquée, à ne pas utiliser pour classer): Cette activité pratique de mathématiques invite les enfants à estimer et à mesurer la hauteur des arbres en utilisant diverses méthodes. Les participants apprennent l'importance des unités de mesure standardisées et des techniques de mesure précises, tout en appliquant des concepts mathématiques com
+ANCIEN (comparaison seulement): lieu=Extérieur ; mois=1,2,3,4,5,6,7,8,9,10,11,12 ; cycles=C2,C3
+AUTRES FICHIERS DU DOSSIER: 2022-01-materiel-pedagogique-ecole-en-plein-air-2022-automne.pdf; Créer - utiliser un dendromètre de Franck.jpg; Fiches_seance_hauteur_arbre.docx; MensurationArbre.pdf; hauteurarbre-120508065848-phpapp01.pdf
+===== TEXTE INTÉGRAL DE LA FICHE =====
+­130
+CHAPTER 5  MATHS
+Tall Trees
+Suitable for
+KS1, KS2
+Aims
+●
+●
+To understand multiplication as repeated addition.
+●
+●
+To use the correct language and vocabulary for measures.
+Resources
+●
+●
+Art straws (for Straw Jumping activity)
+●
+●
+Scissors (optional)
+●
+●
+Metre sticks (for Hypsometer activity)
+Tall Trees is a practical Maths activity which encourages 
+children to improvise and estimate when solving problems. 
+The focus here is on measuring and multiplication. 
+What to do
+1. Ask 2 or 3 children to choose their favourite nearby trees. Invite 
+the group to suggest which tree is the tallest and which is the 
+smallest. Ask the children to estimate how tall the tallest tree is using 
+appropriate units of measurement, and share their estimate with 
+someone standing nearby.
+2. Choose an appropriate method from the ones explained below to 
+help calculate the height of the tallest tree. The first method (Straw 
+Jumping) is more appropriate for younger children. 
+Straw Jumping
+1. Invite the child who chose the tree to go and stand under it, once 
+you have made sure that it is safe to do so. Have the other children 
+▼
+131
+CHAPTER 5  MATHS
+●
+●
+Ask the children to work in pairs and take turns at estimating and measuring 
+the height of different trees using one of the methods described above.
+Variation
+stand a distance back so that they can see the tree fully from 
+bottom to top.
+2. Each child needs to hold a piece of art straw at arm’s length and 
+tear or cut off a piece which is equal in size to the height of the 
+child standing under the tree.
+3. Now the children can begin to jump the straw up the tree, starting 
+at the bottom, marking the place where the straw got to each time 
+with their other hand outstretched. They should continue jumping 
+up until they reach the top of the tree, not forgetting to count the 
+number of steps as they go.
+4. Once all of the children have finished straw jumping, the child 
+standing under the tree should have her height measured, and 
+this measurement should be multiplied by the number of steps the 
+children’s straws took to give a reasonably accurate measurement for 
+the height of the tree, e.g. ‘Jack is 105cm tall, it took 7 steps to reach 
+the top, therefore the tree is approximately 735cm or 7.35m tall.’
+Hypsometer
+1. Ask the children to stand back 5 metres from the tree and hold a 
+metre stick 50cm from their eye. 
+2. Measure the height of the tree from bottom to top on the ruler. Each 
+10 cm will equal 1 metre of the tree’s height. If the children are 
+standing 10 metres back then each 10cm will equal 2 metres of the 
+tree’s height, 15 metres back then 10cm will equal 3 metres etc.
+3. Calculate the height and ask the children to compare results with 
+others in the group. 
+▼
+===== FIN DE LA FICHE =====

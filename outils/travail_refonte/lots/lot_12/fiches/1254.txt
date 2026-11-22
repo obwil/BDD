@@ -1,0 +1,50 @@
+ID: 1254
+NOM: Radeau en bois qui navigue
+FICHIER: C:\Users\moina\Dropbox\Animation\Activités v2\Radeau en bois qui navigue\_DESC_Radeau en bois qui navigue.pdf (2 page(s), 1093 caractères extraits)
+SCAN_A_LIRE_VISUELLEMENT: non
+DESCRIPTION_BASE (tronquée, à ne pas utiliser pour classer): Cette activité invite les participants à construire de petits radeaux en bois à l'aide de brindilles, de cordelette et de toile cirée pour fabriquer des voiles. Une fois assemblés, les radeaux sont mis à l'eau pour vérifier leur flottabilité et expérimenter le principe de la poussée d'Archimède.
+ANCIEN (comparaison seulement): lieu=Intérieur/Extérieur ; mois=4,5,6,7,8,9,10 ; cycles=C2,C3
+AUTRES FICHIERS DU DOSSIER: 
+===== TEXTE INTÉGRAL DE LA FICHE =====
+4 
+y 
+Ventre 
+WOT 
+«2 
+MATERIEL 
+11 brindilles de la méme longueur 
+Des chutes de toile cirée 
+1 paire de ciseaux 
+' 
+1 pistolet a colle basse température 
+De la cordelette 
+MISE EN QEUVRE 
+& Coupe une bonne longueur de cordelette et attache-la 
+a une premiere brindille. 
+(2) Assemble les 8 brindilles ensemble d'un cété en passant 
+la cordelette dessus/dessous et fais un double nceud. 
+Kg 
+Recommence de l'autre céteé. 
+Retourne le radeau et, de chaque cété, attache une 
+autre brindille perpendiculairement sous la cordelette. 
+@ Cale verticalement un petit mat entre les brindilles au 
+centre du radeau. 
+Découpe plusieurs triangles dans de la toile cirée et 
+colle les voiles sur le mat. 
+6) C'est parti, tu peux larguer les amarres ! 
+ert POS ooeseoseeeseornseeeresson, 
+(URIEAUSITE ! 
+: L’eau qui se trouve sous le : 
+: bateau exerce une poussée : 
+: vers le haut qui compense : 
+: le poids du bateau, c'est ce : 
+> 
+qu'on appelle la poussée 
+d'Archiméde. 
+C'est le méme principe 
+quand tu nages. L'eau 
+exerce sur ton corps une 
+poussée suffisante pour 
+: 
+que tu restes en surface. :
+===== FIN DE LA FICHE =====

@@ -1,0 +1,12 @@
+ID: 606
+NOM: Manipulation avec les différents becs des oiseaux
+FICHIER: C:\Users\moina\Dropbox\Animation\Activités v2\Manipulation avec les différents becs des oiseaux\_DESC_Manipulation avec les différents becs des oiseaux.txt (1 page(s), 252 caractères extraits)
+SCAN_A_LIRE_VISUELLEMENT: non
+DESCRIPTION_BASE (tronquée, à ne pas utiliser pour classer): Cette activité propose une manipulation pour comprendre l'adaptation des becs d'oiseaux. À partir de fiches d'oiseaux, les participants associent chaque espèce à un ustensile qui mime la forme et la fonction de son bec. Ils utilisent ensuite ces différents ustensiles pour accomplir une série de tâch
+ANCIEN (comparaison seulement): lieu=Intérieur/Extérieur ; mois=1,2,3,4,5,6,7,8,9,10,11,12 ; cycles=C1,C2,C3
+AUTRES FICHIERS DU DOSSIER: 
+===== TEXTE INTÉGRAL DE LA FICHE =====
+Avoir des fiches d'oiseaux.
+Associer chaque oiseau à un ustensile en fonction de son bec.
+Avoir un ensemble de tâches à accomplir (exemple d'un mikado avec du branchage), l'ensemble des tâches ne pouvant être effectué que par l'ensemble des ustensiles.
+===== FIN DE LA FICHE =====

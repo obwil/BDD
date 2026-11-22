@@ -1,0 +1,437 @@
+ID: 1578
+NOM: Elaboration d'un plan de conservation de l'eau
+FICHIER: C:\Users\moina\Dropbox\Animation\Activités v2\Elaboration d'un plan de conservation de l'eau\_DESC_Elaboration d'un plan de conservation de l'eau.pdf (4 page(s), 13566 caractères extraits)
+SCAN_A_LIRE_VISUELLEMENT: non
+DESCRIPTION_BASE (tronquée, à ne pas utiliser pour classer): Les élèves monitent leur consommation d'eau à l'école sur une journée, puis conçoivent et mettent en œuvre un plan d'action pour réduire le gaspillage d'eau. L'activité combine l'observation des usages actuels, la sensibilisation aux enjeux de conservation, et la création de solutions pratiques pour
+ANCIEN (comparaison seulement): lieu=Intérieur ; mois=1,2,3,4,5,6,7,8,9,10,11,12 ; cycles=C3
+AUTRES FICHIERS DU DOSSIER: 
+===== TEXTE INTÉGRAL DE LA FICHE =====
+Levels
+Grades 4-8
+Subjects
+Science, Social Studies, Math
+Concepts
+n Organisms are interdepen-
+dent; they all depend on 
+nonliving com­ponents of 
+the Earth. (2.1)
+n By reducing waste and recy-
+cling materials, individuals 
+and societies can extend 
+the value and utility of 
+resources and can promote 
+envi­ronmental quality. (2.7)
+n Conservation and manage-
+ment technologies, when 
+appropriately applied to the 
+use or preservation of natu-
+ral resources, can enhance 
+and extend the usefulness 
+of the resource as well as 
+the quality of the environ-
+ment. (4.5)
+Skills
+Predicting, Estimating, 
+Organizing Information, 
+Analyzing, Solving Problems
+Spreadsheet/Database Software
+Materials
+Empty beverage container 
+(1/2-gal­lon or 2-liter bottle), 
+paper and pen­cils, measuring 
+cup or other contain­er, art 
+supplies, copies of student 
+page 
+Time Considerations
+Preparation: 15 minutes
+Activity: Three or four 50-min-
+ute periods
+Related Activities
+Waste Watchers; Energy 
+Sleuths; Water Wonders; 
+Reduce, Reuse, Recycle.
+BACKGROUND
+Our society uses a lot of water. We use 
+water at home for washing, flushing, 
+laundry, cleaning, watering, cooking, and 
+drinking. We also use water for utilities, 
+industry, and agriculture. 
+The United States uses an average of 408 
+billion gallons of water each day. Of that 
+amount, 48% is for thermoelectric utili-
+ties; 34% by agriculture for irrigation; and 
+11% for industries, businesses, and house-
+holds through public water supplies. The 
+rest (7%) is used by homes, industries, 
+livestock, and mining operations that 
+supply their own water.
+Only about 0.003% percent of Earth’s 
+water is available for use; the rest is either 
+saltwater, locked up in polar ice caps and 
+glaciers, or located too deep in the ground 
+to extract. If the world’s water supply 
+were repre­sented by 26 gallons (98.4 
+liters), then our usable supply of fresh 
+water would be only one-half a teaspoon 
+(0.003 liters). Although natural systems 
+can contin­ually recycle this fresh water, 
+the rate at which we use it is a problem.
+In addition to the amount of water avail-
+able, the quality of that water is also 
+a major concern. Worldwide, polluted 
+water is estimated to affect the health of 
+about 1.2 billion people and contribute 
+to the death of 15 million children under 
+five every year. Sewage is a severe hazard 
+to safe water supplies, as are agricultural 
+and industrial chemicals. According to 
+the United Nations, water is inextricably 
+linked with many major environmental 
+and social problems, and good water 
+management can solve many of those 
+problems throughout the world.
+The United States has one of the safest 
+water supplies in the world. However, 
+water quality varies from place to place, 
+depending on the condition of the source 
+from which it is drawn and the treat-
+ment it receives. The U.S. Environmental 
+Protection Agency requires that public 
+water suppliers provide an annual report 
+to their customers on the quality of the 
+local drinking water. This report, some-
+times called a consumer confidence 
+report, gives information on the water 
+source and any contaminants present in 
+the water.
+Activity
+ 38
+Every Drop Counts
+It’s easy to waste water and even easier to take water for granted. Water pours out of 
+our faucets as though it were endlessly available. But the truth is that the supply of 
+good quality fresh water is limited. Fortunately, it’s just as easy to conserve water as it 
+is to waste it. This activity will help your class (and maybe the whole school) cut back on 
+water waste.
+OBJECTIVES
+n Students will monitor how much water they 
+use in a day.
+n Students will describe how water is wasted 
+and why it is important to conserve it.
+n Students will design, implement, and evaluate 
+a water conservation plan.
+ASSESSMENT OPPORTUNITY
+n Have teams of students design a water conser-
+vation brochure for the general pub­lic. To make 
+a brochure, fold an 8.5” x 11” (25 cm x 28 cm) 
+piece of paper width-wise, cre­ating four panels 
+(or use word processing or graphics software.) 
+On the first panel, place a catchy slogan and 
+graphic. On the sec­ond panel, make a case for 
+why people should conserve water. On the third 
+panel, provide simple tips for saving water. And 
+on the fourth panel, give names and addresses 
+of local agencies or organizations that can pro-
+vide information or assistance.
+163
+Every Drop Counts
+© Sustainable Forestry Initiative Inc.
+Half of the drinking water in the 
+United States is groundwater, which 
+is water that fills the spaces between 
+rocks and soil par­ticles underground. 
+The biggest source of groundwater 
+supplies is precipita­tion that has 
+trickled down into the soil. This trickle-
+down process takes time; deep ground-
+water may require hundreds of years 
+to be replenished. In many areas, the 
+rate at which groundwater is able to 
+replenish itself cannot keep pace with 
+the rate at which it is being used.
+Whether our water supplies come 
+from groundwater or from lakes, 
+streams, reservoirs, or other surface 
+water sources, using too much water 
+too fast or contaminating water 
+sources can cause problems for people 
+and wildlife.
+Through dams, reservoirs, and wells, 
+people constantly try to increase the 
+availability of fresh water. But, if every-
+one made an effort to conserve water 
+by making a few changes in their daily 
+routines, huge amounts of water could 
+be saved. For example, by installing a 
+water-saving showerhead, each person 
+could save up to 5,000 gallons (18,925 
+liters) a year!
+GETTING READY
+Make copies of the student page.
+DOING THE ACTIVITY
+PART A—Water Watch
+1. In the morning, ask students how 
+much water they think they use at 
+school in a day, and record their 
+answers on the board. You may want 
+to show them an empty beverage con-
+tainer (1/2-gal­lon or 2-liter bottle) and 
+tell them how much water it holds. 
+What ways do students use water at 
+school? Do students think they will use 
+less than the amount in the container? 
+If more, how much more? 
+You may use a chart like the one below 
+for recording students’ predictions. 
+Older students may also work in pairs 
+to calculate the percentages of stu-
+dents who fall within various “predic-
+tion ranges.”
+­2. Tell students that they’ll moni-
+tor their water use for the rest of the 
+school day. To do that, they’ll record on 
+the student page the number of min-
+utes (or number of times) they used 
+the water that way. 
+Students might also create a 
+spreadsheet for recording and 
+graphing their data on water use. 
+3. The next day, have students calcu­
+late the rate at which water comes out 
+of the water fountain and wash basin. 
+Time how long it takes the water to 
+fill a container of known volume, and 
+convert this rate to gallons or liters 
+per minute. (For younger students, 
+you may want to figure these rates for 
+them in advance.) Have students use 
+these rates to help them calculate the 
+amount of water they used at school. 
+Tell them the average rate of water 
+used per toilet flush, shower, etc., from 
+the “Typical Water Uses at School” 
+chart on the next page, or have them 
+determine this figure by looking at the 
+rating printed on your school’s fixtures.
+4. Have students compare their calcu­
+lations to the predictions they made 
+earlier. Discuss the differences between 
+the two.
+5. Using the background information, 
+lead a discussion about the impor­
+tance of conserving water and on hav-
+ing good quality water. Have stu­dents 
+brainstorm a list of ways that they can 
+consistently cut down on water waste 
+at school and at home.
+6. Once again, have students moni-
+tor their water use during the school 
+day, this time practicing water-saving 
+methods. The next day, have them 
+calcu­late how much water they used. 
+Have them determine their “water 
+savings” and discuss it with the rest of 
+the group.
+7. Have students work in small groups 
+to estimate how much water could 
+be saved in one day if everyone in the 
+school (including the staff) tried to con-
+serve it. Consider installation of water-
+saving devices, and consider conserva-
+tion practices in maintaining school 
+grounds and fields.
+PART B—Action Plans
+1. Have students work in small groups 
+to create different parts of an action 
+plan for conserving water at the school. 
+For example, one group could research 
+the feasibility of installing faucet aera-
+tors in restrooms. Another could look 
+into toilet dams (if your school toilets 
+have tanks) or other water-saving 
+devices. A third group could focus on 
+water waste (from leaky faucets, run-
+ning toilets, and so on) and work on 
+solutions to these. A final group could 
+focus on how to encourage water con-
+servation practices. 
+2. Each group should estimate how 
+much savings of both water and 
+money their part of the action plan 
+would produce.
+3. Have small groups present their 
+action plan to the rest of the class. Help 
+students make a final action plan that 
+includes each of the components as 
+well as a final estimate of savings. 
+4. Students can present their action 
+plan to school admin­istrators or to 
+their parents.
+Gallons 
+5 
+10 
+15 
+20 
+25 
+30 
+35 
+40 
+45 
+(Liters) 
+(19) 
+(38) 
+(57) 
+(76) 
+(95) 
+(114) 
+(132) 
+(151) 
+(170)
+Number 
+of Guesses 
+Project Learning Tree • PreK–8 Activity Guide
+© Sustainable Forestry Initiative Inc.
+164
+READING CONNECTIONS
+Bang, Molly. Common Ground: The Earth, 
+Water, and Air We All Share. Scholastic. 1997. 
+Imagines a village in which there are too 
+many people consuming shared resources 
+and discusses the challenge of handling 
+our world’s environment safely. Grades K-7. 
+ISBN: 0590100564.
+Dalgleish, Sharon. Saving Water. Chelsea 
+House. 2002. Concentrates on the need to 
+preserve the fresh water available to sustain 
+life and to minimize both use and pollution. 
+Grades 3-7. ISBN: 0791070166.
+Jervis, Paola. How Science Works: Water. Barnes 
+and Noble Books. 1997. Focuses on the 
+Earth’s supply of fresh water and how much 
+of this vital resource is available to us. Also 
+discussed is how people throughout history 
+have put water to use, how pollution has 
+made some of the world’s water unusable, 
+and what can be done to boost our water 
+supply and improve the way we manage it. 
+Grades 4-7. ISBN: 0760705976.
+McKinney, Barbara Shaw. A Drop Around the 
+World. Dawn. 1998. Presents the water cycle 
+through the journey of a raindrop around 
+the world, in the sky, on land, underground, 
+in the sea, and in its liquid, solid, and 
+vapor forms, as it supports life everywhere. 
+Grades 6+. ISBN: 1883220726.
+McLeish, Ewan. Keeping Water Clean, Vol. 
+4. Raintree Publishers. 1998. Provides 
+information about Earth’s water supplies, 
+tracing the cycle by which the water 
+moves around the world; discusses the 
+damage that has been done to water by 
+people and industry; and looks at efforts to 
+eliminate water pollution. Grades 4-7. ISBN: 
+0817249354.
+Ocko, Stephanie. Water Almost Enough 
+for Everyone. Atheneum. 1995. Using a 
+combination of broad-picture reporting 
+and interviews with interesting individuals, 
+Ocko’s account of the world’s water 
+problems will engage readers. Grades 6+. 
+ISBN: 0689317972.
+Every Drop Counts
+© Sustainable Forestry Initiative Inc. 165
+Enrichment
+n Encourage students to monitor their 
+water use at home for a week. They 
+can first estimate their use and then 
+compare their estimates to their 
+family water bill.
+n Have students present what they 
+learned about water conservation to 
+younger students. They might create 
+posters, skits, or other presentations.
+n Begin a collection of water proverbs 
+from around the world, such as: 
+“We never know the worth of water 
+till the well is dry” (from France), 
+or “Any water in the desert will do” 
+(from Saudi Arabia). See the 2003 
+International Year of Water website, 
+www.wateryear2003.org, for these 
+and other proverbs.
+n Investigate where your school’s 
+water comes from and where it 
+goes after it heads down the drain. 
+Students can create a flow chart 
+showing the path of water in your 
+community.
+n Students investigate the quality of 
+their community’s drinking water by 
+reading the water quality report that 
+the U.S. Environmental Protection 
+Agency requires of local water suppli-
+ers. How do human activities affect 
+water quality and how does water 
+quality affect human activities and 
+the health of aquatic ecosystems?
+Typical Water Uses at School*
+Volume of Water
+Use 
+Conserving Method 
+Typical Method 
+Toilet 
+Ultra-low volume (ULV) toilet 
+Conventional toilet 
+1.6 gallons per flush 
+3.5 – 7 gallons per flush
+Washing Hands Water off while lathering 
+Water running 
+0.5 – 1 gallon 
+2 – 5 gallons
+Getting a Drink 
+From bottle or cup 
+From drinking fountain 
+0.1 gallon 
+0.25 gallon 
+Brushing Teeth 
+Water off except to rinse 
+Water running 
+0.25 – 0.5 gallon 
+2 – 5 gallons
+Shower 
+Low-flow showerhead 
+Conventional showerhead 
+2.5 gallons per minute 
+3 – 8 gallons per minute
+*To convert gallons to liters, multiply by 3.785.
+Source: Water Consumption in Routine Activities. Accessed 8/17/11 at 
+http://arvada.org/about-arvada/water-consumption-in-routine-activities.
+Student Page
+Water Use Chart
+Washing Hands 
+Brushing Teeth 
+Taking a Shower 
+Flushing the Toilet 
+Using Water 
+Fountain 
+Dripping Faucet 
+Other:
+Other:
+Other:
+Number 
+of Minutes 
+(or Times) 
+Per Day
+Rate 
+(Gallons [Liters] 
+Per Minute 
+or Per Use)
+Total Gallons 
+(Liters)
+Price Per Gallon 
+(Liter) 
+Total Price
+166
+Project Learning Tree • PreK–8 Activity Guide
+© Sustainable Forestry Initiative Inc.
+ Activity 38 • Every Drop Counts
+===== FIN DE LA FICHE =====

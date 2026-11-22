@@ -1,0 +1,16 @@
+ID: 1711
+NOM: jeu de démêler le nœud de mains sans les lâcher
+FICHIER: C:\Users\moina\Dropbox\Animation\Activités v2\jeu de démêler le nœud de mains sans les lâcher\_DESC_jeu de démêler le nœud de mains sans les lâcher.txt (1 page(s), 396 caractères extraits)
+SCAN_A_LIRE_VISUELLEMENT: non
+DESCRIPTION_BASE (tronquée, à ne pas utiliser pour classer): Les joueurs forment un cercle, ferment les yeux et se donnent la main de manière aléatoire, créant un nœud complexe. Les yeux ouverts, ils doivent alors démêler ce nœud en se coordonnant, sans jamais lâcher les mains.
+ANCIEN (comparaison seulement): lieu=Intérieur ; mois=1,2,3,4,5,6,7,8,9,10,11,12 ; cycles=C1,C2,C3
+AUTRES FICHIERS DU DOSSIER: 
+===== TEXTE INTÉGRAL DE LA FICHE =====
+NOM : Le nœud humain
+CATÉGORIE : Jeux de contact
+ÂGE : Tout âge
+LIEU : Intérieur
+PARTICIPANTS : 8 à 20
+DÉROULEMENT :
+Les joueurs forment un cercle épaule contre épaule. Tout le monde ferme les yeux et tend ses bras en avant. Chacun attrape une main pour chacune des siennes. Le nœud étant fait, les joueurs ouvrent les yeux et doivent essayer de le défaire tous ensemble sans se lâcher les mains.
+===== FIN DE LA FICHE =====

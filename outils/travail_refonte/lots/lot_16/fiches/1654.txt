@@ -1,0 +1,115 @@
+ID: 1654
+NOM: Expérimenter et observer le déplacement de la lumière dans des objets
+FICHIER: C:\Users\moina\Dropbox\Animation\Activités v2\Expérimenter et observer le déplacement de la lumière dans des objets\_DESC_Expérimenter et observer le déplacement de la lumière dans des objets.pdf (3 page(s), 4452 caractères extraits)
+SCAN_A_LIRE_VISUELLEMENT: non
+DESCRIPTION_BASE (tronquée, à ne pas utiliser pour classer): Les jeunes découvrent comment un rayon lumineux se déplace lorsqu'il est emprisonné à l'intérieur d'un milieu. À l'aide de différents objets (bouteille d'eau, gélatine, pyrex, règle et bâton de colle transparents), ils expérimentent et observent les phénomènes de réflexion et de réfraction de la lum
+ANCIEN (comparaison seulement): lieu=Intérieur ; mois=1,2,3,4,5,6,7,8,9,10,11,12 ; cycles=C3
+AUTRES FICHIERS DU DOSSIER: 
+===== TEXTE INTÉGRAL DE LA FICHE =====
+101 
+FICHE 42 - LE VOYAGE DE LA LUMIÈRE 
+10-12 ans 45-60 minutes 
+Lieu 
+À l’intérieur 
+Thématique 
+Non-vivant 
+Matériel 
+o Lampes de poche 
+o Bouteille en plastique 
+et eau 
+o Bol de gélatine 
+o Plat en pyrex 
+recouvert de carton 
+noir 
+o Règle en plastique 
+o Bâton de colle 
+chaude 
+o Fiche d’observation 
+L’activité en bref 
+Les jeunes découvrent comment un rayon lumineux se déplace lorsqu’il est 
+emprisonné à l’intérieur d’un milieu. À l’aide de différents objets, ils 
+expérimentent et observent comment la lumière entre dans les objets et en 
+sort. 
+Déroulement 
+ Idéalement, l’activité se déroule dans une salle où il fait sombre, car 
+les phénomènes lumineux s’observent mieux dans l’obscurité. 
+ Divisez le groupe en cinq équipes. Chaque équipe aura besoin 
+d’une lampe de poche. 
+ Distribuez l’un des objets suivants à chacune des équipes : une 
+bouteille en plastique remplie d’eau, un bol de gélatine (Jell-O), un 
+plat en pyrex recouvert de carton noir, une règle en plastique 
+transparente et un bâton de colle chaude transparente. 
+ Demandez aux jeunes de diriger la lumière de leur lampe de 
+poche vers l’une des extrémités de l’objet qu’ils ont reçu. 
+ Demandez-leur de varier l’angle du contact de la lumière avec 
+l’objet. Demandez-leur d’observer et de noter comment la lumière 
+se déplace dans l’objet et par où elle en ressort. 
+ Recommencez ce processus en changeant d’objet. 
+ Discutez avec les jeunes de leurs observations. Ont-ils vu la lumière 
+ressortir à l’autre bout des objets? Dans quel objet le phénomène 
+de réflexion de la lumière est-il visible le plus facilement? 
+ Pour 
+aller 
+plus 
+loin, 
+il 
+serait 
+intéressant 
+d’observer 
+ce 
+phénomène sur un lac ou sur de la neige. 
+102 
+(SUITE fiche 42) 
+Explication scientifique 
+La réflexion totale interne se produit lorsqu’un rayon lumineux qui voyage 
+en ligne droite est emprisonné à l’intérieur d’un milieu. Ce phénomène 
+implique que le rayon lumineux y entre dans un certain angle. Lorsque 
+l’angle est trop direct (90°), la lumière ne peut être réfléchie et sort 
+directement du milieu. De même, la lumière circule plus facilement dans les 
+milieux clairs que dans les milieux opaques. 
+Un autre phénomène lumineux intéressant à observer est celui de la 
+réfraction de la lumière. Demandez aux jeunes s’ils ont déjà observé 
+leurs pieds dans l’eau de la piscine. On a l’impression qu’ils sont croches, 
+car la lumière qui parvient à nos yeux change de direction en voyageant de 
+l’eau à l’air. On peut expérimenter ce phénomène avec un crayon dans un 
+verre d’eau ou simplement en allant se baigner. 
+103 
+Saviez-vous que… 
+ La lumière n’est pas seulement un phénomène physique 
+(comme la lumière du soleil) ou chimique (comme la 
+phosphorescence)? Elle peut être aussi d’origine biologique, 
+c’est-à-dire qu’elle peut être produite et émise par un 
+organisme vivant. C’est cette forme de lumière froide 
+contrairement à l’incandescence, qui est une forme de 
+lumière issue de la chaleur. 
+ La bioluminescence sert à plusieurs rôles chez les animaux? 
+Chez les lucioles adultes, par exemple, elle sert d’abord à 
+trouver un partenaire sexuel, la femelle choisissant le mâle qui 
+« éclaire » le mieux selon elle. Dans les œufs, les larves et les 
+pupes (comme la chrysalide du papillon), les émissions de 
+lumière servent à décourager les prédateurs en leur faisant 
+croire à une potentielle toxicité. Certaines espèces de lucioles 
+imitent les signaux lumineux d’autres espèces dans le but de 
+les attirer et de les manger. Par ailleurs, la bioluminescence 
+pourrait aider les animaux aquatiques à se camoufler. Les 
+prédateurs 
+se 
+trouvant 
+en 
+dessous 
+d’un 
+animal 
+bioluminescent arrivent difficilement à le distinguer de la 
+surface de l’eau, illuminée par le ciel et la lumière du soleil. 
+ La bioluminescence est un phénomène rare chez les animaux 
+terrestres? À part les lucioles, il est difficile d’observer 
+d’autres espèces bioluminescentes au Québec. Ailleurs dans le 
+monde, on peut trouver des mille-pattes, des champignons et 
+des insectes bioluminescents qui vivent sur terre, mais ils 
+représentent très peu d’espèces. C’est en milieu marin qu’on 
+trouve le plus de créatures lumineuses, particulièrement dans 
+les abysses, où on estime que 90 % des êtres vivants 
+produisent de la lumière. Parmi les espèces bioluminescentes 
+marines, on compte des poissons, des pieuvres, des méduses, 
+des ophiures, des bivalves et des cténophores.
+===== FIN DE LA FICHE =====

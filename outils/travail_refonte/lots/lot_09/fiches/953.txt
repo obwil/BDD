@@ -1,0 +1,37 @@
+ID: 953
+NOM: Fabriquer un avion chauve souris
+FICHIER: C:\Users\moina\Dropbox\Animation\Activités v2\Fabriquer un avion chauve souris\_DESC_Fabriquer un avion chauve souris.txt (1 page(s), 3610 caractères extraits)
+SCAN_A_LIRE_VISUELLEMENT: non
+DESCRIPTION_BASE (tronquée, à ne pas utiliser pour classer): Les participants réalisent un planeur en papier par pliage dont la forme évoque une chauve-souris. Une fois lancé, l’objet permet d’expérimenter les principes de portée et d’aérodynamisme. L’activité sert de prétexte à découvrir la morphologie des chauves-souris et le vol planeur.
+ANCIEN (comparaison seulement): lieu=Intérieur/Extérieur ; mois=1,2,3,4,5,6,7,8,9,10,11,12 ; cycles=C1,C2,C3
+AUTRES FICHIERS DU DOSSIER: Fabriquer un avion chauve souris.mp4
+===== TEXTE INTÉGRAL DE LA FICHE =====
+Voici la description de l'activité pédagogique "Fabriquer un avion chauve-souris" :
+---
+**Description synthétique de l'activité**
+Cette activité propose de réaliser un planeur en papier par pliage, dont la forme évoque une chauve-souris ou un oiseau planeur. Une fois confectionné, l'objet peut être lancé pour observer son vol et expérimenter les principes de la portance et de l'aérodynamisme de manière ludique.
+**Déroulement étape par étape**
+1. **Préparation de la feuille :** Placer une feuille de papier rectangulaire devant soi, en orientation paysage (plus large que haute).
+2. **Premier pli horizontal :** Plier le bord inférieur de la feuille vers le haut, sur environ 2 à 3 centimètres, puis déplier. Cette marque servira de repère.
+3. **Pliage des coins inférieurs :** Ramener les deux coins inférieurs de la feuille vers le centre, en alignant les bords avec la marque du pli horizontal précédemment créé. La forme ressemble à celle d'un avion en papier classique au début. Déplier ces plis.
+4. **Pliage vers l'intérieur :** Ramener à nouveau les coins inférieurs vers le centre, mais cette fois-ci en les pliant vers l'intérieur, en suivant les plis diagonaux que l'on vient de marquer. La pointe inférieure de la feuille remonte alors.
+5. **Rabattre la base :** Ramener le bord inférieur (celui du premier pli horizontal) vers le haut, de manière à recouvrir les pointes qui viennent d'être formées.
+6. **Former les ailes :** Retourner la feuille. Plier les deux bords extérieurs vers le centre, en laissant un espace au milieu. Cela commence à former les "ailes" de la chauve-souris.
+7. **Affiner les pointes :** Replier légèrement les pointes inférieures des ailes vers l'intérieur ou le bas pour leur donner une forme plus profilée.
+8. **Pliage central :** Plier l'ensemble de la structure en deux, dans le sens de la longueur.
+9. **Donner du volume aux ailes :** Replier les "ailes" vers l'extérieur pour leur donner du volume et une inclinaison, essentielle pour le vol plané.
+10. **Test et ajustements :** Lancer l'avion chauve-souris pour le faire voler. Ajuster les plis des ailes ou la forme générale si nécessaire pour améliorer son vol.
+**Matériel nécessaire**
+* Feuilles de papier rectangulaires (idéalement un peu épaisses, comme des fiches Bristol ou du papier à dessin fin, mais du papier ligné standard fonctionne aussi).
+**Lieu conseillé**
+Cette activité peut être réalisée **en intérieur** pour la fabrication et pour les premiers tests de vol. Un espace dégagé comme un couloir ou une grande salle est idéal. Elle peut aussi être pratiquée **en extérieur** par temps calme, pour profiter de plus d'espace de vol.
+**Durée estimée**
+* **Fabrication :** Environ 15 à 30 minutes par "avion chauve-souris", selon la dextérité.
+* **Vol et expérimentation :** 15 minutes et plus, à adapter selon l'intérêt.
+**Prolongements ou variantes**
+* **Décoration :** Personnaliser les avions chauve-souris avec des dessins, des motifs, de la couleur, ou des gommettes pour créer des détails (yeux, oreilles, etc.).
+* **Compétitions de vol :** Organiser des défis de vol (distance parcourue, durée du vol, précision vers une cible).
+* **Expérimentation des matériaux :** Tester différents types de papier (grammage, texture) pour observer comment cela affecte le vol de l'avion chauve-souris.
+* **Discussion sur l'aérodynamisme :** Expliquer simplement comment les plis créent la portance et permettent à l'objet de planer dans l'air.
+* **Biomimétisme :** Comparer le vol des avions en papier à celui de vraies chauves-souris ou d'autres animaux volants, en utilisant des images ou des vidéos.
+===== FIN DE LA FICHE =====

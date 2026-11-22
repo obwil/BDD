@@ -1,0 +1,37 @@
+ID: 1224
+NOM: Jeu de plateau - Achi
+FICHIER: C:\Users\moina\Dropbox\Animation\Activités v2\Jeu de plateau - Achi\_DESC_Jeu de plateau - Achi.txt (1 page(s), 2980 caractères extraits)
+SCAN_A_LIRE_VISUELLEMENT: non
+DESCRIPTION_BASE (tronquée, à ne pas utiliser pour classer): Achi est un jeu de stratégie traditionnel ghanéen pour 2 joueurs. Sur un plateau de 9 points, chaque joueur place alternativement ses 4 pions puis les déplace pour aligner 3 pions consécutifs, tout en bloquant l’adversaire.
+ANCIEN (comparaison seulement): lieu=Intérieur/Extérieur ; mois=1,2,3,4,5,6,7,8,9,10,11,12 ; cycles=C1,C2,C3
+AUTRES FICHIERS DU DOSSIER: Règle du jeu Achi.mp4
+===== TEXTE INTÉGRAL DE LA FICHE =====
+Voici une description de l'activité pédagogique "Achi" :
+**Description synthétique de l'activité**
+Découvrez Achi, un jeu de stratégie abstrait pour deux personnes, originaire du Ghana. Sur un plateau de neuf points, les participants s'affrontent pour être les premiers à aligner trois de leurs pions. Ce jeu simple encourage la réflexion tactique, la planification et la prise de décision rapide.
+**Déroulement étape par étape**
+1. **Préparation du plateau et des pions :**
+ * Installez le plateau de jeu (un carré avec des lignes reliant les quatre coins, les milieux des côtés opposés et un point central, formant ainsi 9 points d'intersection ou de fin de ligne).
+ * Chaque participant reçoit trois pions d'une couleur ou d'une forme distincte.
+2. **Phase de placement :**
+ * Le premier participant place un de ses pions sur n'importe quel point vide du plateau.
+ * Le deuxième participant fait de même.
+ * Les participants alternent jusqu'à ce que les six pions (trois par personne) soient tous placés sur le plateau. L'objectif est déjà de commencer à anticiper les alignements possibles et de bloquer l'adversaire.
+3. **Phase de déplacement :**
+ * Une fois tous les pions placés, les participants jouent à tour de rôle en déplaçant un de leurs pions.
+ * Un pion ne peut être déplacé que le long d'une ligne vers un point adjacent qui est vide.
+4. **Objectif du jeu :**
+ * Le participant qui parvient le premier à aligner trois de ses pions (horizontalement, verticalement ou diagonalement) remporte la partie.
+**Matériel nécessaire**
+* Un plateau de jeu "Achi" (un carré avec des lignes intérieures formant neuf points). Ce plateau peut être dessiné sur une surface plane (sable, terre, papier...).
+* Deux ensembles de 3 objets naturels ou de récupération de couleurs/formes distinctes (ex: 3 cailloux et 3 pommes de pin, 3 bouchons rouges et 3 bouchons jaunes).
+**Lieu conseillé**
+Idéalement en extérieur, sur une surface plane permettant de dessiner le plateau (sol sablonneux, terre battue, grande feuille, dalle). Peut également être pratiqué en intérieur.
+**Durée estimée**
+15 à 30 minutes par partie, incluant la préparation du plateau si nécessaire.
+**Prolongements ou variantes**
+* **Fabrication du plateau :** Proposer aux participants de dessiner eux-mêmes le plateau de jeu sur une surface adaptée (terre, sable, papier, etc.) ou de le construire avec des bâtons.
+* **Pions naturels :** Utiliser des éléments trouvés dans la nature comme pions (cailloux, feuilles de différentes espèces, pommes de pin, bogues de châtaigne, etc.). Cela ajoute une dimension de découverte et de respect de l'environnement.
+* **Contexte culturel :** Évoquer l'origine du jeu (Ghana) et sa pratique ancienne, en soulignant comment des jeux similaires ont été joués à travers l'histoire et les cultures avec des matériaux simples.
+* **Adaptation du terrain :** Inciter à la créativité pour adapter le jeu à différents environnements extérieurs, en utilisant les éléments disponibles.
+===== FIN DE LA FICHE =====

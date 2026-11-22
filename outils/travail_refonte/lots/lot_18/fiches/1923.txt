@@ -1,0 +1,24 @@
+ID: 1923
+NOM: Créer un abri à gliridés
+FICHIER: C:\Users\moina\Dropbox\Animation\Activités v2\Créer un abri à gliridés\_DESC_Créer un abri à gliridés.txt (1 page(s), 1538 caractères extraits)
+SCAN_A_LIRE_VISUELLEMENT: non
+DESCRIPTION_BASE (tronquée, à ne pas utiliser pour classer): Activité de fabrication d'un nichoir spécialisé pour le muscardin (petit rongeur nocturne arboricole), permettant aux enfants de découvrir cette espèce tout en apprenant à manipuler des outils. Le nichoir est assemblé par des groupes d'enfants, puis installé dans un arbre ou un roncier à une hauteur
+ANCIEN (comparaison seulement): lieu=Intérieur/Extérieur ; mois=3,4,5,6,7,8,9,10 ; cycles=C2,C3
+AUTRES FICHIERS DU DOSSIER: 097-UnRatEnOrCeMuscardin-Novembre.pdf; infos.txt
+===== TEXTE INTÉGRAL DE LA FICHE =====
+Créer un abri à gliridés
+Objectifs
+• Découvrir le muscardin (« rat d'or »), petit rongeur arboricole nocturne de la famille des gliridés.
+• Fabriquer un gîte adapté et l'installer au bon endroit.
+• Apprendre à manipuler des outils (perçage, vissage) en équipe.
+Description
+Le nichoir à muscardin ressemble à celui des mésanges, mais le trou d'entrée est placé en direction du tronc de l'arbre sur lequel il est accroché. Le muscardin y tisse son nid avec les feuilles de l'arbre. Il est actif au crépuscule et la nuit.
+Fabrication
+• Matériel : face avant 12 × 16,8 cm, fond 12 × 12 cm, deux côtés 16,8 × 12 cm, arrière 12 × 13,5 cm, toit 12 × 16 cm, trois tasseaux de 25 × 25 mm × 12 cm, clous ou vis, perceuse, marteau.
+• Trou d'entrée de 28 mm de diamètre ; petits trous de 4 mm pour l'aération.
+• Visser les tasseaux, puis assembler les planches.
+Installation
+Entre 1 et 2 mètres du sol, contre le tronc d'un arbre ou sur un piquet dans un roncier, solidement fixé. Une fois le gîte occupé, ne pas le déranger : le contrôler et le nettoyer à partir de la fin de l'automne.
+Organisation avec une classe
+Prévoir le bois (idéalement prédécoupé), le plan imprimé, les vis, les mèches, de l'huile de lin et des charnières anti-oxydantes. Le plus simple : prédécouper et ne faire gérer aux enfants que l'assemblage. Diviser la classe en trois ou quatre groupes (huile de lin, pré-perçage, vissage) avec rotation, ou donner un nichoir à chaque groupe pour le réaliser de A à Z (plus de matériel). Toujours vérifier que l'abri est imperméable.
+===== FIN DE LA FICHE =====

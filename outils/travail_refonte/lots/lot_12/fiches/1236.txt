@@ -1,0 +1,13 @@
+ID: 1236
+NOM: Jeux de carte - les poissons de nos rivières
+FICHIER: C:\Users\moina\Dropbox\Animation\Activités v2\Jeux de carte - les poissons de nos rivières\_DESC_LOGRAMI-Les_poissons_de_nos_rivieres-regles_de_jeu.pdf (4 page(s), 46 caractères extraits)
+SCAN_A_LIRE_VISUELLEMENT: OUI
+DESCRIPTION_BASE (tronquée, à ne pas utiliser pour classer): Cette activité propose plusieurs jeux de cartes éducatifs pour découvrir les poissons de nos rivières. Les participants apprennent à distinguer les différentes espèces, à identifier leurs caractéristiques morphologiques et à les situer dans leurs familles géographiques, ou par paires.
+ANCIEN (comparaison seulement): lieu=Intérieur ; mois=1,2,3,4,5,6,7,8,9,10,11,12 ; cycles=C2,C3
+AUTRES FICHIERS DU DOSSIER: LOGRAMI-Les_poissons_de_nos_rivieres-cartes.pdf; LOGRAMI-Les_poissons_de_nos_rivieres-cartes_aide.pdf
+===== TEXTE INTÉGRAL DE LA FICHE =====
+Conception
+Illustrations 
+Graphisme
+Impression
+===== FIN DE LA FICHE =====

@@ -1,0 +1,12 @@
+ID: 496
+NOM: Memory nature
+FICHIER: C:\Users\moina\Dropbox\Animation\Activités v2\Memory nature\_DESC_infos.txt (1 page(s), 578 caractères extraits)
+SCAN_A_LIRE_VISUELLEMENT: non
+DESCRIPTION_BASE (tronquée, à ne pas utiliser pour classer): Cette activité propose de construire un jeu de memory à partir d'éléments naturels. Les participants doivent trouver des paires d'éléments identiques, placés aléatoirement sous des gobelets, pour remporter la partie.
+ANCIEN (comparaison seulement): lieu=Intérieur/Extérieur ; mois=1,2,3,4,5,6,7,8,9,10,11,12 ; cycles=C1,C2,C3
+AUTRES FICHIERS DU DOSSIER: 
+===== TEXTE INTÉGRAL DE LA FICHE =====
+Construire un jeu de memory :
+Les jeunes trouvent des paires d’éléments naturels avec l’aide des fiches. Place-les aléatoirement sous des gobelets organisés en lignes et colonnes. Chaque joueur à son tour retourne deux gobelets opaques de son choix. S’il découvre deux éléments identiques, il reprend les gobelets, conserve les éléments et peut rejouer. Si les éléments sont différents, il les laisse sous les gobelets à leur emplacement de départ.
+Le jeu se termine quand toutes les paires d’éléments ont été découvertes. Le gagnant est le joueur qui possède le plus de paires.
+===== FIN DE LA FICHE =====

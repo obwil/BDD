@@ -1,0 +1,10 @@
+ID: 122
+NOM: Jeu de toucher - aiguilles
+FICHIER: C:\Users\moina\Dropbox\Animation\Activités v2\Jeu de toucher - aiguilles\_DESC_Jeu de toucher - aiguilles.png (0 page(s), 0 caractères extraits)
+SCAN_A_LIRE_VISUELLEMENT: OUI
+DESCRIPTION_BASE (tronquée, à ne pas utiliser pour classer): Cette activité propose aux participants d'identifier différentes aiguilles de résineux au toucher. Après avoir caché des morceaux de rameaux dans un sac opaque, les joueurs utilisent leurs doigts pour distinguer les formes et textures (carrée, plate, rigide, souple) afin de reconnaître l'espèce d'ar
+ANCIEN (comparaison seulement): lieu=Extérieur ; mois=1,2,3,4,5,6,7,8,9,10,11,12 ; cycles=C1,C2,C3
+AUTRES FICHIERS DU DOSSIER: 
+===== TEXTE INTÉGRAL DE LA FICHE =====
+
+===== FIN DE LA FICHE =====

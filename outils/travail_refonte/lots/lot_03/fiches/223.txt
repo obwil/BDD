@@ -1,0 +1,10 @@
+ID: 223
+NOM: Identifier les arbres
+FICHIER: C:\Users\moina\Dropbox\Animation\Activités v2\Identifier les arbres\_DESC_100_Cle_Bois_Fiche5_Sapin-ou-pas.pdf (4 page(s), 0 caractères extraits)
+SCAN_A_LIRE_VISUELLEMENT: OUI
+DESCRIPTION_BASE (tronquée, à ne pas utiliser pour classer): Cette activité invite les participants à reconnaître différentes espèces d'arbres en observant attentivement leurs caractéristiques physiques telles que les feuilles (formes, textures), les cônes, les rameaux et les écorces. Elle utilise des outils comme des clés de détermination ou des guides illus
+ANCIEN (comparaison seulement): lieu=Extérieur ; mois=1,2,3,4,5,6,7,8,9,10,11,12 ; cycles=C2,C3
+AUTRES FICHIERS DU DOSSIER: MonChercheFeuilles-unjourunjeu-nvmzzq.pdf; silhouette_vegetale_annexe.pdf
+===== TEXTE INTÉGRAL DE LA FICHE =====
+
+===== FIN DE LA FICHE =====

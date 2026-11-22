@@ -1,0 +1,42 @@
+ID: 1633
+NOM: Expérience pour comprendre la fonte des glaciers par l'eau
+FICHIER: C:\Users\moina\Dropbox\Animation\Activités v2\Expérience pour comprendre la fonte des glaciers par l'eau\_DESC_Expérience pour comprendre la fonte des glaciers par l'eau.pdf (2 page(s), 1386 caractères extraits)
+SCAN_A_LIRE_VISUELLEMENT: non
+DESCRIPTION_BASE (tronquée, à ne pas utiliser pour classer): Expérience de laboratoire comparant la fonte de glaçons avec et sans eau à température ambiante. Les enfants créent des cubes de glace colorés, les placent dans deux conteneurs, ajoutent de l'eau dans l'un d'eux, et mesurent le temps de fonte pour comprendre comment l'eau accélère la fusion glaciair
+ANCIEN (comparaison seulement): lieu=Intérieur ; mois=1,2,3,4,5,6,7,8,9,10,11,12 ; cycles=C2,C3
+AUTRES FICHIERS DU DOSSIER: 
+===== TEXTE INTÉGRAL DE LA FICHE =====
+WORDS TO KNOW
+calibrate:
+calibrate: to adjust the readings of an instrument and
+try to get it as accurate as possible.
+MELTING GLACIERS
+SUPPLIES
+* ice cube tray
+* food coloring
+* science journal and pencil
+* 2 identical plastic containers or a container divided into
+two sections
+* room-temperature water (leave a glass of water on the
+counter overnight)
+* timer
+The warming climate causes glaciers to melt faster in the
+summer than they can refreeze in the winter. When a glacier
+melts, a river or lake may form at its end. Do you think this
+water affects how quickly the glacier melts?
+1 The day before you do this project, mix a couple drops of
+food coloring with some water, then put the colored water in
+an ice cube tray and put it in the freezer.
+2 When the ice cubes are frozen, put an equal number of
+ice cubes in each plastic container. Add a small amount of
+room-temperature water to one of the containers.
+3 In your science journal, make a scientific method
+worksheet. Which ice cubes do you think will melt more
+quickly? Record your predictions in your journal.
+4 Set the timer. Record the time it takes for the ice in each
+container to melt. Did the results match your predictions?
+THINK ABOUT IT! When ice comes into contact with
+warmer air or water, it absorbs the surrounding heat.
+Water is denser than air, so its molecules transfer heat at
+a faster rate than air does.
+===== FIN DE LA FICHE =====

@@ -1,0 +1,10 @@
+ID: 1856
+NOM: Observer l'osmose avec un oeuf
+FICHIER: C:\Users\moina\Dropbox\Animation\Activités v2\Observer l'osmose avec un oeuf\_DESC_Observer l'osmose avec un oeuf.docx (1 page(s), 688 caractères extraits)
+SCAN_A_LIRE_VISUELLEMENT: non
+DESCRIPTION_BASE (tronquée, à ne pas utiliser pour classer): Activité permettant d'observer directement le phénomène d'osmose en plaçant un œuf dans du vinaigre pour dissoudre la coquille, puis en l'immergeant dans de l'eau pure ou du sirop concentré pour voir la membrane semi-perméable en action. Les changements visibles (gonflement ou rétrécissement) démont
+ANCIEN (comparaison seulement): lieu=Intérieur ; mois=1,2,3,4,5,6,7,8,9,10,11,12 ; cycles=C3
+AUTRES FICHIERS DU DOSSIER: 
+===== TEXTE INTÉGRAL DE LA FICHE =====
+Osmose visible (œuf dans vinaigre, puis sirop) Principe : L'osmose fait passer l'eau à travers la membrane de l'œuf. Réalisation (sur 3-4 jours) : Jour 1-2 : Dissolution de la coquille Placer œuf cru dans bocal de vinaigre blanc Bulles apparaissent (CO₂) Après 24-48h, coquille dissoute Œuf translucide et mou (seulement la membrane) Jour 3 : Osmose Rincer l'œuf délicatement Test 1 : Placer dans eau pure → l'œuf gonfle (eau entre) Test 2 : Placer dans sirop de sucre concentré → l'œuf rétrécit (eau sort) Changements visibles en quelques heures Intérêt pédagogique : Membrane semi-perméable, osmose, concentration. Variante : Ajouter colorant alimentaire pour voir l'eau entrer colorée.
+===== FIN DE LA FICHE =====

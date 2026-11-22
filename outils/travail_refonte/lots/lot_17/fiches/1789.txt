@@ -1,0 +1,17 @@
+ID: 1789
+NOM: jeu du chat souris par deux avec excuses
+FICHIER: C:\Users\moina\Dropbox\Animation\Activités v2\jeu du chat souris par deux avec excuses\_DESC_jeu du chat souris par deux avec excuses.txt (1 page(s), 559 caractères extraits)
+SCAN_A_LIRE_VISUELLEMENT: non
+DESCRIPTION_BASE (tronquée, à ne pas utiliser pour classer): Jeu de poursuite en binômes (chat et souris) joué dans un petit espace. Lorsque le chat touche la souris, les rôles s'inversent. Le chat compte jusqu'à 5 avant de poursuivre. Quand les participants se heurtent, ils doivent s'arrêter, se serrer la main et s'excuser, favorisant ainsi la cohésion et le
+ANCIEN (comparaison seulement): lieu=Intérieur/Extérieur ; mois=1,2,3,4,5,6,7,8,9,10,11,12 ; cycles=C1,C2,C3
+AUTRES FICHIERS DU DOSSIER: 
+===== TEXTE INTÉGRAL DE LA FICHE =====
+NOM : Loup à deux
+CATÉGORIE : Jeux de connaissance
+ÂGE : Tout âge
+LIEU : Intérieur / Extérieur
+PARTICIPANTS : 6 à 20
+DÉROULEMENT :
+Se mettre par deux. Un chat, une souris. Lorsque le chat touche la souris, on inverse les rôles. Le chat doit compter fort jusqu'à 5 avant de courir après la souris.
+La particularité est de jouer ce jeu dans un petit espace. Ainsi, lorsque les participants se bousculent entre eux, ils doivent s'arrêter, se serrer la main et dire « désolé, ceci n'arrivera plus ». Cette méthode permet un contact amusant entre les participants.
+===== FIN DE LA FICHE =====

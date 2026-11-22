@@ -1,0 +1,73 @@
+R=[]
+def r(id,th,thj,ty,ty2,tyj,fa,faj,mi,mij,mois,moisj,lieu,lieuj,cyc,cycj,ver):
+    R.append(dict(id=id,th=th,thj=thj,ty=ty,ty2=ty2,tyj=tyj,fa=fa,faj=faj,mi=mi,mij=mij,mois=mois,moisj=moisj,lieu=lieu,lieuj=lieuj,cyc=cyc,cycj=cycj,ver=ver))
+r(1558,"T093","Les deux expériences (évaporation d'une eau chargée en sel et minéraux, nuage en bouteille) portent sur les propriétés et les changements d'état de l'eau.",
+"TY02","","Les participants manipulent pour tester (« What do you think will happen ? ») et notent leurs observations dans un journal scientifique.",
+"FA2","Le but est de comprendre l'évaporation et la condensation, avec questions de réflexion (« THINK ABOUT IT »).",
+"MI00","Aucun milieu n'est cité : le matériel est une casserole, une plaque et une bouteille.",
+"","Besoin : eau, sel, chaleur ou soleil, bouteille, allumettes ; tout est disponible à chaque saison (plaque près d'une fenêtre ou au soleil) ; aucune restriction.",
+"","Intérieur/Extérieur reste juste : l'évaporation se fait près d'une fenêtre ou dehors, la partie casserole et allumettes se fait au chaud.",
+"","C2-C3 cohérent avec une expérience guidée par un adulte (chaleur, allumettes).","")
+r(1559,"T072,T061","Le sujet est l'écoute des chants et appels d'oiseaux et de ce qu'ils signifient (attirer un partenaire, défendre un territoire).",
+"TY01","TY08","L'essentiel est l'écoute et le relevé de ce que l'on entend dehors ; le concours vocal final d'imitation en fait un temps de chant substantiel.",
+"FA2","On apprend à distinguer chants et appels et leurs variations (heure, saison, action de l'oiseau), avec relevés chiffrés.",
+"MI00","La fiche dit seulement « dehors » sans milieu précis.",
+"","Besoin : oiseaux audibles ; la fiche demande justement de comparer les variations selon l'heure et la saison, donc l'activité se refait toute l'année ; l'étiquette « Spring » est un classement du livre, pas une condition ; aucune restriction.",
+"","Extérieur confirmé : il faut sortir écouter les oiseaux.",
+"","C1-C3 cohérent avec une activité parent-enfant d'écoute.","Ancien 3-10 remplacé par toute l'année : étiquette « Spring » du livre non retenue comme condition ; à confirmer si vous voulez restreindre au printemps.")
+r(1560,"T077","Les enfants explorent écorces, feuilles, graines et fruits d'arbres, dont la fiche décrit la texture (« bark »).",
+"TY09","TY03","Le cœur est l'exploration tactile (boîte mystère, yeux bandés) ; le jeu en binôme guidé forme un tiers de l'activité.",
+"FA1","Le but affiché est d'explorer et d'utiliser le sens du toucher pour répondre à l'environnement ; aucun fait précis à retenir.",
+"MI00","Il suffit d'un endroit avec plusieurs arbres ; la fiche propose aussi un parc ou une version sans sortie.",
+"","Besoin : écorces, feuilles, fruits tombés ; l'écorce est toujours disponible et la fiche propose des variantes (mousse, roches, plumes) ; aucune restriction.",
+"","Intérieur/Extérieur correct : boîte mystère possible en classe, exploration d'arbres dehors.",
+"","PreK-6 correspond à C1-C3, comme dans la base.","")
+r(1561,"T069","Le tigre (félidé, mammifère carnivore) est le sujet : apparence, pelage, habitat, alimentation.",
+"TY01","TY06","Les élèves observent des photographies de tigres puis dessinent le tigre dans son habitat pour comparer avec le conte.",
+"FA2","Des questions de contrôle sont posées (pelage, famille, taille, habitat, régime) et le dessin évalue ce qui a été retenu.",
+"","Lieu Intérieur : pas de milieu.","",
+"Aucun besoin saisonnier : photos et fiches élève.",
+"","Intérieur confirmé : photos et fiches sur table.",
+"","C2-C3 plausible pour une fiche élève avec coloriages et reliages.","")
+r(1562,"T074,T037","Les tortues marines sont des reptiles et la fiche cherche à montrer comment elles se sont adaptées à la vie en mer (nageoires, carapace plate).",
+"TY01","TY07","Les élèves observent et comparent des carapaces (jeu des carapaces) puis lisent et complètent des textes ; la fiche se dit « observation, lecture/écriture ».",
+"FA2","Objectif : « Quelles sont les caractéristiques d'une tortue ? Comment sont-elles adaptées à la vie en mer ? », avec questions de contrôle.",
+"","Lieu Intérieur : pas de milieu.","",
+"Fiche de travail sans besoin saisonnier ; la période de ponte n'est qu'une information.",
+"","Intérieur confirmé : fiches élève photocopiées.",
+"","C2-C3 cohérent avec des fiches élève de 30 minutes.","")
+r(1563,"-:Yodel et chant","Apprendre la technique du yodel (alterner voix de poitrine et de tête) n'a pas de lien direct avec un sujet de la nature.",
+"TY08","","Le son produit par les participants est le cœur de l'activité.",
+"FA1","Faute de mieux : le chant en plein air est surtout une expérience d'expression et de ressenti, sans fait à retenir.",
+"MI00","La fiche dit « en plein air » sans milieu précis.",
+"","Aucun besoin saisonnier : seulement la voix.",
+"","Extérieur conservé : la fiche dit que le yodel est « best done in the great outdoors ».",
+"","C2-C3 plausible, la fiche ne précise pas d'âge.","Hors nature (yodel) ; thématique Traditions envisageable pour l'origine des bergers alpins, à trancher.")
+r(1564,"T100","Les enfants cherchent et examinent différentes roches et leur histoire : sujet roches et minéraux.",
+"TY01","TY02","Ils cherchent et observent des roches dehors, puis testent (mouillées, frottées pour écrire, gravées sur du bois).",
+"FA2","Objectif de la fiche : « Stimulates awareness and understanding of geology » ; on pourrait poser des questions de contrôle.",
+"MI00","Il suffit de trouver des pierres dehors ; aucun milieu n'est cité.",
+"","Besoin : roches, eau, trottoir, bois ; tout existe toute l'année ; l'étiquette « Summer » est un classement du livre ; aucune restriction.",
+"","Extérieur conservé : on part chercher des roches dehors.",
+"","C1-C3 cohérent avec une activité parent-enfant.","")
+r(1565,"T037","La fiche explique pourquoi certains animaux sont nocturnes et comment ils se sont adaptés (grands yeux des hiboux, écholocation des chauves-souris).",
+"TY09","TY01","L'activité consiste à écouter la nuit dans le calme, avec la découverte des sons entendus.",
+"FA1","But : détente, curiosité et appréciation de l'environnement naturel (« Stimulates relaxation, curiosity and appreciation »).",
+"MI00","Le jardin, le patio ou la balade de nuit : aucun milieu précis.",
+"5-9","Besoin : nuit dehors, tente ou pique-nique ; la fiche dit que « la chaleur de l'été offre une belle occasion » et étiquette « Summer » ; retenu : mai à septembre (ancien).",
+"","Extérieur conservé : camper ou se promener la nuit dehors.",
+"","C1-C3 cohérent avec une activité parent-enfant.","Activité de nuit avec enfants : vérifier l'encadrement et la sécurité.")
+r(1566,"T047","Le jeu met en scène plantes, herbivores et carnivores et leurs relations prédateurs-proies qui régulent les populations.",
+"TY03","","C'est un jeu de poursuite par équipes en rôles (herbes, lièvres, loups) avec foulards, sans support de plateau.",
+"FA2","Le jeu est fait pour comprendre l'équilibre de la chaîne alimentaire, avec questions de discussion en fin de partie.",
+"MI00","Le lieu est « parc ou à l'intérieur » ; aucun milieu précis.",
+"","Aucun besoin saisonnier : jeu de rôle avec foulards.",
+"","Intérieur/Extérieur conservé : la fiche dit « parc ou à l'intérieur ».",
+"C2,C3","La fiche vise les 8-12 ans, soit la fin du cycle 2 et le cycle 3, alors que la base indique seulement C3.","")
+r(1567,"T005,T089","Les élèves étudient comment les changements de leur commune (photos anciennes, entretiens) modifient l'environnement, et discutent des effets sur les gens et la faune.",
+"TY11","TY10","On discute des effets positifs et négatifs des changements ; l'entretien d'une personne âgée et l'étude de vieilles photos forment un tiers de l'activité.",
+"FA2","Le but est de comprendre comment les humains transforment leur environnement, avec questions de discussion et compte rendu.",
+"MI09","L'activité est construite autour de la commune (zones bâties, parcs) et de ses changements.",
+"","Aucun besoin saisonnier : photos, entretiens et discussion.",
+"","Intérieur/Extérieur conservé : classe et entretien, avec visite possible d'un musée ou d'un site local.",
+"C3,C4","La fiche vise les grades 4-8 (environ 9-14 ans), soit les cycles 3 et 4, alors que la base indique C3 seulement.","Thématique T005 plus large retenue faute de feuille plus précise ; T089 pour l'histoire locale.")

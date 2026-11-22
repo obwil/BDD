@@ -1,0 +1,23 @@
+ID: 1914
+NOM: Arbres remarquables (telabotanica)
+FICHIER: C:\Users\moina\Dropbox\Animation\Activités v2\Arbres remarquables (telabotanica)\_DESC_Arbres remarquables (telabotanica).txt (1 page(s), 1342 caractères extraits)
+SCAN_A_LIRE_VISUELLEMENT: non
+DESCRIPTION_BASE (tronquée, à ne pas utiliser pour classer): Les enfants observent et mesurent des arbres remarquables (hauteur, circonférence) en utilisant un formulaire de terrain, puis participent à un inventaire collectif Tela Botanica. Ils découvrent les formes particulières d'arbres et remplissent des fiches d'observation détaillées sur le terrain.
+ANCIEN (comparaison seulement): lieu=Extérieur ; mois=1,2,3,4,5,6,7,8,9,10,11,12 ; cycles=C2,C3
+AUTRES FICHIERS DU DOSSIER: Contrefort.jpg; Formulaire livret print 3.pdf; Formulaire print 3.pdf; arbre têtard.jpg; formulaire_arbres_remarquables 3.html; infos.txt; port pleureur.jpg
+===== TEXTE INTÉGRAL DE LA FICHE =====
+Arbres remarquables (telabotanica)
+Objectifs
+• Apprendre à observer et mesurer un arbre (hauteur, circonférence) et à remplir une fiche d'observation de terrain.
+• Contribuer à un inventaire participatif des arbres remarquables (Tela Botanica, carnet en ligne).
+• Découvrir les formes particulières d'arbres (arbre têtard, port pleureur, contreforts...).
+Description
+Les enfants relèvent des arbres remarquables avec le formulaire d'observation de terrain de l'inventaire participatif de Tela Botanica : observateur, localisation (latitude, longitude, lieu-dit), espèce et degré de certitude, milieu, circonférence, hauteur, mode d'évaluation (évaluée ou mesurée), âge (très vieux, vieux, adulte...) et notes.
+Déroulé
+1. Les enfants lisent la fiche et relèvent les mots qu'ils ne comprennent pas ; on les explique ensemble, en montrant des photos si besoin.
+2. On présente comment mesurer la hauteur d'un arbre (dendromètre) et sa circonférence (corde).
+3. On définit une zone, et les enfants se placent par groupes de trois pour choisir un arbre.
+4. Pour les mesures, toujours demander d'abord aux enfants d'évaluer la taille, puis de mesurer dans un second temps.
+5. On fait le tour des arbres découverts, tous ensemble.
+Matériel : fiche de relevé (formulaire papier ou en ligne), dendromètre, cordes pour mesurer la circonférence, crayons.
+===== FIN DE LA FICHE =====

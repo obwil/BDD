@@ -1,0 +1,33 @@
+ID: 1323
+NOM: Activité de mesure pour estimer l'âge des arbres (circonférence)
+FICHIER: C:\Users\moina\Dropbox\Animation\Activités v2\Activité de mesure pour estimer l'âge des arbres (circonférence)\_DESC_Activité de mesure pour estimer l'âge des arbres (circonférence).pdf (1 page(s), 1369 caractères extraits)
+SCAN_A_LIRE_VISUELLEMENT: non
+DESCRIPTION_BASE (tronquée, à ne pas utiliser pour classer): Cette activité propose d'estimer l'âge d'un arbre sur pied en mesurant sa circonférence. Elle explique le lien entre la croissance de l'arbre (cernes) et l'environnement (ensoleillement, humidité, températures), et fournit une règle simple pour une estimation approximative. La méthode est particuliè
+ANCIEN (comparaison seulement): lieu=Extérieur ; mois=1,2,3,4,5,6,7,8,9,10,11,12 ; cycles=C2,C3
+AUTRES FICHIERS DU DOSSIER: Guide - Estimer l'âge des arbres en mesurant leur circonférence.pdf
+===== TEXTE INTÉGRAL DE LA FICHE =====
+votre  journal  
+scientifique
+crayon
+arbre
+mètre  à  ruban
+Fournitures
+Quel  âge  a  cet  arbre ?
+Enroulez  le  ruban  de  mesure  autour  de  l'arbre  à  cet  endroit.
+1  Mesurez  un  point  sur  le  tronc  de  l'arbre  à  environ  1,5  mètre  du  sol.
+Tout  comme  les  plantes,  les  arbres  poussent  plus  vite  au  printemps  grâce  
+à  un  ensoleillement  plus  important,  une  humidité  accrue  et  des  températures  
+plus  clémentes.  On  peut  estimer  l'âge  d'un  arbre  abattu  en  comptant  les  
+cernes  de  sa  souche.  Généralement,  on  observe  des  cernes  fins  et  foncés,  
+ainsi  que  des  cernes  plus  larges  et  plus  clairs.  Ces  derniers  correspondent  à  
+la  croissance  printanière.  Mais  comment  déterminer  l'âge  d'un  arbre  
+encore  debout ?  Cette  activité  vous  donnera  une  estimation  approximative.  
+Cette  méthode  est  particulièrement  efficace  pour  les  conifères  ou  les  arbres  
+à  croissance  rapide,  comme  le  bouleau,  le  hêtre  et  le  frêne.  Elle  ne  convient  
+pas  à  tous  les  arbres,  notamment  l'érable,  le  chêne  et  les  autres  feuillus  à  croissance  lente.
+2Chaque  pouce  de  circonférence  représente  environ  une  année  dans  l'âge  de  l'arbre.
+Par  exemple,  si  l'arbre  mesure  20  pouces  de  circonférence,  l'arbre  est
+environ  20  ans.
+39
+Machine Translated by Google
+===== FIN DE LA FICHE =====

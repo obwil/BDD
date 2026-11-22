@@ -1,0 +1,25 @@
+ID: 538
+NOM: Dessiner la coupe d'une mare
+FICHIER: C:\Users\moina\Dropbox\Animation\Activités v2\Dessiner la coupe d'une mare\_DESC_Dessiner la coupe d'une mare.pdf (4 page(s), 370 caractères extraits)
+SCAN_A_LIRE_VISUELLEMENT: non
+DESCRIPTION_BASE (tronquée, à ne pas utiliser pour classer): Cette activité propose de compléter des illustrations de coupe d'une mare pour chaque saison (hiver, printemps, été, automne). L'objectif est de dessiner les plantes et les animaux qui peuplent la mare et qui y vivent au cours des différentes périodes de l'année.
+ANCIEN (comparaison seulement): lieu=Intérieur/Extérieur ; mois=1,2,3,4,5,6,7,8,9,10,11,12 ; cycles=C1,C2,C3
+AUTRES FICHIERS DU DOSSIER: 
+===== TEXTE INTÉGRAL DE LA FICHE =====
+La mare en hiver
+Complète la mare avec ses plantes et ses petites bêtes
+Fiche activité
+A19
+ La mare au printemps
+Complète la mare avec ses plantes et ses petites bêtes
+Fiche activité
+A19
+ La mare en été
+Complète la mare avec ses plantes et ses petites bêtes
+Fiche activité
+A19
+ La mare en automne
+Complète la mare avec ses plantes et ses petites bêtes
+Fiche activité
+A19
+===== FIN DE LA FICHE =====

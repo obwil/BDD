@@ -1,0 +1,10 @@
+ID: 870
+NOM: Escape game eau secours
+FICHIER: C:\Users\moina\Dropbox\Animation\Activités v2\Escape game eau secours\_DESC_livret-escape-game-eau.pdf (35 page(s), 0 caractères extraits)
+SCAN_A_LIRE_VISUELLEMENT: OUI
+DESCRIPTION_BASE (tronquée, à ne pas utiliser pour classer): Les participants sont plongés dans un escape game "grandeur nature" pour une immersion au cœur des enjeux de gestion des milieux aquatiques. En équipe et en temps limité, ils doivent résoudre plusieurs énigmes liées aux impacts humains sur une rivière afin d'obtenir un label "Site Rivières Sauvages"
+ANCIEN (comparaison seulement): lieu=Intérieur/Extérieur ; mois=1,2,3,4,5,6,7,8,9,10,11,12 ; cycles=C2,C3
+AUTRES FICHIERS DU DOSSIER: Couleurs; Noir&blanc; Noir&blanc.zip; Support de jeu en couleur.zip
+===== TEXTE INTÉGRAL DE LA FICHE =====
+
+===== FIN DE LA FICHE =====

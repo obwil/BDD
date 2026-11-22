@@ -1,0 +1,55 @@
+ID: 969
+NOM: Fabriquer un ney
+FICHIER: C:\Users\moina\Dropbox\Animation\Activités v2\Fabriquer un ney\_DESC_Fabriquer un ney.txt (1 page(s), 5165 caractères extraits)
+SCAN_A_LIRE_VISUELLEMENT: non
+DESCRIPTION_BASE (tronquée, à ne pas utiliser pour classer): Les participants construisent un ney (flûte du Moyen-Orient) en mesurant la longueur du tube avec la main et en perçant les trous à des intervalles calculés. L’activité explore le lien entre dimensions et fréquences sonores.
+ANCIEN (comparaison seulement): lieu=Intérieur/Extérieur ; mois=1,2,3,4,5,6,7,8,9,10,11,12 ; cycles=C3
+AUTRES FICHIERS DU DOSSIER: La fabrication d'un Ney.mp4
+===== TEXTE INTÉGRAL DE LA FICHE =====
+Voici la description de l'activité pédagogique "Fabriquer un ney" :
+---
+**Description synthétique de l'activité**
+Cette activité propose de construire une flûte simple, inspirée du Ney (instrument à vent du Moyen-Orient), en utilisant des matériaux de récupération et des mesures basées sur les mains. Elle permet d'explorer les principes de la production sonore, l'acoustique et la personnalisation d'un instrument de musique, tout en développant la dextérité et la compréhension des relations entre dimensions et sons.
+**Déroulement étape par étape**
+1. **Introduction au Ney :** Présenter le Ney, son histoire, sa sonorité et son rôle culturel. Expliquer que l'objectif est de créer une version simplifiée, mais fonctionnelle.
+2. **Préparation du tube :**
+ * Étendre une main à plat, doigts écartés, le pouce perpendiculaire.
+ * Placer le tube sous les doigts.
+ * Mesurer la longueur totale du tube en comptant trois extensions complètes de la main, plus la largeur de deux doigts supplémentaires. Marquer et couper le tube à cette longueur.
+ * En moyenne, un ney fait environ 70 à 71 cm pour obtenir un La 220 Hz en soufflant.
+3. **Définition des emplacements des trous :**
+ * Pour le premier trou (Si 247 Hz, environ 8mm de diamètre), poser la paume de la main (côté des doigts) sur l'extrémité du tube. Le premier trou sera percé au niveau de l'index. Marquer.
+ * Pour le deuxième trou (Do 262 Hz), mesurer la largeur d'un doigt à partir du premier trou. Marquer.
+ * Pour le troisième trou (Do# 277 Hz), mesurer à nouveau la largeur d'un doigt à partir du précédent. Marquer.
+ * Pour le quatrième trou (Ré 294 Hz), mesurer la largeur de deux doigts à partir du précédent. Marquer.
+ * Pour le cinquième trou (Mib 311 Hz), mesurer la largeur d'un doigt à partir du précédent. Marquer.
+ * Pour le sixième trou (Mi 330 Hz), mesurer la largeur d'un doigt à partir du précédent. Marquer.
+ * Pour le septième trou (Fa 349 Hz), retourner le tube. Mesurer la largeur d'un doigt à partir du sixième trou, sur la face opposée du tube. Marquer.
+4. **Perçage des trous :** Utiliser une perceuse avec un foret adapté (par exemple 8mm, comme suggéré pour le Si). Percer délicatement chaque trou aux emplacements marqués. Poncer légèrement les bords si nécessaire pour éviter les aspérités.
+5. **Création de la "chambre" (bouchon) :**
+ * Trouver une rondelle métallique (ou autre matériau) dont le diamètre correspond au diamètre intérieur du tube.
+ * Placer cette rondelle à l'intérieur de l'une des extrémités du tube, à une profondeur de deux phalanges (du petit doigt par exemple). Cette pièce est cruciale pour la justesse des partiels de la flûte.
+ * Fixer la rondelle en place (par exemple avec de la colle forte si l'instrument est permanent, ou une autre méthode pour permettre des ajustements).
+6. **Essai et réglages :** Souffler dans la flûte en bouchant et débouchant les trous pour produire des notes. Explorer les différents partiels en variant l'intensité du souffle.
+**Matériel nécessaire**
+* Un tube de PVC (par exemple une gaine électrique de 20 mm de diamètre) d'une longueur d'environ 70-75 cm par participant.
+* Une scie à métaux (ou une scie adaptée au PVC).
+* Une perceuse avec un foret d'environ 8 mm de diamètre (ou adapté à la taille des doigts).
+* Un mètre ou une règle (pour les vérifications et le diamètre des trous).
+* Une rondelle métallique (ou une rondelle de bouchon en liège/caoutchouc) du diamètre intérieur du tube.
+* De la colle forte (si la fixation de la rondelle doit être permanente).
+* Un marqueur permanent.
+* Du papier de verre fin (pour poncer les bords des trous et les extrémités du tube).
+* Optionnel : Peinture ou marqueurs pour la décoration.
+**Lieu conseillé**
+L'activité peut se dérouler en **intérieur** pour les étapes de coupe, perçage et assemblage, qui nécessitent un établi et l'utilisation d'outils. Les phases de mesure, de décoration et d'expérimentation sonore peuvent être réalisées en **extérieur** ou en intérieur, dans un espace propice à la découverte des sons.
+**Durée estimée**
+Environ 2 à 3 heures, en fonction de la dextérité des participants et du temps alloué à la décoration et à l'exploration musicale.
+**Prolongements ou variantes**
+* **Exploration sonore avancée :** Étudier les "partiels" (harmoniques) et comment la force du souffle peut changer la note produite sur un même doigté.
+* **Matériaux naturels :** Expérimenter la fabrication d'un Ney avec un roseau ou du bambou, en appliquant les mêmes principes de mesure (nécessite de trouver des roseaux de bonnes dimensions et d'adapter les outils).
+* **Création collective :** Chaque participant fabrique un Ney et le groupe forme un petit orchestre pour créer des mélodies simples ou improviser.
+* **Acoustique et physique du son :** Approfondir les notions de longueur d'onde, de fréquence et de résonance, en lien avec la taille du tube et l'emplacement des trous.
+* **Décoration naturelle :** Utiliser des pigments naturels, des écorces fines, des ficelles ou des feuilles séchées pour décorer l'instrument.
+* **Découverte culturelle :** Rechercher d'autres instruments à vent traditionnels du monde entier et leurs modes de fabrication.
+===== FIN DE LA FICHE =====

@@ -1,0 +1,11 @@
+ID: 616
+NOM: Jeu des majorettes
+FICHIER: C:\Users\moina\Dropbox\Animation\Activités v2\Jeu des majorettes\_DESC_Jeu des majorettes.txt (1 page(s), 232 caractères extraits)
+SCAN_A_LIRE_VISUELLEMENT: non
+DESCRIPTION_BASE (tronquée, à ne pas utiliser pour classer): Cette activité propose aux enfants d'apprendre à faire tourner un bâton, en augmentant progressivement la difficulté (demi-tour, puis un tour complet, etc.). Chaque participant doit utiliser son propre bâton, qui doit respecter une taille minimale.
+ANCIEN (comparaison seulement): lieu=Extérieur ; mois=1,2,3,4,5,6,7,8,9,10,11,12 ; cycles=C1,C2,C3
+AUTRES FICHIERS DU DOSSIER: 
+===== TEXTE INTÉGRAL DE LA FICHE =====
+Les enfants doivent réussir à faire tourner un baton le plus de fois possibles en y allant progressivement, d'abord réussir un démi tour puis un tour etc.
+Chaque enfant doit avoir son baton et le baton doit avoir une taille minimum.
+===== FIN DE LA FICHE =====

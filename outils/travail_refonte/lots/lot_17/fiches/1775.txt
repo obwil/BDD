@@ -1,0 +1,18 @@
+ID: 1775
+NOM: jeu des chaises musicales coopératives personne ne sort
+FICHIER: C:\Users\moina\Dropbox\Animation\Activités v2\jeu des chaises musicales coopératives personne ne sort\_DESC_jeu des chaises musicales coopératives personne ne sort.txt (1 page(s), 676 caractères extraits)
+SCAN_A_LIRE_VISUELLEMENT: non
+DESCRIPTION_BASE (tronquée, à ne pas utiliser pour classer): Jeu coopératif basé sur les chaises musicales où, au lieu d'éliminer des joueurs, tous les participants doivent trouver ensemble comment tenir sur les chaises restantes sans toucher le sol. À chaque tour, une chaise est retirée et les joueurs doivent coopérer davantage pour rester sur les chaises.
+ANCIEN (comparaison seulement): lieu=Intérieur ; mois=1,2,3,4,5,6,7,8,9,10,11,12 ; cycles=C3
+AUTRES FICHIERS DU DOSSIER: 
+===== TEXTE INTÉGRAL DE LA FICHE =====
+NOM : Les chaises musicales (version coopérative)
+CATÉGORIE : Jeux de contact
+ÂGE : Dès 8 ans
+LIEU : Intérieur
+PARTICIPANTS : 10 à 15
+MATÉRIEL : Chaises, musique
+DÉROULEMENT :
+Placer une rangée de chaises avec une chaise de moins que le nombre de joueurs. Les participants tournent autour des chaises tant que la musique dure. Lorsqu'elle s'arrête, le but est que tous les participants soient sur les chaises, aucun pied ne devant toucher le sol. Toutes les combinaisons sont possibles.
+À chaque tour, le moniteur enlève une chaise. Le but est d'aller le plus loin possible : seule une bonne coopération peut permettre à une douzaine de participants de tenir sur deux chaises.
+===== FIN DE LA FICHE =====

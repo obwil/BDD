@@ -1,0 +1,10 @@
+ID: 553
+NOM: Le bâton d'aventure
+FICHIER: C:\Users\moina\Dropbox\Animation\Activités v2\Le bâton d'aventure\_DESC_8354fbf0cafae6dcddad1710b149ae5f.jpg (0 page(s), 0 caractères extraits)
+SCAN_A_LIRE_VISUELLEMENT: OUI
+DESCRIPTION_BASE (tronquée, à ne pas utiliser pour classer): Les participants créent un « bâton d'aventure » en attachant des objets trouvés lors d'une promenade en nature. Chaque objet symbolise un lieu, une observation, un son ou une sensation vécue pendant le parcours, transformant le bâton en support visuel pour raconter l'histoire personnelle de leur exp
+ANCIEN (comparaison seulement): lieu=Extérieur ; mois=1,2,3,4,5,6,7,8,9,10,11,12 ; cycles=C1,C2,C3
+AUTRES FICHIERS DU DOSSIER: 5e9c67e2299e180a84070f946954657c.jpg; Bâtons de bois flotté peints aux couleurs vives.pdf; a02134637e4e78a6fe9f33d9970a4f85.jpg
+===== TEXTE INTÉGRAL DE LA FICHE =====
+
+===== FIN DE LA FICHE =====

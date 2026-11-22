@@ -1,0 +1,142 @@
+ID: 1452
+NOM: Activité pratique tension superficielle et insectes aquatiques
+FICHIER: C:\Users\moina\Dropbox\Animation\Activités v2\Activité pratique tension superficielle et insectes aquatiques\_DESC_Activité pratique tension superficielle et insectes aquatiques.pdf (2 page(s), 3458 caractères extraits)
+SCAN_A_LIRE_VISUELLEMENT: non
+DESCRIPTION_BASE (tronquée, à ne pas utiliser pour classer): Découverte des insectes aquatiques adaptés à la vie en surface ou sous l'eau (gerris, dytique, libellule), suivie d'une expérience sur la tension superficielle : combien de trombones peut-on poser sur un verre d'eau plein ? Une araignée d'eau en papier découpé est ensuite posée sur l'eau pour observ
+ANCIEN (comparaison seulement): lieu=None ; mois=4,5,6,7,8,9 ; cycles=C2,C3
+AUTRES FICHIERS DU DOSSIER: 
+===== TEXTE INTÉGRAL DE LA FICHE =====
+Water World 
+If you only look on land, you 
+,vill miss seeing some veflr spe-
+cial insects. Aquatic insects have 
+developed amazing adaptations 
+to help them survive. Whirligig 
+beetles have two pairs of eyes so 
+the1- can see both above and 
+below water at the same time. 
+Diving beetles are scuba divers, 
+rising to the surface to get a 
+bubble of air 11nder their shells 
+so they can stay undenvater 
+longer. Dragonfly nymphs jet 
+through the water by releasing a 
+po"\.verful squirt of v\'ater through 
+their abdomens. And don't forget 
+to take a second look at those 
+skinny sticks moving across the 
+top of the pond to see if they are 
+really ,vater striders ,valking on 
+top of the "\.Vater. 
+o,v do ,vater striders and 
+fishing spiders move across 
+the top of the ,vater with-
+out falling in? The shape of the 
+animal and the attraction of 
+water molecules to each other 
+both play a part in keeping water 
+,valkers from getting ,vet feet. 
+Materials 
+Thin writing paper 
+Pencil 
+Scissors 
+Large-mouthed clear cup 
+Plate or pie pan 
+Water 
+Box of paper clips 
+Watch 
+Lay the piece of paper over 
+the pattern of the ,-.Tater strider, 
+trace the pattern onto the paper 
+,vith )'Our pencil, and cut the 
+pattern out. Bend the feet along 
+the lines so the strider can stand 
+up, and put it to one side. Place 
+\ 
+-
+--:;:::_./ ....._ -
+81 
+82 
+the clear cup on the plate or pie 
+pan and fill it up to the very top 
+with water. Count how many 
+paper clips you can carefully slip 
+into the water one at a time, 
+n1aking sure your fingers don't 
+touch the water. Once the 
+water is higher than the rim of 
+the cup, carefully place the 
+paper strider onto the water and 
+use the watch to record how 
+long it stays on top. 
+I put ___ paper clips into the full 
+glass of water. 
+When I put the paper strider on 
+top of the water, this is what hap-
+pened: 
+This is how long the water strider 
+floated on top of the water: 
+Water molecules like to stick close 
+to each other, showing a force called 
+cohesion (co-HE-shun). Where the 
+water molecules meet the air, their 
+t( 
+• 
+cohesion creates surface ten-
+sion. This surface tension 
+creates a thin skin on the 
+water. This skin on the water is 
+strong enough to support lightweight 
+objects. 
+Animals that walk on water spread 
+their weight over a large area so they 
+won't break through the water's skin. 
+Your paper strider should have 
+remained on top until water soaked 
+through its feet, causing it to become 
+heavier and sink. 
+) 
+' 
+I 
+I 
+I 
+I 
+I 
+; , 
+-
+JI,,' 
+., ... 
+; 
+.,, 
+... 
+., 
+... ____ ... 
+, , 
+'"' \ 
+For a long time, scientists 
+have known how water boat-
+men, backswimmers, and 
+whirligig beetles use their oar-
+like legs to move across the water. 
+What they didn't know was how the 
+long-legged water strider, which 
+walks on top of the water, moves for-
+ward. Two graduate students from 
+the Massachusetts Institute of Tech-
+nology decided to find out. After care-
+fully studying water striders in action, 
+it appeared to them that the striders 
+were using their front and back legs 
+for support, and their middle legs as 
+oars. To test their theory, they creat-
+ed a robotic water strider using a 7-
+Up can, stainless steel wire legs, and 
+a rubber band-powered pulley. They 
+put the robot in dyed water and 
+filmed the result. Sure enough, when 
+the middle legs hit the water, they 
+create tiny vortices (like miniature, 
+underwater tornadoes) that move the 
+water strider forward . 
+•
+===== FIN DE LA FICHE =====

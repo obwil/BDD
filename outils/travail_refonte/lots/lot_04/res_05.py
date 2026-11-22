@@ -1,0 +1,73 @@
+R=[]
+def r(id,th,thj,ty,ty2,tyj,fa,faj,mi,mij,mois,moisj,lieu,lieuj,cyc,cycj,ver):
+    R.append(dict(id=id,th=th,thj=thj,ty=ty,ty2=ty2,tyj=tyj,fa=fa,faj=faj,mi=mi,mij=mij,mois=mois,moisj=moisj,lieu=lieu,lieuj=lieuj,cyc=cyc,cycj=cycj,ver=ver))
+r(380,"T076","Les pinceaux sont faits d'herbes, feuilles, mousses, fleurs et cônes et l'objectif est de découvrir textures et formes du vivant : sujet porté par le Règne végétal (aucune thématique plus fine).",
+  "TY05","TY06","On fabrique d'abord des outils (pinceaux) puis on peint avec : la fiche dit « mêle fabrication artisanale et expression artistique ».",
+  "FA5","Les enfants repartent avec des pinceaux et des peintures qu'ils ont produits.",
+  "MI00","Aucun milieu cité : collecte de matériaux « sur place », partout.",
+  "","Besoin : branches, herbes, feuilles, mousses, cônes ; la fiche dit « réalisable toutes saisons » ; retenu : toute l'année.",
+  "","Ancien Intérieur/Extérieur cohérent : collecte dehors, peinture dedans ou dehors.",
+  "","Fiche « adaptée à tous les âges », cycles 1 à 3 cohérents.","")
+r(381,"-:Fabrication de mailloches","Fiche technique de fabrication de baguettes de percussion à partir de noix, bouchons, caoutchouc : matériaux surtout de récupération, pas de sujet nature.",
+  "TY05","","Les pages détaillent des modes opératoires pour fabriquer un objet utile (matériel, assemblage, collage).",
+  "FA5","Les participants repartent avec un objet fabriqué.",
+  "MI00","Lieu Intérieur/Extérieur sans milieu cité dans la fiche (4 pages de modes opératoires).",
+  "","Matériaux de récupération et noix/noisetier en simple option : aucun besoin saisonnier.",
+  "","Fabrication manuelle réalisable dedans ou dehors, ancien lieu conservé.",
+  "","Public non précisé dans la fiche ; cycles 2-3 non contredits.","Hors nature (une seule mention) : fiche scannée de 4 pages lue visuellement, fabrication de matériel sonore.")
+r(382,"-:Orchestre et direction d'orchestre","La fiche ne traite que de la direction d'orchestre (contact visuel, rôles des instruments, histoire) ; l'écoute des sons de la nature n'y figure pas.",
+  "TY08","TY07","Les enfants jouent d'un instrument sur la direction d'un chef, en suivant une histoire racontée ou improvisée.",
+  "FA5","L'orchestre produit collectivement une création sonore, histoire improvisée ou racontée.",
+  "MI00","Seul lieu cité : le feu de camp des tipis, sans milieu naturel particulier.",
+  "","Aucun besoin saisonnier : jeu musical et récit.",
+  "","Ancien Extérieur cohérent : enfants placés au feu de camp, debout devant les bancs.",
+  "","Public non précisé dans la fiche ; cycles 1-3 non contredits.","Fiche très courte (consignes d'animation seulement) ; lien à la nature seulement dans la description de la base, hors nature d'après la fiche.")
+r(383,"T012","La fiche montre ce que la forêt nous fournit (bois, crayons) : usage d'une ressource naturelle, le bois, transformé en fusain.",
+  "TY05","TY06","On fabrique un crayon utile (carbonisation de rameaux) puis on dessine un arbre ou un paysage avec.",
+  "FA5","Chaque enfant repart avec son crayon et son dessin.",
+  "MI01","La fiche se déroule dans un « bosquet » et vise à montrer ce que la forêt apporte.",
+  "","Besoin : rameaux de fusain, noisetier, saule ou tilleul, coupables toute l'année ; aucune saison écrite (« belle journée » seulement).",
+  "","Extérieur conservé : réchaud, feu et sécateur en bosquet.",
+  "","Public non précisé ; cycles 2-3 non contredits.","")
+r(384,"T076","Les feuilles d'arbres (platane, érable, sycomore, vigne) sont le matériau et sont choisies selon leur taille : sujet portant sur le végétal.",
+  "TY06","TY05","On confectionne des parures (bonnet, robe) pour leur aspect, avec une technique d'assemblage par les pétioles.",
+  "FA5","Les enfants repartent avec un bonnet ou une robe de feuilles qu'ils ont créés.",
+  "MI00","Aucun milieu cité ; il suffit de grandes feuilles tombées.",
+  "10-11","Besoin : grandes feuilles « tombées à l'automne » (platane, érable, sycomore, vigne) ; hiver/printemps/été : pas de feuilles tombées de cette taille ; retenu : 10-11 (chute des feuilles ; la variante « lierre en toute saison » est facultative).",
+  "","Ancien Intérieur/Extérieur cohérent : ramassage dehors, assemblage possible dedans.",
+  "","Public non précisé ; cycles 2-3 non contredits.","")
+r(385,"-:Bricolage de cartes à gratter","Fiche de bricolage (pastels, peinture noire, liquide vaisselle) où l'épine de prunellier n'est qu'un outil de gravure : pas de sujet nature.",
+  "TY06","","On colore puis on grave un dessin : production à valeur expressive.",
+  "FA5","Chaque enfant repart avec sa carte gravée.",
+  "MI03","Il faut chercher une épine de prunellier, arbuste de haie ou de lisière, dans la nature.",
+  "","Besoin : une épine de prunellier, présente sur l'arbuste toute l'année ; pas de saison dans la fiche.",
+  "Intérieur/Extérieur","Ancien lieu « Intérieur » faux : la fiche demande de chercher l'épine dans la nature, le bricolage se fait dedans.",
+  "","« Les enfants adorent » sans âge précis ; cycles 1-3 non contredits.","Hors nature (une seule mention) : fiche PNG lue visuellement ; le prunellier ne sert que d'outil.")
+r(386,"T086","L'essentiel est le symbolisme et le folklore des arbres (alphabet Ogham, pouvoirs magiques des bois) appliqués à la baguette.",
+  "TY06","TY07","On décore une baguette pour son aspect et son imaginaire, avec des récits de folklore et de personnages magiques.",
+  "FA5","Les enfants repartent avec une baguette magique qu'ils ont créée et imaginée.",
+  "MI00","« Tout espace naturel avec une variété d'essences » : forêts idéales, mais parcs et jardins conviennent.",
+  "","Besoin : bâtons tombés (disponibles toute l'année), laine, décorations du sol ; aucune saison écrite.",
+  "","Extérieur cohérent : on part chercher le bâton « parfait » dans un espace naturel.",
+  "C1,C2,C3","La fiche indique « 4 ans + », ce qui inclut le cycle 1 absent de l'ancien C2,C3.","")
+r(387,"T093","On cherche à localiser une mare avec une baguette de sourcier : l'eau est l'objet de la recherche, sans thématique plus précise.",
+  "TY03","TY05","Jeu les yeux bandés, après rotation, pour retrouver la mare ; on fabrique la baguette au préalable.",
+  "FA4","Sans le déplacement et l'orientation yeux bandés vers la mare, l'activité n'existerait pas.",
+  "MI04","La cible à retrouver est une mare.",
+  "","Besoin : baguette en branche de noisetier (toute l'année) et une mare ; aucune saison écrite.",
+  "","Extérieur cohérent : parcours yeux bandés vers une mare.",
+  "","Public non précisé ; cycles 2-3 non contredits.","La sourcellerie n'est pas une méthode scientifique et la thématique « L'eau » est de repli : à valider.")
+r(388,"T088","La fiche présente la tire à l'érable comme « une tradition québécoise » à déguster.",
+  "TY05","","Il s'agit d'une recette : cuire le sirop à 115 °C et le verser sur la neige pour obtenir une sucette comestible.",
+  "FA5","Les enfants produisent et dégustent une préparation culinaire.",
+  "MI00","Aucun milieu cité : on place la neige ou la glace pilée dehors.",
+  "","Besoin : neige ou glace pilée, que la fiche permet de garder dehors ou au congélateur : réalisable toute l'année, donc pas de restriction.",
+  "Intérieur/Extérieur","La fiche autorise la glace pilée au congélateur et la cuisson peut se faire dedans : l'ancien « Extérieur » est trop restrictif.",
+  "","Public non précisé ; cycles 2-3 non contredits.","Sécurité : sirop porté à 115 °C devant des enfants. Fiche PNG lue visuellement.")
+r(390,"T046","Les activités sondent les représentations des enfants sur la mare (ses animaux, plantes, rôle, problèmes) : sujet écosystème de la mare.",
+  "TY11","TY06","Bâton de parole, mots jetés, discussion et définition commune : la parole collective est le cœur ; dessin et badge en second.",
+  "FA2","On fait le point sur ce que les enfants savent et pensent savoir de la mare pour orienter l'apprentissage.",
+  "MI04","Toutes les fiches portent sur la mare, même si l'activité se fait en salle ou sur le terrain avant de la voir.",
+  "","Les représentations se recueillent à toute saison : aucune saison écrite.",
+  "","Chaque fiche indique « salle » ou « terrain » : Intérieur/Extérieur conservé.",
+  "","Âges « 4 ans et + » à « 8 ans et + » : cycles 1 à 3 cohérents.","")

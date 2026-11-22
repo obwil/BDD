@@ -1,0 +1,10 @@
+ID: 1007
+NOM: Cycle de vie d'une exploitation forestière
+FICHIER: C:\Users\moina\Dropbox\Animation\Activités v2\Cycle de vie d'une exploitation forestière\_DESC_100_Cle_Bois_Fiche12_De-la-graine.pdf (14 page(s), 0 caractères extraits)
+SCAN_A_LIRE_VISUELLEMENT: OUI
+DESCRIPTION_BASE (tronquée, à ne pas utiliser pour classer): Les participants, en petits groupes, doivent ordonner des illustrations décrivant les différentes étapes d'une exploitation forestière, de la plantation de la graine à la coupe finale et au renouvellement de la forêt. L'activité permet de comprendre le cycle de la sylviculture et le lien entre la fo
+ANCIEN (comparaison seulement): lieu=Intérieur ; mois=1,2,3,4,5,6,7,8,9,10,11,12 ; cycles=C3
+AUTRES FICHIERS DU DOSSIER: 
+===== TEXTE INTÉGRAL DE LA FICHE =====
+
+===== FIN DE LA FICHE =====

@@ -1,0 +1,25 @@
+ID: 1913
+NOM: Album panini de la faune du parc
+FICHIER: C:\Users\moina\Dropbox\Animation\Activités v2\Album panini de la faune du parc\_DESC_Album panini de la faune du parc.txt (1 page(s), 1550 caractères extraits)
+SCAN_A_LIRE_VISUELLEMENT: non
+DESCRIPTION_BASE (tronquée, à ne pas utiliser pour classer): Les enfants collectionnent des cartes représentant les espèces animales observables dans le parc lors de sorties nature. Chaque observation réelle d'une espèce permet de gagner une carte à ajouter à un classeur collectif et à emporter individuellement. Cette mécanique de collection (type Panini/Poké
+ANCIEN (comparaison seulement): lieu=Extérieur ; mois=1,2,3,4,5,6,7,8,9,10,11,12 ; cycles=C1,C2,C3
+AUTRES FICHIERS DU DOSSIER: 2033501f2b47c730f2891c3c8a18ba0c.jpg; Pistes.docx; album-cartes-especes-chamagnieu.md; d292884dbe93bc41c26ad1338554be44.jpg; f19ce191e10e65488a553050c8f724a2.jpg
+===== TEXTE INTÉGRAL DE LA FICHE =====
+Album panini de la faune du parc
+Objectifs
+• Inventorier la faune du parc avec les enfants de 5 à 11 ans.
+• Motiver l'observation sur le terrain grâce à une mécanique de collection (type Panini / Pokédex).
+• Matérialiser la progression collective d'année en année.
+Description
+Les enfants collectionnent des cartes recensant les espèces animales observables dans le parc, tous groupes confondus (oiseaux, mammifères, insectes, amphibiens...).
+Principe de collection
+• Une carte s'obtient par une observation réelle sur le terrain, pendant les activités : quand une classe découvre une espèce, elle gagne la carte correspondante.
+• Chaque enfant repart avec sa propre carte de l'espèce découverte, à emporter à l'école (les cartes sont donc produites en plusieurs exemplaires).
+• Un classeur « mère » reste sur site et présente la progression collective aux classes qui viennent chaque semaine. Objectif final : le remplir.
+• La liste des espèces est extensible, mais présentée comme « fermée » aux enfants pour garder l'effet de collection complétable. On peut ajouter des espèces à tout moment.
+Support
+Classeur à anneaux avec pages de pochettes transparentes (9 emplacements par page, format carte à collectionner d'environ 6,3 × 8,8 cm), plutôt qu'un album préimprimé : les cartes peuvent être insérées et déplacées librement.
+Pistes envisagées
+Coder un programme qui génère les cartes : elles seraient imprimées à l'avance avec toutes les informations de l'espèce, et l'on ajouterait la photo quand l'espèce est trouvée. Idée de cartes « shiny ».
+===== FIN DE LA FICHE =====

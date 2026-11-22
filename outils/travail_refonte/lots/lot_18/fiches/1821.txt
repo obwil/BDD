@@ -1,0 +1,44 @@
+ID: 1821
+NOM: jeux de souffle pour déplacer ou maintenir un papier léger
+FICHIER: C:\Users\moina\Dropbox\Animation\Activités v2\jeux de souffle pour déplacer ou maintenir un papier léger\_DESC_jeux de souffle pour déplacer ou maintenir un papier léger.txt (1 page(s), 2101 caractères extraits)
+SCAN_A_LIRE_VISUELLEMENT: non
+DESCRIPTION_BASE (tronquée, à ne pas utiliser pour classer): Ensemble de 5 jeux de souffle mettant en scène des papiers légers que les enfants doivent déplacer ou maintenir à l'aide de leur respiration. Ces activités combinent le jeu coopératif et compétitif avec l'expression corporelle et la prise de conscience du souffle.
+ANCIEN (comparaison seulement): lieu=Intérieur/Extérieur ; mois=1,2,3,4,5,6,7,8,9,10,11,12 ; cycles=C1,C2,C3
+AUTRES FICHIERS DU DOSSIER: 
+===== TEXTE INTÉGRAL DE LA FICHE =====
+Nom : Jeux de souffle (5 variantes)
+Catégorie : Jeu de souffle / expression corporelle / coopération-opposition
+Âge : Variable selon les tâches (maternelle à CM)
+Lieu : Salle, gymnase, cour
+Nombre de participants : Classe entière, binômes ou équipes
+Matériel : Papier à cigarette, papiers découpés en forme de poisson, craie
+ATTENTION : Ces jeux de souffle ne doivent pas se prolonger car ils peuvent provoquer une hyperoxygénation.
+═══════════════════════════════════════
+VARIANTE 1 : LE POISSON DANS LA POÊLE
+═══════════════════════════════════════
+DÉROULEMENT :
+On découpe un poisson dans du papier. Une poêle est tracée à la craie à 3 ou 4 mètres. Il s'agit, sans toucher le poisson, uniquement avec le souffle, d'amener le poisson dans la poêle.
+═══════════════════════════════════════
+VARIANTE 2 : LE MATCH DE VOLLEY
+═══════════════════════════════════════
+DÉROULEMENT :
+Deux équipes, de part et d'autre d'un fil de laine tenu en hauteur par deux joueurs. Un papier à cigarette est envoyé en l'air. Chaque équipe essaie de la faire tomber dans le camp adverse, sans utiliser autre chose que le souffle.
+═══════════════════════════════════════
+VARIANTE 3 : LE CERCLE
+═══════════════════════════════════════
+DÉROULEMENT :
+Deux équipes dans un cercle tracé au sol, et un papier à cigarette. On donne le papier aux membres d'une équipe (x) qui essaient de maintenir le papier dans le cercle alors que les autres (o) essaient de faire sortir le papier hors du cercle (10 secondes).
+═══════════════════════════════════════
+VARIANTE 4 : CONFLIT
+═══════════════════════════════════════
+DÉROULEMENT :
+Par deux, face à face. L'un émet un son long continu que l'autre essaie d'entrecouper par des sons brefs.
+═══════════════════════════════════════
+VARIANTE 5 : LES MARCHES RESPIRÉES (niveau CM)
+═══════════════════════════════════════
+DÉROULEMENT :
+Trois modalités possibles :
+- Marcher sur l'inspiration ; s'arrêter pour expirer puis repartir dans une autre direction.
+- Marcher sur l'expiration ; s'arrêter pour inspirer.
+- Marcher sur l'inspiration et marcher dans une autre direction sur l'expiration.
+===== FIN DE LA FICHE =====

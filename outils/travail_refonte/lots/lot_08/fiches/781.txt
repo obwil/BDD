@@ -1,0 +1,470 @@
+ID: 781
+NOM: Jeu des 8 familles de légumes
+FICHIER: C:\Users\moina\Dropbox\Animation\Activités v2\Jeu des 8 familles de légumes\_DESC_Jeu des 8 familles de légumes.pdf (19 page(s), 10055 caractères extraits)
+SCAN_A_LIRE_VISUELLEMENT: non
+DESCRIPTION_BASE (tronquée, à ne pas utiliser pour classer): Le "Jeu des 8 familles de légumes" est un jeu de cartes qui se joue sur le principe du "jeu des 7 familles". Les participants doivent réunir les cinq cartes composant chaque famille de légumes, en se basant sur la connaissance des légumes et de leurs familles botaniques. Le jeu inclut des informatio
+ANCIEN (comparaison seulement): lieu=Intérieur/Extérieur ; mois=1,2,3,4,5,6,7,8,9,10,11,12 ; cycles=C2,C3
+AUTRES FICHIERS DU DOSSIER: Jeu des 8 familles de légumes2.pdf
+===== TEXTE INTÉGRAL DE LA FICHE =====
+Composition
+Composition
+du jeu
+du jeu 
+8 familles de légumes
+8 familles de légumes
+Le jeu comporte 43 cartes au total :
+• 1 composition du jeu
+• 1 liste des familles avec leurs
+étymologies
+• 1 règle du jeu
+• 40 cartes de légumes : 
+8 familles de 5 cartes chacune
+Règle du jeu
+Règle du jeu
+8 familles de légumes
+8 familles de légumes
+Préparation : Un des joueurs distribue 7 cartes à tous les 
+participants. Le reste des cartes faisant office de pioche.
+Déroulement : Le premier joueur demande à la personne de son 
+choix s’il possède la carte qu’il souhaite (exemple : Dans la famille 
+« fabacée » je voudrais le petit-pois). Si le joueur questionné possède 
+cette carte, il doit la donner au joueur ayant posé la question. Dans 
+ce cas, le joueur peut rejouer et redemander une autre carte. Si le 
+joueur questionné ne possède pas la carte, le premier joueur doit 
+piocher une carte. S’il pioche la carte qu’il souhaitait, il doit dire 
+« bonne pioche » et peut ainsi rejouer, sinon il passe sont tour.
+Lorsqu’un joueur possède une famille complète (5 cartes), il doit la 
+poser à plat devant lui sur la table.
+But du jeu : Réunir le plus de famille !
+Attention : Un joueur ne peut demander une carte d’une famille 
+seulement s’il en possède déjà une de cette même famille. Un 
+joueur ne peut pas demander la même carte qu’il a donné à un 
+autre joueur le tour précédent.
+À VOUS DE JOUER !
+LES FAMILLES
+LES FAMILLES
+et leurs étymologies
+et leurs étymologies 
+8 familles de légumes
+8 familles de légumes
+CHÉNOPODIACÉE du latin chenopodium (patte 
+d’oie), correspond à la forme de la feuille
+SOLANACÉE du latin sol (soleil) ou solare (soulager 
+- propriétés des racines)
+ALLIACÉE du latin allium (ail)
+BRASSICACÉE du latin brassica (chou)
+ASTERACÉE du latin aster (étoile), correspond à la 
+forme des fleurs
+APIACÉE du latin apium (céleri) les fleurs sont en 
+forme d’ombrelle (ancien nom : ombellifère) 
+CUCURBITACÉE du latin cucurbita (courge)
+FABACÉE du latin faba (fève), le trèfle fait partie de 
+cette famille (ancien nom : légumineuse)
+Jeu des 8 familles de légumes
+8
+8
+8
+dos des cartes
+FAMILLE
+SOLANACÉES
+SOLANACÉES
+LA POMME DE TERRE
+tomate
+poivron
+aubergine
+piment
+FAMILLE
+SOLANACÉES
+SOLANACÉES
+LE POIVRON
+pomme de terre
+tomate
+aubergine
+piment
+FAMILLE
+SOLANACÉES
+SOLANACÉES
+LA TOMATE
+pomme de terre
+poivron
+aubergine
+piment
+FAMILLE
+SOLANACÉES
+SOLANACÉES
+LE PIMENT
+poivron
+aubergine
+tomate
+FAMILLE
+SOLANACÉES
+SOLANACÉES
+L’AUBERGINE
+pomme de terre
+poivron
+tomate
+piment
+pomme de terre
+FAMILLE
+ALLIACÉES
+ALLIACÉES
+L’AIL
+poireau
+asperge
+échalote
+oignon
+FAMILLE
+ALLIACÉES
+ALLIACÉES
+LE POIREAU
+ail
+asperge
+échalote
+oignon
+FAMILLE
+ALLIACÉES
+ALLIACÉES
+L’ASPERGE
+ail
+échalote
+oignon
+poireau
+FAMILLE
+ALLIACÉES
+ALLIACÉES
+L’OIGNON
+poireau
+asperge
+échalote
+ail
+FAMILLE
+ALLIACÉES
+ALLIACÉES
+L’ÉCHALOTE
+ail
+asperge
+poireau
+oignon
+FAMILLE
+CUCURBITACÉES
+CUCURBITACÉES
+LA COURGE
+concombre
+melon
+cornichon
+courgette
+FAMILLE
+CUCURBITACÉES
+CUCURBITACÉES
+LA COURGETTE
+concombre
+melon
+cornichon
+courge
+FAMILLE
+CUCURBITACÉES
+CUCURBITACÉES
+LE CORNICHON
+concombre
+melon
+courgette
+courge
+FAMILLE
+CUCURBITACÉES
+CUCURBITACÉES
+LE CONCOMBRE
+courge
+melon
+cornichon
+courgette
+FAMILLE
+CUCURBITACÉES
+CUCURBITACÉES
+LE MELON
+concombre
+courgette
+cornichon
+courge
+FAMILLE
+APIACÉES
+APIACÉES
+LA CAROTTE
+panais
+céleri
+persil
+fenouil
+FAMILLE
+APIACÉES
+APIACÉES
+LE CÉLERI
+panais
+carotte
+persil
+fenouil
+FAMILLE
+APIACÉES
+APIACÉES
+LE FENOUIL
+panais
+céleri
+persil
+carotte
+FAMILLE
+APIACÉES
+APIACÉES
+LE PANAIS
+carotte
+céleri
+persil
+fenouil
+FAMILLE
+APIACÉES
+APIACÉES
+LE PERSIL
+panais
+céleri
+carotte
+fenouil
+FAMILLE
+CHÉNOPODIACÉES
+CHÉNOPODIACÉES
+LE CHÉNOPODE
+arroche
+blette
+épinard
+betterave
+FAMILLE
+CHÉNOPODIACÉES
+CHÉNOPODIACÉES
+L’ARROCHE
+chénopode
+blette
+épinard
+betterave
+FAMILLE
+CHÉNOPODIACÉES
+CHÉNOPODIACÉES
+LA BETTERAVE
+arroche
+blette
+épinard
+chénopode
+FAMILLE
+CHÉNOPODIACÉES
+CHÉNOPODIACÉES
+L’ÉPINARD
+arroche
+blette
+chénopode
+betterave
+FAMILLE
+CHÉNOPODIACÉES
+CHÉNOPODIACÉES
+LA BLETTE
+chénopode
+arroche
+épinard
+betterave
+FAMILLE
+ASTÉRACÉES
+ASTÉRACÉES
+LA SALADE
+endive
+topinambour
+salsifis
+artichaut
+FAMILLE
+ASTÉRACÉES
+ASTÉRACÉES
+LE SALSIFIS
+endive
+topinambour
+salade
+artichaut
+FAMILLE
+ASTÉRACÉES
+ASTÉRACÉES
+L’ENDIVE
+salade
+topinambour
+salsifis
+artichaut
+FAMILLE
+ASTÉRACÉES
+ASTÉRACÉES
+L’ARTICHAUT
+endive
+topinambour
+salsifis
+salade
+FAMILLE
+ASTÉRACÉES
+ASTÉRACÉES
+LE TOPINAMBOUR
+endive
+salsifis
+salade
+artichaut
+FAMILLE
+FABACÉES
+FABACÉES
+LE POIS
+fève
+haricot
+lentille
+pois chiche
+FAMILLE
+FABACÉES
+FABACÉES
+LA FÈVE
+pois
+haricot
+lentille
+pois chiche
+FAMILLE
+FABACÉES
+FABACÉES
+LE POIS CHICHE
+fève
+haricot
+lentille
+pois
+FAMILLE
+FABACÉES
+FABACÉES
+LE HARICOT
+fève
+pois
+lentille
+pois chiche
+FAMILLE
+FABACÉES
+FABACÉES
+LA LENTILLE
+pois
+haricot
+fève
+pois chiche
+FAMILLE
+BRASSICACÉES
+BRASSICACÉES
+LE CHOU
+radis
+roquette
+brocoli
+navet
+vert
+de Bruxelles
+rouge
+fleur
+romanesco
+FAMILLE
+BRASSICACÉES
+BRASSICACÉES
+LE RADIS
+chou
+roquette
+brocoli
+navet
+FAMILLE
+BRASSICACÉES
+BRASSICACÉES
+LA ROQUETTE
+radis
+chou
+brocoli
+navet
+FAMILLE
+BRASSICACÉES
+BRASSICACÉES
+LE BROCOLI
+radis
+roquette
+chou
+navet
+FAMILLE
+BRASSICACÉES
+BRASSICACÉES
+LE NAVET
+chou
+roquette
+brocoli
+radis
+CRÉDITS ICONOGRAPHIQUES 
+Cadre nature végétal (pp. 1-18) : © Artnata / Shutterstock.com 
+Poivron jaune personnifié (p. 1) : © Igor Zakowski / Shutterstock.com 
+Patte d’oie (pp. 1, 11, 12) : © Natykach Nataliia / Shutterstock.com 
+Soleil (pp. 1, 3, 4) : © Kwok Design / Shutterstock.com 
+Gousses d’ails (pp. 1, 5, 6) : © Olga_Serova / Shutterstock.com 
+Chou (pp. 1, 17, 18) : © Iryna Rogova / Shutterstock.com 
+Fleurs d’endive (pp. 1, 13, 14) : © annalisa e marina durante / Shutterstock.com 
+Fleur de fenouil (pp. 1, 9, 10): © Shanvood / Shutterstock.com 
+Courge (pp. 1, 7, 8) © Vector Tradition / Shutterstock.com 
+Trèfle à quatre feuilles (pp. 1, 15, 16) : © Blue Flourishes / Shutterstock.com 
+Alphabet en légumes (p. 2) : © Elena Skripchenko / Shutterstock.com 
+Carotte, radis et poireau personnifiés (p. 2) : © Igor Zakowski / Shutterstock.com 
+Salade, tomate, oignon, maïs, asperge, aubergine, poivron rouge, patate, courgette et ail personnifiés (p. 2) : © Igor 
+Zakowski / Shutterstock.com 
+Tomate, poivron jaune, aubergine, piment (pp. 3-4) : © Ekaterina Mikheeva / Shutterstock.com 
+Pied de tomate (p. 3) : © Hennadii H / Shutterstock.com 
+Pomme de terre (pp. 3-4) : © Anastasia Nio / Shutterstock.com 
+Pied de pomme de terre (p. 3) : © GoodStudio / Shutterstock.com 
+Plant de poivron (p. 3), plant d’aubergine (p. 4) : © BlueRingMedia / Shutterstock.com 
+Pied de piment (p. 4) : © Elyaka / Shutterstock.com 
+Poireau (pp. 5-6) : © darina.ill / Shutterstock.com 
+Botte d’asperges (pp. 5-6) : © Evgenia_art_art / Shutterstock.com 
+Échalote (pp. 5-6) : © Katrinaku / Shutterstock.com 
+Oignon (pp. 5-6), oignon coupé (p. 6) : © Kaidash / Shutterstock.com 
+Asperges vertes et blanches (p. 5) : © KaterinaTschertkova / Shutterstock.com 
+Pied d’oignon (p. 6) : © sciencepics / Shutterstock.com 
+Pied d’échalotte (p. 6) : © svemar / Shutterstock.com 
+Courge (pp. 7-8) : © natnatnat / Shutterstock.com 
+Pied de courge (p. 7) : © sbellott / Shutterstock.com 
+Pâtisson (p. 7) : © Vector Tradition / Shutterstock.com 
+Concombre (pp. 7-8) : © Evgenia_art_art / Shutterstock.com 
+Melon (pp. 7-8) : © Sonya illustration / Shutterstock.com 
+Cornichon (pp. 7-8) : © Navalnyi / Shutterstock.com 
+Courgette (pp. 7-8) : © nld / Shutterstock.com 
+Pied de courgette (p 7), plant de concombre (p. 8) : © Kazakova Maryia / Shutterstock.com 
+Cornichon (p. 7) : © Ekaterina Mikheeva / Shutterstock.com 
+Plant de cornichon (p. 7) : © 01elena10 / Shutterstock.com 
+Plant de melon (p. 8) : © sbellott / Shutterstock.com 
+Carotte (pp. 9-10) : © Ekaterina Mikheeva / Shutterstock.com 
+Panais (pp. 9-10) : © Teguh Mujiono / Shutterstock.com 
+Céleri (pp. 9-10) : © KaterinaTschertkova / Shutterstock.com 
+Persil (pp. 9-10) : © Volodymyr Dvorskyi / Shutterstock.com 
+Fenouil (pp. 9-10) : © Shanvood / Shutterstock.com 
+Chénopode (pp. 11-12) : Wikipedia.org / Domaine public 
+Arroche (pp. 11-12) : Wikipedia.org / Domaine public 
+Blette (pp. 11-12) : © KaterinaTschertkova / Shutterstock.com 
+Betterave (pp. 11-12) : © nld / Shutterstock.com 
+Épinard (pp. 11-12) : © Ann Merrow / Shutterstock.com 
+Laitue romaine (pp. 13-14) : © nld / Shutterstock.com 
+Endives (pp. 13-14) : © nld / Shutterstock.com 
+Topinambour (pp. 13-14) © Alecs Chu / Shutterstock.com 
+Salsifis (pp. 13-14) : © nld / Shutterstock.com 
+Artichauts (pp. 13-14) : © KaterinaTschertkova / Shutterstock.com 
+Fleur de salsifis (p. 13) : © Dneprstock / Shutterstock.com 
+Fleur et racine d’endive (p. 13) : © annalisa e marina durante / Shutterstock.com 
+Fleur d’artichaut (p. 14) : © CarinhaScobeleva / Shutterstock.com 
+Fleur de topinambour (p. 14) : © Anastasia Lembrik / Shutterstock.com 
+Plant et graines de petits pois (p. 15) : © annalisa e marina durante / Shutterstock.com 
+Haricots verts (pp. 15, 16), plant de haricot, graines de haricots noires (p. 16) : Wikipedia.org / Domaine public 
+Fèves, pois chiches (pp. 15-16), graines de haricots blanches (p. 16) : © Pogaryts’kyy / Shutterstock.com 
+Lentilles (pp. 15-16) : © Tatiana Liubimova / Shutterstock.com 
+Plant de fève (p. 15) : Wikipedia.org / Domaine public 
+Petits pois (pp. 15-16) : © Ekaterina Mikheeva / Shutterstock.com 
+Plant de pois chiche, pois chiches (p. 15) : © annalisa e marina durante / Shutterstock.com 
+Plant et graines de lentilles (p. 16) : Wikipedia.org / Domaine public 
+Chou rouge (p. 17) : © Vector Tradition / Shutterstock.com 
+Choux de Bruxelles, chou Romanesco (p. 17) : © Ann Merrow / Shutterstock.com 
+Chou-fleur (p. 17) : © cosmicanna / Shutterstock.com 
+Radis (pp. 17-18) : © Ekaterina Mikheeva / Shutterstock.com 
+Roquette (pp. 17-18) : © Ustyna Shevchuk / Shutterstock.com 
+Brocoli (pp. 17-18) : : © Vector Tradition / Shutterstock.com 
+Navet (pp. 17-18) : © Natalia Hubbert / Shutterstock.com 
+Radis noir (p. 17) : © nld / Shutterstock.com 
+Feuille de roquette (p. 17) : © Ustyna Shevchuk / Shutterstock.com 
+Navet jaune (p. 18) : © nld / Shutterstock.com 
+Navet blanc (p. 18) : © Daria Ustiugova / Shutterstock.com
+===== FIN DE LA FICHE =====

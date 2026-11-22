@@ -1,0 +1,10 @@
+ID: 241
+NOM: Identification de conifère en binôme
+FICHIER: C:\Users\moina\Dropbox\Animation\Activités v2\Identification de conifère en binôme\_DESC_Identification de conifère en binôme.pdf (5 page(s), 0 caractères extraits)
+SCAN_A_LIRE_VISUELLEMENT: OUI
+DESCRIPTION_BASE (tronquée, à ne pas utiliser pour classer): Cette activité en binôme propose aux enfants d'identifier différentes espèces de conifères (résineux) en utilisant une clé de détermination. Un enfant, les yeux bandés, décrit un échantillon de rameau ou de cône par le toucher et l'odorat, tandis que son partenaire utilise la clé pour poser des ques
+ANCIEN (comparaison seulement): lieu=Extérieur ; mois=1,2,3,4,5,6,7,8,9,10,11,12 ; cycles=C2,C3
+AUTRES FICHIERS DU DOSSIER: 
+===== TEXTE INTÉGRAL DE LA FICHE =====
+
+===== FIN DE LA FICHE =====

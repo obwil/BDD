@@ -1,0 +1,616 @@
+ID: 1501
+NOM: Comprendre la succession écologique par l'observation
+FICHIER: C:\Users\moina\Dropbox\Animation\Activités v2\Comprendre la succession écologique par l'observation\_DESC_Comprendre la succession écologique par l'observation.pdf (5 page(s), 23415 caractères extraits)
+SCAN_A_LIRE_VISUELLEMENT: non
+DESCRIPTION_BASE (tronquée, à ne pas utiliser pour classer): Trois parties complémentaires sur la succession écologique : lecture d'une histoire illustrant la reconquête d'une forêt brûlée sur plusieurs générations, sortie terrain pour identifier différents stades de succession dans un milieu naturel et les cartographier, et observation longue durée de trois 
+ANCIEN (comparaison seulement): lieu=None ; mois=1,2,3,4,5,6,7,8,9,10,11,12 ; cycles=C2,C3
+AUTRES FICHIERS DU DOSSIER: 
+===== TEXTE INTÉGRAL DE LA FICHE =====
+Levels 
+Part A: Grades 3-6
+Parts B and C: Grades 4-8 
+Subjects
+Science, Math, Language Arts, 
+Visual Arts
+Concepts
+n While every organism 
+goes through a lifecycle of 
+growth, maturity, decline, 
+and death, its role in the eco-
+system also changes. (5.3)
+n Ecosystems change over 
+time through patterns of 
+growth and succession. They 
+are also affected by other 
+phenomena such as disease, 
+insects, fire, weather, and 
+human intervention. (5.4)
+Skills
+Observing, Classifying and 
+Categorizing, Identifying 
+Attributes and Components, 
+Identifying Relationships and 
+Patterns, Analyzing, Evaluating
+Nonlinguistic Representations, 
+Oral/Reading/Writing Skills, 
+Paired/Cooperative Learning, 
+Higher Order Thinking
+Technology Connections 
+Digital/Video Cameras, 
+Presentation Software
+Materials
+Paper, crayons, pencils, rope, 
+clippers, stakes, ham­mers, 
+string, felt, felt board, trans-
+parencies, transparency mark-
+ers, copies of student pages
+Time Considerations
+Preparation: 30 minutes
+Activity: Part A: 50 minutes 
+Part B: Two 50-minute periods
+Part C: An hour once a month
+Related Activities
+Environmental Exchange Box, 
+The Forest of S.T. Shrew, Planet 
+Diversity, The Fallen Log, Adopt 
+a Tree, Every Tree for Itself
+BACKGROUND
+A noted French author once said, “The 
+only thing constant in life is change.” At 
+the time, he most likely wasn’t think-
+ing of plant communities; however, this 
+simple quote holds true for forests and 
+fields alike. Just as our daily lives are full 
+of unexpected interruptions that may 
+change the course of our activities, ecosy-
+tems have their own set of disturbances 
+that create changes in the structural 
+development and composition of plant 
+communities.
+The scientific word for this change in com-
+munity composition over time is succes­
+sion. The type of disturbance that sets suc-
+cession in motion determines whether it is 
+considered primary or secondary. Primary 
+succession can be thought of as start-
+ing with a blank canvas—it occurs when 
+plants, animals and other organisms colo-
+nize an area where soil and plant life did 
+not previously exist—such as when a gla-
+cier melts and exposes bare rock or when 
+a lava flow cools after a volcanic explosion. 
+The initial organisms (called pioneers) that 
+inhabit the site must be able to grow in 
+very harsh conditions. Non-vascular plants, 
+such as mosses and lichens, are often the 
+first to grow on these sites as they do not 
+have a root structure that needs to be 
+anchored in soil in order to uptake food 
+and water. Gradually, often over hundreds 
+or thousands of years, soil builds up on 
+the site, and seeds that have blown in or 
+dispersed to the area from surrounding 
+vegetated areas begin to establish them-
+selves. These initial species are herbaceous 
+(or non-woody) and are often sun-loving, 
+fast growers, such as annual plants that 
+complete their life cycle and set seed in 
+one year. They are able to more effectively 
+compete for available resources at the site, 
+such as light, water, and nutrients than 
+woody species. Eventually, though, these 
+plants may alter the habitat to a point 
+where the conditions change (such as an 
+increase in shade due to dense growth) or 
+slower-growing species may outcompete 
+them, leading to a shift in the vegetation 
+to one gradually dominated by woody spe-
+cies. The structure of the community also 
+becomes more stratified as certain trees 
+will dominate the overstory, or canopy. 
+Depending on site conditions, shade-
+tolerant trees may form an understory 
+underneath the canopy, and a shrub and 
+herbaceous ground layer may also develop. 
+While it may seem like the forest ecosys-
+tem is the endpoint of succession, in real-
+ity, change persists in the form of minor 
+disturbances, such as a tree falling and 
+opening up a gap in the forest canopy, 
+or major disturbances, such as wildfire 
+Activity
+ 80
+Nothing Succeeds Like Succession
+Succession is a natural pattern of change that takes place over time in a forest or other 
+ecosystem. In this activity, students will read a story about succession, and investigate 
+the connection between plants, animals, and successional stages in a local ecosystem.
+OBJECTIVES
+n Students will explore basic rela­tionships 
+between species diversity and ecosystem 
+changes.
+n Students will identify successional stages in 
+ecosystems based on plant and animal species.
+n Students will draw conclusions about the pro-
+cess of succession based on study test plots in 
+different stages of succession.
+ASSESSMENT OPPORTUNITIES
+n For Part B, assess students’ ability to take notes 
+and create a map by looking for accurate and 
+detailed descriptions (both written and visual) 
+of topography, nonliving things, plants, and 
+animals. To assess their understanding of the 
+concepts, look for accurate placement of identi-
+fied features and successional stages on the 
+map. 
+n At the end of the designated observation time 
+in Part C, ask students to write a summary 
+report of what happened at all three sites and 
+what stages of succession they observed. Look 
+for descriptions of the lifecycles and stages of 
+plant growth, dis­turbance factors, and evidence 
+of animal life.
+345
+Nothing Succeeds Like Succession
+© Sustainable Forestry Initiative Inc.
+Differentiated Instruction
+or hurricanes that can affect hundreds 
+of forest acres. Succession occurring 
+where soil and vegetation previously 
+existed is referred to as secondary suc­
+cession. As soil formation has already 
+occurred, there are pre-existing seeds 
+and seedlings on-site that may serve 
+as sources for plant growth. In smaller 
+scale disturbances, trees that may have 
+been growing beneath the tree canopy 
+may be “released” and grow in the gap. 
+The type of disturbance, timing, inten-
+sity, and existing vegetation will affect 
+the conditions at the site, and conse-
+quently, what species will successfully 
+compete and grow in the disturbed 
+area. Disturbances affect the variety 
+and age of plant species that may be 
+found in a forest stand. 
+As plant communities change over 
+time, the habitat and food available to 
+wildlife species changes as well. The 
+ability of different wildlife species to 
+successfully optimize available resourc-
+es will determine the diversity and 
+abundance of those species and will be 
+different as ecosystem changes occur 
+with respect to structure and composi-
+tion. Weedy sites may attract a large 
+number of birds due to the abundance 
+of seeds and berries, while sites with 
+woody vegetation and standing dead 
+wood (snags) may provide more shelter 
+and protection for nesting. 
+On a small-scale, you likely see the 
+effects of disturbance on landscapes 
+everyday, in plowed agriculture fields 
+or mowed parks and lawns that are 
+managed to stay in a particular stage 
+of vegetative growth. However, on a 
+larger-scale, the timeframe in which 
+succession occurs may make it hard to 
+believe that the landscapes that we are 
+familiar with today were ever differ-
+ent. For example, in the eastern United 
+States, most of the trees were once cut 
+down for tim­ber and cleared for agri-
+culture. When the fields were left to 
+fallow, native plants slowly began to 
+recolonize the old fields. And if we look 
+back much further in time, which sci-
+entists are able to do through studying 
+seed banks, great shifts in forest com-
+position have been observed as a result 
+of glaciation, climate change, and 
+continental drift. From studying small 
+to large scale disturbances of the past 
+and present, we can see that succession 
+truly is an ongoing or cyclical process 
+occurring within every ecosystem.
+GETTING READY
+For Part B, identify a nearby area that 
+exhibits several stages of succession or 
+plan this activity to correspond with 
+a field trip to a natural area. If a field 
+trip or walk is not possible, use the 
+pictures of various stages of succession 
+provided on the second student page, 
+cut pictures from magazines, or obtain 
+pictures from land-use agencies (e.g., 
+forestry, soil conservation, parks). Make 
+copies of the student pages.
+For Part C, get permission to set aside 
+three 10.75 sq ft (1 sq m) study areas on 
+the school grounds or at a site nearby. 
+The first area should be a non-black-
+topped area that has been trampled. 
+The second area should be a patch of 
+lawn that is untrampled and is regularly 
+mowed and watered. The third area 
+should also be a lawn or grassy area that 
+you will fence off and leave untouched 
+(no mowing, water­ing, or fertilizing).
+Note: You will need to coordinate with 
+your school’s maintenance staff to 
+leave this third area undisturbed.
+DOING THE ACTIVITY
+PART A—In the Classroom
+1. Ask students to name ways that a 
+forest might change over time. 
+2. Read aloud to students (or 
+have them read) the story on the 
+first student page. Stop after each 
+part of the story and have students 
+draw a picture of this stage and 
+record descriptive words in a journal. 
+After reading, discuss the changes 
+shown in their drawings. (Forest 
+burned and slowly grew back; people 
+grew up, got old, died, had children 
+and grand­children…)
+3. Hand out copies of the succession 
+sequence on the second student page 
+to let students see how succession typi-
+cally proceeds in a forested area. Point 
+out how each successional stage has 
+its characteristic plants and animals. 
+Emphasize that even when a forest may 
+have appeared to reach an “endpoint”, 
+small or large-scale disturbances can 
+still occur, creating a variety of plant 
+communities and habitat types within 
+different forest stands.
+4. Divide your group into teams. Using 
+transparent overlays and colored mark­
+ers, each team will create a sequence of 
+pictures to show succession.
+n The base drawing on a piece of 81/2” 
+x 11” (21.6 cm x 28 cm) white paper 
+should show a disturbed area (e.g., 
+burned by fire or bulldozed).
+n Overlay drawings on 8” x 11” (20.3 cm 
+x 28 cm) transparencies should show 
+successive phases of growth.
+n For example, the base picture could 
+show blackened ground with stumps 
+of trees (perhaps with an animal 
+passing through).
+n Transparency 1 could display grass, 
+flowers (seeds borne by wind or ani­
+mal), and small animals returning.
+n Transparency 2 could add small bush-
+es, shrubs, and more animals.
+n Transparency 3 could add young, 
+small trees with characteristic ani-
+mals.
+n Transparency 4 could add full-grown, 
+mature trees with character­istic ani-
+mals. Have each team tape or staple 
+the overlays to the base picture.
+n Transparency 5 could be a small or 
+large-scale disturbance that alters 
+the re-growth.
+5. When finished, the teams can dem-
+onstrate their work to the group and 
+describe what is happening in each 
+successive scene.
+Suggest that students can write 
+a short story or interactive play 
+to tell the “History of the Forest” 
+through its succession.
+Project Learning Tree • PreK–8 Activity Guide
+© Sustainable Forestry Initiative Inc.
+346
+347
+Nothing Succeeds Like Succession
+© Sustainable Forestry Initiative Inc.
+READING CONNECTIONS
+Baker, Jeannie. Where the Forest Meets the Sea. 
+Greenwillow Books. 1988. On a camping trip 
+in an Australian rain forest with his father, 
+a young boy thinks about the history of 
+the plant and animal life around him and 
+wonders about their future. Grades K-3. 
+ISBN: 0688063632.
+Foster, David R. and John F. O’Keefe. New England 
+Forests Through Time: Insights from the 
+Harvard Forest Dioramas. Harvard University 
+Press. 2000. The historical and environmental 
+lessons of New England’s landscape are 
+told through the world-renowned dioramas 
+in Harvard’s Fisher Museum. This first 
+book based on the dioramas conveys the 
+phenomenal history of the land, the beauty 
+of the models, and new insights into nature. 
+Grades 6+. ISBN: 0674003446.
+Jaspersohn, William. How the Forest Grew. 
+Greenwillow Books. 1980. Describes the 
+gradual transformation of a farm into a 
+dense forest. Grades K-3. ISBN: 068811508X.
+Lauber, Patricia. Volcano: The Eruption and 
+Healing of Mount St. Helens. Bradbury Press. 
+1986. Discusses the eruption and healing 
+of Mount St. Helens. Grades 3-7. ISBN: 
+0689716796.
+Lerner, Carol. Seasons of the Tallgrass Prairie. 
+William Morrow & Co Library. 1980. The 
+book describes the plant life of the tallgrass 
+prairie, season by season, and the role of 
+wildfire in its ecology. Grades 1-4. ISBN: 
+068832245X.
+Patent, Dorothy Hinshaw. Yellowstone Fires: 
+Flames, and Rebirth. Holiday. 1990. Describes 
+the massive forest fires that burned almost 
+one million acres of Yellowstone National 
+Park in 1988 and the effects, both positive 
+and negative, on the ecology of the forest 
+there. Grades 3-7. ISBN: 0823408078.
+Pringle, Laurence. Fire in the Forest. Simon 
+and Schuster. 1995. Depicts, in text and 
+illustrations, the stages of fire and regrowth 
+in a Western lodgepole pine forest over a 
+period of three hundred years. Also discusses 
+the fire cycle and the role of fire in forest 
+ecology. Grades 2-6. ISBN: 068980394X.
+PART B—In the Field
+1. Take your students on a field trip 
+through an area that has several 
+types of vegetative communities (for 
+example, an urban park with wooded 
+areas). Have them try to find areas 
+where plant communities appear 
+to be changing in composition. Tell 
+them not to worry about plant or 
+tree names, only types (i.e., grasses, 
+non­woody herbaceous plants, woody 
+shrubs, trees). Have them look for ani­
+mals and signs or sounds of animals. 
+They should also look for evidence 
+of disturbance (such as erosion, tire 
+tracks, fire, and construction) that 
+might have altered the natural succes-
+sion. They can try and look for the fol-
+lowing compositions (Note: not all of 
+these may be present at your site or in 
+discrete locations):
+n Grasses and nonwoody plants only
+n Grasses and woody and nonwoody 
+plants
+n Grasses and shrubs, with young tree 
+saplings (stem < 1/2” [1.3 cm])
+n Ground vegetation and young trees 
+(stem 1/2” to 2” [1.3 cm to 5 cm])
+n Mature trees (stem > 2” [5 cm] can 
+still be under canopy)
+2. Call the group together and define 
+the stages of succession evident at 
+your site. Discuss disturbances that 
+could change the vegetation you cur-
+rently see at the site, including disease, 
+insects, fire, wind, lightning, pollution, 
+and drought.
+3. Divide the groups into teams 
+of three students. Have students 
+draw a general map of the study 
+area, including major landmarks 
+(such as major trees, trail junctions, 
+parking lots, benches, creeks, etc.), 
+and then identify and draw areas on 
+the map that fall into the different 
+categories of succession identified in 
+the preceding step.
+PART C—In Your Backyard
+1. Ask students what changes they 
+might see over time if they were to 
+make careful observations of the 
+school’s lawn area. Discuss changes 
+that may or may not occur if the lawn 
+continued to be mowed, as well as if 
+the mowing stopped.
+2. Show the class the three study areas 
+you have designated (see Getting 
+Ready), and have students describe the 
+similarities and differences between 
+the areas and how they might continue 
+to change over time. 
+3. For an extended period of time 
+(e.g., the school year), ask students to 
+make written journal observations, 
+drawings, or photographs of these three 
+areas on a regular basis (about once a 
+week). The camera position should be 
+marked on the ground, so the same posi-
+tion can be used for each photo. This pic-
+torial record should be displayed in the 
+classroom, or students can use presenta-
+tion software to create a slide show. 
+Photos can show the following:
+n Types of plants (record changes)
+n Plant growth rate (measure in cen­
+timeters and graph each week)
+n Changes in plant density (number of 
+stems per square meter)
+n Changes in species composition (Do 
+some plants gradually become more 
+abundant and others less abundant?)
+n New plant species
+n Evidence of animal or human life
+4. After each observation period, ask the 
+students to make a general state­ment 
+about apparent succession and similari-
+ties and differences in species diversity 
+in all three sites. Create a wall chart to 
+graph observations and measurements.
+Enrichment— 
+Say It on Felt 
+Assign teams for each of the successional 
+areas studied in the activity. Have teams 
+use different col­ors of felt to cut out the 
+shapes of plants and animals that are 
+character­istic of the plant community 
+they examined. Have each team write 
+a few sentences to describe it. Create 
+a large felt board, in which the bottom 
+third is brown (for soil) and the top two-
+thirds are blue (for sky). Have groups 
+come up and place their plants and 
+animals in appropriate places on the felt 
+board and tell their stories (felt naturally 
+sticks to felt). Your class can re-create the 
+story of succession. Be sure to include 
+the idea of minor and major disturbanc-
+es affecting their created ecosystem.
+Student Page
+Tree Tops Valley
+Once upon a time, a boy and a girl lived with their parents at the 
+edge of a beautiful green valley in the Pacific Northwest. Their 
+names were Sara and John.
+The valley was filled with a vast evergreen forest. Its trees tow-
+ered over the log cabin where John and Sara lived. Sara and John 
+loved the forest. Every day they went exploring. They paddled in 
+the forest’s cool streams and made trails under the giant conifers.
+They also liked to have picnics at the top of a hill near their home. 
+Up there, they could look down on the tops of the valley’s huge 
+trees.
+One day when they were up on the hill, they decided to give the 
+valley a name. They called it Tree Tops Valley.
+Then in the middle of a hot summer day, everything changed. A 
+lightning storm started a fire in the forest. Luckily, the wind blew 
+the flames away from Sara and John’s home. But when the fire 
+went out, they saw it had burned their Tree Tops Valley. All the 
+tall trees were burned. The tender little seedlings that had grown 
+on the forest floor were gone. All that was left was the burned 
+remains of trees.
+They both wanted to cry. Sara said, “I just can’t look at it. Our 
+beautiful forest is gone forever. I never want to sit on our hill 
+again.” After the fire, the family moved away to a settlement 
+where other families lived. There were children there, and Sara 
+and John made new friends.
+Then five years after the fire, their father said, “Why don’t we visit 
+the valley? It would be good to see it again.”
+Sara and John didn’t want to go. They remembered how the val-
+ley had looked after the fire. But they agreed, and one day, the 
+family saddled their horses and rode up to the valley.
+What a surprise! Things had happened since the fire. Wind had 
+blown seeds into the valley. Birds had dropped them from the air. 
+The seeds had sprouted. Now, instead of bare, burned ground, 
+there were mosses, weeds, grasses, and ferns growing every-
+where. The children rode back home feeling much better about 
+Tree Tops Valley.
+The years went by. Before they knew it, Sara and John had grown 
+up. The settlement where they lived was much bigger now. John 
+become a teacher and taught at the one room school that the 
+settlers had built.
+Sara decided to be a prospector. She had heard stories about 
+people who were finding gold farther north. So Sara bought 
+supplies and one day was ready to leave. She promised John she 
+would write him.
+John didn’t hear from Sara for many months. Then, finally, 
+a letter arrived. In the letter, Sara wrote, “On my way north, 
+I passed through Tree Tops Valley. You would be amazed at 
+how the val-
+ley looks now! 
+Our old cabin is 
+still there, but 
+everything else 
+has changed. 
+The whole valley 
+is full of berry 
+bushes. I had a 
+feast!”
+The letter gave 
+John an idea. He 
+thought, “When 
+I have children of 
+my own, I’ll take 
+them berry pick-
+ing in the valley. That would be fun!”
+Soon after that, John got married. When his oldest son was 10 
+years old, he remembered his idea. He took his family to the val-
+ley to pick berries. His children loved the valley. But there were 
+not berries to pick. Most of the bushes were gone.
+Instead, the valley was filling with deciduous trees. John wrote to 
+Sara about them. He wrote, “There are lots of leafy green trees in 
+the valley. And I saw some conifer seedlings. The leafy trees have 
+shaded the berry bushes and choked them out. I don’t know what 
+the trees are called, but they have made the valley all green again.”
+Many years passed. John’s children grew up and had families of 
+their own. One summer, when John was 75 year old, he received a 
+letter from Sara. (See box above).
+The years went by. It was now 100 years since the fire had swept 
+through Tree Tops Valley.
+One day, John’s granddaughter, Jennifer, was looking at some old 
+family letters. She found the letter Sara had written to John after 
+her last visit to Tree Tops Valley.
+“Look at this,” Jennifer said to her husband. “It’s a letter that 
+belonged to my grandfather, John. His sister wrote it to him. It’s 
+all about a place called Tree Tops Valley. I wonder if we could find 
+the valley. Why don’t we try?”
+And that’s what they did. Jennifer and her husband found the 
+valley. They even found the hill where Sara and John had taken 
+their picnics.
+From the hill they could see tall conifers filling the whole valley. 
+They climbed down and explored and enjoyed the shade of the 
+tall trees. While the trees were tall and mighty, Jennifer and her 
+husband had evidence from the past that the forest would not 
+always be the same. They wondered if someday, they too might 
+witness the changes in Tree Tops Valley that Sara and Jon talked 
+of in their letters. 
+Dear John,
+Remember how we loved Tree Tops 
+Valley when we were young? Last 
+month I decided to visit it again, 
+before I got too old to make the trip. 
+It was a long ride, but I made it! You 
+would be happy to see our valley now. 
+It’s beautiful! 
+Remember that leafy green tree you 
+saw on your last trip there? Well, most 
+of them are gone. Now the valley is full 
+of young coniferous trees. Who knows? 
+Maybe our grandchildren will see the 
+valley looking the way we once saw it.
+Love,
+ Activity 80 • Nothing Succeeds Like Succession
+348
+Project Learning Tree • PreK–8 Activity Guide
+© Sustainable Forestry Initiative Inc.
+Story adapted with permission from Butts, Patricia. Tree Tops Valley. ForesTree Explorations. Surrey, British Columbia, Canada: British Columbia 
+Forestry Association.
+Student Page
+Picture of Succession
+annual 
+plants
+perennial 
+plants and 
+grasses
+shrubs
+young pine forest
+mature oak forest
+canopy
+lower canopy 
+trees
+tall shrub 
+understory
+349
+ Activity 80 • Nothing Succeeds Like Succession
+Project Learning Tree • PreK–8 Activity Guide
+© Sustainable Forestry Initiative Inc.
+What would happen to the mature oak forest if a wildfire 
+occurred? Would you expect to see a change in the plants that 
+were growing in the forest ecosystem? As this diagram shows, 
+plant communities change over time. No matter what the for-
+est type, though, it’s important to remember that succession 
+is ongoing and cyclical in nature. Changes will still occur after 
+the mature oak stage shown in the drawing. Disturbances, 
+both major (such as hurricanes, wildfires, or prescribed fires) 
+and minor (such as several trees dying due to disease or being 
+thinned by a silviculturist) will bring different results to the 
+landscape. Remember, all ecosystems change over time.
+===== FIN DE LA FICHE =====

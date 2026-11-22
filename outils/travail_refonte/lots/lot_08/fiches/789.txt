@@ -1,0 +1,42 @@
+ID: 789
+NOM: Jeu des 7 familles - la vie du sol
+FICHIER: C:\Users\moina\Dropbox\Animation\Activités v2\Jeu des 7 familles - la vie du sol\_DESC_Jeu_vie_cachee_regle_jeu_HD.pdf (1 page(s), 1074 caractères extraits)
+SCAN_A_LIRE_VISUELLEMENT: non
+DESCRIPTION_BASE (tronquée, à ne pas utiliser pour classer): Cette activité est une adaptation du jeu des 7 familles, axée sur la vie du sol. Les joueurs doivent regrouper des familles de cartes représentant différentes catégories d'organismes du sol (microfaune, macrofaune, etc.) ou des éléments liés à cet environnement. Le but est de collecter le plus grand
+ANCIEN (comparaison seulement): lieu=Intérieur/Extérieur ; mois=1,2,3,4,5,6,7,8,9,10,11,12 ; cycles=C2,C3
+AUTRES FICHIERS DU DOSSIER: Jeu_vie_cachee_famille_macrofaune_HD.pdf; Jeu_vie_cachee_famille_megafaune_HD.pdf; Jeu_vie_cachee_famille_mesofaune_HD.pdf; Jeu_vie_cachee_famille_microfaune_HD.pdf; Jeu_vie_cachee_famille_scientifique_HD.pdf; Jeu_vie_cachee_famille_sol_HD.pdf; Jeu_vie_cachee_famille_vegetal_HD.pdf; Jeu_vie_cachee_livret_HD.pdf; jeu-7-familles-sols.zip
+===== TEXTE INTÉGRAL DE LA FICHE =====
+© A.Bispo
+Lavie
+7
+cachée
+des
+sols
+MicroFaune
+MésoFaune
+MacroFaune
+Mégafaune
+Sol
+Végétal
+Scientifique
+familles
+RÈGLE DU JEU
+Le but du jeu est de regrouper le plus grand nombre de
+familles possible.
+Un des joueurs bat les cartes et en distribue 7 à chaque
+joueur. Le reste constitue la pioche. Le voisin à gauche
+du donneur parle le premier. Il demande à un joueur de
+son choix s’il a une carte d'une famille dont il a déjà
+une carte et qu’il cherche à compléter. Par exemple il
+dit « Dans la famille Macrofaune, je voudrais le ver de
+terre ». Les 6 noms composant la famille sont inscrits en
+haut de chacune des cartes. Si cet autre joueur possède
+la carte, il doit lui donner. Si le demandeur obtient
+la carte qu'il voulait, il peut rejouer une autre fois. S'il
+n'obtient pas la carte demandée, il prend une carte dans
+la pioche. Si la carte piochée est la carte demandée, il dit
+« bonne pioche » et rejoue, sinon c'est au tour du joueur
+suivant. Dès qu’un joueur réunit une famille, il la pose
+devant lui et rejoue. Le gagnant est le joueur qui
+obtient le plus de familles.
+===== FIN DE LA FICHE =====

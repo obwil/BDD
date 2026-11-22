@@ -1,0 +1,33 @@
+ID: 1234
+NOM: jeu pour replacer les animaux dans leur milieu
+FICHIER: C:\Users\moina\Dropbox\Animation\Activités v2\jeu pour replacer les animaux dans leur milieu\_DESC_jeu pour replacer les animaux dans leur milieu.txt (1 page(s), 3238 caractères extraits)
+SCAN_A_LIRE_VISUELLEMENT: non
+DESCRIPTION_BASE (tronquée, à ne pas utiliser pour classer): Jeu de tri logique avec des jetons représentant des animaux ou éléments naturels répartis dans des « enclos » (colonnes). Les participants doivent trier les animaux dans les bons milieux en ne pouvant déplacer que l’élément du dessus, comme un jeu de Hanoï naturalisé.
+ANCIEN (comparaison seulement): lieu=Intérieur/Extérieur ; mois=1,2,3,4,5,6,7,8,9,10,11,12 ; cycles=C1,C2,C3
+AUTRES FICHIERS DU DOSSIER: jeu pour replacer les animaux dans leur milieu.mp4
+===== TEXTE INTÉGRAL DE LA FICHE =====
+Voici la description de l'activité pédagogique :
+**Description synthétique de l'activité**
+Cette activité ludique consiste en un jeu de tri et de déplacement d'éléments symbolisant des animaux ou des objets naturels. Les participants doivent séparer ces éléments en les plaçant dans des zones désignées, en respectant certaines contraintes de mouvement. Elle sollicite l'observation, la planification logique et la capacité à résoudre un problème pas à pas.
+**Déroulement étape par étape**
+1. **Préparation du support :** Dessinez sur une grande feuille de papier ou un support rigide (carton, tissu au sol) plusieurs "enclos" ou "milieux" sous forme de contenants verticaux (tubes, colonnes).
+2. **Préparation des éléments :** Créez des jetons distincts, par exemple des silhouettes d'animaux (comme des moutons et des loups) ou des éléments naturels (feuilles de différentes espèces, cailloux lisses et rugueux). Assurez-vous d'avoir au moins deux catégories d'éléments.
+3. **Mise en place initiale :** Placez un mélange des différents types d'éléments dans certains enclos, de manière à ce qu'ils soient imbriqués. Laissez au moins un enclos vide au début.
+4. **Explication des règles :** Présentez l'objectif : trier tous les éléments d'une catégorie dans un enclos, et tous ceux d'une autre catégorie dans un autre enclos. La règle de déplacement principale est que l'on ne peut prendre que l'élément situé tout en haut d'un enclos et le déplacer vers un autre enclos.
+5. **Déroulement du jeu :** Les participants, individuellement ou en équipe, déplacent les éléments un par un en suivant les règles, cherchant la séquence de mouvements qui permettra de trier correctement tous les éléments.
+6. **Fin de l'activité :** Le jeu se termine lorsque tous les éléments sont triés et placés dans leurs enclos respectifs.
+**Matériel nécessaire**
+* Une grande feuille de papier, un tableau, un carton ou une surface plane (sol)
+* Des feutres, craies ou bâtons pour dessiner les "enclos"
+* Des jetons représentant des animaux (découpés, dessinés, ou imprimés et plastifiés) ou des objets naturels distincts (feuilles, cailloux, petites branches, coquillages) en quantité suffisante pour remplir les enclos.
+**Lieu conseillé**
+* Peut se pratiquer en intérieur comme en extérieur.
+**Durée estimée**
+* 15 à 30 minutes par partie, en fonction du nombre d'éléments et de la complexité du tri.
+**Prolongements ou variantes**
+* **Thèmes variés :** Utilisez d'autres paires d'animaux (proie/prédateur, animaux aquatiques/terrestres), ou des catégories d'éléments naturels (ex: graines et fruits, fleurs et feuilles).
+* **Complexification :** Augmentez le nombre de catégories d'éléments à trier, le nombre d'enclos, ou le nombre d'éléments par catégorie.
+* **Contraintes supplémentaires :** Introduisez des règles de mouvement plus strictes, par exemple ne pas pouvoir placer un type d'animal sur un autre type dans le même enclos s'ils sont incompatibles.
+* **Jeu coopératif :** Les participants travaillent ensemble pour trouver la solution, encourageant la communication et la résolution de problèmes en groupe.
+* **Création du matériel :** Les participants peuvent dessiner, découper ou collecter les éléments à trier, renforçant leur engagement.
+===== FIN DE LA FICHE =====

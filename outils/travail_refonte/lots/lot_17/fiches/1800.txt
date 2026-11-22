@@ -1,0 +1,18 @@
+ID: 1800
+NOM: jeu du parachute gonfler le champignon en avançant
+FICHIER: C:\Users\moina\Dropbox\Animation\Activités v2\jeu du parachute gonfler le champignon en avançant\_DESC_jeu du parachute gonfler le champignon en avançant.txt (1 page(s), 580 caractères extraits)
+SCAN_A_LIRE_VISUELLEMENT: non
+DESCRIPTION_BASE (tronquée, à ne pas utiliser pour classer): Jeu collectif avec parachute où les participants le gonflent en levant les bras et avancent progressivement vers le centre en pas espacés. À chaque cycle, le nombre de pas augmente jusqu'à ce que tous les joueurs se rejoignent au centre du parachute.
+ANCIEN (comparaison seulement): lieu=Extérieur ; mois=1,2,3,4,5,6,7,8,9,10,11,12 ; cycles=C1,C2,C3
+AUTRES FICHIERS DU DOSSIER: 
+===== TEXTE INTÉGRAL DE LA FICHE =====
+NOM : Le champignon (parachute)
+CATÉGORIE : Jeux avec le parachute
+ÂGE : Dès 3 ans
+LIEU : Extérieur (ou grande salle)
+PARTICIPANTS : 20 à 30
+MATÉRIEL : Parachute
+DÉROULEMENT :
+Tous les joueurs tiennent le parachute par le bord au ras du sol. Lorsque quelqu'un crie « Champignon », tout le monde soulève les bras en l'air pour faire gonfler le parachute en avançant d'un pas vers le centre.
+On revient en position initiale et on recommence en faisant deux pas en avant. On continue jusqu'à ce que tous les participants se rencontrent au centre. Chaque joueur peut crier à son tour.
+===== FIN DE LA FICHE =====

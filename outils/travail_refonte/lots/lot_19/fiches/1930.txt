@@ -1,0 +1,25 @@
+ID: 1930
+NOM: Découvrir les chauve souris
+FICHIER: C:\Users\moina\Dropbox\Animation\Activités v2\Découvrir les chauve souris\_DESC_Découvrir les chauve souris.txt (1 page(s), 2039 caractères extraits)
+SCAN_A_LIRE_VISUELLEMENT: non
+DESCRIPTION_BASE (tronquée, à ne pas utiliser pour classer): Activité contée immersive pour découvrir les chauves-souris à travers l'histoire de Bibi. Les enfants apprennent à identifier l'animal, comprendre ses habitats naturels, son régime alimentaire insectivore et le principe de l'écholocation via des jeux et explorations en extérieur.
+ANCIEN (comparaison seulement): lieu=Intérieur/Extérieur ; mois=1,2,3,4,5,6,7,8,9,10,11,12 ; cycles=C1,C2,C3
+AUTRES FICHIERS DU DOSSIER: Activité.docx; Bibi_chauve-souris_GS-CP_2h30.docx; Bibi_chauve-souris_GS-CP_2h30.pdf
+===== TEXTE INTÉGRAL DE LA FICHE =====
+Découvrir les chauve souris
+Objectifs
+• Identifier une chauve-souris parmi d'autres animaux (silhouette, morphologie).
+• Situer ses milieux de vie et repérer des habitats réels à l'extérieur.
+• Comprendre son régime alimentaire (insectivore) et le principe de l'écholocation.
+Description
+« Bibi et le secret de la nuit » : séance contée pour GS / CP (5-6 ans), de 2 h 30 (préparation et déplacements inclus). Fil conducteur : un conte en 5 parties dont Bibi, une jeune chauve-souris, est l'héroïne. Elle ne sait pas ce qu'elle est et le découvre au fil de la séance en même temps que les enfants, qui l'aident à chaque étape. Chaque séquence commence et finit par un conte.
+Déroulé
+• Séquence 1 : recueil de représentations : « qu'est-ce qu'une chauve-souris ? ». Le conte emmène les enfants à la découverte de l'animal.
+• Séquence 2 : distinguer les chauves-souris. Chaque enfant reçoit deux images et les place dans la zone « chauve-souris » ou « pas chauve-souris », sur une surface verticale visible de tous ; correction collective, puis description de la morphologie. Option : comparer deux espèces sur photos et entourer les différences.
+• Séquence 3 : le milieu de vie. Dehors, des images A3 de milieux cachent une chauve-souris que les enfants cherchent avec une lampe de poche ; puis ils retrouvent dans le vrai milieu de petites images « maison » (volets, grotte, forêt).
+• Séquences suivantes : régime alimentaire (trois familles d'aliments : fruits/graines, insectes, poissons) et écholocation avec un jeu à yeux bandés.
+Matériel : cartes-images à trier en double exemplaire, 2 photos d'espèces (option vidéoprojecteur), images A3 de milieux, lampe de poche, 3 images « maison », images des aliments, bandeau pour les yeux.
+Adultes : un animateur nature conduit le conte ; l'enseignant et les accompagnateurs encadrent les déplacements.
+Point de vigilance
+Pendant la recherche des habitats, les petits groupes restent accompagnés et dans le champ de vision d'un adulte ; les trois sites doivent rester à portée de surveillance.
+===== FIN DE LA FICHE =====

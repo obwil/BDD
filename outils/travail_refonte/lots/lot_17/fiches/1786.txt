@@ -1,0 +1,16 @@
+ID: 1786
+NOM: jeu du blob contagieux en chaîne humaine
+FICHIER: C:\Users\moina\Dropbox\Animation\Activités v2\jeu du blob contagieux en chaîne humaine\_DESC_jeu du blob contagieux en chaîne humaine.txt (1 page(s), 431 caractères extraits)
+SCAN_A_LIRE_VISUELLEMENT: non
+DESCRIPTION_BASE (tronquée, à ne pas utiliser pour classer): Jeu dynamique de poursuite où un participant désigné comme "blob" doit toucher les autres joueurs pour les contaminer. À chaque contact, le blob grandit en formant une chaîne humaine qui se développe progressivement, combinant jeu de tag et coopération.
+ANCIEN (comparaison seulement): lieu=Extérieur ; mois=1,2,3,4,5,6,7,8,9,10,11,12 ; cycles=C1,C2,C3
+AUTRES FICHIERS DU DOSSIER: 
+===== TEXTE INTÉGRAL DE LA FICHE =====
+NOM : Blob
+CATÉGORIE : Jeux dynamiques
+ÂGE : Tout âge
+LIEU : Extérieur
+PARTICIPANTS : 10 à 15
+DÉROULEMENT :
+Jeu de chat et souris. Le blob est désigné (par exemple par la méthode du bout de papier). Il doit contaminer les autres participants en les touchant. Dès qu'il touche quelqu'un, il lui donne la main et devient un blob plus grand. Chaque fois que quelqu'un est touché, il crée une nouvelle paire ou un nouveau trio de blob.
+===== FIN DE LA FICHE =====

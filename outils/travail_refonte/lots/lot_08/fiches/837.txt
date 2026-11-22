@@ -1,0 +1,211 @@
+ID: 837
+NOM: Fabriquer et utiliser un cadran solaire
+FICHIER: C:\Users\moina\Dropbox\Animation\Activités v2\Fabriquer et utiliser un cadran solaire\_DESC_Cadran solaire.pdf (6 page(s), 14132 caractères extraits)
+SCAN_A_LIRE_VISUELLEMENT: non
+DESCRIPTION_BASE (tronquée, à ne pas utiliser pour classer): Cette activité pédagogique propose de fabriquer et d'utiliser un cadran solaire. Elle explore l'histoire de la mesure du temps par le soleil et les principes astronomiques sous-jacents, tels que la rotation et l'orbite de la Terre, les solstices et les équinoxes. Les participants apprennent à calcul
+ANCIEN (comparaison seulement): lieu=Intérieur/Extérieur ; mois=1,2,3,4,5,6,7,8,9,10,11,12 ; cycles=C2,C3
+AUTRES FICHIERS DU DOSSIER: CHATEAU DE CHAMAGNIEU-Horizontal-cadre&style.jpg; CHATEAU DE CHAMAGNIEU-Horizontal-style.pdf; CHATEAU DE CHAMAGNIEU-Horizontal-table.pdf; CHATEAU DE CHAMAGNIEU-Horizontal.cds; CHATEAU DE CHAMAGNIEU-Vertical méridional.cds; Cadran solaire.docx; Cadrans maison; ECOLE ERNEST RENAN - VILLEURBANNE-Horizontal-style.pdf; ECOLE ERNEST RENAN - VILLEURBANNE-Horizontal-table&style.jpg; ECOLE ERNEST RENAN - VILLEURBANNE-Horizontal-table.pdf; ECOLE ERNEST RENAN - VILLEURBANNE-Horizontal.cds; Veillée cadran solaire.docx; aiguille du midi.jpg; cadran polaire.jpg; cadran solaire horizontal chamagnieu - style.jpg
+===== TEXTE INTÉGRAL DE LA FICHE =====
+Introduction : 
+Le Soleil, qui conditionne et rythme la vie sur notre planète a logiquement suscité l'attention (et souvent l'adoration) 
+des humains depuis les temps les plus reculés. 
+Il est donc facile d'imaginer qu'il y a très longtemps les humains avaient appris à « lire » : 
+- 
+la position du Soleil ou l'ombre portée par des éléments de leur environnement (rochers, arbres, montagnes, 
+etc.) dans la journée, pour estimer quel moment de la journée il était. 
+Exemple avec l’aiguille du midi à Chamonix en haute Savoie, qui ***** le soleil à midi. 
+- 
+la position du Soleil au cours de l'année pour anticiper notamment ces périodes particulières que sont les 
+solstices : au solstice d'hiver le soleil recommence à monter dans le ciel, au solstice d'été, il est le plus haut 
+dans le ciel. 
+Exemple avec le tumulus de Newgrange en Irlande, vieux de plus de 5000 ans, qui est aligné avec le soleil 
+une période de quelques jours de l’année : le début de l’hiver. 
+Exemples avec Stonehenge et les pyramides de Gizeh ? 
+Un outil utilisé depuis la préhistoire : le cadran solaire et son gnomon, la tige dont l’ombre va être projetée sur la 
+table du cadran. 
+Montrer plusieurs cadrans solaires à travers l’histoire. 
+- 
+Scaphé : -2300 av JC 
+- 
+Cadran antique : -2200 av JC 
+- 
+Horologium d’Auguste : -2000 av JC 
+- 
+Au XVIIIe siècle des gentilshommes règlent leur montre mécanique sur l'heure indiquée par un cadran à midi 
+solaire. 
+Les cadrans d'alors indiquaient des heures temporaires (les durées du jour et de la nuit étaient divisées en 12 parts 
+égales quel que soit le jour dans l'année) et qu'il faudra attendre le XVe siècle pour que les graduations des cadrans 
+solaires soient basées sur des heures de durée égale. 
+Les cadrans solaires ont connu leur apogée du XVIIe siècle au XIXe siècle, sous l'effet des progrès en astronomie, des 
+développements scientifiques nécessaires aux explorations maritimes (octants et sextants) et de la nécessité accrue 
+de connaître l'heure et de mesurer le temps dans une vie économique et sociale de plus en plus organisée. 
+Des cadrans solaires fleurissent sur les bâtiments publics, les églises et les maisons dans une Europe qui connaît une 
+période faste. Il est élégant d'avoir avec soi un cadran solaire portatif, une « montre solaire ». 
+Cependant, dans la seconde partie du XIXe siècle, en pleine révolution industrielle, la nécessité de mesurer le temps 
+de façon plus précise et les progrès de l'horlogerie vont progressivement donner moins d'intérêt aux cadrans 
+solaires. 
+Notions d’astronomie : 
+La Terre tourne autour du Soleil selon une orbite elliptique, dans le sens antihoraire par rapport au pôle nord. Le 
+plan de cette orbite est appelé l’écliptique. 
+La Terre tourne autour d’un axe passant par les pôles, incliné de 23° par rapport à une perpendiculaire au plan de 
+l’écliptique. Cette rotation est antihoraire, par rapport au pôle nord. L’axe de rotation est soumis à un mouvement 
+très lent (26000 ans) de rotation autour de l’axe perpendiculaire au plan de l’écliptique. 
+La Terre tourne sur elle-même en 23h56m4s (jour sidéral) mais son mouvement autour du soleil fait que le jour 
+solaire (séparant deux passages du soleil au même méridien) est de 24h en moyenne. 
+Le jour solaire moyen est de 24h tandis que le jour solaire vrai a une durée variable pendant l’année, dû à l’éclipticité 
+de l’orbite de la Terre et son obliquité. L'écart entre « jour solaire moyen » et « jour solaire vrai » est appelé « 
+équation du temps ». Il est par exemple d'environ +4 min le 1er janvier, et il faudra donc ajouter 4 min à l'heure lue 
+sur un cadran solaire. De même il faudra retrancher 10 min le 1er octobre. 
+Solstices et équinoxes marquent le passage d’une saison à l’autre dans chaque hémisphère. 
+Aux équinoxes, les jours et nuit sont de durée égale. Les rayons du soleil sont parallèles au plan de l’équateur. 
+Aux solstices, les rayons du soleil sont parallèles aux points sur les tropiques du Capricorne (hiver) et du Cancer (été). 
+Pour calculer la latitude et longitude d’un lieu sur Terre il faut se référer au méridien de Greenwich. C’est le demi-
+cercle reliant les deux pôles et passant par Greenwich. 
+La latitude est l’angle entre le lieu recherché, le centre du plan de l’équateur et le point passant par son méridien et 
+se trouvant sur le plan de l’équateur. Cet angle est compris en 0 et 90° et on ajoute N ou S en fonction de 
+l’hémisphère sur lequel se trouve le lieu. Tous les points ayant la même latitude forment un cercle dont le plan est 
+parallèle à celui de l’équateur. Le terme parallèle permet de nommer une latitude. 
+La longitude est l’angle entre le point passant par le méridien du lieu recherché, le centre du plan de l’équateur et le 
+point passant par le méridien de Greenwich se trouvant sur le plan de l’équateur. Cet angle est compris en 0 et 180° 
+et on ajoute E ou O en fonction de sa position par rapport au méridien de Greenwich. 
+La formule à retenir pour passer de l'heure solaire à l'heure légale est : 
+- 
+TL = TS + ET + 1h (si « heure d'été ») + CL 
+- 
+TS = TL - ET - 1h (si « heure d'été ») - CL 
+- 
+Avec : 
+o TL : heure légale (celle de nos montres) 
+o TS : heure solaire (lue sur le cadran) 
+o ET : valeur de l'équation du temps au jour considéré (à lire sur un schéma ou une table) 
+o CL : correction de longitude (positive si on est situé à l'ouest du méridien de référence du fuseau 
+horaire, négative s'il est situé à l'est de ce méridien). 1 heure correspond à 15° de longitude. 
+Pour convertir les angles degrés en degrés décimaux : 5° 24' 50'' s'écrit en degrés décimaux (sachant que 1° = 60' 
+(minutes) et que 1' = 60‘' (secondes) ou encore 1° = 3 600'' (secondes)) : 5 + 24/60 + 50/3 600 = 5,41389°. 
+Convertir les écarts de longitude en h-min-s : 
+- 
+15° = 60 min => 1° = 60/15 = 4min ; 
+- 
+1' = 4min/60 => 240s/60 = 4s 
+- 
+1'' = 4s/60 
+Heure légale au Château quand l’heure solaire est 12h pour le 30/01 : 
+- 
+Pas d’heure d’été 
+- 
+ET = +12min41s 
+- 
+CL = 5°10’9’’ => -20min41s sur le méridien de Greenwich 
+- 
+TL = 12h + 13min14s – 20min41s + 1h = 13h - 7min27s = 12h52min33s 
+Sphère céleste : 
+On utilise un système géocentrique. Le champ de vision du ciel est défini par le plan d’horizon et la voute céleste. 
+Cette voute est la moitié d’une sphère céleste. 
+Le zénith est le point d’intersection de la voute céleste avec la verticale du centre du plan d’horizon. 
+Depuis notre position en France on peut observer le pôle Nord céleste. On peut aussi représenter l’équateur céleste 
+et le plan de l’écliptique, les deux étant parallèles. 
+La déclinaison du Soleil est l’angle entre le point d’un méridien passant par l’équateur céleste, le point d’observation 
+et le point de ce même méridien passant par l’écliptique. Elle est de 23°26’ aux solstices d’été et d’hiver et de 0° aux 
+équinoxes. 
+Les types de cadrans solaires : 
+- 
+Un gnomon est une tige dressée verticalement sur une surface horizontale, dont l’ombre indique à midi 
+solaire (le moment de la journée où le soleil est le plus haut), la direction nord-sud. Vers le nord dans 
+l’hémisphère nord et vers le sud dans l’hémisphère sud. 
+- 
+Une méridienne est une version dérivée du gnomon indiquant le midi solaire. L’œil et la verticale tracée sont 
+sur un plan vertical orienté nord-sud. On peut déterminer la latitude du lieu à midi solaire, en relevant la 
+valeur de la déclinaison du soleil sur une table. 
+- 
+Un cadran solaire équatorial est un cadran solaire dont la table est parallèle à l’équateur, ayant deux faces ; 
+dont le style (gnomon) perpendiculaire, à la table, est donc parallèle à l’axe de rotation terrestre ; et dont 
+l’ombre de ce dernier pointe vers le nord à midi solaire (vers le sud dans l’hémisphère sud). Le soleil éclairera 
+les deux faces du cadran, changeant de face aux équinoxes. Dans l’hémisphère nord la face supérieure est 
+éclairée de l’équinoxe de printemps à celui d’automne. 
+- 
+Un cadran polaire est un cadran dont la table et le style sont parallèles à l’axe de rotation de la Terre. Cela 
+entraîne leur inclinaison par rapport à l’horizontal, selon un angle égal à la latitude du lieu où se trouve le 
+cadran. Le style doit être orienté selon l’axe nord-sud, le côté sud étant le sommet de l’angle d’inclinaison 
+dans l’hémisphère nord, et inversement pour l’hémisphère sud. 
+Les droites horaires, parallèles au style, peuvent être tracées simplement sur le cadran : 
+o Soit Pc le plan de la table ; 
+o Soit S la droite passant par le style ; 
+o Soit Ps le plan perpendiculaire à Pc et contenant S ; 
+o Soit M la droite horaire du midi, appartenant à Pc et Ps ; 
+o Soit Ph un plan perpendiculaire à Pc et Ps ; 
+o Soit H la droite d’intersection entre Ph et Pc 
+o Soit Os le point d’intersection entre S et Ph 
+o Soit Om le point d’intersection entre M et Ph 
+o Soit Oh le point appartenant à H tel que l’angle OmOsOh est égal à x15, pour x étant un nombre 
+entier tel que h = 12+x. h étant l’heure solaire. 
+X doit être compris entre -5 et 5, pour pouvoir obtenir le point Oh formant un angle OmOsOh compris entre 
+-75° et 75°. Ce qui nous permet de tracer des droites horaires correspondant à des heures comprises entre 
+7h et 17h. Pour obtenir les droites horaires de 6h et 18h il faudrait que la table soit hémisphérique. 
+Questions des tranches horaires pour la présence du Soleil dans la sphère céleste en fonction de la latitude. A 
+l’équateur ; la tranche horaire est 8h-18h toute l’année. 
+Activités : 
+- 
+Trouver le sud avec des cercles indiens : tracer la courbe de l’ombre d’un gnomon sur une journée puis 
+tracer 2 ou 3 cercles ayant pour centre le gnomon. Pour chaque cercle tracer le segment à partir des deux 
+points d’intersection avec la courbe. La droite passant par le gnomon et le milieu des segments indique le 
+sud. 
+- 
+Créer une méridienne : une version dérivée du gnomon indiquant le midi solaire. L’œil et la verticale tracée 
+sont sur un plan vertical orienté nord-sud. On peut déterminer la latitude du lieu à midi solaire, en relevant 
+la valeur de la déclinaison du soleil sur une table. L’intérêt est donc plutôt de se repérer dans l’année. 
+Créer une méridienne et tracer les changements de saisons et les dates importantes à partir de la formule de 
+l’angle B et des valeurs de la déclinaison du Soleil pendant l’année. 
+- 
+Créer un cadran solaire équatorial : un cadran solaire dont la table est parallèle à l’équateur, ayant deux 
+faces ; dont le style (gnomon) perpendiculaire, à la table, est donc parallèle à l’axe de rotation terrestre ; et 
+dont l’ombre du style pointe vers le nord à midi solaire (vers le sud dans l’hémisphère sud). Le soleil éclairera 
+les deux faces du cadran, changeant de face aux équinoxes. Dans l’hémisphère nord la face supérieure est 
+éclairée de l’équinoxe de printemps à celui d’automne. Pour obtenir la table parallèle à l’équateur il faut que 
+son angle d’inclinaison par rapport à l’horizontal soit égal à 90 – l’angle de la latitude. 
+Imprimer sur une feuille cartonnée l’image avec les deux faces, celle du dessous ayant le point rouge. Percer 
+avec une tige (cure dent ?) et s’assurer qu’on a bien un angle droit entre le style et le tablier. Ajuster l’angle 
+de pose en fonction de l’angle d’inclinaison de la table par rapport à l’horizontal, à l’aide du rapporteur à 
+imprimer en A5. 
+Pour la région auvergne Rhône Alpes sur la face supérieure on utilisera de 5h à 22h et sur la face inférieure 
+de 6h jusqu’à 19h. 
+Sur la face du dessus il faut afficher les heures solaires dans le sens des aiguilles d’une montre, et sur la face 
+du dessous dans le sens inverse. Le sommet de l’angle d’inclinaison doit être orienté vers le nord dans 
+l’hémisphère nord et vers le sud dans l’hémisphère sud. 
+- 
+Créer un cadran polaire : un cadran dont la table et le style sont parallèles à l’axe de rotation de la Terre. 
+Cela entraîne leur inclinaison par rapport à l’horizontal, selon un angle égal à la latitude du lieu où se trouve 
+le cadran. Le style doit être orienté selon l’axe nord-sud, le côté sud étant le sommet de l’angle d’inclinaison 
+dans l’hémisphère nord, et inversement pour l’hémisphère sud. 
+Les droites horaires, parallèles au style, peuvent être tracées simplement sur le cadran : 
+o Soit Pc le plan de la table ; 
+o Soit S la droite passant par le style ; 
+o Soit Ps le plan perpendiculaire à Pc et contenant S ; 
+o Soit M la droite horaire du midi, appartenant à Pc et Ps ; 
+o Soit Ph un plan perpendiculaire à Pc et Ps ; 
+o Soit H la droite d’intersection entre Ph et Pc 
+o Soit Os le point d’intersection entre S et Ph 
+o Soit Om le point d’intersection entre M et Ph 
+o Soit Oh le point appartenant à H tel que l’angle OmOsOh est égal à x15, pour x étant un nombre 
+entier tel que h = 12+x. h étant l’heure solaire. 
+X doit être compris entre -5 et 5, pour pouvoir obtenir le point Oh formant un angle OmOsOh compris entre 
+-75° et 75°. Ce qui nous permet de tracer des droites horaires correspondant à des heures comprises entre 
+7h et 17h. Pour obtenir les droites horaires de 6h et 18h il faudrait que la table soit hémisphérique. 
+On peut aussi utiliser un rapport de la façon suivante : 
+Avec OS la distance entre la table et le style. 
+L’angle d’inclinaison de la table et du style est égal à la latitude. 
+Méthode de construction : imprimer sur feuille A4 paysage le rapporteur. Choisir la distance du style et 
+reporter les points au bas d’une table en papier cartonné de largeur A4. Reporter ces points en haut de la 
+table puis tracer les lignes. Planter deux cure-dent dans un carton de hauteur égale à OS. Planter le carton 
+dans la table avec les cure-dent. 
+Incliner la table avec un cure-dent planté en mesurant l’inclinaison avec le rapporteur imprimé A5. 
+- 
+Créer un cadran vertical et horizontal : 
+- 
+Construire un cadran solaire : 
+o Connaitre la latitude et la longitude du lieu où on utilise le cadran 
+o Connaitre à quel fuseau horaire se réfère le lieu d’utilisation du cadran 
+o Savoir faire une correction de longitude 
+o Connaitre la formule de conversion de l’heure solaire en heure légale et avoir l’équation du temps 
+en référence 
+o Déterminer la direction nord-sud
+===== FIN DE LA FICHE =====

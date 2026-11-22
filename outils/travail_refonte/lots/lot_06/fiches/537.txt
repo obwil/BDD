@@ -1,0 +1,10 @@
+ID: 537
+NOM: Compléter une roue des éléments des arbres
+FICHIER: C:\Users\moina\Dropbox\Animation\Activités v2\Compléter une roue des éléments des arbres\_DESC_Compléter une roue des éléments des arbres.jpg (0 page(s), 0 caractères extraits)
+SCAN_A_LIRE_VISUELLEMENT: OUI
+DESCRIPTION_BASE (tronquée, à ne pas utiliser pour classer): Cette activité propose de compléter une roue en associant des noms d'arbres (en allemand) à des images de leurs éléments distinctifs, tels que les feuilles, les fruits ou les cônes. Elle permet de s'exercer à la reconnaissance des différentes espèces d'arbres à partir de leurs caractéristiques visue
+ANCIEN (comparaison seulement): lieu=Intérieur/Extérieur ; mois=1,2,3,4,5,6,7,8,9,10,11,12 ; cycles=C1,C2,C3
+AUTRES FICHIERS DU DOSSIER: 
+===== TEXTE INTÉGRAL DE LA FICHE =====
+
+===== FIN DE LA FICHE =====

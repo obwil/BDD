@@ -1,0 +1,27 @@
+ID: 680
+NOM: Conte - le gland dans la forêt
+FICHIER: C:\Users\moina\Dropbox\Animation\Activités v2\Conte - le gland dans la forêt\_DESC_Because of an Acorn - Lola M. Schaefer.txt (1 page(s), 320 caractères extraits)
+SCAN_A_LIRE_VISUELLEMENT: non
+DESCRIPTION_BASE (tronquée, à ne pas utiliser pour classer): Cette activité est un conte poétique qui illustre l'interdépendance des êtres vivants dans la nature. Elle suit le parcours d'un gland qui donne naissance à un arbre, puis décrit une chaîne d'interactions entre différents animaux (oiseau, écureuil, serpent, faucon) et végétaux, mettant en lumière le
+ANCIEN (comparaison seulement): lieu=Intérieur/Extérieur ; mois=9,10,11 ; cycles=C1,C2,C3
+AUTRES FICHIERS DU DOSSIER: _0000_1.jpg; _0001_2.jpg; _0002_3.jpg; _0003_4.jpg; _0004_5.jpg; _0005_6.jpg; _0006_7.jpg; _0007_8.jpg; _0008_9.jpg; _0009_10.jpg; _0010_11.jpg; _0011_12.jpg; _0012_13.jpg; _0013_14.jpg; _0014_15.jpg
+===== TEXTE INTÉGRAL DE LA FICHE =====
+Parce qu'un gland,
+un arbre.
+A cause d'un arbre,
+un oiseau.
+A cause d'un oiseau,
+une graine. 
+A cause d'une graine,
+une fleur.
+A cause d'une fleur,
+un fruit.
+A cause d'un fruit,
+un écureuil. À cause d'un écureuil,
+un serpent.
+A cause d'un serpent,
+un faucon.
+A cause d'un faucon,
+un gland. A cause d'un gland,
+une forêt.
+===== FIN DE LA FICHE =====

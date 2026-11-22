@@ -1,0 +1,17 @@
+ID: 1733
+NOM: jeu de mimer une action selon un adverbe à deviner
+FICHIER: C:\Users\moina\Dropbox\Animation\Activités v2\jeu de mimer une action selon un adverbe à deviner\_DESC_jeu de mimer une action selon un adverbe à deviner.txt (1 page(s), 640 caractères extraits)
+SCAN_A_LIRE_VISUELLEMENT: non
+DESCRIPTION_BASE (tronquée, à ne pas utiliser pour classer): Un jeu d'expression où des participants sortent de la pièce tandis que le groupe choisit des adverbes. À leur retour, le groupe mime des actions selon ces adverbes et les participants doivent les deviner. L'activité combine créativité, observation et communication non-verbale.
+ANCIEN (comparaison seulement): lieu=Intérieur ; mois=1,2,3,4,5,6,7,8,9,10,11,12 ; cycles=C1,C2,C3
+AUTRES FICHIERS DU DOSSIER: 
+===== TEXTE INTÉGRAL DE LA FICHE =====
+NOM : À la manière des adverbes
+CATÉGORIE : Jeux d'expression / créatifs
+ÂGE : Tout âge
+LIEU : Intérieur
+PARTICIPANTS : 6 à 20
+DÉROULEMENT :
+Un ou deux participants sortent de la pièce. Ils se mettent d'accord sur un ou plusieurs verbes d'actions (marcher, voler, rire…). Le groupe se met d'accord sur deux adverbes : un facile et l'autre difficile (ex. : lentement et glacialement), que les participants sortis devront retrouver.
+Lorsqu'ils reviennent, ils annoncent un verbe d'action. Le groupe exécute l'action selon l'adverbe choisi (d'abord le facile, puis le difficile). Les « devineurs » doivent trouver quels adverbes sont utilisés.
+===== FIN DE LA FICHE =====

@@ -1,0 +1,267 @@
+ID: 1104
+NOM: Calculer la durée des réserves d'énergies fossiles et nucléaires
+FICHIER: C:\Users\moina\Dropbox\Animation\Activités v2\Calculer la durée des réserves d'énergies fossiles et nucléaires\_DESC_Calculer la durée des réserves d'énergies fossiles et nucléaires.pdf (4 page(s), 8457 caractères extraits)
+SCAN_A_LIRE_VISUELLEMENT: non
+DESCRIPTION_BASE (tronquée, à ne pas utiliser pour classer): Cette activité propose aux enfants de calculer la durée restante des réserves mondiales d'énergies fossiles (pétrole, charbon, gaz) et nucléaires (uranium) en fonction de la consommation annuelle actuelle. Après des calculs individuels, les résultats sont discutés en groupe pour prendre conscience d
+ANCIEN (comparaison seulement): lieu=Intérieur ; mois=1,2,3,4,5,6,7,8,9,10,11,12 ; cycles=C3
+AUTRES FICHIERS DU DOSSIER: 
+===== TEXTE INTÉGRAL DE LA FICHE =====
+78 Le papier, la planète et nous
+Compétences visées 
+Mathématique 
+- opérer sur des grandeurs dans des situa-
+tions de proportionnalité.
+Éveil 
+- mettre en évidence des relations entre deux 
+variables. 
+Français 
+- savoir parler : mobiliser ses connaissances 
+et savoir-faire pour élaborer des contenus.
+Démarche 
+Par le calcul, les enfants vont se donner une 
+idée du nombre d’années durant lesquelles 
+nous pouvons espérer disposer encore de 
+ces ressources (en supposant que notre 
+consommation mondiale reste identique à 
+aujourd’hui et que de nouveaux gisements 
+ne sont pas trouvés).
+Déroulement 
+1. Introduire les calculs du premier tableau et 
+préciser si nécessaire. 
+2. Faire compléter les tableaux et l’exercice 
+suivant par les élèves individuellement.
+3. Corriger en commun.
+4. Répondre aux questions tous ensemble. 
+5. Finir avec la question ouverte sur l’équilibre 
+politique de la planète en animant un petit 
+débat avec les élèves. 
+6. Noter les idées principales du débat.
+7. Pour récapituler les réflexions sur ce dernier 
+point, lire en classe le point « le sais-tu ? ».
+Objectif
+Faire prendre conscience aux enfants qu’un 
+jour on ne disposera plus des énergies fos-
+siles ou nucléaires.
+LES GISEMENTS D’éNERGIES 
+FOSSILEs ET NUCLéAIRE
+activité 5
+© Communuaté européenne 2007
+79
+Le papier, la planète et nous
+Consommation 
+mondiale annuelle
+Quantités 
+qui restent 
+Nombre 
+d’années 
+pétrole
+3.5 milliards 
+de tonnes
+140 milliards 
+de tonnes
+40
+charbon
+2.2 milliards 
+de tonnes
+506 milliards 
+de tonnes
+230
+gaz
+2 200 milliards 
+de m3
+154 000 milliards 
+de m3
+70
+uranium
+50 000 tonnes
+4 000 000 tonnes
+80
+Augmente ou diminue la rapidité d’épuisement des stocks ?
+La population augmente : en 1820 nous 
+étions 1 milliard. En 1925, 2 milliards et en 
+2000, nous avons atteint les 6 milliards sur 
+terre. Combien serons-nous dans 50 ans ?
+Les constructeurs d’automobiles mettent 
+sur le marché des voitures qui consom-
+ment moins d’essence.
+Le marché des énergies renouvelables se 
+développe.
+solutions 
+de la fiche élève
+? Quelles conséquences cela va-t-il 
+avoir sur le prix de l’énergie ? 
+Il va augmenter
+? Va-t-on pouvoir continuer à autant 
+consommer ? 
+Non
+? Quand il n’y aura plus d’éner-
+gie fossile ou nucléaire disponible, 
+n’aurons-nous plus du tout d’énergie 
+à notre disposition ? 
+Non
+? Quelles énergies utiliserons-nous 
+pour subvenir à nos besoins ? 
+Les énergies renouvelables
+? Et l’équilibre politique, économique 
+et social de la planète ? 
+Les prix flamberont, risques de conflits 
+pour assurer l’approvisionnement voire 
+le monopole de l’énergie, le fossé en-
+tre pays pauvres et riches va s’amplifier 
+car le manque d’énergie va empêcher les 
+pays pauvres de se développer…
+LES GISEMENTS D’éNERGIES 
+FOSSILEs ET NUCLéAIRE
+Les sources d’énergies fossiles sont le char-
+bon, le pétrole et le gaz, tandis que pour 
+l’énergie nucléaire sa source est l’uranium. 
+Nous les trouvons dans des gisements en-
+fouis dans le sol qui se sont formés il y a des 
+millions d’années. 
+Nous utilisons les énergies depuis le 19e siècle 
+et l’énergie nucléaire depuis 1950. Aujourd’hui, 
+90 % de l’énergie consommée dans le monde 
+est fabriquée à partir de ces sources d’énergie. 
+Mais combien en reste-t-il ? Pendant combien 
+d’années allons-nous pouvoir continuer à en 
+consommer comme aujourd’hui ?
+C’est toi qui vas le découvrir à partir des don-
+nées reprises ci-dessous. Nous te donnons 
+en effet la consommation mondiale de ces 
+énergies pendant une année, ainsi que les 
+quantités connues qui restent en réserve. à 
+toi de trouver combien d’années on pourra 
+encore consommer de cette manière. 
+Consommation 
+mondiale annuelle
+Quantités 
+qui restent 
+Nombre 
+d’années 
+pétrole
+3.5 milliards de tonnes
+140 milliards de tonnes
+charbon
+2.2 milliards de tonnes
+506 milliards de tonnes
+gaz
+2 200 milliards de m3
+154 000 milliards de m3
+uranium
+50 000 tonnes
+4 000 000 tonnes
+Sources : « L’énergie à petits pas », François Michel, Actes Sud Junior / CEA : organisme public français de recherche en énergie.
+?
+Le sais-tu ?
+L’énergie nucléaire sera 
+un jour épuisée mais 
+les principaux dangers 
+liés à son exploitation 
+sont :
+- la gestion des déchets 
+des centrales qui res-
+tent radioactifs très 
+longtemps ;
+- le risque pour la santé 
+et l’environnement en 
+cas d’accident.
+Quoiqu’il en soit, un 
+jour il n’y aura plus 
+d’énergie fossile ou 
+nucléaire à notre dispo-
+sition.
+Les sources d’énergie 
+que nous utilisons le 
+plus vont devenir rares.
+fiche élève
+?
+Le sais-tu ?
+L’énergie est essentiel-
+le au fonctionnement 
+de nos pays. Sans elle, 
+on ne construit plus, on 
+ne fabrique plus, il n’y a 
+plus de commerce : sans 
+énergie, il n’y a plus 
+de croissance écono-
+mique. Les gisements 
+d’énergie fossile et nu-
+cléaire ne se retrouvent 
+pas dans toutes les par-
+ties du monde. Les pays 
+qui possèdent de tels 
+gisements risquent de 
+devenir très puissants 
+ou au contraire d’être 
+victimes de guerre 
+car d’autres voudront 
+contrôler ces sources 
+d’énergie. Cela s’est 
+déjà produit avec la 
+guerre du Golfe impli-
+quant le Koweït, l’Irak 
+et les Etats-Unis.
+D’un autre côté, les 
+prix vont augmenter 
+et les pays pauvres ne 
+pourront pas s’offrir 
+de l’énergie, ce qui les 
+empêchera encore plus 
+de se développer.
+? Ces chiffres te donnent un ordre de 
+grandeur, personne ne peut prévoir avec 
+précision quand les stocks seront vides. 
+Beaucoup d’éléments entrent un jeu, en 
+voici trois. Peux-tu nous dire s’ils aug-
+menteront ou au contraire diminueront 
+la rapidité d’épuisement des stocks en 
+énergie non renouvelable ? Mets une 
+croix dans la bonne colonne.
+Augmente ou diminue la rapidité d’épuisement des stocks ?
+La population augmente : en 1820 nous étions 1 milliard. 
+En 1925, 2 milliards et en 2000, nous avons atteint les 
+6 milliards sur terre. Combien serons-nous dans 50 ans ?
+Les constructeurs d’automobiles mettent sur le marché 
+des voitures qui consomment moins d’essence.
+Le marché des énergies renouvelables se développe.
+Quelles conséquences cela va-t-il avoir sur le 
+prix de l’énergie ?........................................
+...................................................................
+...................................................................
+...................................................................
+...................................................................
+...................................................................
+...................................................................
+Va-t-on pouvoir continuer à autant consom-
+mer ?...........................................................
+...................................................................
+...................................................................
+...................................................................
+Quand il n’y aura plus d’énergie fossile ou 
+nucléaire disponible, n’aurons-nous plus du 
+tout d’énergie à notre disposition ? .............
+...................................................................
+...................................................................
+...................................................................
+Quelles énergies utiliserons-nous pour sub-
+venir à nos besoins ?...................................
+...................................................................
+...................................................................
+...................................................................
+...................................................................
+...................................................................
+...................................................................
+...................................................................
+Et l’équilibre politique, économique et social 
+de la planète ?.............................................
+...................................................................
+...................................................................
+...................................................................
+...................................................................
+...................................................................
+...................................................................
+...................................................................
+...................................................................
+...................................................................
+fiche élève
+===== FIN DE LA FICHE =====

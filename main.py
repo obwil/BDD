@@ -9,6 +9,7 @@
 # =============================================================================
 
 import json
+import os
 import sqlite3
 import subprocess
 import sys
@@ -21,7 +22,8 @@ from fastapi.staticfiles import StaticFiles
 from fastapi.responses import HTMLResponse, FileResponse
 from pydantic import BaseModel
 
-DB_PATH = Path(__file__).parent / "activites.db"
+# BDD_ACTIVITES_DB : permet de tester l'outil sur une copie de la base (jamais utilisé en production)
+DB_PATH = Path(os.environ.get("BDD_ACTIVITES_DB") or Path(__file__).parent / "activites.db")
 
 app = FastAPI(title="Bibliothèque d'activités nature", version="1.0")
 
@@ -137,7 +139,14 @@ def liste_activites(
     tag_ids: Optional[str] = Query(None),
     tag_op: Optional[str] = Query("or", description="'or' ou 'and'"),
     anime: Optional[str] = Query(None),
-    competence: Optional[str] = Query(None),
+    # --- Refonte du filtrage : type, famille, milieu, à vérifier ---
+    type_ids: Optional[str] = Query(None, description="CSV d'IDs de types (principal ou secondaire)"),
+    famille_ids: Optional[str] = Query(None),
+    milieu_ids: Optional[str] = Query(None),
+    exclude_type_ids: Optional[str] = Query(None),
+    exclude_famille_ids: Optional[str] = Query(None),
+    exclude_milieu_ids: Optional[str] = Query(None),
+    a_verifier: Optional[str] = Query(None, description="'1' = seulement les activités avec un bloc « à vérifier »"),
     # --- Paramètres d'exclusion ---
     exclude_lieu: Optional[str] = Query(None),
     exclude_meteo: Optional[str] = Query(None),
@@ -189,10 +198,26 @@ def liste_activites(
         conditions.append("a.anime = ?")
         params.append(int(anime))
 
-    # Format groupe
-    if competence:
-        conditions.append("a.format_groupe = ?")
-        params.append(competence)
+    # À vérifier
+    if a_verifier == '1':
+        conditions.append("a.a_verifier IS NOT NULL AND TRIM(a.a_verifier) != ''")
+
+    # Types d'activité (principal ou secondaire), familles, milieux
+    def _ids(csv):
+        return [int(x) for x in (csv or '').split(',') if x.strip().isdigit()]
+    ids = _ids(type_ids)
+    if ids:
+        ph = ','.join('?' * len(ids))
+        conditions.append(f"(a.type_principal_id IN ({ph}) OR a.type_secondaire_id IN ({ph}))")
+        params += ids + ids
+    ids = _ids(famille_ids)
+    if ids:
+        conditions.append(f"a.famille_id IN ({','.join('?' * len(ids))})")
+        params += ids
+    ids = _ids(milieu_ids)
+    if ids:
+        conditions.append(f"a.id IN (SELECT activite_id FROM activite_milieu WHERE milieu_id IN ({','.join('?' * len(ids))}))")
+        params += ids
 
     # ---- THÉMATIQUES (multi-sélection + ET/OU) ----
 
@@ -373,6 +398,20 @@ def liste_activites(
             conditions.append(f"a.id NOT IN (SELECT activite_id FROM activite_cycle WHERE cycle_id IN ({placeholders}))")
             params += ids
 
+    ids = _ids(exclude_type_ids)
+    if ids:
+        ph = ','.join('?' * len(ids))
+        conditions.append(f"(a.type_principal_id IS NULL OR a.type_principal_id NOT IN ({ph})) AND (a.type_secondaire_id IS NULL OR a.type_secondaire_id NOT IN ({ph}))")
+        params += ids + ids
+    ids = _ids(exclude_famille_ids)
+    if ids:
+        conditions.append(f"(a.famille_id IS NULL OR a.famille_id NOT IN ({','.join('?' * len(ids))}))")
+        params += ids
+    ids = _ids(exclude_milieu_ids)
+    if ids:
+        conditions.append(f"a.id NOT IN (SELECT activite_id FROM activite_milieu WHERE milieu_id IN ({','.join('?' * len(ids))}))")
+        params += ids
+
     where_clause = ("WHERE " + " AND ".join(conditions)) if conditions else ""
 
     # ---- TRI ----
@@ -412,12 +451,12 @@ def liste_activites(
 
     # Récupérer les résultats
     select_sql = f"""
-        SELECT a.id, a.nom, a.lieu, a.duree_min, a.format_groupe,
+        SELECT a.id, a.nom, a.lieu, a.a_verifier,
                a.meteo_nuage, a.meteo_soleil, a.meteo_pluie, a.meteo_vent, a.meteo_nuit,
                a.mois_jan, a.mois_fev, a.mois_mar, a.mois_avr,
                a.mois_mai, a.mois_jun, a.mois_jul, a.mois_aou,
                a.mois_sep, a.mois_oct, a.mois_nov, a.mois_dec,
-               a.description, a.objectif_texte, a.materiel_produit,
+               a.description, a.objectif_texte,
                a.chemin_dossier, a.anime
         FROM activite a
         {where_clause}
@@ -441,6 +480,23 @@ def liste_activites(
     }
 
 
+def _row_ou_none(r):
+    return dict(r) if r else None
+
+
+@app.get("/api/referentiels")
+def referentiels():
+    """Listes fermées de la refonte : types d'activité, familles, milieux."""
+    conn = get_db()
+    res = {
+        "types": rows_to_list(conn.execute("SELECT id, code, nom, definition FROM type_activite ORDER BY id").fetchall()),
+        "familles": rows_to_list(conn.execute("SELECT id, code, nom, definition FROM famille ORDER BY id").fetchall()),
+        "milieux": rows_to_list(conn.execute("SELECT id, code, nom, definition FROM milieu ORDER BY id").fetchall()),
+    }
+    conn.close()
+    return res
+
+
 @app.get("/api/activites/{activite_id}")
 def detail_activite(activite_id: int):
     """Détail complet d'une activité avec toutes ses relations."""
@@ -451,6 +507,20 @@ def detail_activite(activite_id: int):
         raise HTTPException(status_code=404, detail="Activité introuvable")
 
     result = dict(activite)
+
+    result["type_principal"] = _row_ou_none(conn.execute("SELECT id, code, nom FROM type_activite WHERE id = ?", (result.get("type_principal_id"),)).fetchone())
+    result["type_secondaire"] = _row_ou_none(conn.execute("SELECT id, code, nom FROM type_activite WHERE id = ?", (result.get("type_secondaire_id"),)).fetchone())
+    result["famille"] = _row_ou_none(conn.execute("SELECT id, code, nom FROM famille WHERE id = ?", (result.get("famille_id"),)).fetchone())
+    result["milieux"] = rows_to_list(conn.execute("""
+        SELECT m.id, m.code, m.nom FROM milieu m
+        INNER JOIN activite_milieu am ON m.id = am.milieu_id
+        WHERE am.activite_id = ? ORDER BY m.id
+    """, (activite_id,)).fetchall())
+    result["cycles"] = rows_to_list(conn.execute("""
+        SELECT c.id, c.code, c.nom FROM cycle c
+        INNER JOIN activite_cycle ac ON c.id = ac.cycle_id
+        WHERE ac.activite_id = ? ORDER BY c.id
+    """, (activite_id,)).fetchall())
 
     result["thematiques"] = rows_to_list(conn.execute("""
         SELECT t.id, t.nom, t.niveau FROM thematique t
@@ -536,11 +606,14 @@ def modifier_activite(activite_id: int, data: dict):
     """Met a jour les champs d'une activite."""
     conn = get_db()
     try:
-        champs = ["nom", "description", "objectif_texte", "lieu", "duree_min", "format_groupe", "anime",
+        champs = ["nom", "description", "objectif_texte", "lieu", "anime", "a_verifier",
+                  "type_principal_id", "type_secondaire_id", "famille_id",
                   "meteo_soleil", "meteo_pluie", "meteo_vent", "meteo_nuage", "meteo_nuit",
                   "mois_jan","mois_fev","mois_mar","mois_avr","mois_mai","mois_jun",
                   "mois_jul","mois_aou","mois_sep","mois_oct","mois_nov","mois_dec"]
         updates = {k: data[k] for k in champs if k in data}
+        if "a_verifier" in updates and not (updates["a_verifier"] or "").strip():
+            updates["a_verifier"] = None
         if updates:
             set_clause = ", ".join(f"{k} = ?" for k in updates)
             conn.execute(
@@ -563,19 +636,22 @@ def modifier_activite(activite_id: int, data: dict):
             for oid in data["objectif_ids"]:
                 conn.execute("INSERT OR IGNORE INTO activite_objectif (activite_id, objectif_id) VALUES (?,?)", (activite_id, oid))
 
+        if "milieu_ids" in data:
+            conn.execute("DELETE FROM activite_milieu WHERE activite_id = ?", (activite_id,))
+            for mid in data["milieu_ids"]:
+                conn.execute("INSERT OR IGNORE INTO activite_milieu (activite_id, milieu_id) VALUES (?,?)", (activite_id, mid))
+
+        # Les cycles sont saisis directement (un cycle peut exister sans attendu) :
+        # changer les attendus ne les recalcule plus.
+        if "cycle_ids" in data:
+            conn.execute("DELETE FROM activite_cycle WHERE activite_id = ?", (activite_id,))
+            for cid in data["cycle_ids"]:
+                conn.execute("INSERT OR IGNORE INTO activite_cycle (activite_id, cycle_id) VALUES (?,?)", (activite_id, cid))
+
         if "attendu_ids" in data:
             conn.execute("DELETE FROM activite_attendu WHERE activite_id = ?", (activite_id,))
-            conn.execute("DELETE FROM activite_cycle WHERE activite_id = ?", (activite_id,))
             for aid in data["attendu_ids"]:
                 conn.execute("INSERT OR IGNORE INTO activite_attendu (activite_id, attendu_id) VALUES (?,?)", (activite_id, aid))
-            if data["attendu_ids"]:
-                placeholders = ",".join("?" * len(data["attendu_ids"]))
-                cycle_ids = [r[0] for r in conn.execute(
-                    f"SELECT DISTINCT cycle_id FROM attendu_scolaire WHERE id IN ({placeholders})",
-                    data["attendu_ids"]
-                ).fetchall()]
-                for cid in cycle_ids:
-                    conn.execute("INSERT OR IGNORE INTO activite_cycle (activite_id, cycle_id) VALUES (?,?)", (activite_id, cid))
 
         conn.commit()
         return {"ok": True}

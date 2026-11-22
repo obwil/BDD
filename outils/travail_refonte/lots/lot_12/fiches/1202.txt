@@ -1,0 +1,32 @@
+ID: 1202
+NOM: Faire dancer des rameaux de pin
+FICHIER: C:\Users\moina\Dropbox\Animation\Activités v2\Faire dancer des rameaux de pin\_DESC_Faire dancer des rameaux de pin.txt (1 page(s), 2255 caractères extraits)
+SCAN_A_LIRE_VISUELLEMENT: non
+DESCRIPTION_BASE (tronquée, à ne pas utiliser pour classer): Les participants récoltent de petits bouquets d’aiguilles de pin et les posent à la verticale sur une table lisse. En tapotant la surface autour d’eux sans les toucher, les aiguilles se mettent à vibrer et à « danser » sous l’effet des vibrations et de l’électricité statique.
+ANCIEN (comparaison seulement): lieu=Intérieur ; mois=1,2,3,4,5,6,7,8,9,10,11,12 ; cycles=C1,C2,C3
+AUTRES FICHIERS DU DOSSIER: Faire dancer des rameaux de pin.mp4
+===== TEXTE INTÉGRAL DE LA FICHE =====
+Voici la description de l'activité pédagogique :
+**Titre de l'activité :** Faire danser des rameaux de pin
+**Description synthétique :**
+Cette activité propose une expérience ludique et surprenante où des petits bouquets d'aiguilles de pin semblent prendre vie et danser. En exploitant un principe physique simple, les participants sont invités à observer et à créer un mouvement fascinant à partir d'éléments naturels. C'est une manière engageante de stimuler la curiosité et d'introduire des notions scientifiques de base.
+**Déroulement étape par étape :**
+1. **Préparation des "danseurs" :** Récolter des rameaux de pin ayant des aiguilles assez longues et souples. Il est possible de couper la base des aiguilles de pin pour former de petits bouquets serrés, qui tiendront debout sur une surface plane. Chaque bouquet doit être suffisamment léger et ses aiguilles bien dressées.
+2. **Mise en place :** Placer les petits bouquets d'aiguilles de pin à la verticale sur une table lisse et sèche.
+3. **L'expérience :** Les participants tapotent doucement la surface de la table, autour des bouquets de pins, sans les toucher directement.
+4. **Observation :** Observer comment les aiguilles de pin se mettent à bouger, à vibrer et à "danser" sous l'effet des vibrations et de l'électricité statique générée.
+**Matériel nécessaire :**
+* Des rameaux de pin (avec des aiguilles longues et souples)
+* Des ciseaux (facultatif, pour ajuster la base des bouquets)
+* Une table ou une surface plane et lisse
+**Lieu conseillé :**
+Les deux (extérieur pour la récolte des matériaux, intérieur ou abri pour l'activité sur table).
+**Durée estimée :**
+* Récolte : 10-15 minutes
+* Activité : 15-30 minutes
+**Prolongements ou variantes :**
+* **Exploration scientifique :** Discuter du phénomène de l'électricité statique et des vibrations qui animent les aiguilles.
+* **Matériaux variés :** Essayer avec d'autres types d'aiguilles de conifères ou de petites feuilles pour voir si le même effet se produit.
+* **Création artistique :** Utiliser des marqueurs ou de la peinture naturelle pour décorer les "danseurs" avant de les faire bouger.
+* **Course des danseurs :** Organiser une petite compétition pour voir quel "danseur" bouge le plus vite ou le plus loin en tapotant.
+===== FIN DE LA FICHE =====

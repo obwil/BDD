@@ -1,0 +1,20 @@
+ID: 1712
+NOM: jeu de détecter le tueur qui élimine par clin d'œil
+FICHIER: C:\Users\moina\Dropbox\Animation\Activités v2\jeu de détecter le tueur qui élimine par clin d'œil\_DESC_jeu de détecter le tueur qui élimine par clin d'œil.txt (1 page(s), 864 caractères extraits)
+SCAN_A_LIRE_VISUELLEMENT: non
+DESCRIPTION_BASE (tronquée, à ne pas utiliser pour classer): Jeu de détection où un joueur détective doit identifier un tueur qui élimine les autres participants d'un simple clin d'œil. Le jeu propose plusieurs variantes : la peste (transmission par contact entre pestiférés) et le magicien (transformations par signes). Activité d'intérieur impliquant observat
+ANCIEN (comparaison seulement): lieu=Intérieur ; mois=1,2,3,4,5,6,7,8,9,10,11,12 ; cycles=C2
+AUTRES FICHIERS DU DOSSIER: 
+===== TEXTE INTÉGRAL DE LA FICHE =====
+NOM : Détective (et variantes)
+CATÉGORIE : Jeux calmes
+ÂGE : Tout âge
+LIEU : Intérieur
+PARTICIPANTS : 8 à 20
+DÉROULEMENT :
+Un détective est nommé et sort de la pièce. Le groupe désigne parmi lui un tueur qui, d'un clin d'œil, tue les autres. Les participants s'écroulent les uns après les autres et le détective doit trouver le plus vite possible qui est le tueur.
+VARIANTE — La peste :
+En clignant de l'œil, le tueur transmet la peste. La personne visée marche quelques secondes en s'agrippant aux autres avant de s'écrouler. Si quelqu'un est touché par un pestiféré, il fait de même. Mais si deux pestiférés se touchent, l'effet est annulé.
+VARIANTE — Le magicien :
+Le tueur est un magicien qui, grâce à un signe à choisir, peut transformer les autres. Le détective (la sorcière) assiste à un spectacle de transformation et doit retrouver qui en est à l'origine.
+===== FIN DE LA FICHE =====

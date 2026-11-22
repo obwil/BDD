@@ -1,0 +1,184 @@
+ID: 722
+NOM: Jeu de rôle débat - mare
+FICHIER: C:\Users\moina\Dropbox\Animation\Activités v2\Jeu de rôle débat - mare\_DESC_Jeu de rôle débat - mare.pdf (2 page(s), 5264 caractères extraits)
+SCAN_A_LIRE_VISUELLEMENT: non
+DESCRIPTION_BASE (tronquée, à ne pas utiliser pour classer): Les participants prennent part à un jeu de rôle où ils incarnent différents acteurs d'un village concernés par le projet de construction d'un restaurant menaçant une mare locale. L'objectif est de débattre, défendre son point de vue et de trouver collectivement une solution collégiale et durable pou
+ANCIEN (comparaison seulement): lieu=Intérieur ; mois=1,2,3,4,5,6,7,8,9,10,11,12 ; cycles=C3
+AUTRES FICHIERS DU DOSSIER: 
+===== TEXTE INTÉGRAL DE LA FICHE =====
+Jeu de rôle
+Objectifs
+Mettre les enfants en situation d'argumentation autour d'un sujet environnemental qui 
+concerne l'ensemble des acteurs d'un village.
+Sensibiliser aux différents point de vue concernant une situation donnée.
+Matériel
+- 6 à 10 cartes de rôles
+- 1 salle disposant d'une grande table permettant la réunion des acteurs et des 
+ chaises pour les spectateurs.
+Déroulement
+Vous êtes le maire. Vous exposez la situation : la mare du village est menacée par la 
+construction d'un restaurant.
+Vous faites état de votre embarras : cette mare a toujours été là et certains y tiennent. 
+En revanche, un établissement commercial dans la commune apporterait un certain 
+dynamisme.
+Vous souhaitez donc recueillir l'avis des habitants. Là, vous présentez les personnages 
+et vous distribuez les rôles. 
+Les personnages
+Personnages favorables au projet
+Personnages opposés au projet
+le constructeur du restaurant
+un épicier
+un entrepreneur
+une ancienne du village
+un responsable d'association de protection 
+de la nature
+le directeur de l'école
+un randonneur amoureux de la nature
+un agriculteur
+Chacun prend connaissance de son personnage à l'aide de la carte de rôle et réflé-
+chit, pendant 10 minutes aux arguments qu'il va développer. Puis le maire donne la 
+parole aux participants : chacun s'exprime dans un tour de table en essayant d'être 
+convaincant et en défendant son point de vue.
+Ce débat se déroule sous les yeux des "spectateurs" ou observateurs, et peut revêtir 
+une certaine agitation... maîtrisez la situation en calmant le jeu.
+Au bout d'une demi-heure, si les discussions n'aboutissent à aucune solution, inter-
+rompez la séance.
+Donnez un quart d'heure de pause durant laquelle chaque personnage devra élaborer 
+une proposition constructive.
+Faites un nouveau tour de table pour examiner les différentes propositions.
+Tentez de construire avec l'ensemble des personnages une solution collégiale.
+Fin du jeu : Tentez de trouver une solution qui se rapproche le plus possible de la réalité, 
+mais ce n'est pas toujours possible. Afin de mobiliser l'attention du public, vous pouvez 
+proposer un vote en fin de jeu. Concluez en fomulant la situation retenue.
+Remarque 
+Face à un problème environnemental, les avis peuvent diverger et c'est souvent une 
+attitude constructive, basée sur des données objectives, scientifiques, convaincantes qui 
+permet d'amener des solutions durables et acceptées de tous.
+Sauvons la mare du village
+Fiche activité
+A5
+Carte personnage
+Nom : Gourmand
+Prénom : Ylaire
+Profession : Restaurateur
+Un restaurant, ça amène des 
+clients sur la commune; ça va 
+amener un peu de vie dans le 
+quartier.
+Les taxes que je vais payer à la 
+commune vont alimenter le budget 
+municipal.
+Lorsque les habitants n'auront pas 
+envie de faire à manger le soir : ils 
+viendront au restaurant. Pratique, 
+non ?
+Carte personnage
+Nom : Ruvadroit
+Prénom : Sacha
+Profession : Agriculteur
+La jeunesse se retrouve aux abords 
+de la mare, ça leur permet d'avoir un 
+coin où se retrouver.
+Mais je ne suis pas contre l'idée de 
+créer un restaurant; je pourrais y aller 
+régulièrement : je suis seul et je 
+n'aime pas préparer les repas.
+Carte personnage
+Nom : Sévère
+Prénom : Michel
+Profession : Directeur d'école
+Chaque année des enseignants 
+emmènent les élèves étudier la vie 
+autour de la mare.
+Nous avons un sujet d'étude sur 
+place sans avoir à prendre le car 
+qui nous coûte très cher. Ainsi 
+nous pouvons illustrer le cycle de 
+l'eau, les peties bêtes.
+Une enquête est en cours sur 
+l'histoire de cette mare auprès des 
+anciens du village.
+Carte personnage
+Nom : Lesauveur
+Prénom : Claude 
+Représentant d'une association de 
+protection de la nature.
+Cette mare héberge une faune et 
+une flore très particulière.
+Certaines fleurs sont classées 
+protégées.
+Et les batraciens sont également 
+protégés par la loi.
+Cependant, si on continue à la 
+laisser 
+se 
+combler, 
+elle 
+va 
+s'assécher 
+et 
+perdre 
+de 
+sa 
+biodiversité.
+Carte personnage
+Nom : Detout
+Prénom : Yvan
+Profession : Epicier
+Il faut tout remblayer.
+Les jeunes se retrouvent là-bas le 
+soir et jettent leurs déchets 
+dedans ; ça fait pas très propre.
+Un de ces jours, il y a un jeune 
+qui va tomber dedans.
+Et 
+puis, 
+j'en 
+ai 
+assez 
+des 
+grenouilles qui font un bruit 
+épouvantable, la nuit.
+Carte personnage
+Nom : Macadam
+Prénom : Guitou
+Profession : Entrepreneur
+Il faut remblayer cette mare ! J'ai le 
+matériel qu'il faut. Ça prendra 10 
+minutes.
+Ça ne fait pas propre. 
+Vous verrez, je vous aménagerai 
+un petit bassin, tout propre sur la 
+place devant le restaurant.
+Ce sera nickel !
+Carte personnage
+Nom : Ery
+Prénom : Marcelle
+Villageoise retraitée
+Cette mare servait autrefois !
+Aujourd'hui, elle ne sert plus : on 
+peut la combler.
+De toute façon, elle se rebouche 
+toute seule; elle est pleine de 
+roseaux.
+Et puis, ça nous ramène plein de 
+moustiques.
+Carte personnage
+Nom : Doneur
+Prénom : Laurent
+Président 
+d'association 
+de 
+randonneurs
+Nous restaurons les chemins de la 
+commune et avons un projet de 
+balisage des sentiers et l'un des 
+sentiers passe à proximité de la 
+mare.
+Nous envisagions une signalétique 
+du site, car il présente un grand 
+intérêt pour les promeneurs et les 
+randonneurs.
+Et où va aller l'eau de pluie si ce 
+n'est pas dans la mare?
+===== FIN DE LA FICHE =====

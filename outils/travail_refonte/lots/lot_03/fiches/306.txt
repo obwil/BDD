@@ -1,0 +1,17 @@
+ID: 306
+NOM: Jeu de rôle des provisions pour l'hiver
+FICHIER: C:\Users\moina\Dropbox\Animation\Activités v2\Jeu de rôle des provisions pour l'hiver\_DESC_idées.txt (1 page(s), 2242 caractères extraits)
+SCAN_A_LIRE_VISUELLEMENT: non
+DESCRIPTION_BASE (tronquée, à ne pas utiliser pour classer): Cette activité propose aux enfants d'incarner des animaux qui stockent des provisions pour l'hiver. Ils doivent cacher des objets trouvés dans un espace naturel en imitant les stratégies de camouflage et de dissimulation des espèces étudiées. Le jeu se poursuit par la recherche des cachettes, offran
+ANCIEN (comparaison seulement): lieu=Extérieur ; mois=9,10,11 ; cycles=C1,C2,C3
+AUTRES FICHIERS DU DOSSIER: 
+===== TEXTE INTÉGRAL DE LA FICHE =====
+les enfants ont la fiche d'un animal qui fait des provisions pour l'hiver. il vont cacher des réserves de nourriture dans l'espace de jeu, en relation avec le comportement de l'animal (bon type de cachette).
+ensuite les enfants échangent leurs cartes et doivent retrouver les cachettes et les provisions, en s'aidant de la carte qui indique le type de provisions et le type de cachette.
+Écureuil roux (Sciurus vulgaris) : L'écureuil roux est l'un des exemples les plus emblématiques d'un animal qui stocke de la nourriture pour l'hiver. Il cache des noix, des graines, des fruits et d'autres aliments dans divers endroits, tels que des trous d'arbres, des crevasses ou des tas de feuilles.
+Les pro de la cachette sont les mésanges d’Amérique du Nord (ici l’article scientifique avec la liste de toutes les espèces de mésanges dissimulatrices). Vous n’en rencontrerez aucune en Afrique. D’après les chercheurs, le comportement est lié aux forêts de conifères dont la production de graines est très saisonnière. Le plus souvent situées en altitude ou dans les pays nordiques, ces forêts subissent de nombreuses tempêtes de neige, et, les cachettes peuvent s’avérer particulièrement utiles aux oiseaux.
+Geai des chênes (Garrulus glandarius) : Les geais des chênes stockent des glands et d'autres graines dans le sol, en les enterrant pour les récupérer plus tard. Cette pratique contribue également à la dispersion des graines et au repeuplement des arbres.
+Loir gris (Glis glis) : Le loir gris est une espèce de rongeur qui stocke des noix, des graines et d'autres aliments dans des cachettes souterraines ou dans des cavités d'arbres pour les mois d'hiver.
+Campagnol (Microtus spp.) : Les campagnols, également appelés rats taupiers, stockent souvent des racines, des tubercules et d'autres parties de plantes souterraines dans leurs terriers pour l'hiver.
+Le Mulot fait des provisions sous les troncs renversés, dans des fentes, des terriers, un vieux nid d’oiseau. Il garde ses provisions dans une chambre spéciale qui fait partie de son réseau de tunnels ou dans d'autres réserves, par exemple un nichoir. Au sein du terrier, les rongeurs aménagent un espace réservé au garde-manger dans lequel ils y déposent leurs provisions pour l’hiver.
+===== FIN DE LA FICHE =====

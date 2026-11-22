@@ -1,0 +1,14 @@
+ID: 603
+NOM: Hypnotiser une grenouille
+FICHIER: C:\Users\moina\Dropbox\Animation\Activités v2\Hypnotiser une grenouille\_DESC_Hypnotiser une grenouille.txt (1 page(s), 1333 caractères extraits)
+SCAN_A_LIRE_VISUELLEMENT: non
+DESCRIPTION_BASE (tronquée, à ne pas utiliser pour classer): Cette activité propose d'apprendre à calmer une grenouille, typiquement une grenouille léopard, en la manipulant doucement. Elle consiste à la retourner sur le dos et/ou à lui frotter délicatement le ventre pendant environ une minute, observant ainsi un état d'immobilisation similaire à de l'hypnose
+ANCIEN (comparaison seulement): lieu=Extérieur ; mois=3,4,5,6,7,8,9 ; cycles=C2,C3
+AUTRES FICHIERS DU DOSSIER: 
+===== TEXTE INTÉGRAL DE LA FICHE =====
+Hypnose Grenouille
+• Vous apprendrez : Comment calmer une grenouille dans la main.
+• Vous aurez besoin de : Mains libres d'un anti-moustique ou d'un écran solaire, d'un filet (facultatif).
+• Contexte : Les grenouilles sont normalement très actives. Les grenouilles léopards, par exemple, ont des pattes postérieures puissantes qui peuvent les lancer dans les airs pour attraper des proies. Pour attraper une grenouille sur terre, passez un filet dessus ou attrapez-la avec vos mains. Pour en attraper un dans l’eau, balayez votre filet vers le haut, par le dessous et sur le côté.
+• Procédure : Cette activité fonctionne mieux si un leader fait la démonstration en premier. Une fois la grenouille installée, prenez-la doucement entre vos mains et retournez-la délicatement sur le dos. Maintenez-le dans cette position pendant au moins une minute. Vous pouvez également faire un espace entre vos doigts près du ventre. Demandez à quelqu'un de frotter doucement le ventre de la grenouille. On dit que si vous faites cela pendant environ une minute, votre grenouille deviendra hypnotisée. Nous l'avons essayé et ça marche ! Assurez-vous simplement de manipuler les grenouilles avec douceur. (Voir la section des couleurs, figure 12.) Pour voir des vidéos sur cette activité, recherchez « comment hypnotiser une grenouille sur YouTube ».
+===== FIN DE LA FICHE =====

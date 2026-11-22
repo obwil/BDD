@@ -1,0 +1,25 @@
+ID: 1960
+NOM: Protocole hérisson
+FICHIER: C:\Users\moina\Dropbox\Animation\Activités v2\Protocole hérisson\_DESC_Protocole hérisson.txt (1 page(s), 1823 caractères extraits)
+SCAN_A_LIRE_VISUELLEMENT: non
+DESCRIPTION_BASE (tronquée, à ne pas utiliser pour classer): Activité scientifique permettant de découvrir les hérissons et autres animaux nocturnes du jardin en construisant et posant un tunnel à empreintes. Les participants relèvent les traces laissées par les animaux, les identifient et participent à la Mission Hérisson de la LPO en enregistrant leurs obse
+ANCIEN (comparaison seulement): lieu=Extérieur ; mois=3,4,5,6,7,8,9,10 ; cycles=C2,C3
+AUTRES FICHIERS DU DOSSIER: Protocole hérisson.pdf; infos.txt; tunnel.pdf
+===== TEXTE INTÉGRAL DE LA FICHE =====
+Protocole hérisson
+Objectifs
+• Découvrir le hérisson et participer à la Mission Hérisson (LPO).
+• Fabriquer et poser un tunnel à empreintes pour savoir quels animaux visitent le jardin la nuit.
+• Relever, identifier et enregistrer des empreintes sur le site de la mission.
+Description
+Le tunnel à empreintes utilise un appât, de l'encre et des feuilles de papier pour identifier les espèces d'après les empreintes laissées lors de leur passage. C'est un dispositif d'étude scientifique : il faut respecter les consignes pour ne pas fausser les résultats.
+Le tunnel
+• Dimensions impératives : forme rectangulaire de 1 m de long, 15 cm de haut et 21 cm de large (passage), ou forme triangulaire de 1 m avec 21 cm de côté.
+• Matière : contreplaqué extérieur (FSC) ou plastique, opaque, solide, sans danger pour la faune.
+• Construction : 2 plaques de 10 mm (1 m × 24 cm), 2 plaques de 10 mm (1 m × 15 cm), 1 plaque amovible de 3 mm (1 m × 21 cm), marteau, clous, tasseaux d'environ 2 × 2 cm pour consolider les coins. Prévoir gants et lunettes de protection.
+• Dispositif d'enquête : feuilles A4, trombones, ruban de masquage (servant de tampon encreur), huile végétale, poudre de charbon (ou ocre, argile rouge), coupelle, pinceau, croquettes pour chat (appât).
+Déroulé en activité
+• Construction et pose : introduction au hérisson, présentation du projet, session bricolage avec le matériel prêt à monter, pose du piège à empreintes.
+• Relevé et identification : plan du terrain pour retrouver les pièges, relevé des empreintes, identification à l'aide du mini-guide, saisie des observations sur le site de la mission (photo des feuilles, empreintes observées, lieu et période de pose), avec les élèves ou plus tard.
+Interactions : les observations peuvent être commentées, validées ou corrigées par les autres participants.
+===== FIN DE LA FICHE =====

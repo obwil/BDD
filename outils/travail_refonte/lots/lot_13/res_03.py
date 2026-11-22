@@ -1,0 +1,73 @@
+R=[]
+def r(id,th,thj,ty,ty2,tyj,fa,faj,mi,mij,mois,moisj,lieu,lieuj,cyc,cycj,ver):
+    R.append(dict(id=id,th=th,thj=thj,ty=ty,ty2=ty2,tyj=tyj,fa=fa,faj=faj,mi=mi,mij=mij,mois=mois,moisj=moisj,lieu=lieu,lieuj=lieuj,cyc=cyc,cycj=cycj,ver=ver))
+r(1315,"T047","Le mobile modélise l'équilibre entre prédateurs et proies d'un habitat : c'est une interaction écologique.",
+  "TY02","TY05","On équilibre un mobile pour simuler le nombre de prédateurs et de proies (modèle à tester) ; la construction du cintre est secondaire.",
+  "FA2","Une question de contrôle est possible (pourquoi le mobile bascule-t-il si on ajoute trop d'animaux ?) : on comprend l'équilibre prédateurs-proies.",
+  "","Intérieur : matériel de table (cintre, chaises, ficelle), aucun milieu requis.",
+  "","Besoins : cintre, fiches, ficelle, aucun élément naturel ; disponible toute l'année, pas de restriction.",
+  "","Ancien lieu Intérieur conservé : tout se fait avec du matériel à l'intérieur.",
+  "","Fiche sans public précis ; C2,C3 cohérent avec la manipulation et la notion d'équilibre.","")
+r(1316,"T096","On étudie la terre selon son origine et sa composition (couleurs, terre végétale, formation du sol) pour en faire des pigments.",
+  "TY06","TY05","On produit une peinture et des œuvres d'art (valeur expressive) ; la fabrication des pigments par broyage et tamisage occupe une part substantielle.",
+  "FA5","Les participants repartent avec une peinture et une oeuvre réalisées avec de la terre.",
+  "MI00","Les échantillons viennent de « différents endroits » sans milieu précisé : tous milieux.",
+  "","Terre sèche, matériel de papeterie : disponible toute l'année, aucune restriction.",
+  "","Intérieur/Extérieur conservé : échantillons collectés dehors puis peinture réalisée sur table.",
+  "","Public non précisé ; C2,C3 cohérent (marteau, lunettes de protection, mélange).","")
+r(1317,"T067","On teste l'attraction des insectes (miel ou vinaigre) et on identifie les visiteurs du piège : sujet = arthropodes.",
+  "TY02","TY01","Hypothèse, protocole comparatif et résultats chiffrés (expérience) ; comptage et identification des insectes capturés (observation).",
+  "FA2","On suit la méthode scientifique et on conclut sur ce qui attire les insectes : une question de contrôle est possible.",
+  "MI00","Le piège est placé dehors dans un endroit abrité du vent, sans milieu particulier.",
+  "3-10","Besoin : insectes actifs, piège à l'extérieur pendant 24 h ; hiver : insectes absents ou inactifs ; repère « petites bêtes actives » : retenu 3 à 10.",
+  "","Ancien lieu Extérieur conservé : le piège doit être posé dehors.",
+  "","Public non précisé ; C2,C3 cohérent (méthode scientifique, journal de sciences).","")
+r(1318,"T063","La vitesse et la puissance servent au guépard à attraper sa proie ou à fuir : stratégie de survie.",
+  "TY02","","On teste par manipulation comment une paille rigidifiée perce une pomme de terre (effet de la vitesse sur la puissance).",
+  "FA2","Expérience pour comprendre le lien vitesse-puissance et l'appliquer aux animaux : question de contrôle possible.",
+  "MI00","Aucun milieu cité, activité faisable partout.",
+  "","Matériel : pailles et pomme de terre crue, disponible toute l'année ; aucun phénomène saisonnier.",
+  "","Ancien lieu Intérieur/Extérieur conservé : expérience de table réalisable dedans ou dehors.",
+  "","Public non précisé ; C2,C3 cohérent avec une expérience simple.","")
+r(1319,"T098","Le sel d'Epsom dissous se redépose et cristallise : on recrée la formation de dépôts minéraux (stalactites, stalagmites).",
+  "TY02","","On met en place un montage et on observe chaque jour le dépôt de minéraux : expérience qui mime un phénomène géologique.",
+  "FA2","On cherche à comprendre comment se forment stalactites et stalagmites (questions de la fiche : de quoi sont-elles faites ?).",
+  "","Intérieur : montage de tasses et d'un plat laissé plusieurs jours sans être dérangé, aucun milieu.",
+  "","Besoins : sel d'Epsom, eau chaude, ficelle ; aucun élément saisonnier.",
+  "","Ancien lieu Intérieur conservé : expérience qui reste plusieurs jours sur un plat.",
+  "","Public non précisé ; C2,C3 cohérent avec une expérience guidée.","")
+r(1320,"T036,T095","La promenade jalonne l'histoire de la Terre (roches les plus anciennes, premiers fossiles, vie, dinosaures, humains) ; aucune thématique exacte pour le temps géologique, on retient l'évolution du vivant et la Terre solide.",
+  "TY02","","On modélise l'échelle du temps par la marche (1 pas = 10 millions d'années) : simulation à l'échelle.",
+  "FA2","On retient les grandes étapes et l'ordre de grandeur de l'âge de la Terre : question de contrôle possible.",
+  "MI00","« Un sentier ou la cour de récréation » : aucun milieu imposé.",
+  "","Besoins : un chemin d'environ dix minutes de marche ; aucun besoin saisonnier.",
+  "","Ancien lieu Extérieur conservé : la fiche demande un sentier ou une cour de récréation.",
+  "","Public non précisé ; C3 conservé (grands nombres, chronologie).","Thématique de repli : le temps géologique n'a pas de thématique propre dans l'arbre (T036 Biologie évolutive + T095 Lithosphère retenues).")
+r(1321,"T037","Les adaptations des chouettes (forme du visage, oreilles asymétriques) sont testées : c'est une adaptation.",
+  "TY02","","On compare par simulation la localisation de sons avec et sans cornets en papier (hypothèse, tableau de résultats).",
+  "FA2","On comprend comment la forme du visage aide la chouette à localiser les sons : question de contrôle possible.",
+  "","Intérieur : sujet assis sur une chaise les yeux bandés, test auditif au calme, aucun milieu.",
+  "","Besoins : crayons, papier, bandeau ; aucun élément saisonnier.",
+  "","Ancien lieu Intérieur conservé : test au calme avec chaise et bandeau.",
+  "","Public non précisé ; C2,C3 cohérent avec un test à deux et un tableau de résultats.","")
+r(1322,"T093","On part des sons de l'eau en mouvement (ruisseau, fontaine, évier) pour les enregistrer et composer.",
+  "TY08","TY09","On enregistre et compose une musique avec des sons d'eau (cœur de l'activité) ; l'écoute et l'identification des sons occupent une part notable.",
+  "FA5","Les participants repartent avec une composition musicale personnelle.",
+  "MI00","L'eau en mouvement est cherchée « chez vous, à l'école ou dans votre quartier » : ruisseau et fontaine ne sont que des exemples.",
+  "","Besoins : eau en mouvement (évier, fontaine, ruisseau) disponible toute l'année ; pas de restriction.",
+  "","Ancien lieu Intérieur/Extérieur conservé : on cherche de l'eau chez soi, à l'école ou dans le quartier.",
+  "","Public non précisé ; C2,C3 cohérent avec un enregistrement et une composition simple.","")
+r(1323,"T051","On estime l'âge d'un arbre à partir de la croissance de son tronc (circonférence, cernes) : développement du végétal.",
+  "TY02","","On mesure la circonférence au mètre ruban et on applique une règle pour estimer l'âge (mesure).",
+  "FA2","On apprend une méthode et on obtient une estimation d'âge : question de contrôle possible.",
+  "MI00","Un arbre quelconque est nécessaire, aucun milieu précisé.",
+  "","Besoins : un arbre sur pied et un mètre ruban ; mesurable toute l'année ; la saison de croissance n'est citée que comme explication.",
+  "","Ancien lieu Extérieur conservé : l'arbre est mesuré sur pied.",
+  "","Public non précisé ; C2,C3 cohérent avec une mesure et un calcul simple.","")
+r(1324,"T029","On s'inspire des cristaux de neige (phénomène météorologique) pour dessiner son flocon et on évoque les phénomènes météo et le cycle de l'eau.",
+  "TY06","TY05","On dessine un flocon et on le transforme en collier (valeur surtout esthétique) ; l'assemblage de l'objet porté occupe une part notable.",
+  "FA5","Les participants repartent avec un collier flocon de neige qu'ils ont créé.",
+  "","Intérieur : travail de table (papier, lames, ruban), aucun milieu.",
+  "12,1,2","Thématique principale = la neige, phénomène hivernal ; hiver météorologique 12 à 2 (repère du référentiel), même si la fiche n'exige pas de neige réelle.",
+  "","Ancien lieu Intérieur conservé : bricolage de table.",
+  "","Public non précisé ; C2,C3 cohérent avec un petit bricolage.","Mois restreints à l'hiver par la règle « thématique = phénomène saisonnier », alors que la fiche ne demande pas de neige réelle : à confirmer.")

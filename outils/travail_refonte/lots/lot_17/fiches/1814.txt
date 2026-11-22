@@ -1,0 +1,17 @@
+ID: 1814
+NOM: jeu du triangle humain protéger la princesse du dragon
+FICHIER: C:\Users\moina\Dropbox\Animation\Activités v2\jeu du triangle humain protéger la princesse du dragon\_DESC_jeu du triangle humain protéger la princesse du dragon.txt (1 page(s), 492 caractères extraits)
+SCAN_A_LIRE_VISUELLEMENT: non
+DESCRIPTION_BASE (tronquée, à ne pas utiliser pour classer): Jeu dynamique coopératif où trois joueurs forment un triangle en se tenant par la main : une princesse au centre et deux tours la protégeant. Un dragon doit toucher la princesse tandis que le triangle se défend sans lâcher les mains. Les rôles tournent entre les participants.
+ANCIEN (comparaison seulement): lieu=Extérieur ; mois=1,2,3,4,5,6,7,8,9,10,11,12 ; cycles=C1,C2
+AUTRES FICHIERS DU DOSSIER: 
+===== TEXTE INTÉGRAL DE LA FICHE =====
+NOM : Tours-princesse-dragons (ou Triangle)
+CATÉGORIE : Jeux dynamiques (variante chat-souris)
+ÂGE : Tout âge
+LIEU : Extérieur
+PARTICIPANTS : 10 à 15 (groupes de 4)
+DÉROULEMENT :
+Trois joueurs se tiennent par la main, formant un triangle. Il y a la princesse et les deux tours qui la protègent. Un dragon est désigné, il doit toucher la princesse. Sans se lâcher les mains, les tours et la princesse doivent empêcher le dragon de réussir.
+Chacun devient tour à tour dragon, princesse et tour.
+===== FIN DE LA FICHE =====

@@ -1,0 +1,32 @@
+ID: 1215
+NOM: Faire une fusée avec un brin d'herbe
+FICHIER: C:\Users\moina\Dropbox\Animation\Activités v2\Faire une fusée avec un brin d'herbe\_DESC_Faire une fusée avec un brin d'herbe.txt (1 page(s), 3147 caractères extraits)
+SCAN_A_LIRE_VISUELLEMENT: non
+DESCRIPTION_BASE (tronquée, à ne pas utiliser pour classer): Les participants sélectionnent deux brins de jonc : le plus long est fendu au centre (lanceur) et l’extrémité effile du plus court y est inséré (projectile). En pliant le lanceur et en lâchant brusquement, la tension propulse le brin dans les airs.
+ANCIEN (comparaison seulement): lieu=Extérieur ; mois=1,2,3,4,5,6,7,8,9,10,11,12 ; cycles=C2,C3
+AUTRES FICHIERS DU DOSSIER: Faire une fusée avec un brin d'herbe.mp4
+===== TEXTE INTÉGRAL DE LA FICHE =====
+Voici la description de l'activité pédagogique :
+---
+**Description synthétique de l'activité**
+Cette activité propose la fabrication d'une petite fusée naturelle à partir de brins de jonc ou de plantes similaires. En utilisant deux sections d'une même plante – une servant de projectile, l'autre de lanceur – il est possible de comprendre et d'expérimenter un mécanisme simple de propulsion. Le principe est de créer une tension dans la tige du lanceur qui, relâchée brusquement, projette la fusée dans les airs.
+**Déroulement étape par étape**
+1. **Collecte du matériel :** Trouver des tiges de jonc (ou d'une plante à tige souple mais ferme, avec un peu de moelle ou creuse) de différentes longueurs et épaisseurs. Idéalement, une longue tige (environ 30-40 cm) pour le lanceur et une plus courte (environ 10-15 cm) pour le projectile.
+2. **Préparation du lanceur :** Sur la tige la plus longue, faire une fente longitudinale d'environ 3 à 5 cm au centre de la tige. Cette fente doit séparer la tige en deux sans la rompre, créant une sorte de "charnière" pour retenir le projectile.
+3. **Préparation du projectile :** S'assurer que la tige courte soit bien droite et que l'une de ses extrémités soit légèrement effilée ou naturellement pointue. Si nécessaire, on peut la tailler ou la casser proprement.
+4. **Assemblage :** Insérer l'extrémité effilée de la petite tige (le projectile) dans la fente de la tige plus longue (le lanceur). Le projectile doit être maintenu par la fente, mais pouvoir glisser.
+5. **Chargement :** Plier la tige longue en deux, de manière à ce que la fente et le projectile soient au niveau du pli. Le projectile est alors pressé par les deux côtés de la tige longue repliée. Tenir fermement l'ensemble avec une main, la partie pliée et le projectile pointant vers le ciel.
+6. **Lancement :** Avec le pouce de l'autre main, appuyer d'un coup sec sur le sommet de la courbure de la tige longue, juste au-dessus du projectile. La libération rapide de la tension de la tige pliée va propulser le projectile dans les airs.
+**Matériel nécessaire**
+* Tiges de jonc (ou autres plantes à tiges souples comme certains roseaux ou graminées épaisses) : une longue et une courte par participant.
+* (Facultatif) : Un petit couteau ou une paire de ciseaux pour fendre et effiler les tiges.
+**Lieu conseillé**
+Extérieur, dans un espace ouvert et dégagé, idéalement près d'une zone humide où le jonc pousse naturellement, permettant la collecte directe.
+**Durée estimée**
+Environ 30 à 60 minutes (incluant la collecte, la fabrication et les essais).
+**Prolongements ou variantes**
+* **Expérimentation :** Tester différentes longueurs ou épaisseurs de tiges pour le projectile et le lanceur afin d'observer leur impact sur la distance de vol.
+* **Observation :** Examiner la structure des tiges de jonc et d'autres plantes pour comprendre pourquoi elles sont adaptées à cette activité.
+* **Compétition :** Organiser un concours amical de "tir à la fusée" (qui va le plus loin ? qui atteint une cible pré-définie ?).
+* **Sécurité :** Toujours rappeler de lancer les fusées vers le haut et de ne jamais viser une personne ou un animal.
+===== FIN DE LA FICHE =====

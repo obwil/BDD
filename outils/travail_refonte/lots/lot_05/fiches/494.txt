@@ -1,0 +1,10 @@
+ID: 494
+NOM: Avancer pieds nus (jardin sensoriel)
+FICHIER: C:\Users\moina\Dropbox\Animation\Activités v2\Avancer pieds nus (jardin sensoriel)\_DESC_Avancer pieds nus (jardin sensoriel).txt (1 page(s), 0 caractères extraits)
+SCAN_A_LIRE_VISUELLEMENT: OUI
+DESCRIPTION_BASE (tronquée, à ne pas utiliser pour classer): Les participants créent par binômes un parcours sensoriel avec des éléments naturels trouvés dans les bois (branches, fruits, cailloux, fleurs, eau), en évitant les éléments piquants. Ensuite, les groupes parcourent ces chemins pieds nus, les yeux bandés pour un ressenti accru, puis les yeux ouverts
+ANCIEN (comparaison seulement): lieu=Extérieur ; mois=4,5,6,7,8,9,10 ; cycles=C1,C2,C3
+AUTRES FICHIERS DU DOSSIER: 
+===== TEXTE INTÉGRAL DE LA FICHE =====
+
+===== FIN DE LA FICHE =====

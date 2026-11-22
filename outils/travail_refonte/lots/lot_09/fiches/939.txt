@@ -1,0 +1,33 @@
+ID: 939
+NOM: Dépliant sur le cycle de vie
+FICHIER: C:\Users\moina\Dropbox\Animation\Activités v2\Dépliant sur le cycle de vie\_DESC_Dépliant sur le cycle de vie.txt (1 page(s), 2673 caractères extraits)
+SCAN_A_LIRE_VISUELLEMENT: non
+DESCRIPTION_BASE (tronquée, à ne pas utiliser pour classer): Les participants créent un dépliant accordéon en forme d’animal : fermé, il représente l’animal entier ; déplié, il révèle les différentes étapes de son cycle de vie (naissance, jeune, adulte). Chaque panneau de l’accordéon est illustré et légendé.
+ANCIEN (comparaison seulement): lieu=Intérieur ; mois=1,2,3,4,5,6,7,8,9,10,11,12 ; cycles=C1,C2,C3
+AUTRES FICHIERS DU DOSSIER: 7c49aae3fa944390ac92f6715793bc39.mp4
+===== TEXTE INTÉGRAL DE LA FICHE =====
+Voici la description de l'activité pédagogique "Dépliant sur le cycle de vie" :
+Cette activité propose de créer un support visuel interactif sous forme de dépliant circulaire pour explorer le cycle de vie d'un animal. Les participants fabriquent un livret accordéon qui, une fois fermé, représente l'animal dans son ensemble, et qui, une fois déplié, révèle les différentes étapes de son développement, de la naissance à l'âge adulte. C'est un moyen ludique et concret de comprendre les transformations biologiques.
+**Déroulement étape par étape :**
+1. **Préparation des gabarits :** Dessiner ou imprimer deux moitiés d'un animal (par exemple, la tête et l'arrière d'un lapin) sur des cercles de papier ou de carton. Les découper.
+2. **Création du livret accordéon :** Découper une bande de papier rectangulaire assez longue et la plier en accordéon pour créer 4 à 5 panneaux de taille égale.
+3. **Illustration des étapes de vie :** Sur chaque panneau de l'accordéon, dessiner ou coller une illustration représentant une étape clé du cycle de vie de l'animal choisi (ex: nouveau-né, jeune, subadulte, adulte). Ajouter une étiquette claire pour chaque étape.
+4. **Assemblage du dépliant :** Coller la première extrémité de l'accordéon à l'intérieur de l'une des moitiés de l'animal (par exemple, la tête). Coller la dernière extrémité de l'accordéon à l'intérieur de l'autre moitié de l'animal (par exemple, l'arrière).
+5. **Finalisation :** Tester le dépliant pour s'assurer qu'il se ferme correctement pour former l'animal complet et qu'il s'ouvre facilement pour révéler le cycle de vie. Décorer l'extérieur et l'intérieur du dépliant si nécessaire.
+**Matériel nécessaire :**
+* Feuilles de papier épais ou de carton léger
+* Ciseaux
+* Colle
+* Crayons de couleur, feutres ou pastels
+* Modèles d'illustrations d'animaux à différentes étapes de leur vie (facultatif)
+**Lieu conseillé :**
+Intérieur (pour la fabrication)
+**Durée estimée :**
+45 à 60 minutes
+**Prolongements ou variantes :**
+* Adapter l'activité à d'autres cycles de vie (insectes, oiseaux, amphibiens, plantes, etc.).
+* Utiliser des photographies réelles des animaux aux différentes étapes de leur vie pour un aspect plus réaliste.
+* Concevoir des dépliants sur d'autres thématiques naturelles comme les saisons, les habitats ou les régimes alimentaires.
+* En amont de l'activité, mener une observation en extérieur pour identifier les différents stades de développement d'un animal ou d'une plante, ce qui enrichira la compréhension lors de la fabrication du dépliant.
+* Proposer un défi de création où les participants inventent le cycle de vie d'un animal imaginaire en respectant les principes biologiques.
+===== FIN DE LA FICHE =====

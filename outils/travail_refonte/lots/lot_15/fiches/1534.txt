@@ -1,0 +1,672 @@
+ID: 1534
+NOM: Decouverte du cycle de l'eau par le jeu et l'experience
+FICHIER: C:\Users\moina\Dropbox\Animation\Activités v2\Decouverte du cycle de l'eau par le jeu et l'experience\_DESC_Decouverte du cycle de l'eau par le jeu et l'experience.pdf (6 page(s), 22188 caractères extraits)
+SCAN_A_LIRE_VISUELLEMENT: non
+DESCRIPTION_BASE (tronquée, à ne pas utiliser pour classer): Deux parties : jeu de plateau du cycle de l'eau (7 stations : nuage, glacier, rivière, eau souterraine, océan, plante, animal) où chaque enfant joue une molécule d'eau qui lance un dé pour se déplacer d'étape en étape, puis rédige l'histoire de son voyage en utilisant des mots de liaison ; et expéri
+ANCIEN (comparaison seulement): lieu=None ; mois=1,2,3,4,5,6,7,8,9,10,11,12 ; cycles=C2,C3
+AUTRES FICHIERS DU DOSSIER: 
+===== TEXTE INTÉGRAL DE LA FICHE =====
+Levels
+Grades 4-8
+Subjects
+Science, Language Arts, 
+Social Studies
+Concepts
+n In biological systems, energy 
+flows and materials continu-
+ally cycle in predictable and 
+measurable patterns. (3.1)
+n Conservation technology 
+enables humans to maintain 
+and extend the productivity 
+of vital resources. (3.7)
+n Populations of organisms 
+exhibit variations in size and 
+structure as a result of their 
+adaptation to their habitats. (4.1)
+Skills
+Organizing Information, 
+Predicting, Comparing and 
+Contrasting, Inferring
+Nonlinguistic Representations, 
+Prior Knowledge, Paired/
+Cooperative Learning, Key 
+Vocabulary, Higher Order Thinking, 
+Oral/Reading/ Writing Skills
+Materials
+Part A: station sections cut 
+from student page, copies of 
+student page “Water Cycle 
+Score Card,” seven dice label 
+for each of seven stations watch 
+or stopwatch
+Part B: two long planter boxes 
+filled with soil, several small 
+plants, bricks or scrap wood 
+(optional), watering can with 
+spray head or coffee can with 
+nail holes poked in the bottom
+Time Considerations
+Preparation: 30 minutes (Part A) 
+several hours (Part B)
+Activity: 50 minutes (Part A)
+50 minutes (Part B)
+Related Activities
+Rain Reasons, Soil Stories, 
+Air Plants, Every Drop Counts
+BACKGROUND
+Water covers 71 percent of Earth. It con-
+stitutes 50-70 percent of the weight of all 
+plants and animals, including humans. 
+Water consists of two parts hydrogen to 
+one part ­oxygen. It can exist in liquid, 
+vapor, or solid (ice) forms. Its unique phys-
+ical properties enable life to exist on Earth. 
+Those properties include water’s ability to 
+remain liquid in a wide range of normal 
+Earth temperatures and its ability to dis-
+solve and transport other substances.
+Water is constantly moving. In general, 
+it evaporates from oceans into the atmo-
+sphere (air), condenses into clouds, falls 
+as rain or snow, and eventually returns 
+to oceans through a drainage system of 
+streams and rivers. This movement is 
+called the water cycle. Energy from the 
+sun, which allows evaporation, and gravity 
+are the driving forces that power the cycle.
+In the coldest regions of Earth, water is 
+stored for a long time as ice and hard-
+packed snow. But even ice and snow are in 
+motion; glaciers slowly melt as they move 
+inch by inch. Icebergs break away from gla-
+ciers and float in the ocean, slowly melting 
+as they move toward the equator. 
+The movement of water is greatly influ-
+enced by the contour of land and geo-
+graphic features such as mountains, 
+valleys, and hills. A watershed is the area 
+of land that guides water through small 
+streams toward a major stream or river. 
+Water’s movement in the watershed, in 
+turn, creates contours of the land by 
+erosion and sedimentation. 
+In addition to clouds, oceans, rivers, and 
+land, living organisms are part of the 
+water cycle. All living things need water 
+to live because it is essential to their 
+bodily functions. Plants and animals take 
+in water and return it to the atmosphere 
+as vapor (breathing, transpiring) or to the 
+soil as liquid (excreting). 
+Forests greatly affect watersheds. When 
+rain falls on the forest, it drips down 
+through the forest canopy to the forest 
+floor. Trees, other plants, and layers of 
+plant litter absorb rainwater, reducing 
+erosion and runoff. Tree roots also help to 
+hold soil in place so that it doesn’t wash 
+away. But, when rain falls on bare ground, 
+the full force of raindrops can wash soil 
+into streams, making them muddy. 
+n 
+Activity
+44
+Water Wonders
+The water cycle is the system by which Earth’s fixed amount of water is collected, 
+purified, and distributed from the environment to living things and back to the 
+environment. Through a game and an experiment, this activity will introduce students 
+to the various steps of the water cycle and will help them make connections between 
+the water cycle and all living things.
+OBJECTIVES
+n Students will describe the various components 
+of the water cycle and the path a water mol-
+ecule might take on its way through this cycle.
+n Students will explain how the water cycle is 
+important to living things.
+n Students will describe how plants affect the 
+movement of water in a watershed.
+ASSESSMENT OPPORTUNITIES
+n Use the following criteria to assess students’ 
+water molecule stories in Part A:
+n Includes all stops of their water molecule’s 
+journey, in chronological order.
+n Includes details about the journey, explaining 
+accurately how and why the water molecule 
+went where it did.
+n Conveys the importance and cyclical nature of 
+the water cycle.
+n Give students the following scenario to write 
+about individually or in groups: Imagine that 
+two pieces of land are exactly alike, except one 
+area is bare and the other is covered by a for-
+est. Now imagine a stream running through 
+each piece of land. What are the differences 
+in the way the stream might move through 
+each area? How would the water quality of 
+the stream differ in each area? What physical 
+changes might take place in each area?
+n 
+Provide students with a blank graphic of 
+the water cycle and a list of key vocabulary 
+(evaporation, precipitation, etc.). Have stu-
+dents cut out the words and glue them on the 
+graphic to identify each step of the process.
+Project Learning Tree • PreK–8 Activity Guide
+© Sustainable Forestry Initiative Inc.
+188
+Forests also help improve water quality 
+by filtering out impurities that could 
+be potentially harmful in streams or 
+groundwater. Through the process of 
+transpiration, water that is absorbed by 
+tree roots is released as vapor through 
+the leaves, impurities (many of which 
+are good for a tree) remain in the tree. 
+Although the gradual wearing down 
+and erosion of soil is a natural process, 
+without proper management human 
+activities such as clearing vegetation 
+for development, logging, dam build-
+ing, farming, and draining wetlands 
+will increase the rate of erosion in 
+watersheds and can reduce water qual-
+ity. By the same token, reforestation, 
+certain types of farming and landscap-
+ing, and restoring wetlands can reverse 
+those trends. 
+GETTING READY
+For Part A, photocopy page 192 and 
+cut the stations apart. Also copy stu-
+dent page 193 for each student. Using 
+paper and marking pens, make a large 
+label for each of seven stations: Cloud, 
+Glacier, Stream, Groundwater, Ocean, 
+Plant, and Animal. Use those labels 
+to set up seven stations around the 
+room. At each station, put a die and 
+the station section designated for that 
+station.
+Draw or cut out pictures from 
+magazines to accompany 
+ each label. 
+For Part B, on or near the school 
+grounds, find two sloped sites with 
+about the same angle of slope: one 
+should have little or no vegetation 
+on the soil (a roadway cutbank, 
+or steep bare slope, works well), 
+and one should be covered with 
+plants (grass, shrubs, or trees). 
+Alternatively, you can build two 
+stream table boxes about 16” long 
+x 12” wide x 4” deep (40.6 cm x 30.5 
+cm x 10.2 cm). Make them water-
+tight by lining with plastic mate-
+rial or aluminum foil. (You may 
+use planter boxes, cake pans, or 
+aluminum foil roasting pans with 
+the approximate dimensions.) At 
+one end of each box cut a v-shaped 
+notch about 1.5” (3.8 cm) deep, and 
+fit it with a spout of stiff paper so 
+water is directed into a container 
+(see diagram on page 191). Put a 
+piece of sod (cut from a pasture, 
+field, fence row, or lawn) in one box, 
+and place bare soil (preferably from 
+the same location) in the other. 
+Set both boxes on a table so the 
+spouts extend over the edge; place 
+boards under the opposite ends 
+to give both boxes the same slope. 
+Place jars on stools underneath the 
+spouts. 
+DOING THE ACTIVITY
+PART A—Go to the Head 
+of the Cloud
+1. Ask students whether they 
+have heard of the water cycle 
+before. Divide the class into pairs. 
+Ask pairs to write down words that 
+describe what they know about the 
+water cycle. Then ask them to write 
+their own description of the water 
+cycle. Ask volunteers to share their 
+description with the whole class. 
+2. Share with your students the data 
+showing the Earth’s water distribu-
+tion from the chart on the next page. 
+Then make a drawing on the board 
+of the water cycle as shown below. 
+Make sure that students understand 
+the terms evaporation, groundwater, 
+transpiration, etc. (see “Glossary”). 
+Use the following questions to focus 
+their attention: 
+n If every living thing needs so much 
+water, why isn’t it used up? 
+n Where does the water go when a 
+puddle dries up? 
+n Why don’t oceans and lakes dry up 
+like puddles do? 
+n Where does rain come from? 
+n Do you think water always follows 
+the same path as shown in the water 
+cycle?
+3. Explain that the water cycle is really 
+a simplified model for looking at the 
+“journey” of a water molecule. So stu-
+dents may learn more about the dif-
+ferent paths water might take, invite 
+them to play a game in which they 
+189
+ Water Wonders
+© Sustainable Forestry Initiative Inc.
+Precipitation
+ Rain 
+Hail 
+Or 
+Snow
+Run Off
+Bedrock
+Lake
+Evaporation
+Transpiration
+Humus and 
+Litter
+Topsoil
+Subsoil
+Bedrock
+Parent Soil 
+Material
+Water Table
+Aquifer
+Ocean
+Water Cycle
+each will be a water molecule. Have 
+them use the score card on student 
+page 193 to record the path they fol-
+lowed in the game. Later, they will 
+compare score cards.
+4. Divide students into seven approxi-
+mately equal groups, and have each 
+group begin at one of the stations.
+5. Have students roll the die and read 
+the statement at their station cor-
+responding to the number on the die. 
+On their water cycle score card, they 
+should write their current station 
+stop, what happens to them, and their 
+destination. When you call out “cycle,” 
+students should go to the next station 
+as directed on the paper. 
+6. Repeat Step 5 about 10 times or until 
+most students have cycled through the 
+Cloud station a couple of times. 
+7. Review sequencing transition 
+words like “next,” “after,” 
+“before,” “while,” “during,” etc. 
+Provide students with a blank 
+sequence graphic organizer and 
+have them fill in sequence terms 
+and water cycle terms.
+8. Ask students to write a brief story 
+from a water molecule’s point of 
+view that describes the journey they 
+just took through the water cycle. For 
+example, a student whose journey was 
+GlacierjStreamjOceanjCloudjStreamj
+AnimaljCloudjGlacierjOcean might 
+start a story, “I was a lonely water mol-
+ecule frozen in a glacier on top of a 
+mountain. When the spring came and 
+the ice thawed, I melted into a stream. 
+Down the mountain the stream roared 
+going over large boulders. After the 
+long journey I reached the ocean.” (Visit 
+www.plt.org and click on “curriculum” 
+for a sample story.)
+9. On the board, write the names of 
+the seven stations. Beginning with 
+Cloud, ask students to share all the 
+different ways they got to Cloud. (For 
+example, they evaporated from the 
+ocean and transpired from the plant.) 
+On the board, show each response by 
+drawing arrows to Cloud. Repeat with 
+the other stations.
+10. Discuss the following 
+questions: 
+n Even though individual molecules 
+took different paths, was anything 
+similar about the journeys they took? 
+n In the game, which stations seemed 
+to be visited by the most water mol-
+ecules, regardless of their particular 
+journey? What can we infer from this?
+n Can you think of other parts of the 
+water cycle that were not included in 
+the game? (lakes, reservoirs, rivers, 
+wells, puddles) Where might they be 
+included in the cycle?
+n The water cycle is usually shown like 
+this (point to sketch from Step 2). Do 
+you think this is a useful way to show 
+the cycle, even if the sketch doesn’t 
+include all the paths water might 
+take? 
+n What makes water move through the 
+cycle? (sun, gravity, physical proper-
+ties of water) What would happen if 
+the sun’s energy were blocked from 
+Earth?
+n What might happen if all of Earth’s 
+water stayed in the oceans? In 
+ the clouds? 
+n How is the water cycle important to 
+plants and animals? (It moves water 
+to them; it makes water available at 
+different times.) 
+PART B—Stream Tables 
+1. Ask students, “Have you ever wished 
+water didn’t act the way it does? For 
+example, you might have wished that 
+it didn’t rain on a day when your fam-
+ily was going to the zoo, that a puddle 
+didn’t evaporate because you enjoyed 
+stomping in it, or that snow didn’t melt 
+because you wanted to ski.” Discuss 
+these questions: 
+n Is there anything people can do 
+to control or alter the water cycle? 
+(build dams, cover reservoirs, seed 
+clouds, make snow)
+n Do you think plants have any effect 
+on the water cycle?
+2. Explain to students that the class 
+will conduct an experiment to find 
+one way that plants might affect the 
+water cycle and protect soil from ero-
+sion. Take them to the sloped sites you 
+identified in Getting Ready, or use two 
+stream tables. Describe the experiment 
+to students (see Step 3). Then have 
+them predict whether there will be any 
+difference in what occurs on the two 
+slopes.
+3. Fill the watering can or coffee can 
+with water. Help students hold the can 
+Project Learning Tree • PreK–8 Activity Guide
+© Sustainable Forestry Initiative Inc.
+190
+Water source 
+Water volume, in 
+Percent of 
+cubic miles 
+total water
+Oceans 
+317,000,000 
+97.24% 
+Icecaps, Glaciers 
+7,000,000 
+2.14% 
+Groundwater 
+2,000,000 
+0.61% 
+Fresh-water lakes 
+30,000 
+0.009% 
+Inland seas 
+25,000 
+0.008% 
+Soil moisture 
+16,000 
+0.005% 
+Atmosphere 
+3,100 
+0.001% 
+Rivers 
+300 
+0.0001% 
+Total water volume 
+326,074,400 
+100% 
+Source: Nace, U.S. Geological Survey, “Earth’s Water Distribution,” 1967.
+<http://ga.usgs.gov/edu/waterdistribution.html>, accessed 8/18/05.
+READING CONNECTIONS
+Hooper, Meredith. The Drop in my Drink: 
+The Story of Water on Our Planet. 
+Viking Childrens Books. 1998. Helpful in 
+understanding the importance of water 
+to the formation of and continuation of 
+life on Earth, and the need to protect this 
+vital resource, all the while stimulating 
+the imagination with a fantastic voyage 
+through time. Grades 3-7. ISBN: 0711211825.
+Johnston, Tom. Water, Water! Gareth Stevens 
+Publishing. 1988. Demonstrates the many 
+uses of water, where it comes from, how it is 
+wasted, and why it is vital to the survival of 
+living things. Grades 3-6. ISBN: 155532407X.
+McKinney, Barbara Shaw and Michael S. 
+Maydak. A Drop Around the World. Dawn 
+Publications. 1998. Presents the water cycle 
+through the journey of a raindrop around 
+the world, in sky, on land, underground, 
+and in the sea, in its liquid, solid, and vapor 
+forms, as it supports life everywhere. Grades 
+2-6. ISBN: 1883220726.
+Strauss, Rochelle. One Well: The Story of Water 
+on Earth. Kids Can Press. 2007. This book 
+looks at all the water on Earth as “One 
+Well” into which all life dips to survive. 
+Children learn of the growing demands on 
+a finite supply; increasing pollution; and 
+the need to conserve, preserve, and protect 
+this natural resource. Grades 4-6. ISBN: 
+1553379543.
+Wick, Walter. A Drop of Water: A Book of 
+Science and Wonder. Scholastic. 1997. 
+Photographs of water in various states 
+and stages of movement. These pictures 
+present water drops; soap bubbles; water 
+condensing and evaporating; snowflakes, 
+frost, and dew; and water as a prism. Grades 
+1-5. ISBN: 0590221973.
+Williams, Terry Tempest. The Secret Language 
+of Snow. Sierra Club/Patheon. 1984. 
+Examines over a dozen different types of 
+snow and snowy conditions through the 
+vocabulary of the Inuit people of Alaska. 
+Discusses the physical properties and 
+formation of snow and how it affects plants, 
+animals, and people of the Arctic. Grades 
+2-7. ISBN: 039486574X.
+Yolen, Jane. Water Music: Poems for Children. 
+Boyds Mill Press. 1995. The pictures illustrate 
+water in all its forms, and the poems 
+are Yolen’s responses. From dewdrops 
+to raindrops, from a trickling stream to 
+Niagara Falls, from a froth of soap bubbles 
+to a puddle to a lake, from icicles to steam-
+water is music. Grades 3-7. ISBN: 1563973367.
+at the same height so they can pour or 
+sprinkle water at the same rate over 
+the same point of each slope. Have stu-
+dents look for the following: 
+n The plants’ effect on the water’s speed
+n The amount of run-off on each slope
+n The appearance of the run-off water
+n The water’s effect on the contour 
+(shape of the surface) of each slope
+4. As you lead class members in a dis-
+cussion about what they observed, ask 
+questions such as these: 
+What happened to the water on the 
+bare slope? What do you think will 
+be the water’s next stop in the water 
+cycle? (probably a stream)
+n What happened to the water on the 
+planted slope? What do you think will 
+be the water’s next stop in the water 
+cycle? (plants, groundwater, or stream)
+n In what ways do plants affect the 
+movement of both water and sedi-
+ment (soil carried in water) through 
+the water cycle? (They slow down the 
+water so more of it can soak into the 
+ground and plants rather than run-
+ning off into streams. They hold soil 
+with their roots so it doesn’t wash 
+away.)
+n What effect did the two slopes have 
+on the quality of the water? How did 
+the change occur? (Water on the bare 
+slope might have been muddier.) 
+n How are forests important for 
+maintaining the balance of water 
+in a watershed?
+Enrichment
+n Build a terrarium to observe the 
+water cycle in action. (See Appendix 
+15 for instructions.) Put a small cup 
+filled with water (to simulate a pond) 
+in the center, and surround it with 
+a 2” (5-cm) layer of soil. Place small 
+potted plants (like ferns or house 
+plants) in the soil. Then moisten the 
+soil and plants lightly using a spray 
+bottle. Cover the container tightly 
+with plastic wrap and place the ter-
+rarium in indirect sunlight. What do 
+your students observe happening as 
+time passes? What causes the chang-
+es? (Plants should thrive. Moisture 
+should condense on the underside of 
+the plastic and the side of the con-
+tainer. The water level in the pond 
+may rise if water drips into it.) 
+n If possible, build a second terrarium 
+to the same specifications. Cover the 
+second terrarium with aluminum 
+foil and as time passes, have stu-
+dents observe what is happening. 
+Comparing the two experiments, 
+what role does the sun’s energy seem 
+to have in the water cycle?
+ Water Wonders
+© Sustainable Forestry Initiative Inc.
+191
+Stream Tables
+Student Page
+ Activity 44 • Water Wonders
+192
+Project Learning Tree • PreK–8 Activity Guide
+© Sustainable Forestry Initiative Inc.
+Go to the Head of the Cloud
+Station 1 – Cloud 
+1. You fall as rain onto an ocean. Go to Ocean.
+2. You fall as rain onto an ocean. Go to Ocean.
+3. You fall as rain onto a stream. Go to Stream.
+4. You fall as snow onto a Glacier. Go to Glacier.
+5. You fall as snow onto the ground. Go to Groundwater.
+6. You fall as rain onto a parking lot. Go to Stream.
+Station 2 – Glacier 
+1. You evaporate into the air. Go to Cloud.
+2. You stay frozen in ice. Stay at Glacier.
+3. You stay frozen in ice. Stay at Glacier.
+4. You stay frozen in ice. Stay at Glacier.
+5. You melt and become part of a stream. Go to Stream.
+6. You break off from the glacier and fall into the 
+ocean. Go to Ocean.
+Station 3 – Ocean
+1. You are one of countless water molecules in an 
+ocean and you stay there. Stay at Ocean.
+2. You are one of countless water molecules in an 
+ocean and you stay there. Stay at Ocean.
+3. You are one of countless water molecules in an 
+ocean and you stay there. Stay at Ocean.
+4. You are one of countless water molecules in an 
+ocean and you stay there. Stay at Ocean.
+5. You evaporate into the air. Go to Cloud.
+6. You evaporate into the air. Go to Cloud.
+Station 4 – Stream
+1. You evaporate into the air. Go to Cloud.
+2. You evaporate into the air. Go to Cloud.
+3. An animal comes to the stream and licks you up. Go 
+to animal.
+4. You continue rolling downhill and become part of 
+an ocean. Go to Ocean.
+5. You continue rolling downhill and become part of 
+an ocean. Go to Ocean.
+6. A human drinks from the stream. Go to Animal.
+Station 5 – Groundwater
+1. You move slowly downward and become part of an 
+aquifer. Stay at Groundwater.
+2. You move slowly downward and become part of an 
+aquifer. Stay at Groundwater.
+3. You move slowly underground between grains of 
+sediment and eventually flow downward into a wet-
+land and from there into a stream. Go to Stream.
+4. You move slowly underground between grains of 
+sediment and eventually flow downward into a wet-
+land and from there into a stream. Go to Stream.
+5. A plant takes you in through its roots. Go to Plant.
+6. You are pumped out of the ground from a well to 
+irrigate a farm. Go to Plant.
+Station 6 – Animal
+1. After using you to process food, the animal urinates 
+and you end up in the ground. Go to Groundwater.
+2. After using you to process food, the animal urinates 
+and you end up in the ground. Go to Groundwater.
+3. You are exhaled from an animal’s lungs into the air 
+as vapor. Go to Cloud.
+4. You are exhaled from an animal’s lungs into the airs 
+as vapor. Go to Cloud.
+5. A person uses you for brushing his or her teeth and 
+you end up going through a sewage treatment plant 
+and then put into a stream. Go to Stream.
+6. After using you to quench their thirst, a person uri-
+nates and you end up going through a sewage treat-
+ment plant and then put into a stream. Go to Stream.
+Station 7 – Plant
+1. The plant transpires you through its leaves and you 
+evaporate into the air. Go to Cloud.
+2. The plant transpires you through its leaves and you 
+evaporate into the air. Go to Cloud.
+3. The plant transpires you through its leaves and you 
+evaporate into the air. Go to Cloud.
+4. The plant uses you to grow. Stay at Plant.
+5. The plant stores you in its edible fruit. Go to Animal.
+6. The plant stores you in its edible leaves. Go to 
+Animal.
+$
+$
+$
+Student Page
+193
+ Activity 44• Water Wonders
+Project Learning Tree • PreK–8 Activity Guide
+© Sustainable Forestry Initiative Inc.
+Water Cycle Score Card
+Student’s Name
+Station Stop 
+What Happens 
+Destination
+Example:
+Cloud 
+Fall as rain 
+Ocean
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+Describe your entire journey on the back of the score card.
+===== FIN DE LA FICHE =====

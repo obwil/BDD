@@ -1,0 +1,10 @@
+ID: 690
+NOM: Jeu des grâces
+FICHIER: C:\Users\moina\Dropbox\Animation\Activités v2\Jeu des grâces\_DESC_Jeu des grâces.pdf (1 page(s), 0 caractères extraits)
+SCAN_A_LIRE_VISUELLEMENT: OUI
+DESCRIPTION_BASE (tronquée, à ne pas utiliser pour classer): L'activité propose de fabriquer le « Jeu des grâces », un jouet traditionnel de plein air, à partir de matériaux naturels comme des lianes et des rejets d'arbres. Après la confection des badines et de l'anneau, les participants apprennent à jouer à ce jeu d'adresse qui consiste à lancer l'anneau en 
+ANCIEN (comparaison seulement): lieu=Extérieur ; mois=1,2,3,4,5,6,7,8,9,10,11,12 ; cycles=C1,C2,C3
+AUTRES FICHIERS DU DOSSIER: 
+===== TEXTE INTÉGRAL DE LA FICHE =====
+
+===== FIN DE LA FICHE =====

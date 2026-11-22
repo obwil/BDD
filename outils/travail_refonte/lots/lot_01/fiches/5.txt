@@ -1,0 +1,417 @@
+ID: 5
+NOM: Anim oiseaux migration - LPO
+FICHIER: C:\Users\moina\Dropbox\Animation\Activités v2\Anim oiseaux migration - LPO\_DESC_Anim migration oiseaux descript sequence.pdf (11 page(s), 31585 caractères extraits)
+SCAN_A_LIRE_VISUELLEMENT: non
+DESCRIPTION_BASE (tronquée, à ne pas utiliser pour classer): Séquence d’animations sur la migration des oiseaux combinant apports en salle (mythes, définitions, jeu de passeports), jeux extérieurs (épervier écologique, « migrer pour les bonnes raisons ») et contes. Les enfants découvrent pourquoi et comment les oiseaux migrent, leurs dangers, et s’exercent à 
+ANCIEN (comparaison seulement): lieu=Intérieur/Extérieur ; mois=3,4,8,9,10 ; cycles=C2,C3
+AUTRES FICHIERS DU DOSSIER: Connaissances pour animateur-rice; Outils
+===== TEXTE INTÉGRAL DE LA FICHE =====
+LA MIGRATION DES OISEAUX 
+Séquence d’animations 
+I. Objectifs pédagogiques : 
+- Comprendre la notion de migration animale 
+- Savoir que les oiseaux ne sont pas les seuls animaux à migrer 
+- Comprendre le phénomène de la migration chez les oiseaux (le pourquoi et le comment) 
+- Apprendre quels sont les dangers de la migration pour les oiseaux 
+- Orientation 
+- Entraide, empathie 
+(cf. document « détails des anim’migrations » pour les différentes approches et objectifs 
+relatifs à chaque animation) 
+II. Méthodes : 
+1) Animations en salle 
+a) en groupe entier : intro historique en rappelant mythes et croyances ; mise en 
+situation, imaginaire (jeu « arrivera, arrivera pas ? ») ; retour sur activités extérieures/ 
+récapitulatif général ; 
+b) par petits groupes (cours ateliers de réflexion). 
+2) Animations à l’extérieur 
+En groupe entier : jeux extérieurs permettant apports de notions de base (« migrateur 
+ou pas migrateur » version « chameau-chamois »), mise en situation ludique et exercice de 
+l’empathie (« migrer pour les bonnes raisons » ; épervier, version « écologique »), une activité 
+physique et de la coopération (esprit d’équipe, entraide), orientation. Ces jeux extérieurs 
+(épervier, « migrer pour les bonnes raisons ») sont prétextes à un retour explicatif sur 
+certaines notions en comparaison avec l’expérience vécue. 
+3) Animation en intérieur ou extérieur 
+Contes (approche imaginaire, empathie ; retour au calme). 
+III. Déroulement de la séquence 
+Avertissement : il ne s’agit pas d’asséner à tout prix toutes les notions concernant la 
+migration ! Selon le niveau des élèves il est impératif de faire des choix dans les termes et le 
+contenu. Le détail des animations pourra être consulté sur un autre document. Lorsque 2 jeux 
+sont proposés (un à l’intérieur, l’autre à l’extérieur) pour une même « partie », il faut en 
+choisir un seul, selon votre envie et/ou les conditions météorologiques. Le but étant de faire 
+un maximum de choses à l’extérieur. 
+Les points 1) à 4) seront abordés lors d’une demi-journée. Les points 5) à 8) se 
+dérouleront une autre demi-journée. Il n’est pas obligatoire d’aborder tous les points (sauf si 
+demande expresse de l’enseignant·e ou séjour spécial « ornithologie »). Le fait de les aborder 
+dans l’ordre proposé ici permet d’avoir un fil conducteur (décrit ci-après), sinon ce sera à 
+vous de le broder. 
+1) Petite introduction (3-4 min) 
+Pendant longtemps, la migration des oiseaux était simplement inconnue. Parler des 
+connaissances (croyances) à l’époque d’Aristote (le coucou devenait – se métamorphosait en 
+– épervier) ou de Linné (les hirondelles s’envasaient pour passer l’hiver), sans forcément citer 
+leur nom, selon niveau des élèves. 
+Chaque année, plus de 5 milliards d’oiseaux entament un voyage migratoire. Voyage 
+plus ou moins long -> notions de migrateurs courte/moyenne/longue distance. 
+(-> notions de sédentaire/migrateur (strict/partiel), selon niveau/demande 
+de l’enseignant) 
+2) Définition de la migration + schéma (2-3 min) 
+« L’ensemble des déplacements périodiques de tout ou partie d’une population d’oiseaux, 
+entre son aire de reproduction et son aire d’hivernage. » 
+Version plus simple encore (mais avec un peu plus d’explications derrière) : « L’ensemble 
+des déplacements périodiques des oiseaux, entre leur aire de reproduction et leur aire 
+d’hivernage. » 
+Remarque 1 : expliquer la notion de périodicité (de « période », « périodique ») aux enfants. 
+Ex : cycle des saisons. Les saisons sont « périodiques » parce qu’elles se reproduisent après 
+un cycle, une « période » d’un an à chaque fois (on parle également d’évènements cycliques). 
+« L’aire d’hivernage » est la zone géographique (le lieu, l’endroit) où une espèce migratrice 
+va passer la mauvaise saison. 
+Remarque 2 : si on écrit au tableau, il faut faire un petit schéma avec des dessins légendés 
+« aire de reproduction », « aire d’hivernage », « individu ou population » et des flèches pour 
+montrer le mouvement migratoire. Pour les plus jeunes, peut-être que des dessins seraient 
+suffisants. Autre option : sur une carte du monde, prendre l’exemple d’une espèce (photo 
+plastifiée, figurine) et montrer le mouvement migratoire entre l’aire de reproduction et celle 
+d’hivernage. 
+Aire de reproduction 
+Aire d’hivernage 
+Migration 
+Migration 
+Jeu (intérieur, envisageable extérieur si groupe attentif) (≈10 min) : « À chacun son 
+passeport ». 
+Associer une espèce à sa carte de voyage -> un passeport stipulant son « statut » de 
+migrateur (petite/moyen/longue distance) et éventuellement ses aires d’hivernage et de 
+reproduction. Choisir des oiseaux ayant des distances différentes à parcourir, des oiseaux 
+montagnards faisant seulement une migration altitudinale et d’autres traversant régions ou 
+continents. 
+-> notions de « migrateur petit/moyen/long courrier » (= « migrateur courte/moyenne/longue 
+distance »). 
+Ce jeu peut être adapté en version jeu de piste : des oiseaux migrateurs ont perdu leurs 
+passeports, il faut les aider à retrouver leurs papiers et réattribuer le bon passeport à chaque 
+oiseau. 
+Introduire : Et si on partait tous en migration ? Ok, mais pour ça il faut se mettre dans la peau 
+d’oiseaux migrateurs et obtenir un passeport adéquat ! 
+Chaque petit groupe reçoit une fiche d’un oiseau migrateur (avec nom et illustration de 
+l’animal, et des informations diverses sur l’espèce). Les enfants ont d’abord un petit temps de 
+lecture des informations sur leur oiseau. Ils réfléchissent ensuite pour définir quel 
+« passeport » ils vont demander à l’animateur. Chacun son tour, chaque groupe annonce le 
+nom de son oiseau, quel passeport demande-t-il et pourquoi (justification du passeport -> 
+l’oiseau ne fait que des allers-retours entre la vallée et la montagne/entre l’Europe et l’Afrique 
+du Nord/ entre l’Europe et l’Afrique sub-saharienne). L’animateur donne directement le 
+passeport si la justification est juste ou sinon, corrige en expliquant à tous, avant de délivrer le 
+passeport au groupe. 
+Conclure : c’est bon, on est en règle pour entamer ensemble notre voyage migratoire ! 
+3) Les oiseaux ne sont pas les seuls à migrer 
+Introduire : maintenant que nous sommes des migrateurs, on va d’abord partir à la découverte 
+de cette grande famille ! 
+Jeu 1 (intérieur) (10 min) : « Migrateur ou pas migrateur ? » 
+Plein de photos plastifiées d’animaux différents (dont oiseaux migrateurs et non-
+migrateurs). Par équipe, mettre d’un côté les migrateurs et de l’autre les non-migrateurs. 
+Passer à chaque table pour corriger sans donner toutes les explications. Les explications sont 
+données à l’ensemble de la classe en faisant un petit interrogatoire général « Quels sont les 
+animaux migrateurs ? ». Ajouter un petit commentaire pour certains exemples (amphibiens 
+qui migrent en changeant de milieu pour accomplir son cycle de vie ; distances parcourues 
+lors de la migration ; pointer sur la menace de certaines espèces migratrices etc.). 
+Jeu 2 (extérieur) (12-15 min) : « Migrateur ou pas migrateur » version « chameau-chamois ». 
+Deux équipes opposées. L’une étant les « migrateurs » et l’autre les « non-
+migrateurs » (/ « sédentaires »). Chacune a son camp où se replier. Les deux équipes se font 
+face à 2 mètres de distance (chaque enfant doit avoir en face de lui un enfant de l’équipe 
+adverse). L’animateur-trice annonce un animal à voix haute (ou soit montre une photo, ça 
+peut être plus parlant parfois). S’il est migrateur, l’équipe « migrateurs » doit attraper les 
+« non-migrateurs » avant que ceux-ci ne se réfugient dans leur camp. Si l’animal annoncé est 
+non-migrateur, ce sont les « non-migrateurs » qui doivent se lancer à la poursuite des 
+migrateurs pour les attraper. Pour comptabiliser les points (si vous le faites), chacun sa 
+technique (comptabiliser les enfants attrapés à juste titre, ceux attrapés faussement, ceux 
+entrés/empêchés d’entrer justement dans leur camp)… Ajouter un petit commentaire 
+explicatif ou simplement informatif pour certains exemples (amphibiens qui migrent en 
+changeant de milieu pour accomplir son cycle de vie ; distances parcourues lors de la 
+migration ; pointer sur la menace de certaines espèces migratrices etc.). 
+Petit truc : Au début du jeu, annoncer aux enfants que vous allez annoncer des « espèces » (ne 
+dites pas « oiseaux » ou « animaux ») et qu’ils devront deviner si celles-ci sont migratrices ou 
+non (pour devoir s’attraper les uns les autres ou s’enfuir à tire-d’aile). Si un petit malin 
+s’amuse à demander : « Mais tu vas annoncer que des oiseaux ou d’autres animaux aussi ? », 
+répondez simplement : « Eh bien, comme il n’y aura, bien sûr, pas que des espèces 
+migratrices, il y aura forcément des pièges ! Mais je ne vais pas vous dire maintenant ce que 
+je vais annoncer, vous verrez bien, c’est la surprise ! ». Comme ça, après avoir débuté avec 2-
+3 espèces d’oiseaux, si vous annoncez « crapaud » (ou un autre animal pas encore abordé), 
+vous susciterez un temps d’hésitation dans les 2 camps, une totale panique ou encore une 
+totale perdition ! Hé, hé !! 
+Remarque : pour un séjour « ornitho », annoncer principalement des oiseaux et seulement 
+quelques animaux autres qu’oiseaux. Parler des espèces migratrices autres qu’oiseaux permet 
+d’aborder le fait que la migration n’est pas le seul fait des oiseaux. 
+Sub-remarque : si on annonce/montre un amphibien (crapaud commun, grenouille rousse, 
+triton, salamandre), la notion d’animal migrateur devra être rappelée/défendue : ils peuvent 
+être qualifiés comme tels puisqu’ils migrent de leur lieu d’hivernage (milieu terrestre) vers le 
+lieu de reproduction (milieu aquatique). Nous restons là sur des généralités, puisque les 
+grenouilles vertes, par exemple, peuvent tout aussi bien hiberner à terre, que sous l’eau 
+(milieu aquatique donc)… 
+Conclusion du jeu : Toutes les espèces d’oiseaux ne sont pas migratrices. Et les oiseaux ne 
+sont pas les seuls animaux qui migrent. La grande famille des animaux migrateurs est vaste et 
+très diverse ! 
+4) Pourquoi les oiseaux migrent-ils ? 
+Introduire : Ok, on a fait connaissance avec la famille des migrateurs. Mais pour migrer, 
+encore faut-il en connaître les raisons ! Et aussi, comment fait-on pour s’orienter, partir 
+comme ça, à la conquête du monde ?! (point abordé en 5) Comment les oiseaux s’orientent-
+ils ?) C’est ce que nous allons voir ! 
+Activité 1 (intérieure) (15 min) :« Trouver l’intrus » (pour expliquer le pourquoi) 
+Parmi les besoins de migrer, certains ne sont pas de vrais besoins ! (avec des étiquettes 
+plastifiées – ou non – par petits groupes de travail, ou au tableau pour tout le monde si peu de 
+temps). 
+Vrais besoins : 
+- besoin en nourriture (à cause du manque de nourriture durant l’hiver ou à cause de la 
+compétition avec les autres animaux ou les individus de la même espèce) 
+- besoin d’un site de nidification (compétition intra/interspécifique) 
+- muer (renouvellement du plumage dans un lieu à l’abri des prédateurs) 
+Faux besoins : 
+- besoin de se reposer 
+- besoin de chaleur (la chaleur d’un climat tropical, en soit, n’est pas spécialement recherchée, 
+mais plutôt ses conséquences sur l’accessibilité à la nourriture) 
+- besoin de voyager, de changer d’air 
+- besoin de retrouver ses parents 
+Remarque : on peut reformuler autrement les besoins soit de façon humoristique pour rendre 
+les propositions « décalées », ou soit de façon (pseudo)scientifique pour les rendre 
+incompréhensibles. Et la clarification des formulations ne se fera qu’à la correction. 
+Par exemple : 
+- au lieu de « besoin en nourriture », on peut proposer « besoin trophique » ou « faire le plein 
+de ver de terre » ; 
+- au lieu de « besoin d’un site de nidification » on peut proposer « recherche d’un foyer 
+douillet pour fonder une belle famille nombreuse » ; 
+- au lieu de « mue », on peut dire « remplacement de la livrée », « changer de combinaison de 
+vol », « ne pas se trouver à nu face aux prédateurs » (-> hou ! dure celle-là -> cf. l’exemple de 
+la Tadorne de Belon et autres canards)… 
+Après un court temps accordé aux enfants (2-3 min), donner la correction et les explications. 
+Jeu 2 (extérieur) (45-60 min) : « Migrer pour les bonnes raisons » (pour expliquer le 
+pourquoi) 
+Si il existe des balises déjà en place : 7 « fiches info » sont placées au niveau de 7 
+balises différentes (1 fiche/balise, donc) (sinon, les fiches info en soi serviront de balises) : 3 
+fiches info indiqueront un vrai besoin de migrer et 4 autres de faux besoins. 
+Les enfants sont répartis par équipe. Chaque équipe porte un nom d’oiseau (migrateur 
+si possible, ex. : Accenteur alpin, Tichodrome échelette, Martinet noir, Milan royal, Circaète 
+Jean-le-Blanc, Hirondelle de rustique…) et sera munie d’une feuille de route et d’une carte (+ 
+boussole – uniquement s’ils savent s’en servir) pour noter les infos et les résultats à la fin. 
+Munies de leurs cartes et de leurs feuilles de routes, les équipes doivent prendre leur envol 
+pour aller à la recherche des 7 balises au niveau desquelles ils découvriront les fiches info. Sur 
+leur feuille de route, ils notent les 7 propositions qu’ils auront trouvées. Une fois qu’ils auront 
+trouvé les 7 propositions, chaque équipe doit discuter en son sein pour trouver quelles sont les 
+3 bonnes et quelles sont les 4 fausses. Les équipes ayant fini avant tout le monde peuvent 
+aider les autres équipes à trouver les balises (les oiseaux en migration sont solidaires !). 
+Lorsque toutes les équipes ont trouvé et noté les propositions, on fait le rapport de la 
+migration ! Qui aura migré pour rien et donc gâché ses précieuses énergies ? 
+-> Chaque besoin trouvé et identifié correctement comme vrai ou faux (selon le cas) est 
+comptabilisé +1. 
+-> Par contre, chaque besoin trouvé mais incorrectement noté comme vrai ou faux comptera 
+pour -1. 
+-> Chaque balise/proposition non trouvée sera sanctionnée par -2 ! Ne pas savoir s’orienter 
+pour un oiseau migrateur est une lacune rédhibitoire ! Et ça évite qu’une équipe, ayant trouvé 
+qu’une ou deux propositions et les ayant correctement identifiées comme vraies ou fausses 
+(ou croyant l’avoir fait), ne s’arrête de chercher les propositions restantes. 
+Exemple de feuille de route à remplir pour une équipe. 
+Les équipes ayant obtenu un total de points positif auront accompli leur migration 
+avec succès ! Les autres (avec un résultat nul ou négatif)… sont les tristes victimes de la 
+sélection naturelle et ne pourront assurer leur descendance !! 
+Conclusion du jeu : La migration a généralement un coût énergétique important, elle est 
+périlleuse. Si les oiseaux migrent, ce n’est pas pour leur plaisir, mais par nécessité. Et une 
+moindre erreur de parcours peut s’avérer fatale ! (ce point-là sera d’ailleurs abordé au point 6) 
+Le voyage migratoire, quelle aventure !) 
+Si vous avez fait le jeu 2, vous pourrez facilement faire la transition avec le point 
+suivant. Les enfants, surtout s’ils n’ont jamais fait d’orientation, se seront principalement 
+orientés à vue (éléments du paysage comme repères). Appuyez-vous sur leur vécu pour leur 
+proposer ensuite une « vision » du monde à travers les « yeux » des oiseaux (leurs différents 
+sens, en réalité). Parce que les oiseaux, eux, ont bien d’autres techniques que le repérage par 
+rapport au paysage. On a vu le pourquoi, on va aborder le comment. Mettons-nous désormais 
+dans la peau d’un oiseau ! 
+Remarque : le jeu 2 peut être adapté en version jeu bilan (fin de séjour), avec plus de balises 
+et des propositions vraies/fausses sur la migration. Même système de comptabilisation de 
+points. 
+5) Comment les oiseaux s’orientent-ils ? (10-15 min) (pour expliquer une partie du 
+comment) 
+Activité (intérieure ou extérieure) : « Les super pouvoirs des oiseaux migrateurs ». 
+Introduire : voir le paragraphe ci-dessus (avant la remarque) 
+Expliquer la navigation vectorielle innée. Les oiseaux connaissent d’emblée 
+(« d’instinct ») dans quelle direction et jusqu’où il faut voler. Invitez les enfants à s’imaginer 
+dans la peau d’un jeune coucou. Les jeunes coucous ne peuvent pas suivre leurs parents 
+biologiques (déjà partis depuis un bon mois quand les jeunes de l’année entreprennent la 
+migration vers l’Afrique) et ne migrent pas plus en suivant leurs parents adoptifs (qui sont 
+d’une autre espèce). Ils partent d’Europe et se dirigent alors seuls (chacun pour soi !) vers 
+l’Afrique équatoriale et australe. Parce que s’ils suivaient leurs parents adoptifs, rien ne 
+garantirait que les parents adoptifs migreront dans une région qui conviendra au coucou. De 
+plus, certains parents adoptifs ne sont même pas migrateurs ! Heureusement, donc, qu’ils 
+possèdent cette faculté innée ! 
+Remarque : si vous connaissez bien la biologie du Coucou gris, vous pouvez même 
+commencer par une petite introduction (histoire) reprenant le comportement parasitaire de cet 
+étrange oiseau : de la ponte furtive, en passant par l’éclosion ultra rapide de l’œuf, puis 
+l’éviction fratricide par le jeune coucou au nid (notez que la femelle coucou ne pond qu’un 
+seul œuf par nid, si bien que le jeune coucou n’éjectera que les œufs/oisillons de ses parents 
+adoptifs), jusqu’au mode « je squatte comme un goinfre chez mes parents adoptifs »... Enfin, 
+vous concluez sur l’indépendance dont le jeune coucou doit finalement faire preuve pour 
+migrer (en mode « seul tout »). À deux anim’s (ou avec la complicité de quelques enfants), il 
+y a moyen de faire un sketch ! Passez brutalement du parasitisme (dépendance et 
+(sur)exploitation des parents adoptifs) jusqu’au voyage intercontinental en solo, c’est quand 
+même un sacré tour de force. 
+On peut aussi éventuellement raconter l’anecdote des puffins des anglais (voir le 
+« Bonus info » du VI.1) et demander aux enfants de fermer les yeux (ou de s’imaginer) au 
+moment où ils sont transportés dans une boîte vers une destination inconnue. 
+Pour se diriger correctement, on retiendra que les oiseaux s’orientent grâce : 
+- au soleil (compas solaire), 
+- aux étoiles (compas stellaire), 
+- à leur « boussole interne » qui capte le champ magnétique terrestre (à vous de voir si vous 
+voulez préciser la notion de compas magnétique ; ou si on vous pose des questions, il faudra 
+savoir y répondre dans la limite de votre maîtrise du sujet), 
+- à la lumière polarisée (sachant que ce facteur joue un rôle moindre, on peut ou pas le 
+mentionner), 
+- aux repères visuels dans le sens « éléments du paysage », le soleil et les étoiles ne sont pas à 
+mettre dans cette catégorie. Remarquons bien que les repères visuels n’ont en fait qu’un rôle 
+très mineur, grande différence avec notre façon humaine habituelle de s’orienter. 
+Remarque : possibilité d’offrir aux enfants un « Permis de navigation aérienne » ou une 
+« Certification d’aptitude à la migration » rappelant toutes les facultés des oiseaux pour 
+migrer. On pourra donner ce « permis » soit à la fin de cette partie, ou soit en toute fin de la 
+séquence d’animation. Si on choisit d’offrir un certificat en fin d’animation, on peut même y 
+mentionner les différentes stratégies de migrations et les dangers traversés (voir la partie 
+suivante). 
+Conclure : Imaginez un peu ça. Vous possédez toutes ces facultés de navigation et vous savez 
+voler. À vous les voyages inter-continentaux ! Traversons les déserts et les mers ! Bravons les 
+dangers ! 
+6) Le voyage migratoire, quelle aventure ! (aborde une autre partie du comment) 
+Introduire : Nous avons obtenu nos papiers, nous savons pourquoi nous devons migrer et 
+comment trouver notre voie… alors allons-y ! Nous allons migrer tous ensemble, découvrir 
+quels dangers nous guettent et quelles solutions s’offrent à nous pour arriver à destination. 
+Jeu 1 (intérieur) : « Arrivera, arrivera pas ? » (45 min). 
+Plein d’étiquettes à piocher, certaines sont des facteurs favorables à la migration, 
+d’autres sont défavorables. Ces facteurs figurent en plusieurs exemplaires (ex : il peut y avoir 
+15 facteurs différents répartis sur 30 étiquettes ; un facteur peut apparaître 1, 2 ou 3 fois…). 
+Après chaque événement énoncé (favorable ou non), l’animateur fait un petit commentaire, 
+une petite précision (sauf en cas de redondance, événement déjà pioché et expliqué). Selon 
+l’espèce qu’on choisit d’incarner, on peut ajouter plus d’éléments défavorables ou plus 
+d’éléments favorables : la migration est plus ou moins dangereuse selon l’espèce considérée. 
+Ou alors on peut tout aussi bien choisir d’incarner un oiseau migrateur « en général ». Cette 
+solution permet d’aborder les différents types de dangers et les différentes stratégies de 
+migration. On peut mettre en compétition des petits groupes ou soit jouer en classe entière. 
+Après un nombre de tirages (de pioches) défini, on fait le total des « points » positifs 
+ou soit on considère un seuil de points défavorables à ne pas dépasser. Il faut prévoir plus 
+d’étiquettes que d’enfants (si on est sans groupe en compétition et que tous les enfants 
+piochent une fois) ou plus d’étiquettes que le nombre de groupes x le nombre de tirages (si on 
+procède avec des groupes) !! Sinon, il n’y aurait aucune marge de manœuvre et le jeu serait 
+perdu ou gagné d’avance – > ce serait un peu naze (l’autre solution serait une pioche avec 
+remise de l’étiquette dans le lot). Le mieux est sans doute que tous les enfants puissent 
+piocher une fois, mais selon le temps imparti et la taille de la classe, à voir… 
+-> Si on compte le total des points positifs, l’équipe ayant le plus de points aura gagné. Elle a 
+su éviter ou encaisser les épreuves de la migration. 
+-> Si on compte un seuil de points négatifs à ne pas dépasser, toutes les équipes ayant 
+« survécues » (n’ayant pas accumulé X éléments défavorables) ont gagné. Elles ont surmonté 
+les obstacles qui se sont dressés devant elles, elles ont accompli un exercice de haut-vol, 
+bravo ! Elles sont arrivées à destination malgré la multitude des dangers et périls ! 
+Exemples d’éléments favorables : vent favorable, bonnes conditions atmosphériques, site de 
+halte migratoire de qualité, migration groupé (pour des passereaux), migration en formation 
+(pour des oies, canards, grues, cigognes), ciel étoilé (pour des oiseaux migrant de nuit), 
+soleil/ascendances thermiques (pour le vol plané des rapaces), nourriture abondante… 
+Exemples d’éléments défavorables : vent contraire, tempêtes, orages, brouillard dense, site de 
+halte migratoire disparu (détruit par l’homme)/dégradé/pollué, perdition (a perdu le groupe -> 
+plus dur de trouver de la nourriture/plus forte probabilité de se faire avoir par un 
+prédateur/peut plus profiter de l’efficacité du vol en formation), ciel nocturne totalement 
+obscurci par les nuages, pénurie de nourriture/nourriture polluée, prédateurs/chasseurs, 
+éoliennes, lignes électriques et autres obstacles aériens… 
+Jeu 2 (extérieur) : Épervier (45 min) 
+Inutile de préciser le déroulement de ce jeu, non ? Mais…On peut proposer une 
+version avec des handicaps à distribuer aux oiseaux proies (passereaux quelconques, ex. : 
+moineaux, pinsons, mésanges etc.). Quant aux oiseaux prédateurs (épervier ou un autre 
+rapace : Hibou grand-duc, Faucon pèlerin…), on peut également leur faire piocher de temps à 
+autres des handicaps (selon le besoin d’équilibrer la partie). 
+Un passereau (oiseau proie) peut avoir comme handicap d’être blessé (à cause 
+d’intempéries) et de courir à cloche-pied ou d’avoir pris trop de poids (a fait trop de 
+réserves !) et d’être alourdi (porte un sac à dos d’un animateur -> attention à ne pas donner de 
+choses trop lourdes ou susceptibles de blesser en cas de chute ; ou porte 2 balles sous les bras 
+qu’il ne doit pas faire tomber -> il faut qu’il ait encore les 2 balles à l’arrivée, sinon, il devient 
+épervier). 
+Pour aborder la notion de bio-accumulation et d’intoxication des prédateurs, les 
+passereaux peuvent ou non avoir mangé un ver de terre empoisonné aux pesticides. 
+Avant chaque départ, les passereaux devront tous piocher des bouts de papier (ou 
+jetons, étiquettes…). Ces bouts de papier annoncent : 
+- un ver de terre « sain », « normal » (ces bouts de papier doivent être les plus nombreux, sauf 
+si vous considérer un monde très pollué…) ; 
+- un ver de terre empoisonné aux pesticides (si vous considérer un monde très pollué, ils 
+seront nombreux et risquent de déclencher une hécatombe chez les éperviers !) ; 
+- un obstacle/une intempérie (baie vitrée, éoliennes, tempête, orage, brouillard – vous en 
+mettrez plus ou moins selon que vous considérez que les changements climatiques sont 
+importants ou non – ; 
+- une prise de poids excessive (phénomène pas très fréquent dans la nature). 
+À chaque fois qu’un passereau pioche un « ver de terre empoisonné aux pesticides », il 
+le gardera jusqu’à ce qu’il se fasse attraper par l’épervier. Un passereau qui ne se fera pas 
+attraper pendant trois tours et qui aura à chaque fois pioché un ver de terre « pollué », aura 
+donc accumulé 3 parts de pesticide. 
+À chaque fois qu’un épervier attrape un passereau ayant accumulé des parts de 
+pesticide, il récupère ces parts. À partir de 3 parts de pesticides accumulés, c’est fatal pour 
+l’épervier. Il n’est pas éliminé mais devient passereau. Si à la suite d’un passage de 
+passereaux tous les éperviers sont morts empoisonnés, la partie est terminée. Les passereaux 
+migreront tranquilles (ils ont gagné la partie). 
+Autre difficulté pour les éperviers : au bout du 2e ou 3e passage (quand il y a au moins 
+3-4 éperviers), il sera nécessaire pour chaque épervier d’attraper au moins 3 passereaux. Un 
+épervier qui n’aura pas attrapé suffisamment de passereaux ne pourra pas nourrir ses poussins 
+et se nourrir lui-même ; il ne sera pas éliminé du jeu, mais (re)deviendra passereau. 
+On peut ajouter une autre difficulté pour l’épervier (ou les éperviers) : un chasseur (qui 
+ne s’intéresse pas au menu fretin – les passereaux –, mais seulement aux rapaces) est limité à 
+l’extérieur du terrain, mais muni de 2 balles (en mousse). Il peut lancer autant de fois qu’il 
+veut ses deux balles (il peut aller les récupérer à l’intérieur du terrain de migration mais ne 
+peut pas tirer depuis l’intérieur de celui-ci) ; ou soit on peut limiter le nombre de tirs (de 
+balles) par passage. À chaque départ, le chasseur doit être assez distant de la ligne de départ 
+de l’épervier (extérieur du terrain, vers le milieu, par exemple) ; après le départ, il peut se 
+déplacer tout autour du terrain pour tirer. Pour des raisons de valeurs transmises/ à 
+transmettre, il est préférable que ce ne soit pas un enfant mais l’animateur-rice qui joue le rôle 
+du chasseur (le « mauvais rôle » ; rappel : tous les rapaces sont protégés en France, il est 
+donc illégal de les chasser). 
+Si à la suite d’un passage de passereaux tous les éperviers sont morts « de faim » (ils 
+n’ont pas atteint leur nombre minimal de proies) ou tués par le chasseur, la partie est terminée. 
+Les passereaux migreront tranquilles (ils ont gagné la partie). 
+Au bout du 3e ou 4e passage (ou après), si tous les passereaux ont été attrapés (même si 
+certains éperviers n’ont pas attrapé 3 moineaux), la partie se termine, les éperviers ont gagné 
+(même si certains éperviers sont « morts de faim » ; ils ont vidé le stock de passereaux, ils 
+iront s’en trouver un autre). 
+La partie n’est pas obligée de se terminée sur la « victoire » des éperviers (disparition 
+de tous les passereaux) ou la « victoire » des passereaux (disparition des éperviers). Un 
+certain équilibre dynamique peut s’installer. Au bout d’un certain temps, si ni les éperviers ni 
+les passereaux n’arrivent à remporter la partie, on peut mettre fin à celle-ci (on conclura à un 
+équilibre proie/ prédateur). 
+Ainsi, dans cette version du jeu (plus proche de la réalité écologique), l’épervier/ les 
+éperviers n’est/ ne sont pas garanti/s de gagner la partie, contrairement à la version classique 
+du jeu où les passereaux sont condamnés à se faire attraper jusqu’au dernier (sans parler du 
+ratio prédateur/ proie en fin de partie totalement irréaliste dans la version classique). 
+Les enfants apprendront (après les explications ad hoc) l’intérêt de migrer en groupe. 
+Prenons 10 oiseaux migrateurs (de petits passereaux). Si chaque jour, pendant 10 jours, 1 
+passereau seul passe devant l’épervier, au final, l’épervier pourrait les manger tous. Alors que, 
+si 10 oiseaux passent le même jour, au même moment, devant l’épervier, un seul oiseau est 
+susceptible de se faire manger1. Les 9 autres passereaux seront sains et saufs ! Ce retour 
+explicatif sur le jeu permet un retour au calme. 
+Remarque : avec le jeu de l’épervier, on peut également aborder la notion de prédation, de 
+super-prédation (l’épervier est un prédateur mais peut aussi être prédaté par l’humain, qui lui-
+même peut être prédaté par plein d’autres animaux !), les techniques de prédateur (choisir à 
+l’avance sa proie – de préférence une proie facile – parmi la troupe et ne se focaliser que sur 
+elle ; les jeunes prédateurs inexpérimentés ne choisissent pas à l’avance leur proie et devant la 
+multitude qui s’éparpillent, ne savent plus où donner de la tête et/ou choisissent une proie bien 
+trop grosse et difficile à attraper pour eux). Observez les enfants jouer à l’épervier : aux 
+premiers essais, beaucoup se comportent comme de jeunes prédateurs inexpérimentés. 
+Donnez-leur l’astuce de la proie facile et définie à l’avance, et le tour sera joué – à moins que 
+l’enfant-épervier soit vraiment, et de loin, l’enfant le moins dégourdi du groupe… 
+Ce jeu peut également permettre d’illustrer l’équilibre entre les populations proies-
+prédateurs ou la notion de pyramide trophique. 
+Conclure : Rappeler/expliquer les différentes stratégies de migration (illustrer en citant des 
+exemples d’espèces à chaque fois, voir partie VI.) et les divers dangers qui peuvent être 
+rencontrés en migration. Si on les note au tableau (jeu 1), inutile de tout revoir, mais s’assurer 
+que tout a été bien compris. Dans le cas de l’épervier (jeu 2), la conclusion permet le retour au 
+1 Notion de « saturation de prédateur » : beaucoup beaucoup de proies d’un coup, même si quelques prédateurs 
+font bombance, il restera toujours beaucoup de survivants chez les proies. Par exemple, les phénomènes 
+d’émergence massive d’insectes sont des phénomènes de saturation de prédateurs. Malgré la multitude de 
+prédateurs, l’intensité et la brièveté du phénomène fait que ces derniers ne peuvent pas manger toute cette 
+manne : il restera toujours assez d’insectes pour perpétuer le cycle de reproduction. 
+calme par une discussion ouverte (ressentis des enfants) et grâce aux explications (apports 
+conceptuels). Répondre aux questions éventuelles. 
+7) Chiffres et anecdotes au sujet de la migration 
+Selon le temps qui vous reste, vous pourrez (ou pas) aborder cette partie. Se référer à la partie 
+IX. du document « connaissances pour animateur·rice·s ». 
+- Jeu : « À qui appartient ce record ? » Associer un « record » à un oiseau (photos A4) 
+(version power point envisageable) 
+- Anecdotes : histoires du Pigeon migrateur, du Merle d’Amérique (voir partie IX.2), ou 
+autres si vous en connaissez. 
+- Petits contes si vous en connaissez. 
+8) Conclusion de la séquence 
+Répondre à d’éventuelles questions, éclaircir certains points mal compris. Après ce 
+voyage migratoire, on retourne au centre. En espérant qu’au cours de cette migration, que les 
+enfants auront appris pleins de choses, vécu plein d’aventures, qu’ils auront appris que l’union 
+fait la force… Et peut-être qu’un jour, ils reviendront de passage au centre, en tant 
+qu’animateur·rice ?
+===== FIN DE LA FICHE =====

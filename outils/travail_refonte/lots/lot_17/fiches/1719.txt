@@ -1,0 +1,30 @@
+ID: 1719
+NOM: jeu de l oiseau qui s évade de la cage formée par le corps de son partenaire
+FICHIER: C:\Users\moina\Dropbox\Animation\Activités v2\jeu de l oiseau qui s évade de la cage formée par le corps de son partenaire\_DESC_jeu de l oiseau qui s évade de la cage formée par le corps de son partenaire.txt (1 page(s), 2715 caractères extraits)
+SCAN_A_LIRE_VISUELLEMENT: non
+DESCRIPTION_BASE (tronquée, à ne pas utiliser pour classer): Jeu coopératif d'expression corporelle où un enfant forme une cage avec son corps autour d'un partenaire qui doit s'en échapper sans la toucher. Le jeu se décline en trois tâches : évasion contre un mur, au sol, et en groupe avec oiseaux emprisonnés et oiseaux libres qui s'entraident.
+ANCIEN (comparaison seulement): lieu=Intérieur ; mois=1,2,3,4,5,6,7,8,9,10,11,12 ; cycles=C2,C3
+AUTRES FICHIERS DU DOSSIER: 
+===== TEXTE INTÉGRAL DE LA FICHE =====
+Nom : L'oiseau en cage
+Catégorie : Jeu d'évasion / expression corporelle / coopération
+Âge : CP à CM (environ 6-12 ans)
+Lieu : Salle, gymnase (avec mur disponible)
+Nombre de participants : Binômes, puis trios ou groupes de 4 à 5
+Matériel : Musique lente, d'ambiance (facultatif)
+DÉROULEMENT :
+Les joueurs sont par deux : un enfant est la cage, l'autre enfant est l'oiseau. L'oiseau est bloqué par la cage contre un appui, le mur par exemple. La cage doit laisser un peu d'air, un peu d'espace entre elle et l'oiseau. Elle place judicieusement ses bras, ses jambes, son corps pour rendre l'évasion de l'oiseau la plus difficile possible. Quand la cage s'est constituée autour de l'oiseau, le maître peut proposer une musique lente, d'ambiance. En accord avec la musique, l'oiseau va essayer de sortir de la cage sans toucher les barreaux.
+TÂCHE 1 :
+Les joueurs exécutent la consigne sur un plan vertical (contre un mur).
+Observations : Le jeu ne commence que lorsque les cages sont fixes. Les comportements des oiseaux dans cette situation sont variés. Si les nombreuses contorsions de l'oiseau cherchant une sortie créent des effets visuels intéressants, la nécessité pour l'oiseau d'élaborer rapidement des stratégies d'évasion offre une nouvelle dimension à la situation.
+La situation à deux joueurs est cependant limitée. Il faut rapidement former des groupes de trois : deux joueurs pour la cage et un joueur pour l'oiseau. La sortie de l'oiseau devient plus problématique et les deux constituants de la cage doivent se concerter.
+NIVEAUX ET ADAPTATIONS :
+- Au CP : insister sur la fixité des cages.
+- Au CM : autoriser, voire exiger trois formes différentes de cages, à trois signaux donnés par le maître (ex. : claquer dans les mains), avec toujours l'impératif d'espace entre la cage et l'oiseau.
+TÂCHE 2 :
+Même tâche dans un plan horizontal : au sol, l'oiseau prend une posture, la cage se construit au-dessus de lui et l'emprisonne. Par reptations, allongements, étirements, extensions, rétractions… l'oiseau essaie de sortir de la cage. Le jeu se termine quand l'oiseau a retrouvé sa position verticale hors de la cage.
+Objectifs : Pour la cage, concevoir des formes, des volumes le plus fermés possible (donc anticiper sur les trous exploitables par l'oiseau). Maintenir une attitude un certain temps. Pour l'oiseau, élaborer et suivre un plan d'évasion.
+TÂCHE 3 :
+À plusieurs, envisager un scénario avec un ou deux oiseaux emprisonnés dans une ou plusieurs cages, et quelques oiseaux libres qui vont aider, favoriser les évasions de leurs congénères. Les oiseaux libres ne peuvent toucher les cages.
+Observations : On notera des tentatives de construction de pyramides pour tenter des sorties aériennes.
+===== FIN DE LA FICHE =====

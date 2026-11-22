@@ -1,0 +1,88 @@
+ID: 1646
+NOM: Expérience sur les composants du sol et sa perméabilité
+FICHIER: C:\Users\moina\Dropbox\Animation\Activités v2\Expérience sur les composants du sol et sa perméabilité\_DESC_Expérience sur les composants du sol et sa perméabilité.pdf (2 page(s), 3490 caractères extraits)
+SCAN_A_LIRE_VISUELLEMENT: non
+DESCRIPTION_BASE (tronquée, à ne pas utiliser pour classer): Les jeunes récoltent différents types de sols dans divers milieux naturels, puis réalisent des expériences pour identifier les particules qui les composent et mesurer leur perméabilité à l'eau. L'activité implique la stratification des particules de sol et le test du temps d'infiltration d'eau à tra
+ANCIEN (comparaison seulement): lieu=Intérieur/Extérieur ; mois=3,4,5,6,7,8,9,10 ; cycles=C3
+AUTRES FICHIERS DU DOSSIER: 
+===== TEXTE INTÉGRAL DE LA FICHE =====
+86 
+FICHE 35 - LES COMPOSANTES DU SOL 
+9-12 ans 45-60 minutes 
+Lieu 
+Milieux naturels et à 
+l’intérieur 
+Thématique 
+Non-vivant 
+Matériel 
+o Échantillons de sols 
+de différents types 
+de milieux naturels 
+o Pots transparents 
+o Eau 
+o Adoucisseur d’eau 
+o Papier 
+o Crayons à mine 
+o Entonnoirs 
+o Papier filtre 
+o Montre ou 
+chronomètre 
+L’activité en bref 
+Les jeunes récoltent différents types de sols puis font des expériences afin de 
+vérifier les types de particules qu’ils contiennent ainsi que leur perméabilité à 
+l’eau. 
+Déroulement 
+Première partie 
+ Conduisez les jeunes dans différents milieux naturels (ex. : forêt de feuillus, 
+forêt de conifères, milieu humide, lac, friche). 
+ Dans chaque milieu, chaque équipe de deux à quatre jeunes doit récolter 
+un échantillon de sol et en remplir un pot au quart. Elle devra faire les 
+opérations suivantes : 
+ Dans le pot, ajouter de l’eau jusqu’aux deux tiers. 
+ Ajouter un peu d’adoucisseur d’eau (disponible en épicerie). 
+ Agiter le pot énergiquement pendant 2 minutes. 
+ Laisser reposer de 15 à 20 minutes. 
+ Coller une languette de papier sur chaque pot, sur toute sa hauteur. 
+ Tracer une ligne sur la languette pour chaque couche de particules du sol. 
+ Discutez en groupe des différences entre les sols des différents milieux 
+étudiés. 
+Deuxième partie 
+ L’eau dans les pots doit s’évaporer complètement. Cela peut prendre 
+plusieurs jours, voire des semaines. Pour accélérer l’évaporation, placer les 
+pots au soleil, au bord d’une fenêtre par exemple. 
+ Demandez aux jeunes de retirer les différentes couches de sol sans les 
+mélanger et mettez-les dans des entonnoirs munis de papier filtre. 
+ Les jeunes doivent verser des quantités égales d’eau dans chaque 
+entonnoir. 
+ Calculez et notez le temps nécessaire pour que l’eau s’écoule entièrement 
+à travers le sol. 
+ Discutez avec les jeunes des différences de perméabilité des différents 
+types de particules. 
+Variante 
+Proposez aux jeunes de semer des graines dans les différents sols ou dans les 
+différentes couches de sol. Demandez-leur d’émettre des hypothèses et de noter 
+leurs résultats. 
+87 
+Saviez-vous que… 
+ Les différentes particules qui composent le sol n’ont pas toutes la 
+même masse et la même taille? C’est cette différence qui explique la 
+création de couches lors de l’activité. Les particules les plus grosses 
+et les plus lourdes sont les premières à se déposer au fond : il s’agit 
+du sable. Ensuite se dépose le limon, de petites particules qui se 
+déposent lentement. Pour terminer, les plus petites particules 
+forment l’argile. Elles peuvent prendre très longtemps à se déposer 
+au fond de l’eau, parfois des semaines. 
+ Les particules grasses et très foncées du sol correspondent à la 
+matière organique, alors que le sable, le limon et l’argile forment la 
+matière minérale? La matière organique, ou humus, est la première 
+couche du sol en milieu naturel, située juste en dessous de la litière 
+forestière, qui est constituée de feuilles mortes et de branches. 
+L’humus est d’ailleurs issu de la décomposition des feuilles mortes, 
+plantes et animaux. 
+ Une grande partie du sol québécois reste gelée en permanence? Il 
+s’agit du pergélisol, présent dans le nord du Québec. Juste au-dessus 
+du pergélisol peut se trouver une couche de sol habituellement 
+mince qui peut dégeler en été, le mollisol. Au Québec, on trouve 
+aussi le podzol, un sol acide propice au développement de conifères 
+et de champignons, et le brunisol.
+===== FIN DE LA FICHE =====

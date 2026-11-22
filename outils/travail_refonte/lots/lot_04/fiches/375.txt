@@ -1,0 +1,10 @@
+ID: 375
+NOM: Fabriquer un bilboquet naturel
+FICHIER: C:\Users\moina\Dropbox\Animation\Activités v2\Fabriquer un bilboquet naturel\_DESC_Capture d'écran 2024-05-18 225805.png (0 page(s), 0 caractères extraits)
+SCAN_A_LIRE_VISUELLEMENT: OUI
+DESCRIPTION_BASE (tronquée, à ne pas utiliser pour classer): Cette activité manuelle propose aux enfants de fabriquer un bilboquet en utilisant des éléments naturels comme des branches et de la ficelle. Elle invite à la sélection des matériaux dans la nature, à leur transformation par le façonnage, et à l'amusement qui en découle en jouant avec le bilboquet c
+ANCIEN (comparaison seulement): lieu=Intérieur/Extérieur ; mois=1,2,3,4,5,6,7,8,9,10,11,12 ; cycles=C2,C3
+AUTRES FICHIERS DU DOSSIER: 
+===== TEXTE INTÉGRAL DE LA FICHE =====
+
+===== FIN DE LA FICHE =====

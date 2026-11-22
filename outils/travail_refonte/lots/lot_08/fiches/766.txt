@@ -1,0 +1,10 @@
+ID: 766
+NOM: Qui suis-je nature - ripisylve
+FICHIER: C:\Users\moina\Dropbox\Animation\Activités v2\Qui suis-je nature - ripisylve\_DESC_Qui suis-je nature - ripisylve.jpg (0 page(s), 0 caractères extraits)
+SCAN_A_LIRE_VISUELLEMENT: OUI
+DESCRIPTION_BASE (tronquée, à ne pas utiliser pour classer): Cette activité est un jeu de devinettes pour découvrir la ripisylve, l'ensemble des plantes qui longent les cours d'eau. Elle permet d'apprendre les caractéristiques et les fonctions de cet écosystème crucial pour la vie des rivières, la biodiversité, et la protection des berges.
+ANCIEN (comparaison seulement): lieu=Intérieur/Extérieur ; mois=1,2,3,4,5,6,7,8,9,10,11,12 ; cycles=C2,C3
+AUTRES FICHIERS DU DOSSIER: Qui suis-je nature - ripisylve2.pdf; Qui suis-je nature - ripisylve3.pdf
+===== TEXTE INTÉGRAL DE LA FICHE =====
+
+===== FIN DE LA FICHE =====

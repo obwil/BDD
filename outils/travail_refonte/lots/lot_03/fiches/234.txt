@@ -1,0 +1,10 @@
+ID: 234
+NOM: Toucher les poils du ver de terre
+FICHIER: C:\Users\moina\Dropbox\Animation\Activités v2\Toucher les poils du ver de terre\_DESC_Toucher les poils du ver de terre.png (0 page(s), 0 caractères extraits)
+SCAN_A_LIRE_VISUELLEMENT: OUI
+DESCRIPTION_BASE (tronquée, à ne pas utiliser pour classer): Cette activité propose une expérience sensorielle pour découvrir les soies (poils) du ver de terre. En plaçant un lombric sur une feuille d'aluminium, les participants peuvent entendre le crissement de son déplacement et, en le touchant, sentir la texture de ses soies qui lui permettent de s'accroch
+ANCIEN (comparaison seulement): lieu=Extérieur ; mois=3,4,5,6,7,8,9,10 ; cycles=C1,C2,C3
+AUTRES FICHIERS DU DOSSIER: 
+===== TEXTE INTÉGRAL DE LA FICHE =====
+
+===== FIN DE LA FICHE =====

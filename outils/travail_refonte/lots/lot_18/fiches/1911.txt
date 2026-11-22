@@ -1,0 +1,40 @@
+ID: 1911
+NOM: Abris à insectes (ok)
+FICHIER: C:\Users\moina\Dropbox\Animation\Activités v2\Abris à insectes (ok)\_DESC_Abris à insectes.txt (1 page(s), 3862 caractères extraits)
+SCAN_A_LIRE_VISUELLEMENT: non
+DESCRIPTION_BASE (tronquée, à ne pas utiliser pour classer): Activité de fabrication et d'installation d'abris spécifiques pour différentes espèces d'insectes auxiliaires et pollinisateurs (abeilles sauvages, bourdons, coccinelles, papillons, guêpes solitaires, perce-oreilles). Les participants construisent des structures adaptées à chaque espèce, apprennent 
+ANCIEN (comparaison seulement): lieu=Intérieur/Extérieur ; mois=1,2,3,4,5,6,7,8,9,10,11,12 ; cycles=C2,C3
+AUTRES FICHIERS DU DOSSIER: Calendrier des abris.docx; Créer un abri à abeilles sauvages.pdf; Créer un abri à bourdons; Créer un abri à coccinelles; Créer un abri à guêpes solitaires.pdf; Créer un abri à papillons; Créer un abri à perce oreille; Fabriquer un nichoir à frelons; infos.txt
+===== TEXTE INTÉGRAL DE LA FICHE =====
+Abris à insectes
+Objectifs
+• Comprendre le rôle des insectes auxiliaires et pollinisateurs (abeilles sauvages, bourdons, coccinelles, papillons, guêpes solitaires, perce-oreilles...) et leurs besoins d'abri.
+• Fabriquer différents abris adaptés à chaque espèce.
+• Choisir le bon moment et le bon emplacement pour installer chaque abri, puis le suivre et l'entretenir.
+Description
+Plusieurs modèles d'abris sont possibles ; chacun cible des espèces précises.
+Abri à abeilles sauvages
+Les abeilles solitaires sont essentielles à la pollinisation. Certaines nichent dans le sol, d'autres dans des coquilles d'escargots, dans le bois mort, dans des tiges creuses ou des murs en pierres sèches. On leur propose des structures de nidification : tiges creuses (bambou), bûches percées. Orientation sud ou sud-est.
+Abri à bourdons
+Pot en terre cuite troué au fond, enterré à l'envers sur un lit de gravier (drainage) puis de paille ou de copeaux de bois, le trou d'évacuation au niveau du sol, avec une tuile ou une pierre plate au-dessus pour protéger de la pluie. À placer dans un endroit où personne ne marche. Les bourdons sont doux et ne piquent que s'ils sont vraiment menacés.
+Abri à coccinelles
+Cylindre d'environ 20 cm découpé dans une bouteille plastique de 1,5 l, rempli de tiges creuses et de carton ondulé enroulé, suspendu avec du fil de fer ; ou abri en bois avec des trous de 1 cm de diamètre. Endroit sec, ensoleillé et aéré, avec des herbes folles à proximité.
+Abri à papillons
+Nichoir en bois non traité, non raboté et résistant à l'humidité (pin, chêne, mélèze), avec des fentes verticales de 1 cm sur 8, protégé par du brou de noix et de l'huile de lin. Il sert aux espèces qui hivernent adultes (paon du jour, petite tortue, citron, vulcain). Placé sous un avant-toit, orienté au sud, ou sur un poteau à l'ombre.
+Abri à guêpes solitaires
+Fagot d'une quinzaine de tiges à moelle (sureau, ronce, rosier, framboisier, fusain, buddléia) de moins d'un centimètre de diamètre, coupées à environ 13 cm (toutes de la même longueur), serrées avec du fil de fer. Suspendu à environ 1 m de haut, exposé au sud ou au sud-est.
+Abri à perce-oreilles
+Pot en terre cuite rempli de paille ou de fibres de bois légèrement humides, fermé par une planchette ou un grillage et suspendu avec du fil de fer. Déposé au sol dans une haie début mai, puis suspendu dans les arbres fruitiers infestés de pucerons en juin.
+Nichoir à frelons
+Le frelon européen régule les populations d'insectes (chenilles, mouches, sauterelles). Une fondatrice a besoin d'un lieu pour fonder sa colonie : un nichoir adapté l'y aide.
+Calendrier d'installation et d'entretien
+• Abeilles sauvages : installer de l'automne au printemps ; entretien mi-avril, tous les 3 ans ; observer de mars à août.
+• Bourdons : installer en février-mars, ne pas ouvrir avant l'hiver suivant ; observer en mars-avril.
+• Coccinelles : installer en août-septembre ; nettoyer à la fin de l'hiver ; observer en septembre-octobre puis mars-avril.
+• Papillons : installer en septembre-octobre ; nettoyer fin mars ; observer en octobre puis mars-avril.
+• Guêpes solitaires : installer toute l'année ; observer d'avril à août.
+• Perce-oreilles : installer début mai au sol ; observer mai-juin puis juin-août.
+Règle générale : orientation sud ou sud-est, ensoleillé mais à l'abri du vent et de la pluie, à proximité d'une zone fleurie ; maintenir les abris toute l'année.
+Conseils pour l'activité
+Bien préparer les planches à l'avance et numéroter les faces à percer et à visser pour les abris en bois. Pour couper le bambou, utiliser une scie à métaux. Les abris à bourdons et à perce-oreilles sont rapides à fabriquer : on peut en installer trois pour trois groupes et ajouter un temps de recherche et d'observation du lieu de vie naturel de l'espèce. Prévoir un lieu d'installation et un suivi pour chaque abri fabriqué.
+===== FIN DE LA FICHE =====

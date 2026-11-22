@@ -1,0 +1,54 @@
+ID: 1192
+NOM: Fabriquer une castanola de cana
+FICHIER: C:\Users\moina\Dropbox\Animation\Activités v2\Fabriquer une castanola de cana\_DESC_Fabriquer une castanola de cana.txt (1 page(s), 4621 caractères extraits)
+SCAN_A_LIRE_VISUELLEMENT: non
+DESCRIPTION_BASE (tronquée, à ne pas utiliser pour classer): Les participants sélectionnent une tige de bambou sec, la découpent et la fendent pour fabriquer un canyoto (castagnette traditionnelle espagnole). L’instrument se tient en main et produit un claquement rythmique caractéristique.
+ANCIEN (comparaison seulement): lieu=Intérieur/Extérieur ; mois=1,2,3,4,5,6,7,8,9,10,11,12 ; cycles=C2,C3
+AUTRES FICHIERS DU DOSSIER: Fabriquer une castanola de cana.mp4
+===== TEXTE INTÉGRAL DE LA FICHE =====
+Voici la description de l'activité pédagogique "Fabrication d'un *cañoto* (castagnette de bambou)" :
+---
+**Description synthétique de l'activité :**
+Cette activité propose la fabrication d'un instrument de musique traditionnel espagnol, le *cañoto*, à partir d'une tige de bambou. Les participants apprendront à sélectionner le matériau, à le découper, le fendre et le sculpter pour créer un instrument à percussion unique. L'objectif est de découvrir les propriétés sonores du bambou et d'explorer les techniques de jeu simples.
+**Déroulement étape par étape :**
+1. **Sélection de la canne de bambou :**
+ * Choisir une tige de bambou sèche, de diamètre confortable pour la main et d'une longueur d'environ trois paumes (environ 60-75 cm).
+ * S'assurer qu'un nœud est situé près de l'une des extrémités qui sera coupée, et que les sections entre les nœuds (les "cannelures") ne sont pas excessivement longues.
+2. **Découpe initiale :**
+ * Placer la canne dans un étau ou un système de maintien stable.
+ * Couper l'extrémité supérieure de la canne, juste après un nœud, à l'aide d'une scie à métaux ou d'une scie à bois fine.
+3. **Ponçage de l'extrémité de prise en main :**
+ * Poncer l'extrémité inférieure de la canne (celle qui sera tenue) avec du papier de verre, jusqu'à ce qu'elle soit douce et légèrement arrondie. Cela assure un confort optimal lors de la manipulation de l'instrument.
+4. **Fente longitudinale :**
+ * À l'aide d'un couteau bien aiguisé et d'un maillet (ou d'une pierre/morceau de bois pour taper), fendre la canne longitudinalement depuis l'extrémité supérieure.
+ * La fente doit être relativement centrée et s'arrêter juste *avant* le nœud inférieur (ne pas traverser le nœud).
+5. **Découpe des encoches latérales (fenêtre de vibration) :**
+ * Sur le côté opposé à la fente longitudinale, et sur la même section de canne, marquer et découper deux encoches parallèles à l'aide de la scie.
+ * Une astuce consiste à placer un morceau de papier de verre ou de matière souple sous la canne dans l'étau pour protéger le bambou et servir de guide pour des coupes précises.
+ * Ces encoches délimitent une section de canne à retirer. La longueur de cette section peut être d'environ 4 à 5 doigts.
+6. **Retrait de la section centrale :**
+ * Utiliser le couteau pour détacher et retirer le morceau de canne entre les deux encoches latérales et la fente longitudinale. Cela crée l'ouverture qui permettra la vibration de la lamelle restante.
+ * Il est important que la lamelle de bambou restante, entre la fente longitudinale et la fenêtre découpée, ne soit pas trop épaisse, afin de permettre une bonne vibration.
+7. **Finitions et ponçage des bords :**
+ * Poncer soigneusement tous les bords coupés, notamment ceux de la fente et de la fenêtre, pour éliminer les aspérités et éviter toute coupure lors du jeu. Un bon ponçage contribue à la sécurité et à l'esthétique de l'instrument.
+**Matériel nécessaire :**
+* Tiges de bambou sèches (idéalement de diamètre 2-4 cm).
+* Scie à métaux ou scie à bois fine.
+* Couteau bien aiguisé (type couteau de cuisine ou couteau d'artisanat).
+* Maillet, marteau léger ou un bloc de bois/pierre.
+* Étau ou système de maintien stable (ex: sergent d'établi, pince-étau).
+* Papier de verre (grain moyen à fin).
+* Chiffon (pour nettoyer la poussière de ponçage).
+**Lieu conseillé :**
+Les deux (intérieur et extérieur). La collecte du bambou se fait en extérieur, mais les étapes de fabrication nécessitent un espace de travail stable et peuvent être réalisées en intérieur ou en extérieur sous abri.
+**Durée estimée :**
+1h30 à 2h (incluant la sélection, la fabrication et l'expérimentation sonore).
+**Prolongements ou variantes :**
+* **Exploration des techniques de jeu :**
+ * **Le pouls :** Saisir fermement le *cañoto* et le secouer simplement pour créer un rythme basique.
+ * **Le redoble :** Frotter rapidement la paume de la main sur l'extrémité inférieure poncée pour produire un roulement ou un tremblement sonore.
+ * **Le frotté/gratté :** Frotter les doigts sur la lamelle de bambou fendue pour obtenir un son de râpe ou de "chhh".
+* **Personnalisation :** Décorer le *cañoto* avec des motifs gravés au couteau (préalablement dessinés au crayon), de la pyrogravure (sous supervision), ou de la peinture naturelle.
+* **Variations sonores :** Expérimenter avec différentes longueurs de cannes ou l'ajout d'un petit grelot suspendu à travers un trou percé pour modifier la résonance et ajouter des timbres.
+* **Collection d'instruments :** Réaliser plusieurs *cañotos* de différentes tailles et épaisseurs pour comparer les sons et créer un ensemble instrumental simple.
+===== FIN DE LA FICHE =====

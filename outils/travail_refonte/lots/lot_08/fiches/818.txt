@@ -1,0 +1,100 @@
+ID: 818
+NOM: Faire un vaporisateur d'eau
+FICHIER: C:\Users\moina\Dropbox\Animation\Activités v2\Faire un vaporisateur d'eau\_DESC_Experience02_UnParfumContreLaDepression.pdf (4 page(s), 3822 caractères extraits)
+SCAN_A_LIRE_VISUELLEMENT: non
+DESCRIPTION_BASE (tronquée, à ne pas utiliser pour classer): Cette activité propose de fabriquer un vaporisateur d'eau simple à l'aide de deux pailles, d'un verre d'eau et de ruban adhésif. Elle démontre concrètement le fonctionnement des sprays en expliquant le phénomène de l'effet Venturi. En soufflant dans une paille, une dépression se crée, aspirant l'eau
+ANCIEN (comparaison seulement): lieu=Intérieur/Extérieur ; mois=1,2,3,4,5,6,7,8,9,10,11,12 ; cycles=C2,C3
+AUTRES FICHIERS DU DOSSIER: 
+===== TEXTE INTÉGRAL DE LA FICHE =====
+Un parfum contre la dépression
+Photo © François Schaer
+liquide, pression, spray, air
+Un parfum 
+contre 
+la dépression
+liquide, pression, spray, air
+Comment marchent les sprays à parfum ? 
+Démonstration à l’aide de deux pailles, 
+d’un verre d’eau et d’un peu de souffle.
+Un parfum 
+contre la dépression
+Plonge une paille dans le 
+verre et coupe-la en dessus du 
+bord supérieur de celui-ci. Puis 
+scotche-la sur la paroi intérieure 
+du verre, en veillant à ce qu’elle 
+ne touche pas le fond.
+Pour faire ton spray à parfum, 
+commence par réunir tout le 
+matériel nécessaire à cette 
+démonstration, à savoir un 
+rouleau de Scotch, des ciseaux, 
+deux pailles, un verre et de l’eau.
+1
+2
+Document extrait de Petite collection d'expériences qui font PSCHITT ! – www.pschitt.ch 
+Ce livre est publié sous une licence Creative Commons Attribution CC BY-NC-ND 4.0
+liquide, pression, spray, air
+Matériel : 1 verre, 2 pailles, des ciseaux, 1 rouleau de Scotch et de l’eau
+Remplis le verre d’eau 
+presque jusqu’à ras bord. Ton 
+installation est en place. Il n’y 
+a plus qu’à aller chercher la 
+seconde paille pour achever 
+cette drôle d’expérience.
+Mets ta bouche à hauteur du 
+verre, pince la paille entre tes 
+lèvres, vise l’embout de l’autre 
+paille et souffle. Des gouttelettes 
+sont projetées dans l’air. 
+Expérience réussie !
+3
+4
+Document extrait de Petite collection d'expériences qui font PSCHITT ! – www.pschitt.ch 
+Ce livre est publié sous une licence Creative Commons Attribution CC BY-NC-ND 4.0
+liquide, pression, spray, air
+Le spray artisanal que tu as fabriqué est basé 
+sur l’effet Venturi, du nom du savant italien qui a 
+découvert ce phénomène. C’est un phénomène 
+assez simple qui dit que lorsqu’un fluide (un 
+gaz ou un liquide) subit une accélération, 
+sa pression diminue. C’est un effet que nous 
+utilisons à notre avantage dans bien des situa­
+tions, par exemple dans les courses de Formule 1. 
+À quoi peuvent bien servir les ailerons que 
+les voitures arborent au-dessus de la tête des 
+pilotes ? Pas très aérodynamique tout cela ! Et 
+bien détrompe-toi, ces ailerons ont une utilité 
+et sans eux, les voitures auraient bien du mal 
+à adhérer sur le sol des circuits. En effet, l’air 
+passant le long des ailerons parcourt un trajet 
+plus important au-dessous de l’aileron qu’au-
+dessus. L’air sous l’aileron doit donc accélérer 
+pour parcourir cette distance plus grande, ce 
+qui crée alors une dépression sous l’aileron. 
+Elle a pour effet de plaquer la voiture au sol 
+et d’assurer la meilleure adhérence possible à 
+l’asphalte.
+Ce principe est aussi utilisé en aéronautique. 
+En effet, la forme des ailes des avions est 
+bombée vers le haut, obligeant l’air passant 
+au-dessus de l’aile à « accélérer » et ainsi créer 
+une dépression. Cette fois-ci, à l’inverse de la 
+Formule 1, l’avion est alors aspiré vers le haut. 
+Ce n’est pas uniquement grâce à l’effet Venturi 
+que les avions peuvent voler mais il participe 
+beaucoup à la portance globale de l’avion. Sans 
+lui, pas de vacances à Miami ou à Reykjavik !
+Lorsqu’un fluide, ici de l’air, est accéléré, sa pression diminue. Ce phénomène, 
+appelé effet Venturi, est bien connu des pilotes d'avion et des fabricants 
+de parfum. L’expérience du jour illustre le fonctionnement d’un spray. Le 
+verre rempli d’eau peut être comparé à la bouteille de parfum, et la paille au 
+petit tube en plastique qui baigne dedans. Lorsque tu souffles au sommet 
+de la paille, une dépression se crée, aspirant ainsi l’eau vers le haut, jusqu’à 
+débordement. Le liquide est alors propulsé dans le flux d’air vers l’avant 
+comme avec un spray classique.
+Que se passe-t-il ?
+Pour aller un peu plus loin...
+Document extrait de Petite collection d'expériences qui font PSCHITT ! – www.pschitt.ch 
+Ce livre est publié sous une licence Creative Commons Attribution CC BY-NC-ND 4.0
+===== FIN DE LA FICHE =====

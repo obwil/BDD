@@ -1,0 +1,50 @@
+ID: 612
+NOM: Apprendre à s'orienter en nature
+FICHIER: C:\Users\moina\Dropbox\Animation\Activités v2\Apprendre à s'orienter en nature\_DESC_infos.txt (1 page(s), 2301 caractères extraits)
+SCAN_A_LIRE_VISUELLEMENT: non
+DESCRIPTION_BASE (tronquée, à ne pas utiliser pour classer): Cette activité propose d'apprendre différentes méthodes d'orientation en pleine nature, en utilisant des repères naturels variés. Elle explore l'orientation grâce aux corps célestes (étoiles, lune), à l'observation de la végétation (mousse, feuillage), à la connaissance des vents dominants, à la tec
+ANCIEN (comparaison seulement): lieu=Extérieur ; mois=1,2,3,4,5,6,7,8,9,10,11,12 ; cycles=C2,C3
+AUTRES FICHIERS DU DOSSIER: 
+===== TEXTE INTÉGRAL DE LA FICHE =====
+boussole
+cadran solaire
+montre à cadran
+étoiles
+mousse des arbres
+vents dominants
+repères naturels
+face éclairée de la lune
+Observer le ciel étoilé :
+La nuit, certaines étoiles et constellations servent de repères.
+Dans l’hémisphère nord, l'Étoile Polaire indique quasiment le nord.
+Elle se trouve en prolongeant environ cinq fois la distance entre les deux étoiles de l’avant de la Grande Ourse ("la casserole").
+Dans l’hémisphère sud, on utilise la Croix du Sud : une ligne prolongée sur son grand axe indique le sud.
+Observer la végétation :
+Dans l’hémisphère nord, les arbres reçoivent plus de lumière du côté sud :
+Ils y sont souvent plus feuillus, plus développés.
+La mousse pousse plutôt sur la face nord des arbres, car ce côté est plus humide et ombragé.
+Les cernes de croissance des arbres peuvent être plus larges vers le sud (mais ce signe est plus subtil).
+Connaître les vents dominants :
+Chaque région a des vents dominants qui soufflent souvent dans la même direction.
+Exemples :
+En France, le vent d’ouest est souvent dominant.
+Les arbres peuvent s’incliner légèrement dans le sens opposé au vent dominant.
+Certaines formations naturelles (comme les dunes de sable) s’orientent aussi selon les vents.
+Utiliser la lune :
+La forme de la lune peut aider à estimer l'orientation.
+En phase croissante (premier quartier), la partie illuminée pointe à l'ouest.
+En phase décroissante (dernier quartier), la partie illuminée pointe à l'est.
+Quand la lune est haute dans le ciel, sa position suit une trajectoire approximativement est-ouest.
+Tracer des ombres avec un bâton :
+Plante un bâton droit dans le sol en plein soleil.
+Marque l’extrémité de l’ombre (point 1).
+Attends environ 15-30 minutes.
+Marque à nouveau l’extrémité de l’ombre (point 2).
+Trace une ligne entre les deux points : elle indique est-ouest (le premier point est l’ouest).
+Une ligne perpendiculaire à celle-ci te donne le nord-sud.
+Écouter les sons :
+Les bruits portés par le vent peuvent te guider :
+Sons de rivière, trafic routier, cloche d’église, cris d’animaux, etc.
+Le son d’une rivière est souvent plus fort en aval qu'en amont, ce qui peut te donner une indication sur la direction du courant.
+Les sons sont déformés par les forêts, les vallées ou les montagnes, donc il faut parfois recouper avec d’autres indices.
+===== FIN DE LA FICHE =====

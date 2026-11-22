@@ -1,0 +1,10 @@
+ID: 509
+NOM: Faire de la peinture avec la pluie
+FICHIER: C:\Users\moina\Dropbox\Animation\Activités v2\Faire de la peinture avec la pluie\_DESC_infos.docx (1 page(s), 788 caractères extraits)
+SCAN_A_LIRE_VISUELLEMENT: non
+DESCRIPTION_BASE (tronquée, à ne pas utiliser pour classer): Cette activité invite à utiliser la pluie comme un outil artistique. Les participants créent des blocs de couleur sur du carton avec de la peinture soluble ou des marqueurs, puis placent leur œuvre sous la pluie pour observer et expérimenter comment les gouttes d'eau transforment les couleurs en pei
+ANCIEN (comparaison seulement): lieu=Extérieur ; mois=1,2,3,4,5,6,7,8,9,10,11,12 ; cycles=C1,C2,C3
+AUTRES FICHIERS DU DOSSIER: Faire de la peinture avec la pluie.pdf
+===== TEXTE INTÉGRAL DE LA FICHE =====
+Activité 53 : Laissez pleuvoir Titre original : "Let It Rain" Description : Goutte, goutte, goutte ! Utilisez les gouttes de pluie pour créer de belles peintures uniques que vous pourrez encadrer et accrocher au mur. Matériel nécessaire : Peinture soluble dans l'eau ou marqueurs, carton Instructions : Utilisez de la peinture soluble dans l'eau ou des marqueurs pour créer des blocs de couleur unie sur du carton. Ensuite, placez le papier sous la pluie pendant un court moment. Observez comment la pluie "peint" votre papier. Retirez le papier de la pluie lorsque vous pensez que la peinture est terminée (avant que toute la couleur ne soit emportée). Expérimentez en créant des peintures de gouttes de pluie sous une pluie légère ou bruine, une pluie régulière et une véritable averse.
+===== FIN DE LA FICHE =====

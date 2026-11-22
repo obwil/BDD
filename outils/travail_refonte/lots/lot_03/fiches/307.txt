@@ -1,0 +1,538 @@
+ID: 307
+NOM: Permis d’habiter - chercher ses besoins dans la nature
+FICHIER: C:\Users\moina\Dropbox\Animation\Activités v2\Permis d’habiter - chercher ses besoins dans la nature\_DESC_Cartes permis d'habiter cycle 3.pdf (38 page(s), 7555 caractères extraits)
+SCAN_A_LIRE_VISUELLEMENT: non
+DESCRIPTION_BASE (tronquée, à ne pas utiliser pour classer): Les participants se glissent dans la peau d'un animal pour comprendre les liens qu'il tisse avec son environnement. À l'aide de cartes d'identité animales détaillant leurs besoins (nourriture, abris, ennemis), ils circulent dans le milieu pour trouver les éléments répondant à ces exigences et partic
+ANCIEN (comparaison seulement): lieu=Extérieur ; mois=1,2,3,4,5,6,7,8,9,10,11,12 ; cycles=C2,C3
+AUTRES FICHIERS DU DOSSIER: Cartes permis d'habiter cycle 2; Version LPO; permis d'habiter cycle 2.xlsx
+===== TEXTE INTÉGRAL DE LA FICHE =====
+CARTE 
+NATURELLE 
+D'IDENTITÉ
+RÉPUBLIQUE DES CHEMINS
+DÉPARTEMENT 
+DES CORRIDORS
+CARTE 
+NATURELLE 
+D'IDENTITÉ
+RÉPUBLIQUE DES CHEMINS
+DÉPARTEMENT 
+DES CORRIDORS
+CARTE 
+NATURELLE 
+D'IDENTITÉ
+RÉPUBLIQUE DES CHEMINS
+DÉPARTEMENT 
+DES CORRIDORS
+CARTE 
+NATURELLE 
+D'IDENTITÉ
+RÉPUBLIQUE DES CHEMINS
+DÉPARTEMENT 
+DES CORRIDORS
+NOM : Abeille
+ADRESSE : Chemin du Rucher
+SIGNATURE : 
+C A R A C T É R I S T I Q U E S
+NOURRITURE
+ABRIS
+Son nid est construit de
+rayons de cire
+Du pollen et du nectar de
+fleurs
+TAILLE
+18 mm
+ENNEMIS
+Différents 
+oiseaux 
+: 
+la
+bondrée 
+apivore, 
+le
+guêpier...
+FAMILLE
+Insectes
+NOM : Araignée
+ADRESSE : Rue des toiles
+SIGNATURE : 
+C A R A C T É R I S T I Q U E S
+NOURRITURE
+ABRIS
+Dans 
+les 
+bois, 
+dans 
+les
+maisons...
+Des insectes qu'elle capture
+grâce à sa toile
+TAILLE
+De quelques mm
+à quelques cm
+ENNEMIS
+Les oiseaux insectivores, les
+petits mammifères (mulot...)
+FAMILLE
+Araignées
+NOM : Blaireau
+ADRESSE : Rue du Village
+SIGNATURE : 
+C A R A C T É R I S T I Q U E S
+NOURRITURE
+ABRIS
+Réseau de terriers vastes
+appelé "villages"
+Vers 
+de 
+terre, 
+insectes,
+mollusques, 
+amphibiens,
+bulbes, 
+tubercules, 
+fruits,
+charognes...
+TAILLE
+30 cm (de haut)
+ENNEMI
+L'Homme
+FAMILLE
+Mammifères
+NOM : Cerf
+ADRESSE : Les grands Bois
+SIGNATURE : 
+C A R A C T É R I S T I Q U E S
+NOURRITURE
+ABRIS
+Forêts, clairières et champs
+en lisière
+Herbes, 
+jeunes 
+pousses
+d'arbres 
+et 
+d'arbustes,
+bourgeons, fruits...
+TAILLE
+1,40 m au garrot
+ENNEMIS
+Le loup et l'Homme
+FAMILLE
+Mammifères
+CARTE 
+NATURELLE 
+D'IDENTITÉ
+RÉPUBLIQUE DES CHEMINS
+DÉPARTEMENT 
+DES CORRIDORS
+CARTE 
+NATURELLE 
+D'IDENTITÉ
+RÉPUBLIQUE DES CHEMINS
+DÉPARTEMENT 
+DES CORRIDORS
+CARTE 
+NATURELLE 
+D'IDENTITÉ
+RÉPUBLIQUE DES CHEMINS
+DÉPARTEMENT 
+DES CORRIDORS
+CARTE 
+NATURELLE 
+D'IDENTITÉ
+RÉPUBLIQUE DES CHEMINS
+DÉPARTEMENT 
+DES CORRIDORS
+NOM : Chauve souris
+ADRESSE : Place des troncs creux
+SIGNATURE : 
+C A R A C T É R I S T I Q U E S
+NOURRITURE
+ABRIS
+Cavités 
+dans 
+les 
+vieux
+arbres, les vieux murs
+Insectes 
+(moustiques,
+papillons, coléoptères...)
+TAILLE
+25 cm d'envergure
+ENNEMIS
+Le chat, la fouine
+FAMILLE
+Mammifères
+NOM : Chouette
+ADRESSE : Rue des grands arbres
+SIGNATURE : 
+C A R A C T É R I S T I Q U E S
+NOURRITURE
+ABRIS
+Dans le trou des troncs ou
+dans des rochers
+Des 
+petits 
+rongeurs
+(campagnols, mulots, souris),
+des oiseaux, des insectes, des
+mollusques, des vers...
+TAILLE
+40 cm
+ENNEMIS
+Le renard, le lynx, la martre
+FAMILLE
+Oiseaux
+NOM : Crapaud
+ADRESSE : Impasse des Jardins
+SIGNATURE : 
+C A R A C T É R I S T I Q U E S
+NOURRITURE
+ABRIS
+Dans les bois, les friches, les
+jardins
+Limaces, insectes,
+coléoptères, araignées,
+lombrics...
+TAILLE
+10 cm
+ENNEMIS
+La couleuvre, l'Homme, le
+hérisson, le blaireau
+FAMILLE
+Amphibiens
+NOM : Écureuil
+ADRESSE : Place des pins
+SIGNATURE : 
+C A R A C T É R I S T I Q U E S
+NOURRITURE
+ABRIS
+Nid de végétaux à la fourche
+des branches
+Des graines, des fruits et dans
+une 
+moindre 
+mesure
+insectes, œufs, oisillons
+TAILLE
+20 cm
+ENNEMIS
+La 
+martre, 
+la 
+fouine, 
+le
+renard, 
+les 
+chouettes, 
+la
+buse
+FAMILLE
+Mammifères
+CARTE 
+NATURELLE 
+D'IDENTITÉ
+RÉPUBLIQUE DES CHEMINS
+DÉPARTEMENT 
+DES CORRIDORS
+CARTE 
+NATURELLE 
+D'IDENTITÉ
+RÉPUBLIQUE DES CHEMINS
+DÉPARTEMENT 
+DES CORRIDORS
+CARTE 
+NATURELLE 
+D'IDENTITÉ
+RÉPUBLIQUE DES CHEMINS
+DÉPARTEMENT 
+DES CORRIDORS
+CARTE 
+NATURELLE 
+D'IDENTITÉ
+RÉPUBLIQUE DES CHEMINS
+DÉPARTEMENT 
+DES CORRIDORS
+NOM : Fourmi
+ADRESSE : Rue de la Brindille
+SIGNATURE : 
+C A R A C T É R I S T I Q U E S
+NOURRITURE
+ABRIS
+Fourmilière : réseau de galeries
+creusées, recouvert avec des
+aiguilles de pin, des morceaux
+de feuilles sèches, de l'écorce,
+du bois pourri...
+Larves d'insectes, des fruits,
+des graines
+TAILLE
+4 mm
+ENNEMIS
+Les oiseaux, les araignées, le
+renard, le blaireau
+FAMILLE
+Insectes
+NOM : Hérisson
+ADRESSE : Chemin des ramoneurs
+SIGNATURE : 
+C A R A C T É R I S T I Q U E S
+NOURRITURE
+ABRIS
+Haies, 
+ronciers, 
+tas 
+de
+branches
+Des lombrics, des insectes,
+des limaces, des chenilles...
+TAILLE
+25 cm
+ENNEMIS
+Le blaireau, les nichés :
+sanglier, fouine, chat...
+FAMILLE
+Mammifères
+NOURRITURE
+ABRIS
+Un terrier creusé dans un sol
+souvent sec et sablonneux
+Des 
+herbes, 
+des 
+jeunes
+pousses, des racines, des
+brindilles, des bulbes, ses
+propres crottes...
+NOM : Lapin
+ADRESSE : Impasse du talus
+SIGNATURE : 
+TAILLE
+35 à 50 cm
+ENNEMIS
+Animaux (renard, belette),
+oiseaux 
+(hibou, 
+corbeau),
+l'Homme... 
+C A R A C T É R I S T I Q U E S
+FAMILLE
+Mammifères
+NOM : Lombric
+ADRESSE : Place Solterre
+SIGNATURE : 
+C A R A C T É R I S T I Q U E S
+NOURRITURE
+ABRIS
+Galeries creusées dans le sol
+Matière 
+organique 
+en
+décomposition
+TAILLE
+30 cm
+ENNEMIS
+La taupe, le hérisson, la
+musaraigne, le blaireau, le
+crapaud, la salamandre, le
+rouge-gorge, la chouette, le
+merle
+FAMILLE
+Ver
+CARTE 
+NATURELLE 
+D'IDENTITÉ
+RÉPUBLIQUE DES CHEMINS
+DÉPARTEMENT 
+DES CORRIDORS
+CARTE 
+NATURELLE 
+D'IDENTITÉ
+RÉPUBLIQUE DES CHEMINS
+DÉPARTEMENT 
+DES CORRIDORS
+CARTE 
+NATURELLE 
+D'IDENTITÉ
+RÉPUBLIQUE DES CHEMINS
+DÉPARTEMENT 
+DES CORRIDORS
+CARTE 
+NATURELLE 
+D'IDENTITÉ
+RÉPUBLIQUE DES CHEMINS
+DÉPARTEMENT 
+DES CORRIDORS
+C A R A C T É R I S T I Q U E S
+NOURRITURE
+ABRIS
+Nid de brindilles, d'herbes
+sèches, de feuilles mortes et
+de boue
+Insectes, larves d'insectes,
+vers de terre, graines et
+fruits...
+TAILLE
+25 cm
+ENNEMIS
+Vautour, épervier...
+FAMILLE
+Oiseaux
+NOM : Merle
+ADRESSE : Rue du perchoir
+SIGNATURE : 
+NOM : Mésange
+ADRESSE : Les Azurs
+SIGNATURE : 
+C A R A C T É R I S T I Q U E S
+NOURRITURE
+ABRIS
+Son 
+nid 
+est 
+composé 
+de
+mousses, de racines, d'herbes
+sèches, de laine... 
+Des 
+larves 
+d'insectes, 
+des
+araignées, 
+des 
+œufs 
+de
+papillons et en hiver des
+graines
+TAILLE
+12 cm
+ENNEMIS
+L'épervier, la chouette hulotte
+FAMILLE
+Oiseaux
+NOM : Mulot
+ADRESSE : Avenue de la haie
+SIGNATURE : 
+C A R A C T É R I S T I Q U E S
+NOURRITURE
+ABRIS
+Terrier et nid de feuilles,
+mousses et herbes sèches
+Graines, 
+fruits 
+(noisettes,
+glands, 
+baies...), 
+lombrics,
+escargots, insectes...
+TAILLE
+10 cm
+ENNEMIS
+Le renard, la belette, les
+chouettes
+FAMILLE
+Mammifères
+NOM : Papillon
+ADRESSE : Impasse des Lilas
+SIGNATURE : 
+C A R A C T É R I S T I Q U E S
+NOURRITURE
+ABRIS
+Sous les feuilles, sous l'écorce
+des arbres... 
+Du 
+nectar 
+de 
+fleurs, 
+les
+chenilles mangent les feuilles
+TAILLE
+De 3 mm à 14 cm
+ENNEMIS
+Les 
+oiseaux 
+et 
+certains
+insectes (guêpes...)
+FAMILLE
+Insectes
+CARTE 
+NATURELLE 
+D'IDENTITÉ
+RÉPUBLIQUE DES CHEMINS
+DÉPARTEMENT 
+DES CORRIDORS
+CARTE 
+NATURELLE 
+D'IDENTITÉ
+RÉPUBLIQUE DES CHEMINS
+DÉPARTEMENT 
+DES CORRIDORS
+CARTE 
+NATURELLE 
+D'IDENTITÉ
+RÉPUBLIQUE DES CHEMINS
+DÉPARTEMENT 
+DES CORRIDORS
+NOM : Renard
+ADRESSE : Rue du Talus
+SIGNATURE : 
+C A R A C T É R I S T I Q U E S
+NOURRITURE
+ABRIS
+Dans des terriers creusés dans
+la forêt, la campagne ou sur
+les côtes 
+Des petits mammifères, des
+oiseaux, des grenouilles, des
+insectes, des vers et des fruits
+TAILLE
+35 cm (de haut)
+ENNEMIS
+Le loup, le lynx, l'aigle royal,
+le chasseur
+FAMILLE
+Mammifères
+NOM : Salamandre
+ADRESSE : Place de la mare
+SIGNATURE : 
+C A R A C T É R I S T I Q U E S
+NOURRITURE
+ABRIS
+Dans la forêt, cachée dans des
+petites cavités humides (sous
+le bois mort, dans les troncs
+d'arbres, 
+sous 
+les 
+racines,
+dans les fissures des roches,
+dans les murets...)
+Limaces, insectes, coléoptères,
+araignées, lombrics
+TAILLE
+20 cm
+ENNEMIS
+L'Homme
+FAMILLE
+Amphibiens
+NOM : Truite
+ADRESSE : Toul Roc
+SIGNATURE : 
+C A R A C T É R I S T I Q U E S
+NOURRITURE
+ABRIS
+Rivières fraîche (< 18°C) et
+bien oxygéné (> 7 mg/L)
+Larves d'insectes aquatiques
+et terrestres, vers, criquets,
+vairons, chabots, truitelles
+TAILLE
+30 cm
+ENNEMIS
+L'Homme, le grand héron, le
+martin pêcheur, la loutre
+FAMILLE
+Poissons
+===== FIN DE LA FICHE =====

@@ -1,0 +1,73 @@
+R=[]
+def r(id,th,thj,ty,ty2,tyj,fa,faj,mi,mij,mois,moisj,lieu,lieuj,cyc,cycj,ver):
+    R.append(dict(id=id,th=th,thj=thj,ty=ty,ty2=ty2,tyj=tyj,fa=fa,faj=faj,mi=mi,mij=mij,mois=mois,moisj=moisj,lieu=lieu,lieuj=lieuj,cyc=cyc,cycj=cycj,ver=ver))
+r(1965,"T080,T047","Le geai disperse et enfouit les glands : dispersion végétale par un animal, interaction geai-chêne, objectif « découvrir le rôle du geai dans la dispersion des glands ».",
+  "TY05","TY12","On fabrique un bac à graines (« table à fruits ») fixé sur un support, puis on l'installe et on l'approvisionne en glands.",
+  "FA3","Le but est d'aider la régénération naturelle du chêne : un dispositif est installé et change le milieu.",
+  "MI03,MI01","La fiche place le bac en lisière, bordure de piste forestière, zone de transition semi-ouverte (30 à 60 % de couvert), en contexte forestier.",
+  "9-12","Besoin : glands disponibles ; les geais agissent « de septembre à décembre » avec un pic en octobre-novembre ; l'installation d'été est une préparation, hors des mois retenus.",
+  "","Extérieur conservé : le bac est installé en lisière et suivi sur place (la fabrication peut se faire dedans).",
+  "","C2,C3 conservé : fiche sans public précisé, fabrication et récolte accessibles dès le cycle 2.","")
+r(1966,"T067,T047","Les insectes pollinisateurs (arthropodes) et leur rôle auprès des fleurs : objectif « découvrir les insectes pollinisateurs et leur rôle ».",
+  "TY10","TY01","Protocole de science participative (photographier tous les insectes d'une fleur pendant 20 min, identifier, verser les données au Spipoll) ; l'observation est le moyen.",
+  "FA2","On identifie les insectes avec un outil en ligne et on comprend leur rôle : des questions de contrôle sont possibles.",
+  "MI00","Une fleur à choisir n'importe où ; aucun milieu imposé.",
+  "","La fiche dit « possible toute l'année, mais plus de pollinisateurs au printemps (dès avril) » : la saison favorable n'est pas une condition, pas de restriction.",
+  "","Extérieur conservé : observation d'une fleur sur place pendant 20 minutes.",
+  "","C3 conservé : identification en ligne, groupes d'élèves, niveau compatible.","")
+r(1967,"T072","Suivi des oiseaux communs par points d'écoute : objectif de reconnaître et noter les espèces vues et entendues.",
+  "TY10","TY01","Liste complète des espèces notées en point d'écoute de 5 min et saisie dans NaturaList : science participative.",
+  "FA2","On apprend à identifier les oiseaux et à contribuer au suivi des populations : connaissances vérifiables.",
+  "MI00","Dans tous les habitats d'après la fiche (« dans tous les habitats ») ; aucun milieu imposé.",
+  "3-7","Période explicite du protocole EPOC : du 1er mars au 31 juillet (oiseaux nicheurs), tôt le matin.",
+  "","Extérieur conservé : point d'écoute sur le terrain.",
+  "","C3 conservé : la fiche demande de savoir reconnaître les oiseaux communs, public plutôt initié.","")
+r(1969,"T046","Comparer champ, forêt et ruisseau pour comprendre comment les éléments non vivants influencent les vivants : sujet central, les écosystèmes.",
+  "TY02","TY01","Mesures (température, humidité du sol, lumière, vent) comparées sur trois sites, avec observation des plantes et animaux.",
+  "FA2","Objectif : décrire les différences entre écosystèmes et comprendre l'effet des facteurs abiotiques, avec questions de contrôle.",
+  "MI02,MI01,MI05","Les trois sites d'étude sont un champ, une forêt et un ruisseau.",
+  "","Les enrichissements proposent de répéter à une autre période de l'année : facultatif, pas de contrainte saisonnière.",
+  "","Extérieur conservé : étude de terrain sur trois sites.",
+  "","C3 conservé : niveaux 4-8 de la fiche (guide nord-américain) cohérents avec 9-14 ans ; variation niveaux 1-3 ignorée.","")
+r(1970,"T063","Les quatre façons de passer l'hiver (partir, dormir, réserves, manger autrement) : stratégies de survie des animaux.",
+  "TY10","TY03","40 min de collecte de matériaux en équipes (colis de secours), suivies d'un jeu de transfert avec zones au sol et mime.",
+  "FA2","Les enfants doivent savoir associer chaque animal à sa stratégie hivernale : question de contrôle possible.",
+  "MI09","L'activité se déroule dans un parc (zone délimitée du parc).",
+  "11-3","Besoin : arbres nus, peu d'insectes, pas de fleurs, feuilles mortes ; thème hivernal, activité datée de novembre ; hiver : tout disponible ; retenu : novembre à mars (repère hibernation).",
+  "","Intérieur/Extérieur conservé : 1 h 15 dehors puis 1 h 15 dedans.",
+  "","C2 conservé : classe de CP.","")
+r(1971,"-:Orientation et repérage dans le paysage","Jeu de piste où les enfants créent des indices de repères et directions : aucune thématique de l'arbre ne porte l'orientation.",
+  "TY03","TY07","Jeu de piste par équipes (cacher et retrouver un trésor) ; les indices sont rédigés sous forme de « ligne de chant ».",
+  "FA4","Sans le déplacement et l'orientation dans le paysage, l'activité n'existerait pas.",
+  "MI00","Aucun milieu cité : tout paysage avec des repères.",
+  "","Aucune contrainte saisonnière dans la fiche.",
+  "","Extérieur conservé : repères dans le paysage et déplacements.",
+  "","C2,C3 conservé : fiche sans public précisé, écriture d'indices et pas.","Pas de thématique adaptée dans l'arbre (orientation) : étiquette proposée.")
+r(1972,"-:Orientation (plan, repères, boussole)","Apprendre à lire un plan, se repérer et utiliser une boussole : aucune thématique de l'arbre ne porte l'orientation.",
+  "TY03","","Après trois temps d'apprentissage, une course d'orientation par équipes avec balises réinvestit les acquis ; exercices pratiques sans expérience à tester.",
+  "FA4","L'activité consiste à s'orienter et se déplacer ; sans l'orientation elle n'existerait pas.",
+  "MI00","Tout espace avec repères visibles et zone dégagée ; aucun milieu imposé.",
+  "","Fiche : « toute l'année hors forte pluie ou brouillard » ; mars à octobre seulement par confort, pas une condition.",
+  "","Extérieur conservé : déplacements sur le terrain, balises, zone dégagée de 100 m.",
+  "","C2,C3 conservé : public CE2 à CM2 (8-11 ans).","Pas de thématique adaptée dans l'arbre (orientation) : étiquette proposée.")
+r(1973,"T023","Comprendre comment la durée du jour change avec la saison et la latitude : thématique des saisons.",
+  "TY02","","On lit un abaque à curseur, on prédit puis on vérifie la durée du jour par ville : modélisation d'un phénomène.",
+  "FA2","Objectifs de compréhension et de prédiction vérifiable : on peut poser une question de contrôle.",
+  "","Lieu Intérieur (salle), donc aucun milieu.",
+  "","La fiche dit « toute l'année » avec un temps fort aux solstices : pas de restriction, l'abaque fonctionne en toutes saisons.",
+  "","Intérieur conservé : activité en salle avec abaque et outil en ligne.",
+  "","C3 conservé : public cycle 3 (CM1 à 6e).","")
+r(1974,"T023","L'ombre du gnomon varie de longueur selon la saison et la hauteur du soleil : saisons.",
+  "TY02","TY10","Mesure de l'ombre à heure fixe et relevés conservés tout au long de l'année pour comparer.",
+  "FA2","Objectif : relier la longueur de l'ombre à la hauteur du soleil, avec mesures vérifiables.",
+  "MI00","Surface plane dégagée en plein soleil ; aucun milieu imposé.",
+  "","Relevés sur toute l'année scolaire : ombre longue en hiver, courte en été, la comparaison exige toutes les saisons, pas de restriction.",
+  "","Extérieur conservé : le gnomon est installé dehors en plein soleil.",
+  "C2,C3,C4","La fiche annonce « toutes les classes de passage, cycles 2 à 4 » alors que la base n'a que C2,C3.","")
+r(1975,"T023","Le point de l'horizon où le soleil se couche change au fil de l'année, jusqu'aux solstices : saisons.",
+  "TY05","TY02","Construction de l'arc et du bâton mobile (40 min) puis observation du coucher pour vérifier la prévision (20 min).",
+  "FA2","Objectif : comprendre le changement des points de lever et coucher et vérifier une prévision : question de contrôle possible.",
+  "MI00","Un point dégagé avec vue sur l'horizon ouest ; aucun milieu imposé.",
+  "11-3","Fiche : « de novembre à mars » pour observer le coucher sur le temps scolaire (16 h 45 en décembre) ; en été, simulation avec la table.",
+  "","Extérieur conservé : arc tracé au sol et observation du coucher dehors.",
+  "C3,C4","La fiche annonce « cycle 3 et cycle 4 » alors que la base n'a que C3.","Mois 11-3 dictés par le temps scolaire et non par le phénomène (observable toute l'année, simulation en été) : à confirmer.")

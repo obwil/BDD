@@ -1,0 +1,12 @@
+ID: 170
+NOM: Créer une empreinte de fougère
+FICHIER: C:\Users\moina\Dropbox\Animation\Activités v2\Créer une empreinte de fougère\_DESC_Créer une empreinte de fougère.txt (1 page(s), 215 caractères extraits)
+SCAN_A_LIRE_VISUELLEMENT: non
+DESCRIPTION_BASE (tronquée, à ne pas utiliser pour classer): Cette activité consiste à créer une empreinte naturelle en utilisant les spores d'une fougère. Après avoir découpé une partie de feuille de fougère riche en spores, on la dépose sur une feuille blanche pour que les spores s'y déposent, formant ainsi un motif. L'empreinte est ensuite fixée avec de la
+ANCIEN (comparaison seulement): lieu=Intérieur/Extérieur ; mois=7,8,9 ; cycles=C2,C3
+AUTRES FICHIERS DU DOSSIER: 
+===== TEXTE INTÉGRAL DE LA FICHE =====
+prendre une feuille de fougère qui a ses spores (exemple en août), la couper et la poser sur une feuille blanche.
+Les spores vont se déposer sur la feuille et créer l'empreinte.
+Appliquer de la laque pour conserver.
+===== FIN DE LA FICHE =====

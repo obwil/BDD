@@ -1,0 +1,10 @@
+ID: 157
+NOM: Reproduire des oiseaux à partir de leur code couleur
+FICHIER: C:\Users\moina\Dropbox\Animation\Activités v2\Reproduire des oiseaux à partir de leur code couleur\_DESC_1551693_221381-P15PTC-542.ai (0 page(s), 0 caractères extraits)
+SCAN_A_LIRE_VISUELLEMENT: OUI
+DESCRIPTION_BASE (tronquée, à ne pas utiliser pour classer): Les participants observent une photo d’un oiseau et le reproduisent en coloriant un schéma de silhouette divisé en zones numérotées, chaque numéro correspondant à une couleur précise. L’activité peut aussi se faire avec des pièces de bois colorées à assembler.
+ANCIEN (comparaison seulement): lieu=Intérieur/Extérieur ; mois=1,2,3,4,5,6,7,8,9,10,11,12 ; cycles=C1,C2,C3
+AUTRES FICHIERS DU DOSSIER: 
+===== TEXTE INTÉGRAL DE LA FICHE =====
+
+===== FIN DE LA FICHE =====

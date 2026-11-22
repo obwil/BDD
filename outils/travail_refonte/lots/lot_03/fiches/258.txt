@@ -1,0 +1,14 @@
+ID: 258
+NOM: Jeu des animaux camouflés dans une image
+FICHIER: C:\Users\moina\Dropbox\Animation\Activités v2\Jeu des animaux camouflés dans une image\_DESC_Jeu des animaux camouflés dans une image.txt (1 page(s), 914 caractères extraits)
+SCAN_A_LIRE_VISUELLEMENT: non
+DESCRIPTION_BASE (tronquée, à ne pas utiliser pour classer): Les participants observent des photographies de milieux naturels dans lesquelles des animaux sont camouflés. Le défi consiste à repérer tous les animaux cachés. L’activité est enrichie par une discussion sur les stratégies de camouflage (mimétisme chromatique, de forme, comportement immobile).
+ANCIEN (comparaison seulement): lieu=Intérieur ; mois=1,2,3,4,5,6,7,8,9,10,11,12 ; cycles=C1,C2,C3
+AUTRES FICHIERS DU DOSSIER: 2a7179e3008324b410bd742895bd62e8-14530699.avif; 4162a1ffbbd72555672c8c579cea267a-14530698.avif; 4r9lfut60ke31.jpg; 5l6pmv7pz8zf1.jpeg; 6337e744b11bbf76dd338b261c3cfa88-14530703.avif; 7oet4hvxtp2g1.jpeg; ac3tjuoaukxg1.jpeg; au4pai6f5w3g1.jpeg; bh69pqbwr04g1.jpeg; c8064ce327c436517c12d067ae8751d5-14530700.avif; d6e02fa897a8c788203ce161be81ef51-14530704.avif; io8959qkjp3g1.jpeg; pl733cwnl44g1.jpeg; sgozzqa0451g1.jpeg; telepj2plo2g1.jpeg
+===== TEXTE INTÉGRAL DE LA FICHE =====
+Jeu des animaux camouflés dans une image
+Les participants observent des photographies de milieux naturels (forêt, prairie, roche, eau, feuillage) dans lesquelles des animaux sont camouflés et difficiles à repérer. Le défi consiste à trouver tous les animaux cachés dans chaque image. L'activité peut être enrichie par une discussion sur les stratégies de camouflage des animaux (mimétisme chromatique, mimétisme de forme, comportement immobile) et leur utilité pour la survie.
+Objectif : Comprendre les mécanismes du camouflage animal, développer l'observation fine et la patience, découvrir la biodiversité cachée dans les milieux naturels.
+Matériel : Photographies imprimées ou projetées (15 images disponibles dans le dossier dans différents formats).
+Conditions : Activité réalisable toutes saisons, en intérieur. Adaptée à tous les âges. Peut se faire individuellement, en binôme ou en groupe avec projection.
+===== FIN DE LA FICHE =====

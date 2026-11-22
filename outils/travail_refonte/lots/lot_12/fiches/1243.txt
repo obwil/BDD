@@ -1,0 +1,38 @@
+ID: 1243
+NOM: Observer le fer dans les créréales
+FICHIER: C:\Users\moina\Dropbox\Animation\Activités v2\Observer le fer dans les créréales\_DESC_Observer le fer dans les créréales.txt (1 page(s), 3577 caractères extraits)
+SCAN_A_LIRE_VISUELLEMENT: non
+DESCRIPTION_BASE (tronquée, à ne pas utiliser pour classer): Les participants testent la présence de fer dans des céréales à l’aide d’un aimant : d’abord sur des flocons secs, puis flottant dans l’eau, puis après avoir mixe les céréales avec de l’eau pour extraire les particules de fer élémentaire visibles à la paroi du gobelet.
+ANCIEN (comparaison seulement): lieu=Intérieur ; mois=1,2,3,4,5,6,7,8,9,10,11,12 ; cycles=C2,C3
+AUTRES FICHIERS DU DOSSIER: Observer le fer dans les créréales.mp4
+===== TEXTE INTÉGRAL DE LA FICHE =====
+Voici la description de l'activité pédagogique :
+**Titre de l'activité** : Observer le fer dans les céréales
+**Description synthétique** :
+Cette activité permet de visualiser la présence de fer dans les céréales à travers ses propriétés magnétiques. Les participants expérimenteront l'attraction des flocons par un aimant, d'abord en surface, puis par l'extraction directe du fer après avoir mixé les céréales avec de l'eau. Cette démonstration met en lumière la composition des aliments de manière surprenante et concrète.
+**Déroulement étape par étape** :
+1. **Introduction à la composition des céréales** : Présenter une boîte de céréales et discuter de leur nature de mélange (couleurs, textures visibles). S'appuyer sur l'étiquette nutritionnelle pour identifier la présence de fer (Iron). Évoquer la question de savoir si ce fer est le même que celui des objets métalliques.
+2. **Test magnétique des flocons secs** : Disposer quelques flocons de céréales sur une surface plane. Approcher un aimant puissant pour tenter d'observer une attraction. Noter la difficulté ou l'absence d'attraction visible en raison de la friction et de la faible concentration du fer.
+3. **Test magnétique des flocons flottants** : Placer quelques flocons dans une coupelle de Petri ou un récipient transparent peu profond rempli d'eau. Laisser les flocons flotter à la surface. Approcher l'aimant sur le côté de la coupelle et observer attentivement le mouvement des flocons vers l'aimant. La réduction de la friction permet de mieux percevoir l'attraction.
+4. **Préparation du mélange céréales-eau** : Verser environ une tasse de céréales et une tasse d'eau dans un mixeur. Mixer le tout jusqu'à obtenir une bouillie homogène.
+5. **Extraction du fer élémentaire** : Transvaser la bouillie dans un gobelet en plastique transparent. Placer un aimant puissant sur la paroi extérieure du gobelet. À l'aide d'une cuillère en plastique (pour éviter l'attraction de l'aimant par la cuillère elle-même), remuer le mélange en maintenant l'aimant sur la paroi. Observer les petites particules noires de fer s'accumuler sur la paroi intérieure du gobelet, attirées par l'aimant.
+6. **Observation et discussion** : Déplacer l'aimant le long de la paroi pour montrer la masse de fer collectée. Souligner que ce fer est présent sous sa forme élémentaire dans les céréales. Engager une discussion sur l'importance du fer comme nutriment et comment il est assimilé par le corps.
+**Matériel nécessaire** :
+* Boîte de céréales (type "Total" ou équivalent, riches en fer)
+* Aimant puissant (néodyme recommandé)
+* Coupelle de Petri ou petit récipient transparent
+* Eau
+* Mixeur
+* Gobelet en plastique transparent
+* Cuillère en plastique
+* (Optionnel : Tableau périodique des éléments)
+**Lieu conseillé** :
+Intérieur (salle de classe, laboratoire ou cuisine).
+**Durée estimée** :
+Environ 30 à 45 minutes.
+**Prolongements ou variantes** :
+* **Comparaison de produits** : Répéter l'expérience avec différentes marques de céréales pour comparer la quantité de fer extraite.
+* **Mini-course de flocons** : Organiser une petite compétition en déplaçant les flocons de différentes céréales à l'aide d'aimants dans des coupelles d'eau, et discuter des différences d'attraction.
+* **Approfondissement nutritionnel** : Rechercher le rôle du fer dans l'organisme (ex: formation de l'hémoglobine) et la différence entre le fer élémentaire et les ions ferreux assimilables.
+* **Observation microscopique** : Si le matériel est disponible, observer les particules de fer extraites sous un microscope pour mieux les détailler.
+===== FIN DE LA FICHE =====

@@ -1,0 +1,78 @@
+ID: 952
+NOM: Fabriquer un arc musical
+FICHIER: C:\Users\moina\Dropbox\Animation\Activités v2\Fabriquer un arc musical\_DESC_Fabriquer un arc musical.pdf (2 page(s), 4081 caractères extraits)
+SCAN_A_LIRE_VISUELLEMENT: non
+DESCRIPTION_BASE (tronquée, à ne pas utiliser pour classer): Cette activité invite à fabriquer un arc musical simple à partir de matériaux naturels, comme une tige de noisetier. Après la récolte et la préparation du bois, les participants créent l'instrument et explorent les différentes manières de produire des sons variés en jouant sur la longueur, la tensio
+ANCIEN (comparaison seulement): lieu=Intérieur/Extérieur ; mois=1,2,3,4,5,6,7,8,9,10,11,12 ; cycles=C2,C3
+AUTRES FICHIERS DU DOSSIER: Fabriquer un arc musical.mp4
+===== TEXTE INTÉGRAL DE LA FICHE =====
+L’invention de la musique. Dossier pédagogique
+LA CHASSE AU LAPIN – L'ARC MUSICAL ET LES CORDES.
+Au cours d'une séance de chasse en forêt, les enfants remarquent que
+la corde de l'arc de Taïm émet un bruit très étonnant lorsqu'il tire une
+flèche. Intrigués, ils explorent les différents sons de ce nouvel instrument.
+Cette scène illustre l'hypothèse selon laquelle les propriétés sonores
+des cordes tendues auraient été découvertes en utilisant des arcs de chasse
+(qui existent depuis au minimum 64.000 ans). Il n'aurait alors pas fallu
+beaucoup de temps pour transformer l'outil de manière à améliorer ses
+qualités sonores (ajout de résonateurs, adaptation de la tension de la corde,
+multiplication du nombre de cordes, etc...).
+Malgré sa simplicité structurelle, l'arc musical permet une créativité
+musicale très importante car il permet de jouer des notes de différente hau-
+teur, et il peut produire des sons de nature, de durée et de timbre très
+variés. Du fait de cette grande richesse, cet instrument pourrait avoir pro-
+gressivement donné naissance, par ajout de cordes supplémentaires et de
+résonateurs, à des familles instrumentales très variées : les cordes frappées
+(piano, cymbalum...), les cordes frottées (violon et tous ses cousins), les
+cordes pincées (guitare, ancêtres et dérivés...).
+Prolongement possible : fabrication d'un arc musical
+La fabrication proprement dite est extrêmement simple, en tout point semblable 
+à celle d'un arc de tir. Vous saurez vous en débrouiller. Je ne détaillerai ici que 
+quelques spécificités purement musicales :
+Pour le bois : allez récolter de jeunes tiges de noisetier, bien droites, d'épaisseur 
+1 à 2 cm, ce sera parfait. Écorcez les, laissez les sécher une semaine avant de fabri-
+quer l'arc.
+Il est vraiment très technique de fabriquer une corde à la manière préhistorique 
+suffisamment solide pour un arc. Faites un compromis, et utilisez par exemple du 
+nylon tressé qui donne un bon résultat. Épaisseur 0,5 à 1 mm.
+Beaucoup de facteurs jouent sur la note de base de l' instrument :
+Comme tous les instruments, plus l'arc sera long plus il produira des notes 
+graves, plus il sera court plus les notes seront aiguës.
+Moins l'arc sera tendu, plus les notes seront graves, et inversement
+Plus la corde sera épaisse, plus les notes seront graves, et inversement.
+N'hésitez pas à fabriquer plusieurs arcs de caractéristiques différentes, cela vous 
+permettra de faire des « orchestres » à plusieurs par la suite !
+16
+L’invention de la musique. Dossier pédagogique
+Utilisation de l'arc musical
+Préalable : l'arc musical a une faible puissance. Les enfants, en particulier, 
+auront besoin d'un peu plus de « son » pour pouvoir s'y intéresser longuement et en 
+détail. Pour cela :
+Posez l'extrémité inférieure de l'arc sur un meuble
+en bois fin, ou encore mieux, sur la peau d'un 
+tambourin. Vous gagnerez quelques décibels.
+Beaucoup mieux : achetez un capteur piezzo spé-
+cialisé dans l'amplification de vibrations musi-
+cales (exemple : modèle Harley Benton HB-T, 
+photo6). Ca ne coûte que quelques euros, et c'est 
+très facile à utiliser. Il suffit de le coller à l'extré-
+mité de l'arc, et un simple câble jack-jack permet 
+de le raccorder à un ampli d'école.
+Pour produire un son, 3 méthodes :
+gratter la corde, comme une guitare
+frapper la corde, près de l'une de ses attaches au 
+bois, avec une baguette (25 cm de longueur, épaisseur 1 cm max)
+frotter la corde avec un archet. Soit vous vous procurez un vrai archet de vio-
+lon, soit vous en fabriquez un sous forme d'un petit arc (archet = petit arc!) équipé 
+d'une corde rugueuse.
+Pour changer la note, 2 méthodes :
+Posez vos 4 doigts sur le manche, le pouce sur la corde, et serrez plus ou moins 
+la main : la corde se tendra et la note changera
+Pincez fortement la corde entre le pouce et l'index. Cela raccourcira la longueur 
+vibrante, la note sera plus aiguë.
+Jouez avec toutes ces possibilités, vous allez vous régaler !
+6
+Disponible par exemple ici : https://www.thomann.de/fr/harley_benton_hbt.htm
+17
+Les trois manière de faire sonner la corde de l'arc musical
+===== FIN DE LA FICHE =====

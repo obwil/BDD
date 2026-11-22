@@ -1,0 +1,10 @@
+ID: 364
+NOM: Indicateur pH avec chou rouge
+FICHIER: C:\Users\moina\Dropbox\Animation\Activités v2\Indicateur pH avec chou rouge\_DESC_Indicateur pH avec chou rouge.docx (1 page(s), 508 caractères extraits)
+SCAN_A_LIRE_VISUELLEMENT: non
+DESCRIPTION_BASE (tronquée, à ne pas utiliser pour classer): Cette activité permet de créer un indicateur de pH naturel en extrayant les pigments du chou rouge. Les participants font bouillir du chou rouge pour obtenir un liquide violet dont la couleur change en fonction de l'acidité ou de la basicité des substances testées. Ils peuvent ensuite classifier div
+ANCIEN (comparaison seulement): lieu=Intérieur ; mois=1,2,3,4,5,6,7,8,9,10,11,12 ; cycles=C2,C3
+AUTRES FICHIERS DU DOSSIER: 
+===== TEXTE INTÉGRAL DE LA FICHE =====
+Indicateur pH avec chou rouge Principe : Les anthocyanes du chou rouge changent de couleur selon le pH (rouge=acide, vert=basique). Réalisation : Couper finement 1/4 de chou rouge Faire bouillir 15 min dans de l'eau Filtrer pour obtenir un liquide violet Tester différentes substances : Vinaigre, citron → rose/rouge Eau → violet Bicarbonate, savon → bleu/vert Lessive → jaune Intérêt pédagogique : Introduction au pH, chimie colorée, classification des substances. Conservation : 2-3 jours au réfrigérateur.
+===== FIN DE LA FICHE =====

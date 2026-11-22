@@ -1,0 +1,32 @@
+ID: 1225
+NOM: Jeu de plateau - le loup et des moutons
+FICHIER: C:\Users\moina\Dropbox\Animation\Activités v2\Jeu de plateau - le loup et des moutons\_DESC_Jeu-du-loup-et-brebis.pdf (2 page(s), 1088 caractères extraits)
+SCAN_A_LIRE_VISUELLEMENT: non
+DESCRIPTION_BASE (tronquée, à ne pas utiliser pour classer): Cette activité est un jeu de plateau simple où un joueur incarne un loup et cherche à traverser un damier, tandis qu'un ou plusieurs autres joueurs incarnent cinq brebis et doivent encercler le loup pour l'en empêcher. Le loup peut se déplacer dans toutes les directions, les brebis uniquement en ava
+ANCIEN (comparaison seulement): lieu=Intérieur/Extérieur ; mois=1,2,3,4,5,6,7,8,9,10,11,12 ; cycles=C2,C3
+AUTRES FICHIERS DU DOSSIER: Règle du jeu le loup et les moutons.mp4
+===== TEXTE INTÉGRAL DE LA FICHE =====
+Le jeu du loup et des Brebis
+BUT DU JEU
+Pour le Loup, traverser le damier. 
+Pour les brebis, encercler le Loup.
+Attention au loup, il rode !!!
+MATÉRIEL
+1 Damier soit en dessiner un de 10 cases de 2cm/2 cm ou prendre le plateau du jeu de dames
+I pion noir (le Loup) 
+5 pions blancs (les brebis).
+Disposition du jeu :
+Les joueurs se placent de part et d’autre du damier. 
+Les couleurs sont tirées au sort. 
+Le joueur auquel le Loup est attribué place sa pièce devant lui, sur une case blanche de son choix.
+Le joueur « brebis » aligne ses pièces sur les cases blanches du côté opposé.
+Déplacement des pions
+Le Loup se déplace d’une case à la fois, en avant ou en arrière. 
+Les brebis avancent d’une case à la fois, uniquement en avant.
+Déroulement et fin de la partie
+Le Loup joue en premier. Tour à tour, les joueurs déplacent une pièce. 
+La partie s’interrompt en faveur du Loup dès que ce dernier a réussi à s’installer sur la ligne de départ de 
+l’adversaire. 
+Elle s’interrompt en faveur des brebis dès que celles-ci ont réussi à encercler leur ennemi
+A vous de jouer – et bonne partie
+===== FIN DE LA FICHE =====

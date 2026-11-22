@@ -1,0 +1,18 @@
+ID: 1716
+NOM: jeu de fuite selon le nom appelé chamois ou chameaux
+FICHIER: C:\Users\moina\Dropbox\Animation\Activités v2\jeu de fuite selon le nom appelé chamois ou chameaux\_DESC_jeu de fuite selon le nom appelé chamois ou chameaux.txt (1 page(s), 655 caractères extraits)
+SCAN_A_LIRE_VISUELLEMENT: non
+DESCRIPTION_BASE (tronquée, à ne pas utiliser pour classer): Jeu dynamique d'extérieur où deux équipes (chamois et chameaux) se font face au milieu d'un espace. Lors d'une histoire racontée par le maître du jeu, quand un nom d'équipe est prononcé, celle-ci doit s'enfuir vers sa maison tandis que l'autre équipe tente de la rattraper. Les joueurs touchés change
+ANCIEN (comparaison seulement): lieu=Extérieur ; mois=1,2,3,4,5,6,7,8,9,10,11,12 ; cycles=C1,C2,C3
+AUTRES FICHIERS DU DOSSIER: 
+===== TEXTE INTÉGRAL DE LA FICHE =====
+NOM : Chamois-chameaux
+CATÉGORIE : Jeux dynamiques
+ÂGE : À adapter selon les âges
+LIEU : Extérieur
+PARTICIPANTS : 10 à 15
+DÉROULEMENT :
+L'espace est divisé en deux : d'un côté les chamois, de l'autre les chameaux. Les joueurs se mettent en ligne au milieu, chacun dans son camp. Derrière eux, à quelques mètres, se trouve leur maison.
+Le maître du jeu raconte une histoire (improvisée ou non). Lorsqu'il prononce le nom d'une équipe (« chamois » ou « chameaux »), l'équipe nommée doit se réfugier dans sa maison. L'autre équipe s'élance et essaie de toucher les fuyards.
+Les participants touchés changent de camp. La confusion s'installe progressivement !
+===== FIN DE LA FICHE =====

@@ -1,0 +1,21 @@
+ID: 1929
+NOM: Créer une zone refuge non fauchée
+FICHIER: C:\Users\moina\Dropbox\Animation\Activités v2\Créer une zone refuge non fauchée\_DESC_Créer une zone refuge non fauchée.txt (1 page(s), 1529 caractères extraits)
+SCAN_A_LIRE_VISUELLEMENT: non
+DESCRIPTION_BASE (tronquée, à ne pas utiliser pour classer): Créer une zone refuge non fauchée consiste à laisser une partie de prairie sans faucher pour favoriser la biodiversité. Cette zone d'herbe haute abrite de nombreux animaux (insectes, petite faune) et représente 5 à 10% de la surface. L'activité inclut le choix de l'emplacement, la gestion de la zone
+ANCIEN (comparaison seulement): lieu=Extérieur ; mois=3,4,5,6,7,8,9,10 ; cycles=C3
+AUTRES FICHIERS DU DOSSIER: 1472_4_F (1).pdf; Humbert_RepS2024.pdf; Zone refuge non fauchée.docx; fauchage.pdf
+===== TEXTE INTÉGRAL DE LA FICHE =====
+Créer une zone refuge non fauchée
+Objectifs
+• Comprendre pourquoi laisser une zone d'herbe haute non fauchée favorise la biodiversité.
+• Savoir choisir l'emplacement et gérer une zone refuge.
+• Connaître les alternatives : fauche tardive et tonte différenciée.
+Description
+Une zone refuge est une partie de prairie qui n'est pas fauchée : herbe haute qui se couche au vent, sèche, ne fait pas « propre », mais abrite de nombreux animaux (insectes, petite faune). En agriculture, on laisse à chaque coupe une ou plusieurs bandes représentant 5 à 10 % de la surface de la parcelle ; leur position change à chaque coupe ou chaque année. Ces bandes sont particulièrement utiles dans les grandes parcelles isolées et les zones pauvres en milieux naturels.
+Point de vigilance
+Une zone refuge peut aussi attirer des rongeurs (mulots, rats taupiers) qui s'y abritent des prédateurs. Éviter de l'implanter au pied ou à proximité d'un arbre fruitier, dont les rats taupiers mangent les racines.
+Alternatives
+Si une zone refuge est impossible : fauche tardive (mi-juin, ou une seule fois par an, si possible en octobre) et/ou tonte différenciée tout au long de l'année. Ces pratiques préservent le sol, son humidité, sa biodiversité et les insectes. Une prairie fauchée une fois par an abrite presque deux fois plus d'espèces d'insectes auxiliaires qu'une pelouse tondue.
+À la tonte ou au débroussaillage, avancer lentement et prudemment pour laisser une chance à la petite faune, notamment aux orvets qui s'immobilisent plutôt que de fuir.
+===== FIN DE LA FICHE =====

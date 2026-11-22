@@ -1,0 +1,14 @@
+ID: 1245
+NOM: Orgue éolien en bambous
+FICHIER: C:\Users\moina\Dropbox\Animation\Activités v2\Orgue éolien en bambous\_DESC_Orgue éolien en bambous.txt (1 page(s), 1135 caractères extraits)
+SCAN_A_LIRE_VISUELLEMENT: non
+DESCRIPTION_BASE (tronquée, à ne pas utiliser pour classer): Les participants fabriquent un orgue éolien en taillant des tubes de bambou de longueurs et diamètres différents avec des biseaux à l’ouverture. Assemblés sur un support et orientés face au vent, les tubes produisent des sons graves et flûtés dont la hauteur dépend de la longueur du tube.
+ANCIEN (comparaison seulement): lieu=Extérieur ; mois=1,2,3,4,5,6,7,8,9,10,11,12 ; cycles=C2,C3
+AUTRES FICHIERS DU DOSSIER: How to make wind organs.mp4; Orgue éolien en bambous.pdf; y2mate.com - Fabriquer un orgue éolien_360p.mp4
+===== TEXTE INTÉGRAL DE LA FICHE =====
+Orgue éolien en bambous
+L'orgue éolien est un instrument dont le son est produit par le vent traversant des tubes de bambou de longueurs et diamètres différents, ouverts à une extrémité et fermés à l'autre (par un nœud naturel). Lorsque le vent souffle sur l'ouverture biseautée des tubes, il crée une vibration de l'air qui produit un son grave et flûté. Les participants fabriquent leur orgue en taillant et assemblant plusieurs tubes de bambou sur un support, en orientant les ouvertures face au vent. L'instrument peut être suspendu ou fixé à l'extérieur comme une installation sonore permanente.
+Objectif : Comprendre le principe acoustique de la résonance dans un tube fermé, créer un instrument autonome activé par le vent, explorer le lien entre longueur de tube et hauteur du son.
+Matériel : Tubes de bambou de différentes longueurs et diamètres (avec au moins un nœud naturel comme fond), scie, couteau ou lime pour tailler les biseaux, ficelle ou support en bois.
+Conditions : Activité réalisable toutes saisons, nécessite du vent. Fabrication en intérieur ou extérieur, installation en extérieur. Adaptée à partir de 8 ans.
+===== FIN DE LA FICHE =====

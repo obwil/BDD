@@ -1,0 +1,67 @@
+ID: 49
+NOM: Mesurer la qualité de l'air par les lichens
+FICHIER: C:\Users\moina\Dropbox\Animation\Activités v2\Mesurer la qualité de l'air par les lichens\_DESC_Mesurer la qualité de l'air par les lichens.pdf (1 page(s), 1416 caractères extraits)
+SCAN_A_LIRE_VISUELLEMENT: non
+DESCRIPTION_BASE (tronquée, à ne pas utiliser pour classer): Cette activité propose d'évaluer la qualité de l'air en observant les lichens qui poussent sur les arbres. Les participants utilisent un test simple pour identifier différents types de lichens (crustacés, foliacés, fruticuleux) et leur abondance, afin d'estimer le niveau de pollution azotée due au t
+ANCIEN (comparaison seulement): lieu=Extérieur ; mois=1,2,3,4,5,6,7,8,9,10,11,12 ; cycles=C2,C3
+AUTRES FICHIERS DU DOSSIER: 
+===== TEXTE INTÉGRAL DE LA FICHE =====
+Lichen, dis-moi si l’air est bon ! 
+Lichens en chiffres
+Les lichens
+© FCPN (2017) - Tous droits réservés
+2
+Pour évaluer la qualité de l’air, il suffit d'observer les lichens qui poussent sur les arbres. 
+Regardez autour de vous et choisissez quelques arbres exposés au vent et à la pluie, 
+à l’écart du couvert forestier (parc, jardin, verger, arbres d’alignement, etc.). 
+Le test ci-dessous propose d’estimer la qualité de l’air en fonction 
+de la pollution azotée (trafic routier et agriculture).
+- Durée de vie : jusqu'à 3000 ans
+- Croissance : 1mm/an en moyenne
+- Nombre d'espèces françaises : 3500
+1- Observez-vous...
+(Une seule réponse possible) : 
+... Uniquement des lichens crustacés ? 
+A Oui – B Non
+... Des lichens fruticuleux ? 
+A Non – B Oui mais pas beaucoup – C Oui et nombreux
+... Des lichens foliacés ? 
+A Non – B Oui mais pas beaucoup – C Oui et nombreux
+2- Toutes familles confondues, observez-vous...
+A - Moins de 10 espèces (dont beaucoup de crustacés) ?
+B – Entre 10 et 15 espèces ?
+C – Plus de 15 espèces (dont beaucoup de foliacés 
+et de fruticuleux) ? 
+l
+i
+c
+h
+e
+n
+s
+j
+a
+n
+v
+i
+e
+r
+!
+Test
+Vous avez une 
+majorité de 
+Votre air est pollué par 
+un excès d’apport azoté. 
+Vous avez une 
+majorité de 
+Situation intermédiaire, votre 
+air est moyennement pollué. 
+☺Vous avez une 
+majorité de
+Votre air est peu pollué 
+par les oxydes d’azote. 
+Pour vous aider, découvrez quelques lichens en p4.
+A
+B
+C
+===== FIN DE LA FICHE =====

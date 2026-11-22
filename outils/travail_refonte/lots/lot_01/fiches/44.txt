@@ -1,0 +1,10 @@
+ID: 44
+NOM: La plante boussole
+FICHIER: C:\Users\moina\Dropbox\Animation\Activités v2\La plante boussole\_DESC_plante boussole.pdf (6 page(s), 0 caractères extraits)
+SCAN_A_LIRE_VISUELLEMENT: OUI
+DESCRIPTION_BASE (tronquée, à ne pas utiliser pour classer): La laitue-boussole (Lactuca serriola) est une plante dont les feuilles, tordues à leur base, s'orientent verticalement selon un axe nord-sud, exposant leurs faces planes à l'est et à l'ouest. Cette adaptation unique lui permet de minimiser l'exposition au soleil intense de midi pour réduire la perte
+ANCIEN (comparaison seulement): lieu=Extérieur ; mois=5,6,7,8 ; cycles=C2,C3
+AUTRES FICHIERS DU DOSSIER: plante boussole2.pdf
+===== TEXTE INTÉGRAL DE LA FICHE =====
+
+===== FIN DE LA FICHE =====

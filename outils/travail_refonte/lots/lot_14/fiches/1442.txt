@@ -1,0 +1,603 @@
+ID: 1442
+NOM: Activité d'observation et analyse de l'air intérieur
+FICHIER: C:\Users\moina\Dropbox\Animation\Activités v2\Activité d'observation et analyse de l'air intérieur\_DESC_Activité d'observation et analyse de l'air intérieur.pdf (6 page(s), 22097 caractères extraits)
+SCAN_A_LIRE_VISUELLEMENT: non
+DESCRIPTION_BASE (tronquée, à ne pas utiliser pour classer): Séquence en trois parties pour comprendre la qualité de l'air intérieur : observation des particules en suspension à la lampe torche dans l'obscurité, collecte de particules sur lames enduites de vaseline laissées 24h en différents endroits, et analyse des polluants domestiques (radon, fumée, COV, m
+ANCIEN (comparaison seulement): lieu=None ; mois=1,2,3,4,5,6,7,8,9,10,11,12 ; cycles=C3
+AUTRES FICHIERS DU DOSSIER: 
+===== TEXTE INTÉGRAL DE LA FICHE =====
+Levels
+Grades 6-8
+Subjects
+Science, Language Arts
+Concepts
+n Pollutants are harmful by-
+products of human and 
+natural systems which can 
+enter ecosystems in various 
+ways. (3.3)
+n The structure and scale of 
+an ecosystem are influenced 
+by factors such as soil type, 
+climate, availability of water, 
+and human activities. (4.2)
+n When the Earth is studied 
+as an interacting ecological 
+system, every action, regard-
+less of its scale, affects the 
+biosphere in some way. (4.3)
+Skills
+Defining Problems, 
+Observing, Comparing and 
+Contrasting, Determining 
+Causes and Effects, Analyzing, 
+Interpreting, Solving Problems 
+Peripherals
+Materials
+Part A: microscope slides or 
+overhead transparencies, 
+petroleum jelly, white paper, 
+magnifying glasses, micro-
+scope (optional)
+Part B: copies of student 
+pages, balloon, felt-tip marker, 
+handful of soil, large glass 
+jar, water, blue food coloring, 
+transparencies and overhead 
+projector (optional)
+Part C: copies of student pages 
+Time Considerations
+Preparation: 40 minutes
+Activity: Part A: Two 50-min-
+ute periods. Part B: One or two 
+50-minute periods. Part C: 
+One or two 50-minute periods, 
+possibly over several weeks 
+Related Activities
+Air Plants, Pollution Search, 
+Waste Watchers, In the 
+Driver’s Seat
+BACKGROUND
+This activity deals with indoor air qual-
+ity. For a long time, when people talked 
+of air quality, they meant the quality of 
+the air outside and pollutants like acid 
+rain, automobile exhaust, smokestack 
+emissions, and smog. More recently, 
+issues of indoor air quality have begun 
+to attract attention as various human 
+ailments have reportedly been linked to 
+the quality of indoor air, and terms like 
+“sick buildings” or “secondhand smoke” 
+are often used. Health experts are calling 
+for routine testing of indoor air and for 
+further study of indoor air hazards.
+On the average, people in North America 
+spend about 80 percent or more of their 
+time indoors—working, cooking, eating, 
+sleeping, watching television, shopping, 
+and so on. The trend toward tightly 
+sealed buildings and homes for energy 
+conservation complicates problems of 
+indoor air quality by preventing fresh 
+outside air from replacing indoor air.
+Indoor air pollutants come from a 
+variety of sources that can lead 
+to health problems. Small 
+leaks from gas appliances 
+can build up to danger- 
+ous levels. Potentially 
+dangerous vapors 
+are emitted from 
+certain types 
+of building 
+materials 
+such as carpets, drapes, ceiling panels, 
+and plywood. Paints, pesticides, aerosols, 
+air conditioners, household cleaners, and 
+dust put pollutants in indoor air. Stoves, 
+heaters, and fireplaces give off smoke, 
+soot, and gases that can be harmful to 
+human health. Tobacco smoke, including 
+second-hand smoke, is one of the most 
+dangerous indoor air pollutants.
+Unfortunately, most pollutants are made 
+of particles that are too small to see, and 
+smell is not a reliable indicator. Many pol-
+lutants actually have a pleasing smell such 
+as ingredients found in some perfumes 
+and air fresheners, pipe smoke, and new 
+leather that has been chemically treated.
+Some indoor air pollutants are actually 
+microscopic organisms such as mold, mil-
+dew, bacteria, viruses, and dust mites that 
+can cause sickness or allergic reactions. 
+Of all indoor air pollutants, radon can be 
+one of the most insidious. Radon is an 
+odorless, colorless gas that occurs natu-
+rally in varying concentrations in all types 
+of rock and soil. It is produced naturally 
+from the radioactive decay of uranium.
+ Radon breaks down into several 
+ radioactive particles that 
+ become attached to larg 
+ -er particles in the air. 
+ When inhaled, 
+ these particles 
+ get lodged in 
+ lungs and can 
+ increase the risk 
+ of lung cancer. 
+Activity
+72
+Air We Breathe
+Did you know that the air in our homes, schools, and offices can sometimes be less 
+healthy than the air outside? In this activity, students will learn about indoor air quality 
+and what they can do about it.
+OBJECTIVES
+n Students will identify various types of indoor 
+air pollutants and their sources.
+n Students will understand how various pollut-
+ants can be harmful to people’s health.
+n Students will take action to improve indoor 
+air quality.
+ASSESSMENT OPPORTUNITY
+n For each of the primary indoor air pollutants 
+listed on student page “Primary Pollutants,” 
+have students describe its sources and possible 
+ways to reduce it. 
+Project Learning Tree • PreK–8 Activity Guide
+© Sustainable Forestry Initiative Inc.
+308
+Radon differs from other indoor air 
+pollutants in that it occurs naturally 
+and enters buildings on its own. Radon 
+gas constantly emerges from the earth 
+and goes into the atmosphere. But 
+when it seeps into the basement of a 
+poorly ventilated home or building, it 
+can accumulate in unhealthy amounts. 
+Most radon that enters buildings 
+comes through holes or cracks in the 
+building’s foundation. Radon also gets 
+into buildings through well water and 
+through building materials made from 
+rock, brick, or concrete. 
+GETTING READY
+Make copies of student pages.
+DOING THE ACTIVITY
+PART A—Particle Pursuit
+1. Ask students if they’ve ever seen 
+indoor air pollution. Chances are they 
+haven’t seen much, because, for the 
+most part, it’s invisible.
+2. Tell them they will learn about many 
+types of indoor air pollution. Most of 
+these pollutants are made of particles 
+that are too small to be seen with the 
+naked eye; however, some pollutant 
+particles are large enough to see. 
+3. Divide your group into teams. Each 
+team should have a flashlight, note-
+book, and pencil. (If you only have 
+one flashlight, perform the activity as 
+a demonstration.) Tell students that 
+they will do this activity in the dark, so 
+they should be careful and stay calm.
+4. Close the blinds and turn off the 
+lights. Show the students how particles 
+in the air show up in the flashlight beam. 
+5. With the lights back on, tell each 
+team to go to a different location in 
+the room. Turn lights back off and 
+have them use the flashlight to see 
+what’s in the air. As one person holds 
+the flashlight steady, the others should 
+look at the projected beam and try to 
+describe the particles they see and the 
+relative abundance of different types 
+of particles. Have students hold the 
+flashlight very high and very low to see 
+if there’s a difference in the particles 
+they see.
+6. After about 5-10 minutes, turn the 
+lights back on and have each team 
+describe what they saw in their beams. 
+Do not have them draw any conclu-
+sions at this point.
+7. Tell students that they will now look 
+for smaller particles. Give each team 
+a microscope slide. (If slides are not 
+available, cut an overhead transpar-
+ency into strips approximately the size 
+of microscope slides.)
+8. Tell each team to smear a thin layer 
+of petroleum jelly on the slide and to 
+place it somewhere in the room or 
+building. Make sure teams select a 
+wide variety of locations such as on 
+shelves or in closets. Two teams should 
+put their slides outdoors (either on the 
+window sill or taped to the window) for 
+comparison with the indoor samples. 
+Leave the slides in place for 24 hours.
+9. The next day, each team should put 
+their slide on a white piece of paper 
+and study the particles that stuck to it. 
+Students should use a magnifying glass 
+and, if possible, a microscope to exam-
+ine their slides. They should take notes 
+of what they see, draw sketches if they 
+want, and try to categorize the particles 
+they find. Do their findings differ from 
+what they saw in the light beam?
+Use a digital microscope, if you 
+have one. Many have built-in cam-
+eras and enable images to be stored 
+on the computer.
+10. Have each team review its findings 
+from the flashlight and microscope 
+slide investigations:
+n What particles are present in the 
+indoor air? (Soot, fibers, bacteria, 
+mold, chalk dust) 
+n Are certain people more sensitive 
+than others to these pollutants? (Yes, 
+people with allergies; for example, 
+asthma. About 1 in 13 school-aged 
+students has asthma and the cases 
+of asthma have increased notably in 
+the last 15 years.) 
+n Do you think these pollutants are at a 
+safe level or too high? (Check with an 
+air quality expert if there is concern.)
+n How could the concentration of the 
+pollutants be lowered? (Better ven-
+tilation or air-filtering devices could 
+be installed.) 
+309
+Air We Breathe
+© Sustainable Forestry Initiative Inc.
+READING CONNECTIONS
+Chapman, Matthew and Rob Bowden. Air 
+Pollution: Our Impact on the Planet. 
+Raintree. 2002. Explores the debates 
+surrounding air pollution, discussing its 
+causes and prevention. Grades 6+. ISBN: 
+0739848747.
+Pluckrose, Henry. Air. Gareth Stevens Audio. 
+2001. How much do you know about air? Do 
+you know what air does? This “Let’s Explore” 
+book will tell you everything you need to 
+know about air including, what it is, the 
+different forms it can take, using it to fly, 
+and how it became polluted. Grades K-3. 
+ISBN: 0836829573.
+Stenstrup, Allen. Hazardous Waste. Children’s 
+Press Inc. 1991. Explains what hazardous 
+wastes are, how they are produced, and 
+why it is difficult to dispose of them. Grades 
+4-8. ISBN 0516055062.
+310
+Project Learning Tree • PreK–8 Activity Guide
+© Sustainable Forestry Initiative Inc.
+PART B—Invisible Gas 
+1. Ask students if they’ve heard of 
+radon. If so, what are their percep-
+tions of radon? Using the Background 
+information, discuss a few facts about 
+radon and its potential harm. Students 
+should read the “An Invisible Gas” 
+student page.
+2. Ask students what we mean when 
+we say radon is a gas. Discuss how 
+the characteristics of gases influence 
+radon and its movement. Explain that 
+gases will expand or move to fill up 
+a space. Demonstrate movement by 
+blowing up a balloon. As the gas (air) 
+expands, the balloon gets larger.
+3. Explain that gases such as air and 
+radon move through soil slowly. When 
+minerals decay or organic matter 
+decomposes, the gases generated in 
+these processes are released through 
+the soil into the atmosphere. 
+4. With the following experiment, dem-
+onstrate how air moves through soil:
+Put a large, clear glass jar of water in a 
+place where it is easily visible and will 
+not be disturbed. The water represents 
+the soil. Put a large drop of blue food 
+coloring, which represents air, into 
+the water. Have students check the jar 
+several times during the class to see 
+how much the “air” has spread. Does 
+it spread quickly or slowly? In any par-
+ticular direction? 
+5. Explain that radon can seep 
+through all kinds of rock fractures. 
+Fractures are cracks in bedrock that 
+occur as a result of the natural forces 
+inside the earth. Some rock types (such 
+as limestone or shale) tend to have 
+more internal fractures and cracks 
+than other types. Cracks in the bedrock 
+can also occur when different rock 
+types are side by side. 
+6. Discuss these questions with students:
+n How many different ways can radon 
+enter a home?
+n What do you think happens to radon 
+once it is in your home?
+n Can you get rid of radon once it is in 
+your home? How?
+n How do you find out if your home is 
+contaminated with radon?
+n What can you do to prevent radon 
+from continuing to enter your home?
+PART C—Air Patrol
+1. Have the students read the “Primary 
+Pollutants” student page. Discuss with 
+students the harmful effect each pol-
+lutant can have if it enters our indoor 
+air supply in significant proportions. 
+2. Using this information, have stu-
+dents design a checklist to look for 
+indoor air quality hazards in the 
+school or in their own homes. (They 
+might include old garbage, excessive 
+dust, chemical smells, mildew odors, 
+tobacco smoke, gas leaks, or cracks in 
+the foundation.)
+3. Have students use the checklist 
+to inspect their schools or homes for 
+potential air quality hazards. They 
+should put a checkmark next to the 
+ones they find and a star next to the 
+ones they feel might be severe enough 
+to warrant action.
+4. After a few days, review the check-
+lists with your students. Spend time 
+discussing the starred items. Does the 
+whole class think that these problems 
+are severe enough to warrant action? 
+Are there items on the list that weren’t 
+starred but should have been?
+5. Have students suggest ideas on 
+how they might remedy some of the 
+problems they identified in their home 
+survey of indoor air (test for radon; 
+restrict indoor smoking; improve ven-
+tilation; clean or change filters in air 
+conditioners, heaters, humidifiers, 
+and purifiers; cultivate house plants; 
+seal cracks in foundations; hang dry-
+cleaned clothes outside for a few min-
+utes before bringing them in).
+6. Have students choose a few actions 
+they can take to improve the air qual-
+ity in their homes, and give them sev-
+eral days or weeks to implement these 
+improvements. At a set date, have 
+each student give a progress report to 
+discuss any changes or difficulties in 
+making improvements. 
+Enrichment
+n If radon is a concern in your commu-
+nity, give students the “Home Radon 
+Exposure Survey” student page to fill 
+out at home. You can suggest that 
+students ask a parent to help them 
+answer the survey questions. Have 
+students report their findings.
+Student Page
+311
+ Activity 72 • Air We Breathe
+Project Learning Tree • PreK–8 Activity Guide
+© Sustainable Forestry Initiative Inc.
+An Invisible Gas 
+Radon is a colorless, odorless radioactive gas that 
+occurs naturally in certain types of bedrock and soils. 
+What Are Sources of Radon?
+Radon gas is produced when small amounts of ura-
+nium break down in the ground. Usually, the gas rises 
+through the soil and escapes into the outside air where 
+it has little effect on people. However, when the rising 
+gas enters into a house or other building, the radon 
+builds up to dangerously high levels.
+Radon enters buildings through cracks and holes in the 
+foundation, drains in the floor, or holes around pipes 
+that go through the floor or wall. Sometimes even well 
+water can carry radon and release the gas into a house. 
+Several things help radon to enter a building. Fans in 
+kitchen ranges, bathrooms, and clothes dryers force 
+air out of the house, creating a small suction that can 
+draw radon into the house from the ground. Also, as 
+warm air rises in a building, a draft forms, which can 
+draw radon up through foundation cracks or holes.
+How Does Radon Affect Health?
+Radon gas forms tiny radioactive particles. Breathing 
+carries the particles deep into the lungs. These par-
+ticles then release small bursts of energy that can 
+damage the lung tissue. This damage can lead to lung 
+cancer later in life.
+Breathing air with high radon levels is in some ways 
+like smoking cigarettes. The more smoke or radon you 
+breathe in, the higher your risk of getting lung cancer.
+People who smoke and are exposed to radon have 
+higher health risks than do nonsmokers exposed to 
+radon, says the Environmental Protection Agency (EPA). 
+While scientists do not agree on exactly how great the 
+health risk from radon is, there is little debate that the 
+risk is serious. The longer the time and the higher the 
+radon level a person is exposed to, the greater the risk 
+of developing lung cancer. According to the EPA, test-
+ing your home is the only way to know if your health is 
+threatened by radon.
+How Widespread Is the Radon Risk?
+The EPA estimates that millions of homes have high 
+radon levels. Studies have also shown that radon is a 
+problem in many school classrooms.
+Since radon is found almost everywhere in our coun-
+try, the EPA urges all homeowners and schools to test 
+for radon. Although a house may have a low radon 
+reading, each neighboring house should still be tested, 
+because levels may vary widely from house to house 
+even in the same neighborhood. 
+How Can You Deal with Radon?
+Radon is a serious problem in many homes, but high 
+levels of radon can be easily lowered. Experts are avail-
+able who specialize in reducing high radon levels. The 
+cost is usually comparable to the cost of many other 
+home repairs.
+The important first step is to test your home for radon 
+to find out if there is a problem. For more information 
+about how to test, call 1-800-SOS-RADON or 1-800-767-
+7236. 
+How Is Radon Detected?
+Since you cannot see or smell radon, you need special 
+equipment to detect it.
+n Radon can be detected using small devices that mea-
+sure radon in the air. These devices are called “radon 
+detectors” and are sold in hardware or retail stores 
+and by mail.
+n The detector is left in a room for several days and is 
+then sent to a laboratory to be analyzed. A picocurrie 
+[PEAK-oh-cue-ree] or pCi is a measure of radioactiv-
+ity. If the laboratory tests show a level of radon above 
+4 pCi per liter, remedial action is called for. 
+n The two most popular, commercially available radon 
+detectors are the charcoal canister and the alpha 
+track detector. Both devices are exposed to the air in 
+your home for a specified period of time and sent to 
+a laboratory for analysis. 
+n Other techniques used to measure radon levels may 
+require operation by trained personnel, and such 
+techniques may be more expensive than the devices 
+shown above.
+Student Page
+Primary Pollutants
+ Activity 72 • Air We Breathe
+312
+Project Learning Tree • PreK–8 Activity Guide
+© Sustainable Forestry Initiative Inc.
+The following indoor air pollutants pose health 
+risks to people and pets.
+Tobacco Smoke
+Smoke from cigarettes, pipes, and cigars contains 
+many pollutants including inorganic gases, heavy met-
+als, particulates, volatile organic compounds, and aro-
+matic hydrocarbons. Unfortunately, people who don’t 
+smoke are still faced with the bad effects of breathing 
+these pollutants. The latest EPA report says that sec-
+ondhand tobacco smoke may cause 6,000 deaths and 
+cases of cancer and heart disease each year in other-
+wise healthy nonsmokers.
+Combustion By–Products
+The fuels we use in our homes for heat, hot water, 
+and cooking can release pollutants into our homes. 
+Kerosene, natural gas, and oil can give off nitrogen and 
+sulfur dioxides, carbon monoxide, and formaldehyde. 
+Even wood burned in fireplaces gives off very fine par-
+ticulates, which can be unhealthy to breathe. 
+Biological Pollutants
+Fungi and bacteria will grow in humidifiers and heat-
+ing, ventilating, and air conditioning systems if these 
+systems are not properly cleaned and maintained. 
+These systems can also bring biological contaminants 
+indoors and circulate them throughout a building. The 
+contaminants can cause people to 
+have allergic reactions to pollen, 
+fungi, and animal dander (dan-
+druff from animal hair, feathers, or 
+skin); bacterial and viral infections; and 
+reactions to chemical toxins that are 
+released by fungi.
+Formaldehyde and 
+Other VOCs
+Volatile organic compounds (VOCs) are 
+made of atoms that are found in various 
+products such as glues, paints, and solvents. 
+Although these compounds are “naturally” 
+derived, they may pose serious environmental 
+and health threats when in high enough concentra-
+tions or in poorly ventilated enclosures. Formaldehyde, 
+for example, is a common VOC found in furniture, 
+foam insulation, plywood, carpets, drapes, particle-
+board, glues, and other building supplies. It irritates 
+the eyes and nose, may cause respiratory ailments, 
+and has been linked to cancer in laboratory studies. 
+Other sources of VOCs are household cleaners and 
+paints, wood finishes, pesticides, air fresheners; chemi-
+cals in carpeting and fabric; and dry-cleaned clothes. 
+(Perchlorethyene, a VOC, is among the solvents used in 
+the dry-cleaning process.) 
+Radon 
+Radon is a colorless, odorless radioactive gas that occurs 
+naturally in certain types of bedrock and soils. Radon 
+can be found almost anywhere in the United States and 
+enters buildings through cracks and holes in founda-
+tions. Radon gas forms tiny radioactive particles that 
+people can inhale and cause damage to lung tissue that 
+can lead to lung cancer. According to the Environmental 
+Protection Agency, testing your home is the only way to 
+know if your health is threatened by radon. 
+Asbestos
+Asbestos was once a commonly used build-
+ing and insulation material (until the 1970s 
+in the United States). It was often mixed 
+with a cement-like substance and could 
+be conveniently sprayed or plastered 
+on ceilings or other surfaces. With time, 
+asbestos starts to disintegrate and it 
+releases tiny fibers that float in the air. 
+They can be inhaled and can lodge deep in 
+lung tissue, which may cause lung cancer 
+and asbestosis, a chronic scarring of the 
+lungs that hinders breathing. 
+(Adapted from Environmental Resource Guide—Air 
+Quality for Grades 6-8 by permission of Air and Waste 
+Management Association.)
+Student Page
+313
+ Activity 72 • Air We Breathe
+Project Learning Tree • PreK–8 Activity Guide
+© Sustainable Forestry Initiative Inc.
+Home Radon Exposure Survey
+1. Check geologic and soil maps of your area. 
+Determine the type of bedrock and soil 
+underneath your home.
+What is the main type of bedrock in your area?
+What types of soil are in your area?
+2. 
+What types of building materials are in your home?
+3. 
+Describe the foundation of your home.
+4. 
+Do you have a basement?
+­Does the basement floor have cracks?
+Do your basement walls have cracks?
+Is your basement sealed to keep moisture out?
+Is your basement completely below ground?
+Does the basement have ventilation?
+5. 
+Is your home drafty or tightly sealed with insulation?
+6. 
+Is there a place for air to circulate beneath 
+your home? 
+7. 
+Does your home have an exhaust fan? 
+Where is it located? How often do you use it?
+8. 
+Do you air out your house for several 
+hours or days from time to time?
+9. About how many hours do you spend 
+in your home every day? In which room(s) 
+do you spend most of your time at home?
+10.What is the water source for your home? 
+If you use well water, does the water flow 
+through limestone or shale?
+(Adapted from Environmental Resource Guide-Air Quality for Grades 6-8 
+by permission of Air and Waste Management Association.)
+===== FIN DE LA FICHE =====

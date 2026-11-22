@@ -1,0 +1,10 @@
+ID: 253
+NOM: Les propriétés du fil d'araignée
+FICHIER: C:\Users\moina\Dropbox\Animation\Activités v2\Les propriétés du fil d'araignée\_DESC_Les propriétés du fil d'araignée.pdf (2 page(s), 0 caractères extraits)
+SCAN_A_LIRE_VISUELLEMENT: OUI
+DESCRIPTION_BASE (tronquée, à ne pas utiliser pour classer): Cette activité invite à explorer les propriétés étonnantes du fil d'araignée à travers des observations et des expérimentations. Les participants testent la résistance et l'élasticité du fil, observent le comportement d'une araignée qui descend et remonte grâce à son fil, et peuvent même créer des i
+ANCIEN (comparaison seulement): lieu=Extérieur ; mois=1,2,3,4,5,6,7,8,9,10,11,12 ; cycles=C2,C3
+AUTRES FICHIERS DU DOSSIER: 
+===== TEXTE INTÉGRAL DE LA FICHE =====
+
+===== FIN DE LA FICHE =====

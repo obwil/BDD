@@ -1,0 +1,19 @@
+ID: 1778
+NOM: jeu des lapins qui tirent les carottes sur sol glissant
+FICHIER: C:\Users\moina\Dropbox\Animation\Activités v2\jeu des lapins qui tirent les carottes sur sol glissant\_DESC_jeu des lapins qui tirent les carottes sur sol glissant.txt (1 page(s), 743 caractères extraits)
+SCAN_A_LIRE_VISUELLEMENT: non
+DESCRIPTION_BASE (tronquée, à ne pas utiliser pour classer): Jeu dynamique et coopératif où des lapins tentent de récupérer des carottes plantées au sol et de les ramener à leur terrier, tandis qu'un chat essaie de les toucher pour les transformer en carottes. Le sol glissant augmente la difficulté motrice du jeu. Les carottes rescapées permettent aux lapins 
+ANCIEN (comparaison seulement): lieu=Intérieur ; mois=1,2,3,4,5,6,7,8,9,10,11,12 ; cycles=C1,C2,C3
+AUTRES FICHIERS DU DOSSIER: 
+===== TEXTE INTÉGRAL DE LA FICHE =====
+NOM : Lapin-carottes
+CATÉGORIE : Jeux dynamiques
+ÂGE : Tout âge
+LIEU : Intérieur (sol glissant)
+PARTICIPANTS : 10 à 15
+DÉROULEMENT :
+D'un côté le camp des lapins, de l'autre le camp des carottes. Les carottes sont plantées dans le sol et ne bougent jamais. Les lapins veulent aller chercher des carottes et les ramener dans leur terrier (en tirant les carottes par les pieds ou les bras). Mais un chat est désigné : sa mission est de toucher les lapins en train de tirer des carottes.
+Une fois touchés, les lapins deviennent des carottes et s'allongent au sol. Une fois dans le terrier, les carottes redeviennent des lapins. Le chat essaie de transformer tous les lapins en carottes.
+CONSIGNES PARTICULIÈRES :
+Ce jeu nécessite un sol glissant.
+===== FIN DE LA FICHE =====

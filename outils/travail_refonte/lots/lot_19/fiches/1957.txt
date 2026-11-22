@@ -1,0 +1,20 @@
+ID: 1957
+NOM: Orchisauvage
+FICHIER: C:\Users\moina\Dropbox\Animation\Activités v2\Orchisauvage\_DESC_Orchisauvage.txt (1 page(s), 758 caractères extraits)
+SCAN_A_LIRE_VISUELLEMENT: non
+DESCRIPTION_BASE (tronquée, à ne pas utiliser pour classer): Découverte des orchidées sauvages dans les prés naturels, avec apprentissage de leur identification à l'aide d'un guide régional et de l'application Pl@ntNet. Les participants contribuent au recensement des espèces en saisissant les données dans l'atlas en ligne Naturalist.
+ANCIEN (comparaison seulement): lieu=Extérieur ; mois=3,4,5,6 ; cycles=C2,C3
+AUTRES FICHIERS DU DOSSIER: 1.jpg; 2.jpg; 20251209_083859.jpg; 3.jpg; 4.jpg; 5.jpg; 6.jpg; Fiches.pdf; GettyImages-1400291209.webp; Himantoglossum_robertianum_Loisel._P.Delforge_1999_print(1).jpg; Ophrys-fuciflora-Copie.jpg; Orchidees_Isere_cartes_photo.html; fleur-colza.jpg; infos.txt; ophrysabeilleepi.jpg
+===== TEXTE INTÉGRAL DE LA FICHE =====
+Orchisauvage
+Objectifs
+• Découvrir les orchidées sauvages et participer à leur recensement.
+• Apprendre à identifier les espèces avec un guide et une application.
+• Contribuer à un atlas en ligne par la saisie de données naturalistes.
+Description
+On présente le groupe d'espèces (les orchidées) et l'atlas en ligne, puis on cherche les orchidées dans les prés.
+Déroulé
+• Avoir un guide des orchidées de la région et utiliser Pl@ntNet pour confirmer l'identification.
+• Les données sont saisies dans l'application Naturalist par le médiateur.
+• Selon la période : au début de la pousse, les orchidées sont repérées et marquées pour être retrouvées ; plus tard, quand elles sont identifiables, on les identifie et on les enregistre directement dans Naturalist.
+===== FIN DE LA FICHE =====

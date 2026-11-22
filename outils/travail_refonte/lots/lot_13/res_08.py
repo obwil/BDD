@@ -1,0 +1,73 @@
+R=[]
+def r(id,th,thj,ty,ty2,tyj,fa,faj,mi,mij,mois,moisj,lieu,lieuj,cyc,cycj,ver):
+    R.append(dict(id=id,th=th,thj=thj,ty=ty,ty2=ty2,tyj=tyj,fa=fa,faj=faj,mi=mi,mij=mij,mois=mois,moisj=moisj,lieu=lieu,lieuj=lieuj,cyc=cyc,cycj=cycj,ver=ver))
+r(1368,"T077","L'objectif est de décrire la structure d'un arbre (duramen, xylème, cambium, phloème, écorce, racines, feuilles) et le rôle de chaque partie : anatomie végétale.",
+  "TY03","","Les élèves tirent un rôle (partie de l'arbre), l'incarnent avec un chant et des gestes et assemblent ensemble l'arbre en « usine » : jeu de rôle collectif.",
+  "FA2","But d'apprentissage : décrire et expliquer le rôle de chaque partie, avec des questions de contrôle possibles (évaluation par modèle étiqueté).",
+  "MI00","Lieu Intérieur/Extérieur : grand espace ouvert, et la variante se fait autour d'un arbre quelconque ; aucun milieu précis n'est exigé.",
+  "","Projection : besoins = papiers, ficelle, un grand espace et, en variante, un arbre ; disponibles en toute saison ; les feuilles de la variante sont facultatives ; retenu : toute l'année (l'ancienne restriction 3-10 n'est pas justifiée).",
+  "","Ancien lieu Intérieur/Extérieur cohérent : l'arbre se joue dans un espace ouvert, intérieur ou extérieur.",
+  "","Fiche K-8 avec variante K-2 : C1-C3 déjà couverts.","")
+r(1369,"T012","Les élèves découvrent tout ce que l'on tire des arbres (bois, papier, nourriture, sève, écorce) : dépendance aux ressources naturelles.",
+  "TY10","","Les élèves examinent, trient et classent des photos ou objets en trois catégories (bois, nourriture, papier), puis sur d'autres critères : tri et classement.",
+  "FA2","But de connaissance : savoir que de nombreux produits viennent des arbres, avec évaluation par tri d'images et identification d'exemples.",
+  "MI00","Lieu Intérieur/Extérieur : activité en salle, chasse aux produits dehors en option ; aucun milieu précis.",
+  "","Projection : besoins = photos, objets, branche, rondelle de bois ; disponibles toute l'année ; retenu : toute l'année.",
+  "","Activité réalisable dedans, avec une chasse en extérieur facultative : l'ancien lieu convient.",
+  "","Fiche K-8 avec variante grades 3-5 : C1-C3 cohérents.","")
+r(1370,"T012","La fiche suit les matières premières d'un produit (crayon) jusqu'à leur origine naturelle, renouvelable ou non, et son cycle de vie : ressources naturelles.",
+  "TY10","TY11","Les équipes recherchent et documentent l'origine des matériaux d'un produit et dessinent son cycle de vie (principal), puis discutent des impacts (secondaire).",
+  "FA2","But de connaissance : expliquer d'où viennent les matériaux et les impacts environnementaux, avec évaluation par questions écrites.",
+  "MI00","Lieu Intérieur/Extérieur : travail surtout en salle, chasse aux ressources sur le site en option ; aucun milieu précis.",
+  "","Projection : besoins = crayons, carte, papier, recherche internet ; aucun matériau saisonnier ; retenu : toute l'année.",
+  "","Activité de salle avec option extérieure : l'ancien lieu convient.",
+  "","Fiche K-8 (cartes, recherche, présentation) : C3 compatible.","")
+r(1371,"T067","Les élèves suivent des fourmis des bois, observent leur travail sur le dôme et relèvent le plan de la fourmilière : activité centrée sur les fourmis (Arthropodes).",
+  "TY01","","Observer une fourmi, la suivre jusqu'au nid, observer le transport de charges et dresser le plan du site : observation directe de terrain.",
+  "FA2","But de connaissance : comprendre comment vivent les fourmis des bois et le nid (comparaison de tailles, question « Que remarques-tu ? »).",
+  "MI01","La fiche dit « dans la forêt » et décrit la fourmilière de fourmis des bois, à dôme d'aiguilles de sapin et d'épicéa.",
+  "3-10","Besoin : fourmis visibles et actives dehors ; la fiche ne donne pas de mois ; repère « petites bêtes actives » 3 à 10 ; retenu : 3 à 10 (le cœur de l'activité est d'avril à septembre).",
+  "","Ancien lieu Extérieur correct : on suit les fourmis dans la forêt.",
+  "","Public de type école (« maître », élèves) : C2-C3 cohérents.","")
+r(1372,"T029","L'activité simule la formation de la foudre (charges électriques, étincelles) : phénomène météorologique.",
+  "TY02","","Frotter une assiette en mousse, toucher le moule métallique, croquer des bonbons dans le noir : manipulation pour constater un phénomène.",
+  "FA2","But de connaissance : comprendre que la foudre vient de charges électriques opposées, vérifiable par une question de contrôle.",
+  "","Lieu Intérieur : chambre noire et miroir, donc pas de milieu.",
+  "","Projection : besoins = matériel d'expérience en pièce sombre ; saison des ouragans et neige orageuse ne sont que des encadrés d'information ; retenu : toute l'année.",
+  "","Ancien lieu Intérieur correct : l'expérience se fait en chambre noire.",
+  "","Public non précisé ; expériences simples compatibles avec C2-C3.","Texte issu d'une traduction automatique avec des encadrés hors sujet (ouragans, neige orageuse) ; sans danger mais lire le texte avant usage.")
+r(1373,"T007,T008","Les élèves analysent les emballages de produits de consommation, les ressources qu'ils exigent et leurs déchets : consommation, avec le volet pollution plastique.",
+  "TY11","TY05","Analyse en équipes, discussion des avantages et inconvénients et des impacts (principal), puis conception d'un emballage idéal en prototype (secondaire).",
+  "FA2","But de connaissance : comprendre le rôle et l'impact environnemental des emballages, avec évaluation de la conception et d'un texte descriptif.",
+  "MI00","Lieu Intérieur/Extérieur : activité de salle, un jeu avec boîtes en extérieur est un prolongement ; aucun milieu précis.",
+  "","Projection : besoins = emballages collectés, papier, carton, matériaux de récupération ; aucun matériau saisonnier ; retenu : toute l'année.",
+  "","Activité de salle avec prolongement extérieur facultatif : l'ancien lieu convient.",
+  "","Fiche K-8 avec variante 6-8 : C2-C3 cohérents.","")
+r(1374,"T080","L'activité porte sur le tri des graines et leurs modes de dispersion (vent, animaux, eau, éjection, feu) et la conception de graines : dispersion végétale.",
+  "TY10","TY02","Collecte et tri des graines (principal), puis conception et test de graines qui s'accrochent, flottent ou volent (secondaire).",
+  "FA2","But de connaissance : identifier les modes de dispersion et la structure d'une graine, avec évaluation par tri et description.",
+  "MI00","Lieu Intérieur/Extérieur : collecte dans un espace naturel proche, sans milieu précis exigé.",
+  "9-11","Besoin : graines collectées dehors ; la fiche écrit « Autumn is the best time to collect seeds from natural sources » ; en hiver ou au printemps il faut des graines du commerce ; retenu : 9 à 11, saison explicite de la collecte.",
+  "","Ancien lieu Intérieur/Extérieur cohérent : collecte dehors, tri et conception en salle.",
+  "","Fiche K-8 avec variante grades 3-5 : C2-C3 cohérents.","Mois contraints à l'automne d'après un conseil (« best time ») ; l'activité reste faisable toute l'année avec des graines du commerce ou des vidéos : à trancher.")
+r(1375,"T028","Les participants construisent des instruments (manche à air, baromètre, anémomètre, pluviomètre), les installent et notent le temps chaque jour : paramètres météo.",
+  "TY05","TY02","Construire et assembler une station météo utilisable (principal), puis relever quotidiennement les mesures et comparer aux prévisions (secondaire).",
+  "FA2","But de connaissance : apprendre à mesurer et suivre les paramètres du temps, avec comparaison prévision/météo réelle.",
+  "MI00","Lieu Intérieur/Extérieur : assemblage possible en salle, station plantée dehors sans milieu précis.",
+  "","Projection : besoins = chevilles, panneau, instruments et sol pour planter la station ; la météo se relève en toute saison ; retenu : toute l'année.",
+  "","Fabrication en salle puis installation et relevés dehors : l'ancien lieu convient.",
+  "","Public non précisé ; fabrication et relevés accessibles à C2-C3.","")
+r(1376,"T012,T086","Les élèves discutent d'histoires (Le Lorax, L'homme qui plantait des arbres) pour la conservation des ressources : ressources naturelles, avec le récit comme support.",
+  "TY11","TY07","Les équipes débattent de questions et d'énoncés sur l'histoire (principal) lue à haute voix, avec écriture de réponses (secondaire).",
+  "FA2","But de connaissance : comprendre l'importance de la gestion durable des ressources, avec questions de contrôle et organisateur graphique.",
+  "MI00","Lieu Intérieur/Extérieur : discussion en salle, lecture sous un arbre en option ; aucun milieu précis.",
+  "","Projection : besoins = livre, fiches questions ; aucun besoin saisonnier ; retenu : toute l'année.",
+  "","Lecture et débat possibles dedans ou dehors : l'ancien lieu convient.",
+  "","Fiche K-8 avec variante grades 6-8 : C3 cohérent.","")
+r(1377,"T067,T086","La fiche présente les fourmis par des légendes, mythes grecs, proverbes, poèmes et textes sur les espèces : Arthropodes, avec les récits et symboles de la fourmi.",
+  "TY07","","L'activité repose sur la lecture de légendes, poèmes et textes, complétée par des mots croisés : lecture de textes.",
+  "FA2","But de connaissance : découvrir les modes de vie des fourmis (champignonnistes, moissonneuses, couturières) avec des mots croisés de contrôle.",
+  "","Lieu Intérieur : lecture de textes et mots croisés, donc pas de milieu.",
+  "","Projection : besoins = fiche de textes et mots croisés ; aucun élément naturel nécessaire ; retenu : toute l'année.",
+  "","Ancien lieu Intérieur correct : lecture et mots croisés sur papier.",
+  "","Textes et mots croisés de niveau C2-C3 (Pro Natura) : ancien cycle cohérent.","")

@@ -1,0 +1,54 @@
+ID: 59
+NOM: Expérience d'oxygène avec les plantes aquatiques
+FICHIER: C:\Users\moina\Dropbox\Animation\Activités v2\Expérience d'oxygène avec les plantes aquatiques\_DESC_Expérience d'oxygène avec les plantes aquatiques.pdf (1 page(s), 2413 caractères extraits)
+SCAN_A_LIRE_VISUELLEMENT: non
+DESCRIPTION_BASE (tronquée, à ne pas utiliser pour classer): Cette activité propose de réaliser une expérience pour observer la production d'oxygène par les plantes aquatiques. En plaçant des brins de plantes dans l'eau, puis en les exposant à la lumière du jour ou dans l'obscurité, les participants pourront constater la formation de bulles de dioxygène et co
+ANCIEN (comparaison seulement): lieu=Intérieur/Extérieur ; mois=1,2,3,4,5,6,7,8,9,10,11,12 ; cycles=C2,C3
+AUTRES FICHIERS DU DOSSIER: 
+===== TEXTE INTÉGRAL DE LA FICHE =====
+Plantes aquatiques : usines à oxygène
+Objectifs
+Montrer que les plantes aquatiques produisent de l'oxygène.
+Montrer que l'oxygène produit par les plantes aquatiques se libère dans l'eau 
+et est donc directement disponible pour la faune.
+Matériel
+- Brins d'élodée ou plante similaire (cératophyle, myriophylle)
+- 2 gros bocaux à ouverture large
+- 2 aquariums
+- Quelques clous 
+Déroulement
+Prélevez quelques brins de plantes aquatiques.
+Remplissez à moitié d'eau l'aquarium.
+Plongez le bocal sous l'eau en chassant toutes les bulles d'air.
+Introduisez la moitié des brins d'élodée dans le bocal.
+Placez le bocal ouverture vers le bas en veillant à ce que l'eau puisse circuler 
+librement à l'aide des clous qui serviront de cale.
+Renouvelez l'opération dans le deuxième aquarium.
+Exposez un des aquarium à la lumière du jour, en évitant le contact direct 
+avec les rayons du soleil.
+Après quelques jours la plante dégage des bulles de gaz (dioxygène) au sommet 
+du bocal.
+Pour être bien sûr que les bulles d'air proviennent de la plante, renouvelez 
+l'expérience les jours suivants en vidant ces bulles d'air. Observez quelques 
+jours après à nouveau le phénomène de formation des bulles d'air.
+Procédez de la même façon avec le deuxième aquarium que vous priverez de 
+lumière en le plaçant dans une armoire.
+On observe alors une absence de bulles d'air au bout de quelques jours et 
+petit à petit la plante périt.
+Remarques
+Le rôle des plantes est important pour le renouvellement de l'oxygène dans l'eau, 
+cependant, certaines d'entre elles, principalment les algues, peuvent poser de sérieux 
+problèmes lorsqu'elles sont en grand nombre.
+Lorsque l'eau d'une mare est excessivement riche en éléments nutritifs (eutrophe),
+provenant d'engrais, de feuilles d'arbres..., une prolifération d'algues risque de se 
+produire, ce qui entraînera une activité bactériologique (bactéries qui décomposent les 
+plantes mortes) intense et consommatrice d'oxygène entraînant un appauvrissement 
+de l'oxygène dans le milieu provoquant la disparition de certaines espèces.
+La quantité importante de ces algues réduit également la luminosité dans l'eau et 
+menace donc la survie des plantes aquatiques. Les algues filamenteuses peuvent 
+menacer d'étouffer les plantes qu'elles recouvrent. Ainsi, la faune se trouve 
+également menacée par le manque d'oxygène, d'abri, de nourriture...
+EXPERIENCES sur les plantes 
+Fiche activité
+A11
+===== FIN DE LA FICHE =====

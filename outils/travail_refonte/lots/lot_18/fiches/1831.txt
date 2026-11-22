@@ -1,0 +1,18 @@
+ID: 1831
+NOM: Mix entre poule renard vipère, béret et sumo
+FICHIER: C:\Users\moina\Dropbox\Animation\Activités v2\Mix entre poule renard vipère, béret et sumo\_DESC_Mix entre poule renard vipère, béret et sumo.txt (1 page(s), 1274 caractères extraits)
+SCAN_A_LIRE_VISUELLEMENT: non
+DESCRIPTION_BASE (tronquée, à ne pas utiliser pour classer): Jeu collectif combinant trois variantes : le béret (attraper un foulard au centre), la chasse aux queues (tirer les queues des adversaires) et le sumo accroupi (renverser les joueurs). Le tout s'organise autour d'une triangulation poule-renard-vipère où chaque équipe doit maîtriser l'agilité, la rap
+ANCIEN (comparaison seulement): lieu=Extérieur ; mois=1,2,3,4,5,6,7,8,9,10,11,12 ; cycles=C3
+AUTRES FICHIERS DU DOSSIER: 
+===== TEXTE INTÉGRAL DE LA FICHE =====
+PRVBS : Poule Renard Vipère Bérêt Sumo
+Nombre : min 6
+Age : 10-16
+Objectif : faire preuve d’agilité et de rapidité/intégrer la triangulation
+But : marquer des points
+Matériel : une queue par participant
+DEROULEMENT : faire 3 équipes, les poules, les renards et les vipères, ils se mangent en triangulaire. Manche1 : le béret = mettre un foulard au milieu du triangle (terrain pas trop grand mais plat et sans danger). Les équipes se sont réparties les numéros. A l’appel du numéro, un participant de chaque équipe va venir attraper le foulard et le ramener dans son camp, en faisant attention s’il est renard à ne pas se faire attraper par une vipère quand il a le foulard dans les mains et en essayant d’attraper la poule quand elle a le foulard dans les mains.
+Manche2 : les queues = chaque participant s’accroche une queue au pantalon. Ils peuvent changer de numéro. A l’appel du numéro, le renard doit attraper la queue de la poule en faisant attention à ne pas se faire prendre la sienne par la vipère.
+Manche3 : les sumos = chaque participant s’accroupi et à l’appel de son numéro, le renard se déplace en sautant accroupi pour mettre à terre la poule (accroupie aussi) en la poussant aux épaules en faisant attention à ce que la vipère ne le fasse pas tomber à terre.
+===== FIN DE LA FICHE =====

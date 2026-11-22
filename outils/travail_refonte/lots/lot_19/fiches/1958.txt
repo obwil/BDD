@@ -1,0 +1,23 @@
+ID: 1958
+NOM: Plantnet
+FICHIER: C:\Users\moina\Dropbox\Animation\Activités v2\Plantnet\_DESC_Plantnet.txt (1 page(s), 1335 caractères extraits)
+SCAN_A_LIRE_VISUELLEMENT: non
+DESCRIPTION_BASE (tronquée, à ne pas utiliser pour classer): Activité participative utilisant l'application Pl@ntNet pour identifier des espèces végétales par photographie. Les enfants apprennent à prendre de bonnes photos de plantes avec une tablette, à utiliser l'application d'identification et à prélever correctement des feuilles pour contribuer aux scienc
+ANCIEN (comparaison seulement): lieu=Extérieur ; mois=1,2,3,4,5,6,7,8,9,10,11,12 ; cycles=C3
+AUTRES FICHIERS DU DOSSIER: PlantNet.docx; Protocole plantNet; Tuto plantNet.mp4; infos.txt
+===== TEXTE INTÉGRAL DE LA FICHE =====
+Plantnet
+Objectifs
+• Présenter les sciences participatives et le projet Pl@ntNet.
+• Apprendre à prendre de bonnes photos de plantes avec une tablette.
+• Identifier une espèce avec l'application et savoir prélever correctement une feuille.
+Description
+Pl@ntNet a collecté plus d'un milliard d'images de plantes grâce à ses utilisateurs. Seule une petite partie est partagée avec les chercheurs du monde entier via des portails de données ouvertes (GBIF, OpenObs de l'INPN). La présence de coordonnées GPS est cruciale pour cartographier les espèces : partager sa géolocalisation permet de contribuer au projet.
+Déroulé
+1. Présenter les sciences participatives et Pl@ntNet, montrer le tutoriel vidéo.
+2. Initier les enfants à la photographie avec la tablette : photographier la feuille, la fleur, le fruit, le tronc, la plante entière. Une bonne photo : netteté, ensoleillement, zoom. Chaque enfant doit réussir une bonne photo.
+3. Montrer comment prendre plusieurs photos pour une même identification.
+4. Une fois la prise de photo et l'application maîtrisées, chaque enfant identifie une espèce avec un pourcentage de certitude supérieur à 70 %.
+5. Apprendre à cueillir une feuille complète (avec pétiole entier) et à distinguer feuille simple et feuille composée.
+Matériel : tablettes ou téléphones avec l'application, tutoriel vidéo.
+===== FIN DE LA FICHE =====

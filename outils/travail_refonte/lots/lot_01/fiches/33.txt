@@ -1,0 +1,10 @@
+ID: 33
+NOM: Stimuler une toile d'araignée
+FICHIER: C:\Users\moina\Dropbox\Animation\Activités v2\Stimuler une toile d'araignée\_DESC_Stimuler une toile d'araignée.png (0 page(s), 0 caractères extraits)
+SCAN_A_LIRE_VISUELLEMENT: OUI
+DESCRIPTION_BASE (tronquée, à ne pas utiliser pour classer): Cette activité propose de stimuler une toile d'araignée à l'aide d'un diapason pour observer la réaction de l'araignée. Il est recommandé de s'adresser aux araignées orbitèles, dont certaines, nocturnes, réagissent mieux au crépuscule. L'objectif est de comprendre comment les araignées réagissent au
+ANCIEN (comparaison seulement): lieu=Extérieur ; mois=3,4,5,6,7,8,9,10 ; cycles=C1,C2,C3
+AUTRES FICHIERS DU DOSSIER: 
+===== TEXTE INTÉGRAL DE LA FICHE =====
+
+===== FIN DE LA FICHE =====

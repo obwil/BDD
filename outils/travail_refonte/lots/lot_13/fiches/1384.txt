@@ -1,0 +1,488 @@
+ID: 1384
+NOM: Exploration pratique des sols et de leurs organismes
+FICHIER: C:\Users\moina\Dropbox\Animation\Activités v2\Exploration pratique des sols et de leurs organismes\_DESC_Exploration pratique des sols et de leurs organismes.pdf (10 page(s), 22684 caractères extraits)
+SCAN_A_LIRE_VISUELLEMENT: non
+DESCRIPTION_BASE (tronquée, à ne pas utiliser pour classer): Cette activité permet aux élèves d'explorer les différentes caractéristiques des types de sols et d'étudier les organismes qui y vivent. Ils réalisent des expériences pour analyser la composition du sol et observent des invertébrés comme les cloportes et les mille-pattes afin de comprendre leur rôle
+ANCIEN (comparaison seulement): lieu=Intérieur/Extérieur ; mois=3,4,5,6,7,8,9,10,11 ; cycles=C3
+AUTRES FICHIERS DU DOSSIER: 
+===== TEXTE INTÉGRAL DE LA FICHE =====
+SUBJECTS 
+Science, Engl ,sh Language 
+Arts, Math, Social Studies 
+PLT CONCEPTS 
+1.2, 3.1, 4.2 
+STEM SKILLS 
+Data Analysis, Investigation, 
+Nature-based Design 
+DIFFERENTIATED INSTRUCTION 
+Cooperative Learning, 
+Hands-on Learning, Personal 
+Connections, Student Voice 
+MATERIALS 
+Part A: For each team , a small 
+plastic bag for collecting soil, 
+trowel or shovel, toothpicks, 
+sheet of white paper or white 
+paper plate, magnifying glass, 
+jar with lid, water, ruler. 
+Part 8: For each team, one 
+plastic container with I id (or 
+plastic wrap), leaf litter and 
+other organic material, eight 
+sow bugs or pill bugs. Optional: 
+Spray bottle of water. 
+TIME CONSIDERATIONS 
+Preparation: 
+Part A: 15 minutes 
+Part B: 15 minutes, plus time 
+to collect living materials 
+Activity: 
+Part A: Two 50-minute periods 
+over two days 
+Part B: Two 50-minute periods 
+over the course of a week 
+K-8 ACTIVITY GUIDE 
+Students explore differences in soil types and what those differences mean 
+to people and to plants. They also investigate the role soil organisms play, 
+both in building soil and in decomposition. 
+OBJECTIVES 
+Students will 
+• Describe the physical characteristics of various soils. 
+• Investigate soil organisms to determine their role in the ecosystem. 
+• Explain the function of scavengers and decomposers. 
+BACKGROUND 
+Students often wonder why certain plants grow in some places and not in others. 
+Climatic factors such as temperature, moisture, and sunlight are important, but 
+subtle differences in soil also enable a plant to grow more successfully in one area 
+than in another. 
+Soil, the foundation for life on Earth, is composed of mineral particles mixed with 
+living and nonliving organic matter, water, and air, as well as fungi, bacteria, and 
+other microbes. It is a dynamic, living ecosystem that sustains plants and animals, 
+including humans. All soil originally started as parent material, a deposit of 
+sediment or rock at the Earth's surface. Over time, a variety of factors-including 
+sun, water, wind, ice, and living organisms-helped to transform the parent 
+material into soil. 
+Soils are constantly changing. As soil ages, it is altered by water moving matter 
+from one layer to another, by living organisms taking out nutrients and adding 
+organic material, or by the formation of new minerals. Changes in climate also 
+change soil, as they may cause an increase or decrease in precipitation, erosion, or 
+available nutrients. 
+80% of the total carbon stored in Canada's boreal 
+forest is in the soil. Microorganisms in the soil are 
+essential for decomposing dead matter and storing 
+carbon in soil humus. 
+SOIL BUILDERS 161 
+! 
+I 
+Sand 
+Silt 
+COMMON SOIL TEXTURES 
+Particle Size 
+0.05-2.0 mm 
+0.002-0.05 mm 
+' ' 
+I 
+Clay 
+Less than 0.002 mm 
+Different soils are classified by their main parent material and by the size of the 
+mineral particles. 
+• Sandy soil is made up of large round particles with relatively large spaces of air 
+between them. Because sandy soil contains a lot of air or space between particles, 
+it cannot hold water well and tends to erode easily and lose nutrients quickly. 
+• Silty soil is intermediate in texture between clay and sand. It feels smooth and 
+is slippery to the touch when wet. 
+• Clay soil is made up of microscopic, flattened mineral particles. These tiny 
+particles pack closely together, becoming sticky when wet and leaving little 
+space for air and water. Because pure clay compacts tightly into a solid mass, 
+water may be suspended above the clay (as in a swamp or a pond) or trapped 
+below the clay, making it unavailable to plants. Clay reduces water movement so 
+the soil feels moist. 
+The ratio of these components helps determine how well soil can sustain plants 
+and withstand erosion, and which plants will grow well in that soil. A fairly equal 
+mix of sand, silt, and clay is called loam. The table below describes the standards 
+for common soil textures. 
+Feel 
+Gritty 
+Smooth 
+Sticky 
+Nutrient-Holding 
+Capacity 
+Low 
+Medium 
+High 
+Air Space Between 
+• 
+Particles 
+Many large-sized 
+spaces 
+Many fair-sized 
+spaces 
+Few tiny spaces 
+Water 
+Availability 
+Low 
+Good 
+Slow movement 
+of water 
+Note: 1 mm is equal to 0.04 inches. To convert mm to inches, multiply by 0.04. 
+Some trees need soils that hold a lot of water, while others need drier soils. It is 
+possible to determine the type of soil under a forest by evaluating the kinds of trees 
+growing there. Although many factors determine which tree species grow where, 
+certain species are closely associated with certain kinds of soils. For example: 
+• Slow-draining soils - cedars, red maples, silver maples 
+• Moderately draining soils - hemlocks, red spruces, balsam firs, aspens 
+• Fast-draining soils - white pines, white birches 
+Sow bugs, pill bugs, earthworms, and other soil organisms also help create soil 
+conditions that are suitable for plants. By eating, digesting, and then excreting 
+dead plant material, these organisms recycle nutrients back into the soil, where 
+they are reused by plants. Soil organisms also help recycle food scraps, leaves, 
+grass clippings, and other biodegradable organic wastes. When people compost their 
+scraps and yard waste, they create the optimal conditions for this decomposition 
+to occur and provide the necessary components for the process: soil (including 
+microorganisms), organic wastes, nitrogen, water, air, time, heat, and mass. 
+162 PROJECT LEARNING TREE © SUSTAINABLE FORESTRY INITIATIVE 
+f
+~
+PROJECT 
+LEARNING 
+TREE 
+. . . 
+. .. ll\\ 
+? 
+Turn over a rock or log, or lift up the leaf litter in a forest, and chances are you'll see small, 
+gray, armored animals scurrying out of sight. These sow bugs (Oniscus asellus) and pill 
+bugs (Armadillidium vulgare) are not "bugs" at all, or even insects. They are crustaceans, 
+relatives of crabs and lobsters, and they feed on dead plant material. By eating, digesting, 
+and then excreting dead plant material, scavengers and decomposers like sow bugs and 
+pill bugs recycle nutrients back into the soil, where they are reused by live plants. 
+Though sow bugs and pill bugs look similar, there's one very easy way to tell the difference 
+between them: pill bugs can roll into a ball to protect themselves, but sow bugs cannot. 
+Both are found in the forest as well as in urban environments (gardens, roadside 
+vegetation, garbage, wood piles, parks). 
+GETTING READY 
+PART A: 
+• Make copies of Making a Soil Shake student page. 
+• Scout around your site to find at least five locations where students can examine and collect 
+different soil samples. Possibilities might include low or wet spots, baseball fields, garden areas, 
+overgrown fields, lawns, forested areas, or under trees. Get necessary permission before taking any 
+soi I samples. 
+• If you do not have five different soils at your site, consider these options: 
+» Ask students to bring in plastic bags of soil from different sites around their homes. 
+» Use only two or three different sites, but obtain different soil types by digging deeper: for 
+example, surface soil, soil from 6" (15 cm) deep, and soil from 12" (30.5 cm) deep. 
+» Buy sterile sand (for gardening), and powdered clay (for pottery or sculpture) so you can make 
+your own soil types. Use five different formulas to create a variety of soils, such as mixing equal 
+parts of both, mixing three times more of one ingredient than the other, and so forth. 
+PART B: 
+• Make copies of the What's on the Menu? student page. 
+• Collect sow bugs or pill bugs from under rocks, logs, leaf litter, and other debris. You will need 
+at least eight per team of students. Keep them in a large container with moist (not wetD leaves 
+until you're ready to use them. Also collect enough plastic containers for one per team. (Note: In 
+temperate climates, sow bugs and pil I bugs will be more difficult to find during the winter months. 
+Schedule this activity for fall or spring, or considering doing the composting activity with worms 
+instead of sow bugs or pill bugs, as described in the Enrichment section.) 
+K-8 ACTIVITY GUIDE 
+SAFETY CHECK! Sow bugs and pill bugs are not dangerous, so you can pick them up 
+without worrying for your safety, but you do need to be careful not to hurt them. If you 
+don't want to touch them with your fingers, try using a spoon to quickly scoop them up 
+and place them into a container. Sow bugs and pill bugs cannot live indoors for a long 
+time. You should collect them, have students make their observations, and then return the 
+animals outdoors within a week. 
+SOIL BUILDERS 163 
+PART A: RECIPE FOR SOIL 
+1 
+~ 
+PERSONAL CONNECTIONS Ask students what they think soil is made of. List all 
+._, the elements that students name, whether they are correct or not. Discuss: 
+• 
+Is soil the same everywhere? How do you know? 
+• What differences might there be between soils collected from different areas? 
+(For example, color, texture, moisture, amount of different materials.) 
+• What do plants get from soil? (For example, air, water, nutrients, support to 
+hold them.) 
+• Do different plants have different soil needs? (For example, some need dry 
+soil, while others need wet soil.) 
+2 
+Divide the group into teams, and have each team collect and analyze a different 
+soil sample. You can either assign locations or let them choose their own, making 
+sure that teams collect from different locations. Distribute the bags and digging 
+tools to each team. Direct each team to collect a sample of soil (at least one-half 
+cup or 120 ml). 
+SAFETY CHECK! Always have students wash hands thoroughly after 
+handling soil, as it might contain contaminants. 
+3 ~ 
+HANDS-ON LEARNING Back insid~, have teams transfer their soil sampl~ to a 
+._, sheet of white paper or a white paper plate. Have them use toothpicks 
+and a magnifying glass to examine their soil and to sort the soil particles into 
+different materials. 
+4 ~ 
+STUDENT VOICE After a few minutes, ask students whether sorting soil this 
+W way is easy or hard to do. Suggest that they brainstorm easier ways to sort 
+the soil particles. If possible, try one or more of their alternative ideas. 
+5 Share with students that one method you know to separate different kinds of soil 
+particles is to make a "soil shake." Distribute the Making a Soil Shake student 
+page and have them answer the first two questions. 
+6 Show students how to make a "soil shake" by placing one-half cup (120 ml) of 
+their soil into a jar with a lid and adding about 2 cups (500 ml) of water. Ask 
+them to predict what will happen if they shake the closed jar and let it settle for 
+a couple of minutes. They should record their predictions on the student page. 
+Younger students may draw a picture of what they expect to see. 
+7 
+Have students close the lid tightly and shake the jar vigorously for a couple of 
+minutes. Allow the soil to settle for at least two hours, but preferably overnight. 
+8 
+164 PROJECT LEARNING TREE © SUSTAINABLE FORESTRY INITIATIVE 
+Students will be able to observe the layers that have formed in each jar. Since larger 
+components settle out first, the soil particles will fall out in layers. Pebbles will 
+fall first, then sand, silt, and clay. The organic materials (leaves, twigs, and stems) 
+will float or be suspended in the water. Have students draw on the student page a 
+picture of the layers formed by their sample. Encourage them to measure the layers 
+and indicate the measurements in their drawings. Ask students to compare their 
+picture with their prediction. Invite them to explain any patterns that they notice. 
+l
+A PROJECT 
+LEARNING 
+TREE 
+I.\\ 
+9 
+Invite students to share their results with the group and to compare the different 
+soil shakes. They might use graphic organizer software or presentation software to 
+display their data in diagrams or tables. What similarities and differences do they 
+10 
+observe? What might account for the differences? 
+Lead a discussion about students' results and what they tell us about soils. 
+With younger students, you might discuss how soils are an important element 
+of organisms' habitat, and that different soils mean that different plants and 
+animals can live in a particular place. With older students, you also might discuss 
+students' ideas about why there are different-sized particles in different soils. 
+PART B: SOIL ORGANISMS 
+1 Ask students how they think soil is made. Ask: What do you think are some ways 
+that animals or plants might help to make soil? How might we investigate this? 
+2 
+Have the students pretend that they are teams of scientists who have been 
+asked to solve a mystery. Explain that someone has found some strange-looking 
+soil creatures and wants the scientists to identify what the animals eat. Suggest 
+that perhaps these soil creatures can provide a clue about how animals can 
+help make soil. 
+3 
+Give each team a couple of the sow or pill bugs you collected earlier so students 
+can look at them. Ask students if they have ever seen these animals and what 
+they know about them. 
+4 
+Tell students that the person who collected the animals found them under moist 
+leaves near a house and under several large rocks in the backyard. Have students 
+brainstorm a list of foods the animals might eat and make a group list where all 
+can see it. 
+5 ~ 
+COOPERATIVE LEARNING Invite each team to pick two of the foods listed in 
+W Step 4 to see which one the animal prefers. Tell students that each team 
+wi 11 set up a study container and use a data sheet to record their observations. 
+Ask students how they might conduct a fair test in order to get the best results. 
+If they are stumped for ideas, you might suggest some (for example, providing 
+the same number of food pieces and same size pieces, and placing the food 
+equidistant from the animals). Why might these things matter in a fair test? 
+6 
+Give one container to each team. Have students gather tiny bits of potential 
+foods (leaves, vegetables, wood, grass, and so on) they are going to investigate. 
+Tell them to make sure their samples are moist, but not soaking wet. They can 
+moisten the food with a spray bottle if needed. Have them label their container 
+with the names of the team members. 
+7 
+Give approximately eight sow or pill bugs to each team to put in their container. 
+Place a moist crumpled paper towel in each container for the animals to hide 
+under. Place the containers in a cool place away from direct sunlight. After the 
+students have set up their containers, have them record their observations on 
+their What's on the Menu? student page. 
+K-8 ACTIVITY GUIDE 
+Explore different soils at your site 
+using a soil percolation test, which 
+measures how quickly soil absorbs 
+water. Take a metal can with both ends 
+removed and push one end of the can 
+1" (2.5 cm) into the ground by resting 
+a board on top of the can and firmly 
+tapping on the board with a hammer. 
+Pour 1 cup (240 ml) of water into 
+the can. Time-to the second-how 
+long it takes the water to completely 
+disappear from the can. Compare the 
+result with other locations at your site 
+SAFETY CHECK! Do not allow 
+students to use their bare 
+hands to push the can into the 
+ground. Have them use the 
+board method described or 
+wear work gloves. 
+Lead a discussion about the test results: 
+• Rank the sites by how long it took for 
+the water to disappear (percolate). 
+• What does the data tell you about 
+the soil's ability to filter water? 
+• What other differences did you note 
+among the soils at different sites? 
+• What assumptions can you make 
+about the soil based on the result of 
+this test? 
+• Why might the soil's ability to filter 
+water matter to plants and animals, 
+including people? 
+SOIL BUILDERS 165 
+SAFETY CHECK! Discuss with students how to handle the sow or pill 
+bugs without hurting them. 
+8 
+Have students observe their sow or pill bugs and the potential foods several times 
+over the next few days and record what they see on the student page. They may 
+use a camera to document their observations. After making their observations, 
+team members should leave the container open for a while to keep it from 
+becoming too moist and making the food moldy. If the food does appear to be 
+getting moldy, exchange it for fresh food. (You might also use the opportunity to 
+discuss what mold is and how it functions as a decomposer.) If the paper towel 
+seems dry, students should sprinkle a little water over it. 
+9 Have the teams organize and present their data to the rest of the group. After each 
+team answers the following questions, discuss the answers with the entire group: 
+166 PROJECT LEARNING TREE © SUSTAINABLE FORESTRY INITIATIVE 
+• Which foods did the sow bugs or pill bugs eat? Which did they prefer? 
+• Based on your experiments, what other foods do you think sow or pill bugs 
+eat in the "wild"? (Answers will depend on what foods students studied 
+during the activity, but should include similar plant materials.) 
+• 
+How do sow bugs or pill bugs help make soil? 
+• How might sow bugs or pill bugs be important to a forest ecosystem? (By 
+eating dead leaves and plants, they-along with other scavengers and de-
+composers-recycle nutrients back into the soil, making them available for 
+plants. They keep dead material from piling up on the forest floor. Sow bugs 
+and pill bugs are also eaten by other animals.) 
+f
+L. PROJECT 
+LEARNING 
+TREE 
+ot, 
+ACADEMIC STANDARDS 
+SCIENCE 
+Practices 
+• Constructing explanations 
+and designing solutions 
+• Planning and carrying out 
+investigations 
+Concepts 
+• 
+Earth materials and 
+systems 
+• Cycles of matter and energy 
+transfer in ecosystems 
+• Patterns 
+ASSESSMENT 
+Ask students to 
+ENGLISH LANGUAGE ARTS 
+Practices 
+• Speaking and listening: 
+comprehension and 
+collaboration 
+Practices 
+• Reason abstractly and 
+quantitatively 
+• Use appropriate tools 
+strategically 
+Concepts 
+• Measurement and data 
+c.:n~• 1 STUDIES 
+Practices 
+• Applying disciplinary 
+concepts 
+Concepts 
+• Geography: human-
+envi ran ment interactions 
+• Write a claim for either the soil shakes or soil organism investigation, using data from their investigation to support it. 
+• Describe the set-up and procedure for an experiment that would test how a variable (such as container location, 
+amount of moisture, or temperature) affects the amount of a given food that sow bugs or earthworms eat. Give each 
+student a variable to evaluate. 
+ENRICHMENT 
+• Challenge students to design an experiment to determine the "best" soil for young plants. For example, they might 
+try sprouting seeds (radishes or ryegrass grow quickly) in different types of soil, while maintaining equal amounts of 
+sun and water. They might use soil samples collected in Part A, as well as sterile sand, peat moss, and moist paper 
+towels (no soil). See the activity Here We Grow Again (in Grades K-2) for a sample investigation. 
+• To demonstrate the drainage properties of different soil textures, use a flowerpot with drainage holes in the bottom. 
+Place different soils in the pot and pour water into the pot, having the group count aloud until water leaks from the 
+bottom. Try gravel, sand, loam, and, finally, clay. 
+• Set up a mini-compost container to observe another soil organism at work: earthworms. In a large watertight container, 
+alternate layers of soil and organic waste (such as small bits of wood, vegetable scraps, or weeds), ending with soil. 
+Avoid meat scraps, dairy products, fats, and oils. Sprinkle with enough water to moisten the material, but not make it 
+soggy. Add one to two dozen earthworms and place the container at room temperature, but not in direct sun. Once a 
+week, examine the organic material (wearing rubber gloves) and record the approximate amounts of each type. 
+K-8 ACTIVITY GUIDE 
+SAFETY CHECK! Collect earthworms from local soil (rather than purchasing them), and return them to the same 
+location after the activity. (Earthworms sold at fishing, pet supply, or gardening stores are not always native to the 
+region where they are sold. In fact. some areas of North America do not have any native earthworms. Non-native 
+earthworms can damage forests and other ecosystems by destroying plant species and reducing biodiversity. 
+Check with your state's Department of Natural Resources or Conservation for more information.) 
+Use the rich soil that the worms make to grow indoor or outdoor plants at your site. Be sure to decontaminate 
+it first by storing it in the freezer for a month to prevent introducing unwanted organisms into your site. 
+SO 
+BUI E S 167 
+Makin a Soil Shake 
+NAME _____________________ DATE. ______ _ 
+1. Describe where your soil is from. 
+• 
+Where did you get it? 
+• 
+What was growing there? _________________________ _ 
+• 
+What else did you notice? ________________________ _ 
+• 
+Draw a picture of the site. 
+2. Describe the soil. 
+• 
+What color is it? ___________________________ _ 
+• 
+How does it feel? ___________________________ _ 
+• 
+How does it smell? 
+• 
+What do the largest soil particles look like? The smallest? 
+3. Make a soil shake: 
+• 
+Place about one-half cup (120 ml) of soil into a jar. 
+• 
+Add about 2 cups (500 ml) of water. 
+• 
+Put the I id on tight. 
+What do you think will happen if you shake the jar and let it sit for a couple of hours or overnight? 
+PROJECT LEARNING TREE K-8 AC-TIVITY GUIDE © SUSTAINABLE FORESTRY INITIATIVE 
+Makin a Soil Shake (cont.) 
+NAME ______________________ DATE. ______ _ 
+4. Shake the jar hard for a minute. Draw what the soil and water mixture look like right after shaking. 
+5. Let the jar sit untouched for a few minutes. What do you notice happening? Write or draw what you 
+observe. 
+6. Let the jar sit untouched for several hours or overnight. Draw what the contents of the jar look like 
+after sitting for this amount of time. 
+SOIL SCIENTISTS are really into dirt! They research how soil is related to plant 
+growth or study how taking care of soil can improve forest health. 
+PROJECi LEARNING TREE K-8 ACTIVITY GUIDE © SUSTAINABLE FORESTRY INITIATIVE 
+I LOVE MY 
+GR EN JOBo 
+NAME 
+What's on the Menu? 
+- ______________________ DATE. ______ _ 
+SOW BUGS OR PILL BUGS 
+FOOD: ________ _ 
+FOOD: ________ _ 
+What are 
+How much 
+they doing? 
+was put in? 
+How much 
+remains? 
+What does 
+How much 
+it look like? 
+was put in? 
+How much 
+remains? 
+What does 
+it Look like? 
+What do you think? How do sow bugs or pill bugs help make soil? 
+FOREST ECOLOGISTS (ee-CALL-uh-jists) study the links between living and 
+nonliving elements of forests. These scientists are interested in how different 
+elements-including people-affect the health of the forest. 
+PROJECT LEARNING TREE K-8 ACTIVITY GUIDE © SUSTAINABLE FORESTRY INITIATIVE
+===== FIN DE LA FICHE =====

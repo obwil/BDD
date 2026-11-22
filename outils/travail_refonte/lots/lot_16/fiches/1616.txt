@@ -1,0 +1,563 @@
+ID: 1616
+NOM: Exploration pratique des types de sol et leurs usages
+FICHIER: C:\Users\moina\Dropbox\Animation\Activités v2\Exploration pratique des types de sol et leurs usages\_DESC_Exploration pratique des types de sol et leurs usages.pdf (6 page(s), 19002 caractères extraits)
+SCAN_A_LIRE_VISUELLEMENT: non
+DESCRIPTION_BASE (tronquée, à ne pas utiliser pour classer): Activité pratique en deux parties où les élèves explorent les caractéristiques physiques de différents types de sols. Dans la Partie A, ils analysent des échantillons de sol et créent des « secousses de sol » pour observer la stratification des particules. Dans la Partie B, ils effectuent des tests 
+ANCIEN (comparaison seulement): lieu=Intérieur/Extérieur ; mois=1,2,3,4,5,6,7,8,9,10,11,12 ; cycles=C2,C3
+AUTRES FICHIERS DU DOSSIER: 
+===== TEXTE INTÉGRAL DE LA FICHE =====
+Levels 
+Part A: Grades K-4
+Part B: Grades 5-8
+Subjects
+Science, Math, Social Studies
+Concepts
+n The structure and scale of 
+an ecosystem are influenced 
+by factors such as soil type, 
+climate, availability of water, 
+and human activities. (4.2)
+n Conservation and manage-
+ment technologies, when 
+appropriately applied to the 
+use or preservation of natural 
+resources, can enhance and 
+extend the usefulness of the 
+resource as well as the qual-
+ity of the environment. (4.5)
+Skills
+Observing, Identifying 
+Attributes and Components, 
+Concluding
+Graphic Organizer Software, 
+Presentation Software
+Materials
+Part A: For each group – small 
+plastic bag, trowel or shovel, 
+toothpicks, sheet of white 
+paper or white paper plate, 
+copies of first student page, 
+hand lens, jar with lid, water
+Part B: For each group – set 
+of instruc­tions on second 
+student page, metal can with 
+both ends removed, measur-
+ing cup, watch that keeps 
+time to the second, 20-penny 
+nail, flat board and hammer 
+(optional), ruler, paper and 
+pencil, container of water 
+Time Considerations 
+Preparation: 60 minutes
+Activity: Part A – 50 minutes
+Part B – 50 minutes 
+Related Activities
+The Fallen Log; Nature’s 
+Recyclers; How Plants Grow; 
+Field, Forest, and Stream
+BACKGROUND
+Students often wonder why certain 
+plants grow in some places and not in 
+others. Climatic factors such as tempera-
+ture, moisture, and sunlight are impor-
+tant, but subtle differences in soil also 
+enable a plant to grow more successfully 
+in one area than in another.
+Soil, the foundation for life on Earth, is a 
+mixture of mineral particles mixed with 
+living and non-living organic matter, 
+water, and air. Different soils are classi-
+fied by their main parent material and by 
+the size of the mineral particles. 
+Clay soil is made up of microscopic, flat-
+tened mineral particles. These tiny par-
+ticles pack closely together, becoming 
+sticky when wet and leaving little space 
+for air and water. 
+Sandy soil is made up of large round 
+particles with relatively large spaces of 
+air between them. Though sandy soil 
+contains a lot of air, or space, it cannot 
+hold water well and tends to lose soil and 
+nutrients quickly. 
+Silty soil is intermediate in texture 
+between clay and sand. It feels smooth 
+and is slippery to the touch when wet. 
+The ratio of these components helps 
+determine how well soil can sustain 
+plants and withstand erosion and which 
+plants will grow well. A fairly equal mix 
+of clay, silt, and sand is called loam. The 
+table below describes the stan­dards for 
+common soil textures.
+Activity
+ 70
+Soil Stories
+In this inquiry-based activity, students will explore differences in soil types and what 
+those differences mean to people and to plants.
+OBJECTIVE
+n Students will investigate the physical charac-
+teristics of various soils and use the results to 
+predict appropriate land use.
+ASSESSMENT OPPORTUNITIES
+n Have students do a write-up of either the 
+particle size or percolation investigation. 
+n Have students write a conclusion for either 
+investigation using data to support their 
+answers. 
+n Ask students to describe one reason Sam and 
+Leticia might have failed the percolation test, 
+and to provide one possible solution and how it 
+would solve the problem.
+297
+Soil Stories
+© Sustainable Forestry Initiative Inc.
+Common Soil Textures
+aTo convert mm to inches, mulitply by .04.
+bBecause pure clay compacts tightly into a solid mass, water may be suspended above the clay (as in a swamp 
+or a pond) or trapped below the clay, making it unavailable to plants. When clay is one component of the soil 
+mixture, it reduces water movement so the soil feels moist.
+Particle sizea
+Sand 2.0-.05mm
+Silt .05-.002mm
+Clay <.002mm
+Feel
+gritty
+smooth
+sticky
+Nutrient Holding
+Capacity
+low
+medium
+high
+Air Space
+many large
+many fair/small
+few tiny
+H2O Availabililty
+low
+good
+slow movement 
+of waterb
+Some trees need soils that hold a lot 
+of water, while others need drier soils. 
+It is possible to predict the type of soil 
+under your feet by recognizing the 
+kinds of trees growing there. Likewise, 
+you can tell what trees will grow best 
+on a piece of land if you know the soil 
+type. For example:
+n Slow-draining soils – cedars, red 
+and silver maples
+n Moderately draining soils – 
+hemlocks, red spruces, balsam 
+firs, aspens
+n Fast-draining soils – white pines, 
+white birches
+Soils are also an important factor in 
+finding suitable building sites for 
+houses and other structures. In rural 
+areas, where sewage and wastewater 
+must be processed on site rather than 
+in a municipal sewer system, the type 
+of soil is critical. In these areas, a septic 
+system is used to process wastewater. 
+This type of system includes a septic 
+tank, which catches solids and stores 
+them until they are pumped out, and a 
+leachfield, which is the undisturbed soil 
+below the tank that filters 
+and cleans the water. Tiny 
+microbes live in the leach-
+field and eat organic mat-
+ter, purifying the water as 
+it drains through the soil.
+For the septic system to 
+work properly, the leach-
+field soil must allow 
+water to drain through 
+it. Soil that is dense or 
+compacted would not 
+be a suitable leach-
+field. A percolation (or 
+perk) test is conduct-
+ed before construc-
+tion to determine 
+whether the 
+soil is up to 
+the job. In 
+many 
+rural areas, home sites with soils suit-
+able for leachfields are getting more 
+and more scarce. 
+GETTING READY
+Scout around the school to find appro-
+priate areas for student groups to 
+explore different types of soil. It is best 
+if the class can observe at least five 
+different types of soil for comparison. 
+Possible sites might include low or wet 
+spots, baseball fields, garden areas, 
+over­grown fields, lawns, forested 
+areas, or under trees. 
+ Get necessary permission 
+before taking any soil samples.
+For Part A, if five different soils are 
+not available near the school, consider 
+these options:
+n Ask students to bring in plastic bags 
+of soil from different sites around 
+their homes.
+n Use only two or three different 
+sites, but obtain different soil types 
+by digging deeper: surface soil, 6” 
+(15cm) deep, or 12” (30.5cm) deep.
+n Buy sterile sand (for gardening), and 
+powdered clay (for pottery or sculp-
+ture) so you can make your own soil 
+types. Use five different formulas 
+to create variety (equal parts, three 
+times more of one ingredient than 
+the others, and so forth).
+DOING THE ACTIVITY
+PART A—Recipe for Soil
+1. Ask students what plants get from 
+soil. (Air, water, nutrients, support to 
+hold them.) Do different plants have 
+different soil needs? (Yes. Some need 
+dry soil, others need wet soil; some 
+need soil that is acidic, others need soil 
+that is alkaline.) 
+2. Tell students that you will divide 
+them into teams, and that each team 
+will analyze a different soil sample.
+3. Distribute the “Soil Investigation” 
+student page, bags, and digging tools 
+to each team.
+4. Divide the class into groups and 
+have each group collect a sample of 
+soil (at least one-half cup or 120 ml). 
+You can either assign locations or let 
+them choose their own, having differ-
+ent groups collect from different loca-
+tions.
+ Always have students wash 
+hands thoroughly after handling soil 
+because it might contain contaminants.
+5. Back in the room, have teams 
+transfer their soil to a sheet of white 
+paper or a plain paper plate. Have 
+them use a toothpick and hand lens 
+to examine their soil and to sort the 
+soil particles into different materials. 
+Have them answer questions one and 
+two on the first student page.
+6. Have students make a “soil shake” 
+by placing one-half cup of their soil 
+into a jar with a lid and add about 
+2 cups of water. Ask them to predict 
+what will happen if they shake the 
+closed jar and let it settle for a while 
+(first student page, question3, part 1).
+7. Have students close the lid and 
+shake the jar hard for a couple of min-
+utes. Allow the soil to settle for at least 
+two hours, but preferably overnight.
+8. Students will be able to observe the 
+layers that have formed in each jar. 
+Since larger components settle out 
+first, the soil particles will fall out in 
+layers. Pebbles will fall first; then sand, 
+silt, and clay; and then organic materi-
+als (leaves, twigs, and stems) will float 
+or be suspended in the water. 
+Have students draw a picture of the 
+layers formed by their sample (first 
+student page, question 3, part 2) and 
+share their results with the rest of the 
+class. They might also use graphic orga-
+nizer software or presentation software 
+to display their results.
+Project Learning Tree • PreK–8 Activity Guide
+© Sustainable Forestry Initiative Inc.
+298
+PART B—A Soil Mystery 
+1. Read the mystery (below) to your 
+students and lead a discussion about 
+it. Help students identify the key ques-
+tions: What is a perk test? How would 
+it prevent someone from building a 
+house? To find the answer to these 
+questions, each team will perform a 
+percolation (perk) test on soil in differ-
+ent areas of the school grounds.
+2. Divide the class into teams of four. 
+Distribute the “Soil Percolation Test” 
+student page and let your stu­dents get 
+started. Circulate among the teams 
+to help answer questions. If the water 
+does not disappear completely dur-
+ing the class period, ask stu­dents to 
+consider why all of the water does not 
+percolate into the soil (The soil may 
+already be saturated; the soil may be 
+compacted at the ground surface; or 
+there may be a hardpan layer near the 
+soil surface.) 
+3. When the groups finish summariz­
+ing their data, lead a class discussion 
+about their results. Guide students 
+toward understanding that dense 
+or compacted soil has fewer air pas-
+sages so that water percolates (drains) 
+through it more slowly, while porous 
+soils drain water very quickly.
+4. Ask students why it is important 
+that soils drain near houses. (Help 
+them understand that for houses 
+not on a sewer system, soils need to 
+be able to drain wastewater from 
+sinks, showers, toilets, and washing 
+machines. Soils also need to be able to 
+drain rainwater to prevent flooding.) 
+Ask them why it might be a problem 
+if the soil drains too quickly. (Soils 
+that drain too quickly may not prop-
+erly filter impurities out of the water, 
+which may result in contamination of 
+groundwater for drinking.)
+5. As a solution to the mystery, your 
+students might suggest that Sam’s 
+and Leticia’s new property would not 
+be connected to a sewer system, and 
+that the soil there did not drain prop-
+erly for a septic system. This problem 
+is not uncommon in more rural areas 
+if the soil has large amounts of clay. 
+6. Explain to students that when a 
+property fails the perk test, the land-
+owner may be given permission to 
+install an alternative system called a 
+“mound system.” However, this system 
+is very expensive and, depending on 
+the situation, is not always appropri-
+ate. Have students suggest what alter-
+natives Sam and Leticia might con-
+sider instead of building their house 
+on this property. 
+299
+Soil Stories
+© Sustainable Forestry Initiative Inc.
+Soil Mystery
+Two weeks ago, Leticia and Sam received a phone call 
+from a lawyer who told them that Sam’s grandfather, 
+who had recently passed away, had willed a piece of 
+land to them. They now own the property and could do 
+with it whatever they wished.
+It didn’t take long for Sam and Leticia to decide what to 
+do with the land. They had often dreamed of building 
+their own small house. They were both good carpenters 
+and were sure that with some boards and bricks and a 
+lot of work, they could make a fine house for themselves.
+When Sam and Leticia went to visit their new prop-
+erty, it seemed as if their dream would come true. They 
+started right away by filling the proper building permits 
+and learned that they would have to have a percolation 
+(perk) test of the site’s soil.
+When they received the test results, their hearts sank. 
+The soil on the property had failed the perk test, and 
+they would not be able to build their dream house. Why 
+not? What was wrong with the soil?
+Enrichment 
+n Set up an experiment to determine 
+the “best” soil for young plants. 
+Try sprouting seeds (radishes grow 
+quickly) under several different soil 
+conditions while maintaining equal 
+amounts of sun and water. You may 
+use the different soil samples collect-
+ed in Part A, as well as sterile sand, 
+peat moss, and moist paper towels 
+(no soil). Have students measure 
+plant growth in each type of soil. 
+n Ask your county Soil Conservation 
+Service for a copy of your county’s 
+soil survey (or look for it on-line). The 
+document will contain aerial photo-
+graphs of your county, marked with 
+the different kinds of soil. Soils will be 
+rated by texture (such as sandy loam) 
+and qualified for appropriate uses 
+(such as agriculture, highways, hous-
+ing, and so forth). Using this informa-
+tion, students can see how land-use 
+patterns correlate to soil classifica-
+tions. If a new development is pro-
+posed for your county, students can 
+check the soil survey to see if the soil 
+type is suitable for that development.
+n Here are additional soil mysteries for 
+your students to investigate:
+n A mudslide destroys homes. What 
+soil conditions caused this to hap­
+pen? (Soils of different textures 
+overlapped, for example, a coarse-­
+textured soil over a fine-textured 
+soil caused moisture to build up at 
+the point of contact, which in turn 
+caused the coarse soil to slide over 
+the fine soil on a slope).
+n A building’s foundation cracks 
+as the soil settles. What soil type 
+would cause this to happen? (Soil 
+with a high organic content tends 
+to subside as organic matter is 
+broken down.)
+n A flood in a city is 
+blamed on increased 
+runoff. What caused 
+the runoff? (Soil has 
+been paved over for 
+streets, sidewalks, 
+or parking lots.)
+n To demonstrate the drainage prop­
+erties of different soil textures, use 
+a flowerpot with drainage holes in 
+the bottom. Place different soils in 
+the pot and pour water into the pot, 
+having the class count aloud until 
+water leaks from the bottom. Try 
+gravel, sand, loam, and, finally, clay.
+READING CONNECTIONS
+Bial, Raymond. A Handful of Dirt. Walker and 
+Company. 2000. Soil may not be alive, 
+but amazingly, multitudes of microscopic 
+creatures live there, battling it out in an 
+eat-or-be-eaten world. These tiny creatures, 
+invisible to our eyes, provide food for the 
+insects that in turn feed the reptiles and 
+mammals that live in and above the soil. 
+Grades 2-7. ISBN: 0802786987.
+Glaser, Linda. Wonderful Worms. Lerner 
+Publisher Group. 1994. Describes the 
+physical characteristics, behavior, and life 
+cycle of the common earthworm. Grades 
+K-3. ISBN: 1562947303.
+Gurney, Beth. Sand and Soil. Crabtree 
+Publishing Company. 2004. This volume 
+gives young readers a good overview 
+of the topic, from the basics—such as 
+soil composition and formation—to 
+environmental concerns such as the 
+prevention of soil erosion. Kids will also 
+enjoy reading about how a desert becomes 
+a desert, the way worms and other 
+organisms enrich the soil and much more! 
+Grades 7+. ISBN: 0778714497.
+Milne, Lorus. A Shovelful of Earth. Holt. 1987. 
+Describes different types of soils, their 
+composition, where they are found, and 
+the plants and animals that live in and on 
+them. Grades 4-8. ISBN: 0805000283.
+NSTA Press. Dig In!: Hands-on Soil 
+Investigations. NSTA. 2001. Using twelve 
+activities and two stories as guides, 
+students can use this resource to study soil 
+formation, habitats and land use, animals 
+that depend on soil, plants that grow in soil, 
+soil science, and soil conservation. Grades 
+K-8. ISBN: 0873551893.
+Schmid, Eleonore. The Living Earth. North 
+South Books. 2000. Concentrates on the 
+importance of topsoil and describes the 
+complex interactions of plants and animals 
+that maintain this resource’s viability. In 
+her discussion of the impact of humans on 
+the Earth, she crosses the scientific with the 
+social. Grades PreK-3. ISBN: 0735813159.
+300
+Project Learning Tree • PreK–8 Activity Guide
+© Sustainable Forestry Initiative Inc.
+Student Page
+301
+ Activity 70 • Soil Stories
+Project Learning Tree • PreK–8 Activity Guide
+© Sustainable Forestry Initiative Inc.
+Soil Investigation
+For Part A
+1. 
+Describe where your soil is from.
+n Draw a picture that shows where you got it. 
+n What was growing there?
+n What else did you notice?
+2. 
+Describe the soil.
+n What color is it?
+n How does it smell?
+n How does it feel? 
+n What do the largest soil particles look like? The smallest?
+3. 
+Describe your soil shake.
+n Before the shake, what do you think will happen?
+n After the shake, draw what you see. 
+Soil Percolation Test
+For Part B
+ Activity 70 • Soil Stories
+302
+Project Learning Tree • PreK–8 Activity Guide
+© Sustainable Forestry Initiative Inc.
+Getting Ready
+1. 
+Within your team, choose a person for each role:
+n Equipment Monitor–collects equipment, keeps 
+track of it, and returns it in good condition.
+n Time Keeper–uses a watch that tells time 
+to the second.
+n Recorder–makes a data chart and records 
+data for each experiment.
+n Facilitator–reads directions and helps 
+everything get done.
+2. Have the Equipment Monitor collect the neces-
+sary equipment from the instructor. Have the 
+Facilitator read the instructions out loud to the 
+team and make sure everyone understands.
+Team Instructions
+1. Choose five outdoor locations where there is a 
+small patch of ground. Predict which location’s soil 
+will drain water the most quickly and which will be 
+the slowest. Have the Recorder keep track of these 
+predictions.
+2. At each location, have the Recorder write a descrip-
+tion of the location. Have one person push one 
+end of the can 1” (2.5cm) into the ground. (It may 
+be easier to rest a board on top of the can and 
+firmly tap on the board with a hammer to push in 
+the can.) Pour 1 cup (240 ml) of water into the can. 
+Have the Time Keeper measure to the second how 
+long it takes for the water to completely disappear. 
+The Recorder records this time. 
+3. At each site, have one person in your team use a 
+thumb to push a nail into the soil as far as it will 
+go using moderate force. Then the student should 
+measure the nail’s height. Record this number.
+Note: Try to use the same amount of force to push 
+in the nail at each site. Do not use excessive force.
+4. Discuss the following and record your group’s 
+answers: 
+a. Rank your sites by how long it took for the 
+water to disappear (percolate).
+b. How does this ranking compare with your 
+prediction from step 1?
+c.  Is there a rela­tionship between nail heights 
+and the time it took for the water to 
+disappear?
+d. What does the data tell you about the soil’s 
+ability to filter water? 
+e. What assumptions can you make about the 
+differences in soil you tested?
+f.  Why would a percolation test be important 
+before someone builds a house? 
+g. Why can’t Sam and Leticia build their dream 
+house?
+Student Page
+===== FIN DE LA FICHE =====

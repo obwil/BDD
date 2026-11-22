@@ -1,0 +1,44 @@
+ID: 1270
+NOM: Jeu de baseball buissonnier
+FICHIER: C:\Users\moina\Dropbox\Animation\Activités v2\Jeu de baseball buissonnier\_DESC_Jeu de baseball buissonnier.txt (1 page(s), 4015 caractères extraits)
+SCAN_A_LIRE_VISUELLEMENT: non
+DESCRIPTION_BASE (tronquée, à ne pas utiliser pour classer): Les participants fabriquent un pirulo (petit bâton effié aux deux extrémités) et une batte en bois taillés sur place. Ils jouent ensuite : le pirulo est frappé au sol pour le faire sauter, puis à nouveau en l’air avec la batte.
+ANCIEN (comparaison seulement): lieu=Extérieur ; mois=1,2,3,4,5,6,7,8,9,10,11,12 ; cycles=C2,C3
+AUTRES FICHIERS DU DOSSIER: Jeu de baseball buissonnier.mp4
+===== TEXTE INTÉGRAL DE LA FICHE =====
+Voici une description de l'activité pédagogique tirée de la vidéo :
+---
+### Description de l'activité : Fabrication et jeu du "Pirulo" (ou Baseball buissonnier)
+Cette activité propose de fabriquer un jouet traditionnel en bois, le "pirulo", et sa batte, puis de jouer avec. Le "pirulo" est un petit bâtonnet effilé aux deux extrémités qui est frappé au sol pour le faire sauter, puis en l'air avec une batte pour le propulser au loin. C'est une belle occasion de s'initier à la sculpture sur bois et de découvrir un jeu d'adresse ancestral, également connu sous le nom de "baseball buissonnier" dans certaines régions.
+#### Déroulement étape par étape :
+1. **Fabrication du "Pirulo" (le bâtonnet à frapper) :**
+ * **Choix du bois :** Sélectionner une branche courte (environ 15-20 cm de long) et relativement droite, d'un diamètre adapté pour être manipulé facilement. Un bois "vert" (récemment coupé) est plus facile à travailler.
+ * **Taille des pointes :** À l'aide d'une hachette ou d'un couteau de sculpteur robuste, tailler progressivement les deux extrémités de la branche en forme conique. Placer la branche sur un support stable (bûche, planche épaisse) et frapper la hachette avec un maillet ou une autre pièce de bois si nécessaire pour dégrossir le travail.
+ * **Finition :** Utiliser une râpe à bois (ou un couteau affûté) pour affiner les pointes et lisser la surface du "pirulo", en éliminant les aspérités et les échardes. L'objectif est d'obtenir une forme élancée et douce au toucher.
+2. **Fabrication de la Batte (le bâton à frapper) :**
+ * **Choix du bois :** Choisir une branche plus longue (environ 60-80 cm) et robuste, suffisamment épaisse pour servir de batte.
+ * **Élimination de l'écorce et des nœuds :** Utiliser la hachette pour enlever les nœuds, les petites branches et l'écorce sur toute la longueur de la batte.
+ * **Lissage :** Repasser le bâton à la râpe ou au couteau pour le rendre lisse et agréable à prendre en main, sans risque d'échardes.
+3. **Le Jeu du "Pirulo" :**
+ * **Mise en place :** Placer le "pirulo" horizontalement sur une surface plane et dure (terre battue, cour, chemin dégagé).
+ * **Premier coup :** Frapper l'une des pointes du "pirulo" avec la batte, en visant le bout au sol, de manière à le faire décoller et tourner en l'air.
+ * **Deuxième coup :** Tandis que le "pirulo" est en l'air, le frapper à nouveau avec la batte pour le propulser le plus loin possible.
+#### Matériel nécessaire :
+* Branches de bois (une courte et une plus longue)
+* Hachette ou couteau de sculpteur robuste
+* Râpe à bois (ou papier de verre à gros grain)
+* Support de travail stable (bûche ou planche épaisse)
+* (Optionnel) Maillet en bois
+#### Lieu conseillé :
+* **Fabrication :** Un espace extérieur abrité ou un atelier permettant le travail du bois en sécurité.
+* **Jeu :** Un grand espace extérieur dégagé, avec une surface plane pour le démarrage du jeu (terre battue, pelouse, cour). Il est important de s'assurer qu'il n'y a pas d'obstacles ni de personnes dans la trajectoire potentielle du "pirulo" projeté.
+#### Durée estimée :
+* **Fabrication :** 1 à 2 heures (variable selon le nombre de participants, le type de bois et l'expérience).
+* **Jeu :** 30 minutes à 1 heure ou plus, selon l'envie.
+#### Prolongements ou variantes :
+* **Compétition :** Organiser un concours de lancer (distance parcourue par le "pirulo").
+* **Variations de forme :** Essayer de tailler des "pirulos" de différentes tailles ou avec des pointes plus ou moins aiguisées pour observer l'impact sur le vol.
+* **Matériaux :** Expérimenter avec différentes essences de bois pour la fabrication afin de comparer leur facilité de taille et leurs propriétés.
+* **Décoration :** Une fois les bâtons lissés, ils peuvent être décorés par gravure, pyrogravure ou peinture naturelle.
+* **Sécurité :** Rappeler et faire respecter les consignes de sécurité pour la manipulation des outils coupants et pour le jeu (garde la batte basse après avoir frappé, assure-toi que personne n'est sur la trajectoire).
+===== FIN DE LA FICHE =====

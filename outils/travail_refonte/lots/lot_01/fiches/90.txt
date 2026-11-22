@@ -1,0 +1,22 @@
+ID: 90
+NOM: Jeux de consitution d'équipes
+FICHIER: C:\Users\moina\Dropbox\Animation\Activités v2\Jeux de consitution d'équipes\_DESC_Jeux de consitution d'équipes.txt (1 page(s), 1553 caractères extraits)
+SCAN_A_LIRE_VISUELLEMENT: non
+DESCRIPTION_BASE (tronquée, à ne pas utiliser pour classer): Cette activité propose divers jeux pour constituer des équipes de manière ludique et interactive. Les participants doivent se regrouper en utilisant la communication non-verbale (mimes, cris d'animaux) ou en suivant des instructions pour retrouver leurs coéquipiers, parfois les yeux bandés ou en ass
+ANCIEN (comparaison seulement): lieu=Intérieur/Extérieur ; mois=1,2,3,4,5,6,7,8,9,10,11,12 ; cycles=C1,C2,C3
+AUTRES FICHIERS DU DOSSIER: 
+===== TEXTE INTÉGRAL DE LA FICHE =====
+Donner à chaque personne une image secrète qui représente un sport, une activité, un objet, et les participants doivent ensuite se mimer l'image pour savoir avec qui ils sont. Il y a autant d'image différente qu'il ne doit y avoir d'équipes et ils doivent communiquer aux autres quelle image ils ont pour savoir avec qui ils sont.
+Inscrivez des noms d’animaux sur des cartons (vache, chat, chien, etc.). Prévoyez autant d’animaux que d’équipe, et autant de cartons que de participants. Distribuez les cartons au hasard. Au signal donné, chacun pousse son cri d’animal et doit essayer de se regrouper avec les autres de sa famille. Pour rendre le tout encore plus rigolo, faites-le les yeux bandés!
+Avoir autant de puzzles que d'équipes, donner une pièce à chaque participant et ils doivent se retrouver et reconstituer le puzzle.
+On accroche leur équipe (numéro, image) dans le dos, et les enfant doivent reconstituer les équipes en se regardant les équipes.
+Comme pour kho-lanta, ils vont piocher des cailloux de couleurs et ils verront dans quelle équipe ils sont.
+Les cartes des différentes équipes sont disposées au sol, retournées on non, et les enfants se baladent autour jusqu'au signal de l'animateur, et les enfants ramassent la carte la plus près d'eux.
+Paramètres du jeu : 
+- ils choisissent leur équipe
+- ils ne choisissent pas leur équipe
+- ils choisissent avec qui ils sont en équipe
+- ils ne choisissent pas avec qui ils sont en équipe
+- ils savent directement dans quelle équipe ils sont
+- ils doivent trouver dans quelle équipe ils sont
+===== FIN DE LA FICHE =====

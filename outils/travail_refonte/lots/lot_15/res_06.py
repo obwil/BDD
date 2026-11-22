@@ -1,0 +1,73 @@
+R=[]
+def r(id,th,thj,ty,ty2,tyj,fa,faj,mi,mij,mois,moisj,lieu,lieuj,cyc,cycj,ver):
+    R.append(dict(id=id,th=th,thj=thj,ty=ty,ty2=ty2,tyj=tyj,fa=fa,faj=faj,mi=mi,mij=mij,mois=mois,moisj=moisj,lieu=lieu,lieuj=lieuj,cyc=cyc,cycj=cycj,ver=ver))
+r(1568,"T067","La fiche porte sur la morphologie (tête, thorax, abdomen, ailes, pattes) et les modes de vie des abeilles, insectes classés en Arthropodes.",
+  "TY01","TY04","Les enfants observent des images d'abeilles et remplissent des fiches de travail (observation, coloriage), puis jouent au Memory de 20 photos d'abeilles sauvages (support de cartes en second).",
+  "FA2","Le but est d'apprendre la morphologie et la différence abeille sauvage / domestique, avec une question de contrôle possible.",
+  "","Lieu actuel Intérieur : activité de classe avec fiches et cartes, aucun milieu requis.",
+  "","Besoin : images, fiches, cartes ; rien de saisonnier, activité possible toute l'année en intérieur.",
+  "","Fiches de travail, coloriage et memory se font en classe : Intérieur est correct.",
+  "","Public 4-6 ans pour le coloriage et élèves plus âgés pour les fiches : C2,C3 actuels cohérents.","")
+r(1569,"T060,T072","Les enfants construisent des nids pour découvrir leur diversité et leurs matériaux (abris des oiseaux), avec des liens sur les nids d'oiseaux.",
+  "TY05","","Les participants construisent un nid avec des éléments naturels (maquette illustrant la réalité des nids), puis le présentent ; la construction occupe l'essentiel.",
+  "FA2","Objectif de la fiche : « Découvrir les nids » ; la construction est le moyen, l'animateur relie ensuite les créations à la biologie des nids.",
+  "MI00","Lieu Extérieur ; « sous-bois » n'est qu'un exemple (EX : SOUS-BOIS), aucun milieu imposé.",
+  "","Matériaux végétaux, boue : disponibles toute l'année, aucune saison exigée dans la fiche.",
+  "","Extérieur actuel : fiche indique LIEU EXTÉRIEUR, correct.",
+  "","Public 8 ans et + : C2,C3 cohérents.","")
+r(1570,"T072","L'activité consiste à observer les oiseaux du jardin et du quartier (tailles, couleurs, becs, pattes) dans la démarche d'Audubon.",
+  "TY01","TY06","L'enfant observe les oiseaux, tient un journal et dessine ce qu'il voit (observation principale, dessin en second).",
+  "FA2","On apprend à différencier becs et pattes selon la fonction (questions de contrôle possibles).",
+  "MI00","Observation dans « votre jardin et au-delà » : aucun milieu précis.",
+  "","Oiseaux observables toute l'année ; la fiche ne fixe aucune saison.",
+  "","Extérieur actuel : observation dans le jardin et le quartier, cohérent.",
+  "","Public « enfant » sans âge précis : C2,C3 plausibles, pas de contradiction.","")
+r(1571,"-:Jeu de lancer (Kubb)","Le Kubb est un jeu de lancer de bâtons traditionnel viking sans lien avec la connaissance de la nature.",
+  "TY03","","Jeu d'équipe avec règle collective et lancers, sans plateau ni cartes.",
+  "FA4","Famille la moins mauvaise : jeu de plein air où le corps et l'espace comptent.",
+  "MI00","Jeu praticable sur presque toute surface (herbe, glace, sable, béton) : aucun milieu imposé.",
+  "","Jeu et fabrication en bois sans matériau saisonnier ; activité toute l'année.",
+  "","Extérieur actuel : jeu de lancer sur terrain de 16x26 pieds, correct.",
+  "","Public non précisé ; C2,C3 non contredits.","Hors nature : jeu de lancer sans objectif nature (fiche en anglais, règles et fabrication du jeu).")
+r(1572,"T014","Les bénéfices sociaux, environnementaux et économiques des arbres sont des services rendus ; aucune feuille précise ne convient, T014 porte l'objectif.",
+  "TY06","TY11","Les élèves dessinent une scène sans arbres puis avec arbres (dessin), puis discutent des bénéfices (réflexion collective).",
+  "FA2","Objectif : décrire les bénéfices des arbres dans la communauté, avec question de contrôle possible.",
+  "","Lieu actuel Intérieur : dessin sur papier en classe, aucun milieu.",
+  "","Dessin et discussion, sans besoin saisonnier ; activité toute l'année.",
+  "","Intérieur actuel : papier, feutres et discussion, correct.",
+  "","Grades 1-4 (6-10 ans) : C2,C3 cohérents.","")
+r(1573,"T067","L'activité part de l'observation et de la description détaillée d'un insecte réel (apparence et comportement).",
+  "TY01","TY06","L'enfant observe un insecte et le décrit par écrit, puis un ami le dessine d'après la description (observation principale, dessin en second).",
+  "FA2","Il s'agit d'apprendre à observer précisément et à comparer ce qui est vu et ce qui est dessiné.",
+  "MI00","Lieu Intérieur/Extérieur ; l'insecte peut se trouver n'importe où, aucun milieu cité.",
+  "","L'insecte peut se trouver en toute saison (dans la maison, l'école) ; aucun mois imposé par la fiche.",
+  "","Intérieur/Extérieur actuel : insecte trouvé dedans ou dehors, correct.",
+  "","Public non précisé ; C2,C3 non contredits.","")
+r(1574,"T067,T048","Comparer les performances physiques (saut, course, force) d'humains et d'insectes rapportées à leur taille relève des insectes et de la physiologie.",
+  "TY02","","Les participants mesurent leur saut, leur course et leur charge puis calculent le rapport à leur taille et le comparent aux insectes.",
+  "FA2","Le but est de comprendre les capacités des insectes par comparaison chiffrée, avec résultats à contrôler.",
+  "MI00","Lieu Extérieur ; terrain, arbres ou poteaux cités sans milieu précis.",
+  "","Mesures sur soi-même, sans matériau saisonnier ; toute l'année.",
+  "","Extérieur actuel conservé : saut et course sur terrain, corde entre deux arbres ou poteaux.",
+  "","Public non précisé ; C3 actuel non contredit.","")
+r(1575,"T079","La démonstration montre comment une plante aquatique produit de l'oxygène par photosynthèse.",
+  "TY02","","Démonstration « Tiny Bubbles » : plante aquatique, bicarbonate, lampe, bulles d'oxygène à constater, puis cherche des stomates à la loupe.",
+  "FA2","Objectif : démontrer et décrire le processus de photosynthèse, avec questions de contrôle (étape finale d'évaluation).",
+  "","Lieu actuel Intérieur : montage avec verre, bol d'eau et lampe, aucun milieu.",
+  "","Plante aquatique d'animalerie et lampe : disponibles toute l'année en intérieur.",
+  "","Intérieur actuel : verre, bol et lampe, correct.",
+  "","Grades 3-6 (8-12 ans) : C3 actuel compatible.","")
+r(1576,"T072","Les jeunes réalisent des silhouettes d'oiseaux avec des pierres pour développer l'observation, avec des notions sur les oiseaux.",
+  "TY06","","Land art : ils composent des silhouettes d'oiseaux avec des pierres, avec vernissage et photos.",
+  "FA5","Les jeunes repartent avec une œuvre (silhouette d'oiseau en pierres) ; objectif artistique cité en premier.",
+  "MI05,MI07","Lieu : « berges de rivière, milieu rocheux » ; l'activité dépend des pierres de ces milieux.",
+  "","Les pierres existent toute l'année ; la feuille d'automne n'est qu'une variante.",
+  "","Extérieur actuel : activité de plein air sur berges ou milieu rocheux.",
+  "","Public 6-12 ans : C2,C3 cohérents.","")
+r(1577,"T046","Les élèves découvrent les caractéristiques de leurs écosystèmes forestiers locaux et les comparent à ceux d'une autre région.",
+  "TY10","TY11","Ils collectent et préparent des éléments sur leur région pour la boîte, puis comparent avec la boîte reçue et discutent.",
+  "FA2","Objectif : découvrir et comparer des environnements (similitudes et différences), avec questions de contrôle possibles.",
+  "MI00","Forêts, bois, arbres de cour, etc. cités comme exemples ; aucun milieu unique imposé.",
+  "","Éléments naturels non périssables (feuilles, noix, cônes) et documents ; aucun mois imposé.",
+  "","Intérieur/Extérieur actuel : collecte dehors, préparation et comparaison en classe.",
+  "","Grades K-8 : large ; C2,C3 actuels non contredits.","")

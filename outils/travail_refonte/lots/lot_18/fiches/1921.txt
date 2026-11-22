@@ -1,0 +1,38 @@
+ID: 1921
+NOM: Créer un abri à chiroptères (ok)
+FICHIER: C:\Users\moina\Dropbox\Animation\Activités v2\Créer un abri à chiroptères (ok)\_DESC_Créer un abri à chiroptères.txt (1 page(s), 3390 caractères extraits)
+SCAN_A_LIRE_VISUELLEMENT: non
+DESCRIPTION_BASE (tronquée, à ne pas utiliser pour classer): Activité de fabrication d'un gîte à chiroptères (nichoir pour chauves-souris) en bois, suivi de son installation en hauteur. Les enfants découvrent les chauves-souris, leurs besoins et les menaces qui les menacent, puis construisent et posent un abri adapté selon des règles précises de respect de l'
+ANCIEN (comparaison seulement): lieu=Intérieur/Extérieur ; mois=2,3,4,5,6,7,8,9,10,11 ; cycles=C3
+AUTRES FICHIERS DU DOSSIER: BatHouseBuilder_VF.pdf; Chiroptères (3).pdf; Chiroptères AURA.pdf; Règles d'or.png; Règles d'or.txt; Réorganisation; Tableau_nichoirs_chiropteres_AURA.xlsx; infos.txt
+===== TEXTE INTÉGRAL DE LA FICHE =====
+Créer un abri à chiroptères
+Objectifs
+• Découvrir les chauves-souris, seuls mammifères capables de voler, et les menaces qui pèsent sur elles : disparition des insectes, destruction des haies et des zones naturelles, manque de gîtes, dérangement.
+• Fabriquer un gîte adapté et l'installer au bon endroit.
+• Comprendre les règles de pose et de respect des occupants.
+Description
+Plusieurs modèles de gîtes existent : gîte de façade mono-chambre (pipistrelles et petites espèces, à fixer sur un bâtiment), nurserie multi-chambres (la plus performante pour les colonies de mise-bas : environ 50 % d'occupation avec 3-4 chambres, 65 % avec 5 chambres ou plus), et boîte-fusée montée sur poteau (plusieurs faces et gradient thermique optimal). Règle d'or : plus le nichoir est grand (hauteur, largeur, nombre de chambres), meilleur est le taux d'occupation.
+Matériaux
+• Bois brut non traité résistant à l'humidité (sapin, peuplier, aulne, cèdre) ; contreplaqué extérieur d'au moins 12 mm (idéal 20 mm), à éviter si standard ; planches d'au moins 1 cm (2 cm pour une bonne isolation). Pas de bois traité sauf s'il est recouvert d'une peinture étanche.
+• Vis extérieures galvanisées, mastic latex pour les joints, peinture ou lasure à l'eau, mate et foncée (meilleure absorption de la chaleur), jamais de produits pétroliers.
+• Toit en contreplaqué de 20 mm avec protection métallique ou toile goudronnée, légère pente vers l'avant.
+Dimensions et aménagement
+• Espacement des cloisons : 2 à 2,5 cm (standard à 2 cm) ; au-delà de 2 cm, risque d'attirer guêpes, oiseaux et rongeurs.
+• Ouverture basse sur toute la largeur, avec une zone d'atterrissage de 7,5 à 15 cm.
+• Surface intérieure rugueuse pour que les chauves-souris s'accrochent : rainures horizontales de 6 à 12 mm d'espacement et de 1,5 mm de profondeur maximum, ou grillage plastique résistant aux UV (éviter le grillage métallique, qui blesse). Ne jamais poncer l'intérieur ni l'extérieur.
+• Fentes de ventilation de 1,2 cm.
+Règles du poseur de nichoir à chauves-souris
+1. Utiliser du bois brut résistant à l'humidité.
+2. Planches d'au moins 1 cm d'épaisseur, 2 cm de préférence.
+3. Ne pas poncer le bois.
+4. Installer de préférence dès la fin de l'hiver, quand les chauves-souris sorties d'hibernation cherchent un gîte de transition.
+5. Poser entre 3 et 6 m de haut (minimum 2 à 3 m), suspendu au-dessus du vide pour qu'aucun prédateur n'y accède.
+6. Support bien exposé au sud, sud-est, sud-ouest ou à l'ouest, avec la pluie tenue à l'écart par un toit pentu ou de la toile goudronnée.
+7. Fixer sur des bâtiments, ou sur des arbres en lisière de forêt, près d'une mare, en clairière ou au jardin.
+8. Ne jamais déranger les occupants.
+9. Protéger l'arbre : ne jamais clouer dans le tronc ; fixer avec du fil de fer en plaçant des morceaux de bois mort entre le tronc et le fil.
+10. Suivre la fréquentation en sortie de gîte et noter ses observations.
+Organisation avec une classe
+Prévoir le bois (idéalement prédécoupé), le plan imprimé, les vis, les mèches à bois, de l'huile de lin et des charnières en métal anti-oxydant. Le plus simple est de prédécouper et de ne faire gérer aux enfants que l'assemblage avec perçage et vissage. Diviser la classe en trois ou quatre groupes (huile de lin, pré-perçage, vissage) avec rotation, ou donner un nichoir à chaque groupe (plus de matériel). Toujours vérifier que l'abri est imperméable.
+===== FIN DE LA FICHE =====

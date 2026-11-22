@@ -1,0 +1,29 @@
+ID: 1917
+NOM: Balade à la Bourbre
+FICHIER: C:\Users\moina\Dropbox\Animation\Activités v2\Balade à la Bourbre\_DESC_Balade à la Bourbre.txt (1 page(s), 2166 caractères extraits)
+SCAN_A_LIRE_VISUELLEMENT: non
+DESCRIPTION_BASE (tronquée, à ne pas utiliser pour classer): Balade pédestre de 5,37 km le long de la Bourbre pour le cycle 3, suivant le trajet d'une goutte d'eau du village jusqu'à la rivière. À travers 6 arrêts, les élèves enquêtent sur les différents milieux traversés (rues, prairies, étang, champs, rivière, canaux) et observent comment chaque environneme
+ANCIEN (comparaison seulement): lieu=Extérieur ; mois=3,4,5,6,7,8,9,10,11 ; cycles=C3
+AUTRES FICHIERS DU DOSSIER: Balade de la bourbre.kmz; Balade pédestre cycle 3 le voyage de la goutte d'eau.docx; Carte IGN.jpg; Carte topographique de Chamag_nieu.png; Fiche d'activité - Balade éducative de la Bourbre (Cycle 3).docx; carnet_A5.pdf
+===== TEXTE INTÉGRAL DE LA FICHE =====
+Balade à la Bourbre
+Objectifs
+• Identifier des enjeux environnementaux liés à l'eau (cours d'eau, étang, canaux) et découvrir la biodiversité locale des zones humides et des prairies.
+• Lire un paysage et se repérer (carte, distances, topographie).
+• Coopérer, prendre des responsabilités (rôles tournants) et observer de façon rigoureuse (protocoles de terrain).
+Description
+Balade pédestre pour le cycle 3 (CM1-CM2 / 6e), « le voyage de la goutte d'eau ». Fil rouge : une enquête sur le trajet de l'eau, des gouttières du village jusqu'à la rivière, car chaque milieu traversé (rues, prairies, étang, champs, rivière, canaux) traite l'eau différemment.
+Cadre : boucle de 5,37 km, plate sauf la descente initiale, 6 arrêts, environ 3 h (2 h 30 en resserrant les arrêts). Environ 60 % de marche et 40 % d'activités. Deux adultes minimum, plus un par tranche de 15 élèves au-delà de 30. Binômes, file indienne en village et près des berges.
+Déroulé
+Mission annoncée au départ : « Une goutte de pluie tombe sur un toit du village. Où va-t-elle, et que lui fait chaque milieu ? » Chaque arrêt livre un indice, noté dans un carnet d'enquête après une hypothèse écrite. Chaque fin d'arrêt se conclut par une consigne d'observation pour le tronçon suivant.
+• Ouverture : cercle, hypothèse de départ, mission, rôles, jeu d'énergie.
+• Village, descente : chasse aux chemins de l'eau (gouttière, avaloir, caniveau, pente).
+• Lisière du village : test d'infiltration de l'eau sur bitume et sur prairie.
+• Prairies : marche du renard, écoute, bingo de la prairie.
+• Étang : eau stagnante, croquis de la berge (eau libre, plantes du bord, berge).
+• Champs : lecture de carte, calcul de distance, jeu « Que suis-je ? ».
+• Rivière : mesure de la vitesse du courant avec un flotteur (vitesse = 10 m ÷ temps), comparaison étang / rivière.
+• Berge : « coin secret », 5 minutes seul, assis, en silence, à observer l'eau et la berge.
+Rôles tournants pour les élèves : navigateur (carte), serre-file, chronométreur / reporter, responsable des mesures et des outils d'observation.
+Matériel : carnet d'enquête A5, carte du parcours, loupes, fiches d'identification, flotteur, chronomètre.
+===== FIN DE LA FICHE =====

@@ -1,0 +1,17 @@
+ID: 1804
+NOM: jeu du parachute s'enfouir à l'intérieur de la montagne d'air
+FICHIER: C:\Users\moina\Dropbox\Animation\Activités v2\jeu du parachute s'enfouir à l'intérieur de la montagne d'air\_DESC_jeu du parachute s'enfouir à l'intérieur de la montagne d'air.txt (1 page(s), 368 caractères extraits)
+SCAN_A_LIRE_VISUELLEMENT: non
+DESCRIPTION_BASE (tronquée, à ne pas utiliser pour classer): Les enfants créent une montagne d'air avec un parachute en s'engouffrant rapidement à l'intérieur avant de s'asseoir sur le tissu pour emprisonner l'air. Ils expérimentent ainsi les propriétés de l'air et l'espace créé par le parachute gonflé.
+ANCIEN (comparaison seulement): lieu=Extérieur ; mois=1,2,3,4,5,6,7,8,9,10,11,12 ; cycles=C1,C2,C3
+AUTRES FICHIERS DU DOSSIER: 
+===== TEXTE INTÉGRAL DE LA FICHE =====
+NOM : À l'intérieur de la montagne (parachute)
+CATÉGORIE : Jeux avec le parachute
+ÂGE : Dès 3 ans
+LIEU : Extérieur (ou grande salle)
+PARTICIPANTS : 20 à 30
+MATÉRIEL : Parachute
+DÉROULEMENT :
+Les joueurs fabriquent une montagne d'air, mais avant de plaquer le parachute au sol, ils s'engouffrent à l'intérieur et s'assoient sur le tissu afin que l'air reste emprisonné.
+===== FIN DE LA FICHE =====

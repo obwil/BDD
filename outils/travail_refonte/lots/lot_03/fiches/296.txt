@@ -1,0 +1,10 @@
+ID: 296
+NOM: Nourir les libellules
+FICHIER: C:\Users\moina\Dropbox\Animation\Activités v2\Nourir les libellules\_DESC_au dessus d'une mare.docx (1 page(s), 354 caractères extraits)
+SCAN_A_LIRE_VISUELLEMENT: non
+DESCRIPTION_BASE (tronquée, à ne pas utiliser pour classer): L'activité propose d'observer le régime alimentaire et les techniques de chasse des libellules. Deux approches sont suggérées : soit en utilisant des miettes de biscuit comme leurre pour attirer les libellules, soit en se positionnant dans l'eau pour attirer les moustiques qui deviendront leurs proi
+ANCIEN (comparaison seulement): lieu=Extérieur ; mois=5,6,7,8,9 ; cycles=C1,C2,C3
+AUTRES FICHIERS DU DOSSIER: 
+===== TEXTE INTÉGRAL DE LA FICHE =====
+Essayez ceci : la prochaine fois que vous verrez des libellules, écrasez un biscuit soda en petits morceaux dans la paume de vos mains. Jetez une partie des miettes en l’air. Si les libellules sont suffisamment proches, elles zoomeront, pensant qu'il s'agit d'un insecte. Regardez-les ramasser vos miettes avec une rapidité et une dextérité incroyables .
+===== FIN DE LA FICHE =====

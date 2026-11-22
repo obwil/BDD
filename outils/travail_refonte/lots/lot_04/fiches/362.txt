@@ -1,0 +1,10 @@
+ID: 362
+NOM: Faire un kazoo de lierre
+FICHIER: C:\Users\moina\Dropbox\Animation\Activités v2\Faire un kazoo de lierre\_DESC_Faire un kazoo de lierre.pdf (1 page(s), 0 caractères extraits)
+SCAN_A_LIRE_VISUELLEMENT: OUI
+DESCRIPTION_BASE (tronquée, à ne pas utiliser pour classer): Cette activité propose de fabriquer un instrument de musique très simple, un kazoo, en utilisant une feuille de lierre. Il suffit de cueillir et d'enrouler la feuille, puis de souffler dedans pour produire un son chuintant, qui peut être modulé en chantant.
+ANCIEN (comparaison seulement): lieu=Extérieur ; mois=1,2,3,4,5,6,7,8,9,10,11,12 ; cycles=C2,C3
+AUTRES FICHIERS DU DOSSIER: 
+===== TEXTE INTÉGRAL DE LA FICHE =====
+
+===== FIN DE LA FICHE =====

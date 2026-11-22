@@ -1,0 +1,45 @@
+ID: 626
+NOM: Fonctionnement d'une station d'épuration
+FICHIER: C:\Users\moina\Dropbox\Animation\Activités v2\Fonctionnement d'une station d'épuration\_DESC_Le cycle de l_eau - séance 5.pdf (1 page(s), 1271 caractères extraits)
+SCAN_A_LIRE_VISUELLEMENT: non
+DESCRIPTION_BASE (tronquée, à ne pas utiliser pour classer): Cette activité en classe permet aux enfants d'explorer le parcours de l'eau domestique sale et les méthodes de son traitement. Après avoir formulé des hypothèses sur le devenir de l'eau usée, les élèves découvrent et comprennent les différentes étapes de filtration et d'épuration d'une station d'épu
+ANCIEN (comparaison seulement): lieu=Intérieur ; mois=1,2,3,4,5,6,7,8,9,10,11,12 ; cycles=C3
+AUTRES FICHIERS DU DOSSIER: 
+===== TEXTE INTÉGRAL DE LA FICHE =====
+FICHE SEANCE ANIMATION 
+Centre de Plein Air de Villeurbanne/Chamagnieu
+Intitulé de la séance : comprendre le fonctionnement d’une station d’épuration
+Niveau/Age
+cycle 3
+Effectif par séance
+classe entière
+Lieu
+la classe
+Durée de la séance
+30 min
+Objectifs de la séance
+-
+comprendre les différentes étapes de filtration d’une station d’épuration
+-
+comprendre le chemin de l’eau domestique
+Déroulement
+Le médiateur demande aux enfants où va l’eau sale du robinet, comment 
+fait on pour la récupérer, la nettoyer, où va elle une fois qu’elle est 
+nettoyée ? 
+Les enfants essayent de répondre à ces questions oralement. 
+Une fois que les hypothèses ont été formulé, si les élèves ne l’ont pas dit 
+le médiateur évoque la station d’épuration. 
+Là, le débat est lancé : comment fonctionne une station d’épuration ? 
+Une fois que les élèves ont des hypothèses, le médiateur leur donne le 
+document la station d’épuration. En groupe les élèves le complètent. 
+Ensuite le médiateur leur montre la video : c’est pas sorcier, comment 
+fonctionne une station d’épuration.
+Matériel 
+• le document élève : la station d’épuration
+• un accès à internet avec video projecteur 
+Encadrement requis
+Aménagement 
+(espace-installation)
+dans la classe les élèves sont 
+disposés en petits groupes
+===== FIN DE LA FICHE =====

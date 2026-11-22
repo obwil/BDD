@@ -1,0 +1,47 @@
+ID: 597
+NOM: Analyser les zones lumineuses d'une mare
+FICHIER: C:\Users\moina\Dropbox\Animation\Activités v2\Analyser les zones lumineuses d'une mare\_DESC_Analyser les zones lumineuses d'une mare.pdf (1 page(s), 2185 caractères extraits)
+SCAN_A_LIRE_VISUELLEMENT: non
+DESCRIPTION_BASE (tronquée, à ne pas utiliser pour classer): Cette activité consiste à mesurer et à cartographier les zones d'ombre et de lumière d'une mare à différents moments de la journée et à travers les saisons. L'objectif est d'étudier l'impact de l'ensoleillement sur la température de l'eau, la répartition de la végétation aquatique et l'abondance des
+ANCIEN (comparaison seulement): lieu=Extérieur ; mois=3,4,5,6,7,8,9,10 ; cycles=C3
+AUTRES FICHIERS DU DOSSIER: 
+===== TEXTE INTÉGRAL DE LA FICHE =====
+Les zones d'ombre et de lumière
+La période d'insolation de la mare influence directement la température de l'eau et la 
+photosynthèse des végétaux aquatiques.
+La mesure des ombres projetées sur la mare pourra être effectuée aux trois saisons 
+où le feuillage peut impacter la lumière disponible sur le milieu : aux équinoxes de 
+printemps et d'automne, avant la chute des feuilles, et au solstice d'été.
+Objectifs
+Mettre en évidence les zones d'ombre sur le plan et leur influence sur la mare 
+(T° de l'eau, distibution de la végétation...) et permettre le choix judicieux des stations 
+pour la mesure de température et de limpidité de l'eau.
+Matériel
+- Photocopies du plan réalisé au préalable.
+- 1 corde suffisamment longue pour traverser la mare de part en part
+Déroulement
+Définissez les moments des relevés dans la journée : exemple : 10h -13h-16h
+Tendez la corde au dessus de la mare en suivant les zones d'ombre à chaque prise 
+de mesure (si les ombres sont de forme arondie, procédez à un quadrillage de la 
+mare à l'aide de piquets et de de ficelle ainsi que sur le plan en respectant l'échelle.
+Reportez chaque zone d'ombre sur le plan en précisant l'heure du relevé.
+Le report des 3 mesures de la journée montrera l'évolution de l'ombre au fur et à 
+mesure des déplacements du soleil. On pourra distinguer les zones d'ombre 
+permanente, moyennement et faiblement ombragée et la zone de plein soleil (trouver 
+des codes pour légender ces nuances).
+Par une journée ensoleillée, renouvelez l'opération aux trois saisons définies 
+Et comparez les surfaces couvertes par l'ombre tout au long de l'année.
+Remarques
+Il est important de repérer les zones d'ombre, mi-ombre et plein soleil pour détermi-
+ner les stations de relevés de température et de limpidité de l'eau.
+L'ombre et la lumière pourront fournir des explications sur la répartition des plantes et 
+sur l'abondance ou non des algues en suspension.
+La similitude des relevés de printemps et d'automne permettra d'aborder les mou-
+vements des astres et la position du soleil aux différentes périodes de l'année.
+Extrait de 
+„sortons la mare 
+de l'oubli“ WWF
+Fiche activité
+A24
+ Mesures des facteurs abiotiques de la mare
+===== FIN DE LA FICHE =====

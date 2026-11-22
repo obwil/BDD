@@ -1,0 +1,73 @@
+R=[]
+def r(id,th,thj,ty,ty2,tyj,fa,faj,mi,mij,mois,moisj,lieu,lieuj,cyc,cycj,ver):
+    R.append(dict(id=id,th=th,thj=thj,ty=ty,ty2=ty2,tyj=tyj,fa=fa,faj=faj,mi=mi,mij=mij,mois=mois,moisj=moisj,lieu=lieu,lieuj=lieuj,cyc=cyc,cycj=cycj,ver=ver))
+r(1745,"T047,T072","Le jeu met en scène la prédation du pic épeiche sur les larves d'insectes des troncs (relation proie-prédateur) et fait distinguer pic épeiche, mar, épeichette, vert et noir.",
+ "TY03","","Deux équipes incarnent larves et pics selon des règles collectives de jeu de rôle ; l'identification sur photos n'est qu'une épreuve.",
+ "FA2","Le but est de comprendre comment vit et chasse le pic et ce qu'il mange (messages et épreuves d'identification).",
+ "MI01","La fiche situe le jeu en terrain boisé (« dans ces bois », jeu sur les troncs d'arbre).",
+ "","Le jeu ne repose sur aucun matériau ni phénomène saisonnier (balles, craie, enregistrement) : toute l'année.",
+ "","Lieu Extérieur (plaine, terrain boisé) cohérent avec la fiche : on garde.",
+ "C2,C3,C4","La fiche indique 8-16 ans, ce qui couvre aussi le cycle 4 ; l'ancien C2,C3 est incomplet.","")
+r(1746,"T059","Les enfants imitent les mouvements et habitudes d'animaux pour comparer leurs comportements (objectif : reconnaître et comparer le comportement des animaux).",
+ "TY03","","Jeu corporel collectif où chacun incarne un animal sans parler pour retrouver son partenaire ; les cartes ne sont que le tirage des rôles.",
+ "FA2","L'objectif écrit est de reconnaître et comparer le comportement des animaux, avec vérification des paires à la fin.",
+ "MI00","La fiche demande seulement un espace extérieur dans une zone de jeu désignée, sans milieu précis.",
+ "","Jeu sans besoin saisonnier : cartes, sifflet, espace de jeu.",
+ "","Les enfants vont se placer « dans un espace extérieur » : Extérieur cohérent.",
+ "","Public KS1-KS2 britannique (5-11 ans) : C2,C3 de la base reste compatible.","")
+r(1748,"T046","Les élèves décrivent la diversité des formes de vie d'une parcelle et comparent des parcelles pour comprendre la biodiversité d'un écosystème.",
+ "TY01","TY10","Observation de parcelles d'étude sur le terrain (principal) avec recensement et description des organismes sur fiche de données (secondaire) ; le scénario de « visiteurs de l'espace » n'est que le cadre.",
+ "FA2","Objectifs : étudier la diversité des plantes et animaux et expliquer la valeur de la biodiversité.",
+ "MI00","Les parcelles (bois, pelouse, bâtiment) ne sont citées qu'en exemple, près de l'école.",
+ "","Une parcelle de terrain accueille toujours des formes de vie ; la fiche ne fixe aucune saison.",
+ "Intérieur/Extérieur","L'ancien « Extérieur/Intérieur » est inversé ; l'activité a lieu dehors (parcelles) et dedans (présentations).",
+ "","Classes de 4e à 6e année (9-12 ans) : C3 correct.","")
+r(1749,"T012,T004","Les élèves arbitrent entre usages d'une forêt (exploitation, camping, chasse, sentiers, réserve) selon leurs effets sur le bois et l'habitat de la faune (fragmentation).",
+ "TY11","TY02","Analyse coûts-avantages et débat sur les plans de gestion (principal) ; calculs de simulation des effets sur visiteurs, arbres, faune et argent (secondaire).",
+ "FA2","Les élèves doivent comprendre que toute décision d'aménagement a des conséquences multiples pour les gens, la faune et la flore.",
+ "","Lieu Intérieur : aucun milieu (tout se fait sur grille papier en classe).",
+ "","Activité de calcul et de décision sur carte quadrillée, sans besoin saisonnier.",
+ "","Cartes, calculs et présentations : réalisable en classe, l'ancien Intérieur est juste.",
+ "C4","Public : classes de 7e et 8e années (12-14 ans), donc cycle 4 ; la base n'a aucun cycle.","Public nord-américain (7e-8e années) : cycle 4 proposé, à confirmer.")
+r(1750,"T012","Les élèves simulent plantation, éclaircies, récolte et régénération d'une ferme sylvicole pour comprendre la gestion des ressources forestières.",
+ "TY03","","Les élèves incarnent des arbres et suivent une simulation par étapes guidée par l'animateur (jeu de rôle).",
+ "FA2","Objectif : comprendre comment les ressources forestières sont gérées ; puzzle du peuplement forestier comme contrôle.",
+ "MI00","La fiche propose un espace « à l'intérieur ou à l'extérieur » et la forêt n'est que simulée.",
+ "","Simulation par pancartes et élèves-arbres, sans matériau ni phénomène saisonnier.",
+ "","Préparation : espace confortable à l'intérieur ou à l'extérieur : valeur actuelle correcte.",
+ "","Activité 4e à 8e année (9-14 ans) : C3 compatible.","")
+r(1751,"T063","Le camouflage est une stratégie de survie : les jeunes testent quels lombrics factices passent inaperçus selon le milieu.",
+ "TY03","TY02","Jeu de rôle d'oiseaux affamés (principal) ; comparaison de l'ordre de découverte dans plusieurs milieux, soit un test du camouflage (secondaire).",
+ "FA2","Les jeunes découvrent les principes du camouflage, discutent des résultats et le comparent selon les milieux.",
+ "MI00","La fiche cite milieu naturel, parc, cour d'école ou intérieur seulement comme exemples de zones de lancer.",
+ "","Cure-pipes lancés au sol : aucune contrainte saisonnière.",
+ "","Lieu « milieu naturel, parc, cour d'école ou intérieur » : Intérieur/Extérieur correct.",
+ "","Public 6-12 ans : C2,C3 cohérent.","")
+r(1752,"T003,T004","Les élèves vivent les menaces (braconnage, trafic, déforestation) qui pèsent sur le bonobo, espèce en danger, et la perte de son habitat.",
+ "TY03","","Jeu de mise en situation avec chaises-arbres, dé et événements : les élèves incarnent des bonobos.",
+ "FA2","Objectifs : identifier les menaces sur les bonobos et le rôle de l'homme, avec questions de bilan.",
+ "MI00","Il suffit d'un espace dégagé et de chaises ; la forêt du Congo n'est que le scénario.",
+ "","Jeu de chaises sans lien saisonnier.",
+ "","Seul « un espace dégagé pour jouer » est demandé : Intérieur/Extérieur correct.",
+ "","Fiche destinée aux « élèves » sans âge explicite ; on garde C3.","")
+r(1753,"T060,T067","Les enfants retrouvent et observent les abris d'insectes (trous, nids de guêpes, fourmilières, tunnels sous écorce) puis reproduisent l'habitat d'un insecte.",
+ "TY01","TY06","Observation des abris et des insectes dans la nature (principal) ; reproduction créative de l'habitat à l'intérieur puis présentation (secondaire).",
+ "FA2","La mission est de retrouver et comprendre où vivent les insectes, avec discussion des observations.",
+ "MI00","La fiche parle d'abris en « milieu naturel » en citant seulement des exemples variés (fleurs, mousses, écorce).",
+ "3-10","Besoin : insectes actifs et abris occupés visibles ; hiver : peu d'insectes à observer ; retenu : repère « petites bêtes actives » 3 à 10.",
+ "","Milieu naturel puis retour à l'intérieur : Intérieur/Extérieur correct.",
+ "C2","Public écrit 6-9 ans : cycle 2 seul ; le C3 de la base dépasse le public.","")
+r(1754,"T077","Les élèves jouent les parties de l'arbre (racines, xylème, phloème, feuilles, écorce) pour comprendre sa structure et son fonctionnement.",
+ "TY03","","Chaque élève incarne une partie de l'arbre avec geste et message chanté : jeu de rôle collectif.",
+ "FA2","Objectif : comprendre la structure d'un arbre et la façon dont ses parties l'aident à fonctionner.",
+ "MI00","L'activité demande un espace ouvert ou un arbre, sans milieu particulier.",
+ "","Structure de l'arbre étudiable en toute saison (ni feuilles ni fruits indispensables) : toute l'année.",
+ "","Grand espace de jeu ; la variation se fait dehors près d'un arbre : Intérieur/Extérieur correct.",
+ "","Activité de la 3e à la 6e année (8-12 ans) : C2,C3 cohérent.","")
+r(1755,"T067,T054","Les enfants découvrent les régimes alimentaires des insectes vivant près des arbres (phytophages, xylophages, sucs, carnivores, galles).",
+ "TY03","","Jeu de rôle en équipes (insectes, animaux sauvages, vent) avec missions d'enquête.",
+ "FA2","Objectif écrit : découvrir les régimes alimentaires des insectes, avec fiches missions à questions-réponses.",
+ "MI01","Lieu indiqué : forêt, bois mort, arbres avec galles.",
+ "","Les fiches insectes sont posées près de leur source de nourriture ; aucune saison n'est exigée.",
+ "","Lieu « forêt » : Extérieur correct.",
+ "C3,C4","Public écrit 10-16 ans : cycles 3 et 4 ; la base n'a que C3.","")

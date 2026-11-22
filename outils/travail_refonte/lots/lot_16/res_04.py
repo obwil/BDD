@@ -1,0 +1,73 @@
+R=[]
+def r(id,th,thj,ty,ty2,tyj,fa,faj,mi,mij,mois,moisj,lieu,lieuj,cyc,cycj,ver):
+    R.append(dict(id=id,th=th,thj=thj,ty=ty,ty2=ty2,tyj=tyj,fa=fa,faj=faj,mi=mi,mij=mij,mois=mois,moisj=moisj,lieu=lieu,lieuj=lieuj,cyc=cyc,cycj=cycj,ver=ver))
+r(1651,"T097,T093","La fiche modélise l'érosion par l'eau en mouvement (bonbons dans des bocaux) et la retenue d'eau par un barrage sur une rivière miniature.",
+  "TY02","","On construit un barrage, on le teste en versant de l'eau et on compare l'effet du mouvement de l'eau sur des bonbons après prédiction.",
+  "FA2","Les expériences servent à comprendre la force de l'eau et l'érosion, avec questions « Think about it » comme contrôle.",
+  "MI00","Les expériences se font avec des bocaux et un bac, sans milieu réel cité.",
+  "","Besoin : eau, bâtonnets, cailloux, bonbons, bocaux ; aucun élément saisonnier, faisable toute l'année.",
+  "","Lieu actuel Intérieur/Extérieur cohérent : matériel simple, réalisable dans ou hors de la salle.",
+  "","La fiche ne donne pas de public précis ; C2,C3 reste plausible pour des expériences avec cahier scientifique.","")
+r(1652,"T093,T099","Le modèle de bassin versant montre comment l'eau de pluie s'écoule selon les reliefs (crêtes, vallées, pente).",
+  "TY02","","Papier froissé arrosé au spray : prédiction, manipulation, observation et conclusion.",
+  "FA2","Le but est de comprendre le fonctionnement d'un bassin versant ; on peut poser des questions de contrôle (où boire, cultiver, risque d'inondation).",
+  "MI00","Modèle sur papier, aucun milieu réel cité.",
+  "","Besoin : papier, spray d'eau, marqueurs ; aucun besoin saisonnier.",
+  "","Lieu actuel Intérieur/Extérieur gardé : la fiche propose surface lavable ou baignoire, mais le modèle tient aussi dehors.",
+  "","Aucun public précisé ; C2,C3 cohérent avec une expérience guidée sur carnet.","")
+r(1653,"T043,T067","Les cloportes décomposent la matière morte et recyclent les nutriments : c'est le cycle de la matière, avec les cloportes (crustacés) comme animaux étudiés.",
+  "TY02","TY01","Les équipes conçoivent une expérience de préférence alimentaire et notent leurs observations plusieurs jours.",
+  "FA2","Objectifs : décrire la décomposition et expliquer le rôle des décomposeurs, avec questions de discussion à la fin.",
+  "MI00","Les cloportes sont récoltés sous pierres et feuilles mais le milieu n'est pas une condition de l'activité.",
+  "3-5,9-11","Besoin : cloportes vivants à collecter sous les pierres et la litière ; la fiche dit qu'ils sont difficiles à trouver en hiver et conseille l'automne ou le printemps ; été non retenu faute de mention.",
+  "","Lieu actuel Intérieur/Extérieur cohérent : récolte dehors, observation en classe, animaux rendus dehors.",
+  "","Grades 1-6 : C2,C3 couvre l'essentiel du public.","")
+r(1654,"T094","La fiche porte sur le trajet de la lumière, sa réflexion et sa réfraction dans différents milieux transparents.",
+  "TY02","","Les équipes dirigent une lampe vers des objets en variant l'angle et notent comment la lumière en sort.",
+  "FA2","Il s'agit de comprendre la réflexion totale interne, avec une explication scientifique et des questions d'observation.",
+  "","Lieu Intérieur : pas de milieu.",
+  "","Besoin : lampes de poche, objets transparents, salle sombre ; aucun besoin saisonnier.",
+  "","Intérieur conservé : la fiche précise « à l'intérieur » dans une salle sombre.",
+  "","10-12 ans : C3 cohérent.","")
+r(1655,"-:Marionnette en pomme séchée","Il s'agit de sculpter une pomme séchée en visage de marionnette et de lui coudre un corps en chaussette : une activité de bricolage, sans objectif lié à la nature.",
+  "TY06","TY05","L'enfant produit une marionnette décorée à valeur expressive ; la fabrication est secondaire.",
+  "FA5","L'enfant repart avec sa marionnette, production créative.",
+  "MI00","Aucun milieu naturel : la fiche ne cite que du matériel de bricolage.",
+  "","Besoin : une pomme (conservable), chaussette, clous de girofle ; pas de contrainte de saison, séchage de quelques semaines.",
+  "","Lieu actuel Intérieur/Extérieur gardé : taille et décoration possibles dedans ou dehors.",
+  "","Aucun public précisé ; C2,C3 plausible (utilise un couteau, à encadrer).","Hors nature : bricolage créatif sans lien avec le vivant à proprement parler.")
+r(1656,"T072,T003","La fiche vise à aider les oiseaux restant en hiver en leur offrant de la nourriture : sujet oiseaux avec un geste de soutien à l'espèce.",
+  "TY05","TY12","On fabrique des mangeoires (pommes de pin, oranges, bonhomme de neige nourricier) puis on les installe dans les arbres.",
+  "FA3","La fiche cherche à susciter le soin du vivant (« stimulates caring and stewardship ») en nourrissant les oiseaux.",
+  "MI00","Les mangeoires s'accrochent dans arbres ou buissons quelconques, sans milieu spécifique.",
+  "11-3","La fiche cible l'hiver (nourriture et eau rares, gel) ; le repère de nourrissage hivernal LPO est de novembre à mars.",
+  "","Lieu actuel Intérieur/Extérieur cohérent : fabrication dedans, installation dehors.",
+  "","Fiche parentale pour enfants ; C1,C2,C3 cohérent.","")
+r(1658,"T012","L'activité fait comprendre la fabrication du papier, le recyclage et l'usage d'une ressource issue des arbres.",
+  "TY05","","Les élèves produisent une feuille de papier recyclé par un procédé pas à pas.",
+  "FA2","L'objectif est de décrire les étapes de la fabrication du papier et ses enjeux, avec questions de discussion.",
+  "","Lieu Intérieur : pas de milieu.",
+  "","Besoin : papier de rebut, eau, mixeur ; aucun besoin saisonnier.",
+  "","Intérieur gardé : mixeur, bassin d'eau, séchage, espace protégé de l'humidité.",
+  "","Grades 1-8 : C2,C3 couvre l'essentiel, le C4 serait possible pour la fin de la plage.","")
+r(1659,"T020","L'instrument sert à retrouver l'étoile polaire et Cassiopée pour lire l'heure : les constellations sont le sujet.",
+  "TY05","TY01","On fabrique un cadran nocturne fonctionnel, puis on l'utilise en observant le ciel.",
+  "FA2","L'enfant apprend à repérer des constellations et à lire l'heure par les étoiles.",
+  "MI00","Observation du ciel nocturne, sans milieu cité.",
+  "9-12,1-4","Besoin : voir Cassiopée dans le ciel du soir ; la fiche dit qu'on ne la voit pas le soir de mai à août ; retenu septembre à avril.",
+  "","Intérieur/Extérieur conservé : fabrication dedans, utilisation dehors la nuit.",
+  "","Aucun public précisé ; C2,C3 plausible.","")
+r(1660,"T012","Le compteur d'eau sert à comprendre la consommation d'eau et comment l'économiser.",
+  "TY05","TY02","On fabrique un compteur en carton puis on simule une douche moyenne pour le lire.",
+  "FA2","But : comprendre la mesure de la consommation et détecter les fuites ; la fabrication est le moyen.",
+  "","Lieu Intérieur : pas de milieu.",
+  "","Besoin : carton, assiette, attaches ; aucun besoin saisonnier.",
+  "","Intérieur gardé : travail en table avec matériel de bricolage.",
+  "","Aucun public précisé ; C3 cohérent (calculs de volumes et de tours).","")
+r(1661,"T067,T061","Le jouet fait comprendre comment les insectes produisent leurs sons (bourdonnement, stridulation) ; on reste sur les arthropodes et leurs sons.",
+  "TY05","TY02","On fabrique un « buzzer » à élastique puis on le fait tourner ; on explore ce qui change le son.",
+  "FA2","Les questions « What is making the sound ? » visent à comprendre l'origine de la vibration.",
+  "MI00","On fait tourner le jouet dehors, sans milieu spécifique.",
+  "","Besoin : bâton, papier, élastique ; aucun besoin saisonnier.",
+  "","Intérieur/Extérieur gardé : fabrication dedans, usage dehors (« go outside and swing »).",
+  "","Aucun public précisé ; C2,C3 plausible.","")

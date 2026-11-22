@@ -1,0 +1,17 @@
+ID: 492
+NOM: Faire des pochoirs végétaux
+FICHIER: C:\Users\moina\Dropbox\Animation\Activités v2\Faire des pochoirs végétaux\_DESC_Faire des pochoirs végétaux.txt (1 page(s), 301 caractères extraits)
+SCAN_A_LIRE_VISUELLEMENT: non
+DESCRIPTION_BASE (tronquée, à ne pas utiliser pour classer): Cette activité créative invite les participants à confectionner des pochoirs en découpant une silhouette dans du carton. Une fois le pochoir positionné sur un support, les enfants le remplissent avec diverses matières naturelles collectées, telles que des graines, de la terre ou des feuilles. Le but
+ANCIEN (comparaison seulement): lieu=Intérieur/Extérieur ; mois=1,2,3,4,5,6,7,8,9,10,11,12 ; cycles=C1,C2,C3
+AUTRES FICHIERS DU DOSSIER: 
+===== TEXTE INTÉGRAL DE LA FICHE =====
+Le pochoir végétal
+Découpez une silhouette dans un morceau de
+carton, par exemple un oiseau. Posez ce morceau
+préparé sur un support plat (une planchette
+en bois, une couverture de livre, etc.).
+Les enfants vont alors remplir l’espace creux
+avec des matières végétales : graines, terre,
+feuilles, etc.
+===== FIN DE LA FICHE =====

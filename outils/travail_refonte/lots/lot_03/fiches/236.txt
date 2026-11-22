@@ -1,0 +1,24 @@
+ID: 236
+NOM: Automates
+FICHIER: C:\Users\moina\Dropbox\Animation\Activités v2\Automates\_DESC_Automates.txt (1 page(s), 1648 caractères extraits)
+SCAN_A_LIRE_VISUELLEMENT: non
+DESCRIPTION_BASE (tronquée, à ne pas utiliser pour classer): Les participants fabriquent des automates inspirés de la nature — petits mécanismes en carton reproduisant le mouvement d’un animal (oiseau, insecte, dinosaure). Ils choisissent un patron, découpent, colorient et assemblent un mécanisme simple (pince à linge, levier, attache parisienne) créant l’ill
+ANCIEN (comparaison seulement): lieu=Intérieur ; mois=1,2,3,4,5,6,7,8,9,10,11,12 ; cycles=C2,C3
+AUTRES FICHIERS DU DOSSIER: 25f04c6db96ff5fbbe7e665f557fbc73.jpg; 5255cd02d11021468c9dac4f140ce8ad.gif; Bead & Wire Pteranodon.mp4; DIY ...und sie fliegt tatsächlich!.mp4; How to make a Flapping Butterfly Peg Automata!.mp4; Paper Crafting Inspiration： Easy and Fun Projects.mp4; Pinterest video #1618549863859331.mp4; Pinterest video #42854633949372759.mp4; Pinterest video #5207355815797401.mp4; c879f606a0a43a7010079ba8f85602c6.gif; chickenLoop.gif; d7a23c0743fbe483d4de9e33b5820f95.jpg
+===== TEXTE INTÉGRAL DE LA FICHE =====
+Automates
+Activité de fabrication d'automates inspirés de la nature — petits mécanismes en papier, carton ou bois qui reproduisent le mouvement d'animaux (oiseaux, insectes, dinosaures...). Les participants construisent un automate à partir d'un patron ou d'un modèle, en assemblant des pièces découpées et en intégrant un mécanisme simple (pince à linge, came, levier) qui crée l'illusion du mouvement.
+Déroulement proposé :
+1. Introduction (10 min)
+Présenter ce qu'est un automate : un objet mécanique qui simule le mouvement du vivant. Montrer quelques exemples en mouvement (GIFs ou vidéos). Faire observer comment un mécanisme simple (une came, un levier, une pince) peut créer l'illusion du vivant.
+2. Choix du modèle et découpe (20-30 min)
+Chaque participant choisit un animal à reproduire. Fournir des patrons pré-dessinés (oiseau, papillon, insecte...) sur carton fin. Découper et colorier les pièces.
+3. Assemblage du mécanisme (20-30 min)
+Assembler l'automate en suivant le modèle : fixer l'animal sur la pince à linge ou le support articulé, régler le mécanisme pour que le mouvement soit fluide.
+4. Présentation et mise en mouvement (10 min)
+Chaque participant fait fonctionner son automate devant le groupe. Observer ensemble les différents mouvements obtenus et les comparer aux mouvements réels de l'animal représenté.
+Lieu : intérieur
+Matériel : patrons d'animaux sur carton, ciseaux, colle, pinces à linge en bois, attaches parisiennes, feutres ou crayons de couleur
+Durée : 1h à 1h30
+Prolongements : rechercher les vrais mouvements de l'animal représenté (vol du papillon, course du ptéranodon...), comparer mécanique et biologie
+===== FIN DE LA FICHE =====

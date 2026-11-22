@@ -1,0 +1,23 @@
+ID: 1919
+NOM: Construire une haie bocagère
+FICHIER: C:\Users\moina\Dropbox\Animation\Activités v2\Construire une haie bocagère\_DESC_Construire une haie bocagère.txt (1 page(s), 1811 caractères extraits)
+SCAN_A_LIRE_VISUELLEMENT: non
+DESCRIPTION_BASE (tronquée, à ne pas utiliser pour classer): Activité pédagogique de plantation d'une haie bocagère composée d'espèces indigènes stratifiées. Les participants apprennent le rôle écologique de la haie champêtre (refuge, corridor, ressources alimentaires) et les bonnes pratiques de plantation en respectant les normes légales et les conditions pé
+ANCIEN (comparaison seulement): lieu=Extérieur ; mois=1,2,3,10,11,12 ; cycles=C3
+AUTRES FICHIERS DU DOSSIER: Comment planter une haie champêtre.pdf; Création de la haie magique (cahier des charges).pdf; Pages de Dossier-pédagogique-Refuges-11.pdf; haies_compressed.pdf
+===== TEXTE INTÉGRAL DE LA FICHE =====
+Construire une haie bocagère
+Objectifs
+• Comprendre le rôle d'une haie champêtre pour la biodiversité (refuge, nourriture, nidification, corridor pour la faune).
+• Connaître la composition d'une haie : espèces indigènes et trois à quatre strates de végétation.
+• Planter une haie dans de bonnes conditions.
+Description
+Une haie champêtre est composée d'espèces indigènes (chêne pédonculé, charme commun, aubépine, sureau noir, cornouiller, viorne, fusain, troène...) et présente plusieurs étages : strate herbacée, arbustive et arborescente. Elle fournit baies et graines, abrite insectes, mammifères, oiseaux et mollusques, et permet la circulation de la faune. Les espèces exotiques ou ornementales ne permettent pas à la faune d'accomplir son cycle de vie et peuvent être envahissantes (exemple : le buddleia).
+Une haie « magique » est mélangée : un grand nombre d'essences associant arbres, arbustes et buissons pour reconstituer un écosystème proche de la forêt. Plus elle est stratifiée (arborée, arbustive, herbacée, muscinale, lianes), plus sa biodiversité est forte.
+Plantation
+• Où trouver les plants : en pépinière, en choisissant des essences indigènes adaptées au sol et au climat.
+• Quand : de fin octobre à fin mars, quand le sol est drainé mais non gelé (« à la Sainte-Catherine, tout bois prend racine »).
+• Disposition : en quinconce sur deux rangées pour un meilleur garnissage et une diversité des strates ; alterner un petit arbre et un gros.
+• Distances de voisinage (article 671 du Code civil) : rien dans les 50 premiers centimètres de la limite ; au-delà et jusqu'à 2 m, hauteur limitée à 2 m ; à partir de 2 m, toute hauteur est autorisée.
+Il est important de définir les fonctions attendues de la haie (brise-vent, anti-érosion, bois, biodiversité, paysage) avant de choisir son type.
+===== FIN DE LA FICHE =====

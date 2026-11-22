@@ -1,0 +1,23 @@
+ID: 1262
+NOM: Transfert végétal
+FICHIER: C:\Users\moina\Dropbox\Animation\Activités v2\Transfert végétal\_DESC_Transfer végétal sur tissu.txt (1 page(s), 623 caractères extraits)
+SCAN_A_LIRE_VISUELLEMENT: non
+DESCRIPTION_BASE (tronquée, à ne pas utiliser pour classer): Cette activité propose de créer des empreintes végétales artistiques sur du tissu ou du papier en martelant des fleurs et des feuilles. Une variante implique l'utilisation d'une « soupe de rouille » pour fixer l'empreinte durablement, mettant en évidence une réaction chimique entre les tanins de la 
+ANCIEN (comparaison seulement): lieu=Intérieur/Extérieur ; mois=3,4,5,6,7,8,9 ; cycles=C2,C3
+AUTRES FICHIERS DU DOSSIER: Transfert végétal sur tissu.mp4
+===== TEXTE INTÉGRAL DE LA FICHE =====
+L’empreinte végétale
+Préparez deux ou trois jours avant l’activité
+une « soupe de rouille » dans un bocal avec
+de l’eau, du vinaigre et des vieux objets en
+métaux. Découpez un rectangle dans un tissu
+clair que l’on peut plier en deux et dans lequel
+on glisse une feuille verte. Prenez un caillou ou
+un marteau et tapotez la feuille, jusqu’à ce que
+sa silhouette apparaisse sur le tissu, puis enlevezla.
+Trempez un pinceau dans la soupe de rouille
+et peignez à l’emplacement où il y avait la
+feuille. Une empreinte durable de la feuille apparaît
+par réaction entre les tanins de la plante
+et le sulfate de fer de la rouille.
+===== FIN DE LA FICHE =====

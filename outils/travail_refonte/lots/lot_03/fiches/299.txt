@@ -1,0 +1,72 @@
+ID: 299
+NOM: Jeu de rôle sur la photosynthèse
+FICHIER: C:\Users\moina\Dropbox\Animation\Activités v2\Jeu de rôle sur la photosynthèse\_DESC_Jeu de rôle sur la photosynthèse.pdf (8 page(s), 3265 caractères extraits)
+SCAN_A_LIRE_VISUELLEMENT: non
+DESCRIPTION_BASE (tronquée, à ne pas utiliser pour classer): Les enfants participent à un jeu de rôle grandeur nature en incarnant les éléments (racine, transporteur de sève, lumière, dioxyde de carbone, cuisinier) et les étapes de la photosynthèse. Ils miment le processus en extérieur sur une forme de feuille tracée au sol. Un bilan en salle est ensuite réal
+ANCIEN (comparaison seulement): lieu=Extérieur ; mois=3,4,5,6,7,8,9 ; cycles=C2,C3
+AUTRES FICHIERS DU DOSSIER: 
+===== TEXTE INTÉGRAL DE LA FICHE =====
+Dessiner au tableau une plante avec racines, feuilles et fleur (voir affiche). 
+Expliquer pour chacune des parties de la plante les différentes phases de la 
+photosynthèse : absorption d’eau et de sels minéraux, transport de la sève brute, 
+élaboration de la sève élaborée, production d’oxygène, fabrication de nouvelles parties 
+de la plante. 
+Donner à chaque enfant un rôle en expliquant précisément ce que chacun devra 
+faire. Les rôles sont décrits ci-dessous. Plusieurs enfants seront « racine », 
+« transporteur de gaz » et « Soleil » : 
+ La racine, au pied de la tige, puise de l’eau dans un arrosoir et des sels 
+minéraux (étiquette sels minéraux) dans de la terre. Elle mélange le tout dans 
+un récipient sur lequel sera collé la carte icône « sève brute ». Elle est équipée 
+d’une seringue. 
+ Le transporteur de sève se place en bas de la tige et transporte la sève brute 
+jusque dans la feuille. Il la donne au cuisinier. 
+ Le capteur de lumière, se trouve à l’extérieur de la feuille. Il cherche et capte 
+la lumière du Soleil (dessin de Soleil accroché sur des plantes environnantes). Il 
+possède une étiquette « Soleil » qu’il ramènera au cuisinier. 
+ Le transporteur de gaz, à l’extérieur de la feuille, cherche et capte le dioxyde 
+de carbone (carte icône CO2 accrochée sur des plantes environnantes), il 
+l’apporte au cuisinier. Il est équipé d’un « masque ». 
+ Le cuisinier, situé dans la feuille, récupère le Soleil, la sève brute et le CO2 
+pour les transformer en sève élaborée (ou farine) et en dioxygène (carte icône 
+O2). Le cuisinier lance en l’air les cartes « oxygène ». Il est habillé d’une 
+charlotte et d’un tablier. 
+ Le transporteur de sève, récupère la sève élaborée fabriquée par le cuisinier 
+pour la transporter dans toute la plante. Cette sève permettra la fabrication de 
+nouvelles parties de la plante : le transporteur agrandit le dessin de la plante 
+au sol à l’aide de farine (ceci symbolise les sucres fabriqués). 
+Quand les enfants ont bien compris leur rôle, se rendre à l’endroit où est dessinée la 
+plante au sol (en extérieur). Chaque enfant (ou groupe d’enfants) se positionne à sa 
+place et effectue son rôle en expliquant bien ce qu’il fait. Les autres sont accroupis et 
+attendent leur tour pour se lever et effectuer leur action. Faire répéter le scénario 
+plusieurs fois jusqu'à ce que les enfants comprennent bien le phénomène de la 
+photosynthèse. 
+À la fin du jeu, en salle, un petit bilan est effectué pour s’assurer de la bonne 
+compréhension du phénomène. L’animateur utilise le schéma de la photosynthèse et les 
+étiquettes prévues à cet effet. 
+Remarque : Il est important de bien expliquer que la plante n’effectue la 
+photosynthèse qu’en présence de lumière. La plante ne produit de l’oxygène que le 
+jour. Par contre, le jour comme la nuit la plante respire et donc consomme de 
+l’oxygène et rejette du CO2. Le jour, la plante produit bien plus d’oxygène qu’elle 
+n’en consomme en respirant. 
+Les enfants remplissent le livret. 
+SÈVE 
+ÉLABORÉE 
+Images supports de l’animation 
+« Lumière, source de vie animale et végétale » 
+SELS 
+MINÉRAUX 
+SÈVE BRUTE 
+CO2 
+SOLEIL 
+EAU 
+SOLEIL 
+SOLEIL 
+SOLEIL 
+SOLEIL 
+DIOXYGÈNE 
+DIOXYDE de CARBONE 
+DIOXYGÈNE 
+DIOXYDE de CARBONE 
+DIOXYGÈNE 
+DIOXYDE de CARBONE
+===== FIN DE LA FICHE =====

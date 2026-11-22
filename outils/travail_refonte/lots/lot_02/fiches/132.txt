@@ -1,0 +1,10 @@
+ID: 132
+NOM: Faire envoler les chandelles des pissenlits
+FICHIER: C:\Users\moina\Dropbox\Animation\Activités v2\Faire envoler les chandelles des pissenlits\_DESC_Faire envoler les chandelles des pissenlits.png (0 page(s), 0 caractères extraits)
+SCAN_A_LIRE_VISUELLEMENT: OUI
+DESCRIPTION_BASE (tronquée, à ne pas utiliser pour classer): Les enfants soufflent sur les aigrettes du pissenlit, qu'ils appellent 'chandelles', pour les faire s'envoler. Il s'agit d'un jeu simple où le but est de chasser toutes les aigrettes d'un seul souffle. Cette activité encourage l'interaction directe avec une plante commune et l'observation de ses car
+ANCIEN (comparaison seulement): lieu=Extérieur ; mois=5,6,7 ; cycles=C1,C2,C3
+AUTRES FICHIERS DU DOSSIER: 
+===== TEXTE INTÉGRAL DE LA FICHE =====
+
+===== FIN DE LA FICHE =====

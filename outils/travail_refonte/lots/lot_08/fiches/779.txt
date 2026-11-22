@@ -1,0 +1,52 @@
+ID: 779
+NOM: jeu de cartes - transformation d'énergies
+FICHIER: C:\Users\moina\Dropbox\Animation\Activités v2\jeu de cartes - transformation d'énergies\_DESC_jeu de cartes - transformation d'énergies.pdf (4 page(s), 1590 caractères extraits)
+SCAN_A_LIRE_VISUELLEMENT: non
+DESCRIPTION_BASE (tronquée, à ne pas utiliser pour classer): Ce jeu de cartes éducatif permet aux enfants d'apprendre les chaînes de transformation d'énergie. En associant différentes cartes (sources d'énergie, appareils transformateurs, types d'énergie, et appareils utilisateurs), les joueurs construisent des suites logiques de l'utilisation de l'énergie, de
+ANCIEN (comparaison seulement): lieu=Intérieur ; mois=1,2,3,4,5,6,7,8,9,10,11,12 ; cycles=C3
+AUTRES FICHIERS DU DOSSIER: 
+===== TEXTE INTÉGRAL DE LA FICHE =====
+Contenu du jeu
+24 cartes :
+• 
+6 cartes jaunes « sources d’énergie »
+• 
+6 cartes bleues « appareils transformateurs d’énergie »
+• 
+6 cartes vertes « types d’énergie »
+• 
+6 cartes rouges « appareils utilisateurs d’énergie »
+Nombre de joueurs
+De 2 à 6 joueurs
+But du jeu
+Déposer l’ensemble de ses cartes de façon à constituer une 
+suite logique d’utilisation d’une source d’énergie à travers une 
+ou plusieurs transformations jusqu’à sa consommation finale.
+Déroulement de la partie
+Les cartes sont mélangées et on distribue 4 cartes à chaque 
+joueur. Le reste des cartes est placé au centre du jeu.
+Chaque joueur, à son tour, pose s’il le peut une carte sur la 
+table. Il peut déposer une carte si celle-ci :
+• 
+représente une source d’énergie (carte jaune) ; on la dépose en 
+tête de série.
+• 
+représente un appareil transformateur ( carte bleue) ou utilisa­
+teur (carte rouge) d’une forme d’énergie déjà déposée et identi­
+fiée (carte verte).
+Exemple 
+La carte bleue « Moulin » pourra être placée sous la carte jaune 
+« Vent ».
+La carte rouge « Meule à grains » pourra être placée sous la 
+carte verte « Energie mécanique ».
+On aura donc la succession  : Jaune-bleue-vert-rouge…vert-
+rouge-…vert-rouge.
+Si un joueur n’est pas en mesure de déposer une de ses cartes, 
+il pioche dans le tas de cartes. SI la carte piochée ne peut être 
+déposée, le joueur l’insère dans son jeu.
+La partie se termine dès qu’un joueur a placé toutes ses cartes.
+Variante : A chaque tour de jeu, chaque joueur tire une carte à son 
+voisin de droite, avant de déposer ou de piocher.
+Mode d’emploi
+© Hypothèse asbl
+===== FIN DE LA FICHE =====

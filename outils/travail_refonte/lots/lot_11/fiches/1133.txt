@@ -1,0 +1,200 @@
+ID: 1133
+NOM: Mesurer la qualité du ciel nocturne pour sensibiliser à la pollution lumineuse
+FICHIER: C:\Users\moina\Dropbox\Animation\Activités v2\Mesurer la qualité du ciel nocturne pour sensibiliser à la pollution lumineuse\_DESC_Mesurer la qualité du ciel nocturne pour sensibiliser à la pollution lumineuse.pdf (2 page(s), 8189 caractères extraits)
+SCAN_A_LIRE_VISUELLEMENT: non
+DESCRIPTION_BASE (tronquée, à ne pas utiliser pour classer): Cette activité propose d'évaluer la qualité du ciel nocturne et l'acuité visuelle en comptant les étoiles visibles dans la constellation de la Petite Ourse ou l'amas des Pléiades. Elle permet de comprendre comment la turbulence atmosphérique, la transparence du ciel et la pollution lumineuse affecte
+ANCIEN (comparaison seulement): lieu=Extérieur ; mois=1,2,3,4,5,6,7,8,9,10,11,12 ; cycles=C3
+AUTRES FICHIERS DU DOSSIER: 
+===== TEXTE INTÉGRAL DE LA FICHE =====
+47
+IV 3 Mesurer 
+la qualité du ciel
+On estime en général que dans de bonnes condi-
+tions d’observation, un observateur moyen peut 
+voir les étoiles jusqu’à une magnitude de 6. En 
+réalité, certains observateurs arrivent parfois 
+à atteindre des magnitudes plus importantes : 
+au-delà de 7 avec une bonne acuité visuelle et 
+un ciel exceptionnel. Tout dépend également de 
+ce qu’on appelle “ de bonnes conditions d’obser-
+vation ”. Nous vous invitons à l’aide d’un moyen 
+simple (avec carte de la Petite Ourse) à tester 
+votre acuité visuelle ainsi que la qualité de votre 
+site d’observation.
+❚ Turbulence du ciel
+Les conditions météorologiques sont détermi-
+nantes pour observer le ciel dans de bonnes 
+conditions. On privilégie en général des climats 
+bien secs et sans vent. En effet, lorsque de l’hu-
+midité est en suspension dans l’atmosphère, cela 
+provoque parfois des halos, ou tout au moins un 
+scintillement important des étoiles. Si des étoiles 
+se trouvant très haut dans le ciel scintillent (on a 
+l’impression qu’elles clignotent), les conditions ne 
+sont alors pas bonnes. En revanche, si les étoiles 
+situées au ras de l’horizon ne scintillent pas, c’est 
+que les conditions sont exceptionnelles. En cas 
+de fort vent ou de grosse chaleur, les images vues 
+au travers d’un instrument semblent danser, on 
+parle alors de “turbulences”. 
+❚ Transparence du ciel
+L’étude de la transparence du ciel est moins aisée, 
+sans doute parce que l’appréciation de la trans-
+parence est plus subjective. Elle fait appel à des 
+notions aussi différentes que l’acuité visuelle, 
+l’humidité de l’air, la pollution lumineuse, la 
+région du ciel observée… Autant de notions qui 
+viennent jouer les troubles fêtes. Pour tenter d’y 
+voir clair, voici une méthode permettant une ana-
+lyse de la transparence du ciel. Comme toujours, 
+il n’existe pas de méthode idéale, aussi peut-être 
+est-il intéressant d’en essayer d’autres.
+❚ Comptage d’étoiles
+Il s’agit de compter les étoiles visibles dans une 
+région particulière du ciel, ici de la Petite Ourse. 
+En principe, plus on compte d’étoiles, plus le ciel 
+est sombre. Ce procédé peut s’avérer un peu long 
+Les Pléïades sont un amas ouvert 
+visible à l’oeil nu. En plus d’être 
+très jolies à regarder, elles 
+peuvent permettre de mesurer 
+son acuité visuelle. Plus on arrive 
+à en discerner, “meilleure” est 
+notre vue.
+Objectif : apprendre à déterminer les limites d’un site d’observation en utilisant la constellation de la Petite 
+Ourse.
+Durée : 30 minutes.
+Public : à partir de 8 ans.
+Matériel : oeil nu • une carte de la Petite Ourse • turbulence du ciel 
+et fastidieux, si la région choisie est vaste et le ciel 
+très sombre. Nous vous proposons, pour tester cette 
+méthode, de tenter de déterminer le nombre d’étoiles 
+de la Petite Ourse à l’aide de la carte ci-dessous.
+❚ Exploitation
+• Prolonger 5 fois la distance séparant Mérak et 
+Dubhé, les deux “gardes” de la Grande Ourse, et 
+même un ciel médiocre dévoilera Polaris, l’étoile 
+principale de la Petite Ourse.
+• S’isoler de toute pollution lumineuse directe et le 
+couple Kochab - Pherkad apparaîtra plus aisément. 
+Si l’on arrive à observer facilement les 7 étoiles 
+principales du Petit Chariot (autre nom de la Petite 
+Ourse), c’est que notre ciel est “bon” !
+• Compter le nombre d’étoiles dans l’amas des 
+Pléiades (le “guide” au Maghreb), est un exercice 
+permettant de tester son acuité visuelle. Sous un 
+ciel clair et de bonne qualité, on peut prétendre 
+observer 7 étoiles (les sept filles du titan Atlas). Si 
+l’on en observe 8 ou plus, notre acuité visuelle est 
+exceptionnelle et le site d’observation l’est également. 
+Par contre si l’on en dénombre moins de 5, il faut 
+peut-être penser à faire revérifier sa vue...
+Association Française d’Astronomie
+Livret pédagogique Songe d’une Nuit étoilée
+Modifier le lampadaire :
+• Courber la paille si ce n’était pas le cas et retracer 
+la zone d’éclairement “gris n°10”
+• Changer la longueur du pied et retracer d’une 
+autre couleur
+• Placer un petit rectangle de carton au-dessus 
+de l’ampoule et retracer.
+• Placer un rectangle de papier blanc à la place 
+du carton
+• Remplacer par un rectangle de papier aluminium
+• Donner une forme de cuvette renversée au 
+papier aluminium
+• Expérimenter comme vous le voulez
+Choisir :
+D’après les différents tracés, vous pourrez choisir 
+le type de lampadaire le plus efficace, c’est-à-dire 
+celui qui éclaire le plus loin.
+❚ Prolongement possible
+• Reproduire tous les types de lampadaires présents 
+sur la commune et comparer
+• Mettre plusieurs lampadaires du même type le 
+long d’une ligne (trottoir) ou sur 2 lignes (une 
+route) et déterminer la meilleure combinaison
+• Passer du simple stade de “maquette” à la réalité 
+en allant se promener en ville et en identifiant les 
+problématiques pour ainsi être en mesure de faire 
+des propositions d’amélioration.
+Nous le savons tous : les nuits d’antan étaient plus 
+sombres que celles d’aujourd’hui. La Voie lactée 
+était facilement visible où que l’on soit, les étoiles 
+de magnitude 4 à 5 observables à l’œil nu en pleine 
+ville… Mais maintenant les villes sont devenues 
+lumineuses, le moindre parking de supermarché 
+éclaire le ciel d’une “belle” couleur orangée.
+Sans vouloir revenir aux ruelles sombres des 
+villes du Moyen-âge, pouvons-nous penser à 
+un éclairage urbain efficace mais non polluant ? 
+Cette lumière émise vers les étoiles est compa-
+rée à une pollution, dite lumineuse, car elle est 
+complètement inutile à l’Homme et dégrade 
+l’environnement naturel.
+Nous vous proposons de réaliser une maquette 
+de luminaire urbain dont on peut modifier la 
+“répartition” de l’éclairage afin de comprendre 
+qu’il existe des solutions pour optimiser l’illu-
+mination de nos villes. Cette maquette pourrait 
+peut-être vous aider à sensibiliser les élus de 
+votre commune. 
+❚ Déroulement :
+Observation
+Avant de faire la maquette, il faut d’abord voir 
+ce qui existe dans votre rue, sur le parking… 
+Essayer de faire un schéma d’implantation des 
+lampadaires (nombre de lampadaires, distance 
+entre eux, disposition par rapport aux lieux 
+de passage…), de faire un croquis de la forme 
+de ces lampadaires (en boule, en dôme, vers le 
+sol…) et d’en estimer la hauteur. Le soir venu on 
+essaiera d’estimer l’éclairage au sol en prenant 
+un livre (sans image) et en essayant de le lire 
+en le tenant à bout de bras tout en s’éloignant 
+du pied du lampadaire. On mesurera alors 
+la distance parcourue.
+Maintenant que vous connaissez votre éclairage 
+urbain, vous pouvez essayer de le reproduire.
+Fabriquer
+Le lampadaire : 
+Les pailles serviront de pied de lampadaire et 
+vous pourrez les emboîter pour obtenir la lon-
+gueur souhaitée. Le sommet pourra être courbé 
+le cas échéant.
+Evidemment la lampe (soudée à 2 fils électriques 
+de 40 cm de longueur) sera glissée à l’intérieur 
+de la paille et servira de luminaire. Les piles 
+alimenteront le tout ; on branchera de 1 à 3 piles 
+de 1,5 V pour avoir un éclairage suffisant mais 
+pas trop lumineux.
+Le sol : 
+On collera du papier blanc sur la planche de 
+contreplaqué et cette dernière sera percée de 
+trous de même diamètre que les pailles.
+Il ne reste plus qu’à insérer la paille dans son 
+logement et à brancher les piles.
+Expérimenter
+Mesure de l’éclairement au sol :
+On utilise la charte de gris, que l’on pose sur la 
+planche, pour tracer les contours de la surface 
+éclairée. On choisit le gris n°10. Si votre maquette 
+reproduit fidèlement ce que vous avez observé à 
+l’extérieur, alors la zone tracée doit être semblable 
+à celle mesurée en réel.
+IV 4 Réaliser une maquette 
+de luminaire urbain
+Edgar RENAULT (Observatoire de Lyon)
+Objectif : observer son environnement, estimer et 
+mesurer des distances et/ou des luminosités, vouloir 
+améliorer son environnement.
+Public : à partir de 8 ans. 
+Durée : quelques heures pour la construction et 
+30 minutes pour l’exploitation complète de la 
+maquette.
+Matériel : petites ampoules type Maglite, charte de gris 
+AFA (p51), fils électriques, fer à souder, piles 1,5 V et 
+support, petit dominos électriques, papier aluminium, 
+paille pliable, papier, cartons, planche de contreplaqué 
+de 15 à 20 mm d’épaisseur, colle, crayons…
+===== FIN DE LA FICHE =====

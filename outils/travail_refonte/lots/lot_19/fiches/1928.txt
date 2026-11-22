@@ -1,0 +1,27 @@
+ID: 1928
+NOM: Créer une grainothèque sauvage
+FICHIER: C:\Users\moina\Dropbox\Animation\Activités v2\Créer une grainothèque sauvage\_DESC_Créer une grainothèque sauvage.txt (1 page(s), 1915 caractères extraits)
+SCAN_A_LIRE_VISUELLEMENT: non
+DESCRIPTION_BASE (tronquée, à ne pas utiliser pour classer): Activité de récolte, identification et conservation de graines de plantes sauvages locales. Les participants apprennent à récolter les graines à maturité, les sécher et les conserver pour les ressemer au printemps ou nourrir les oiseaux en hiver. Cette démarche sensibilise à la biodiversité locale e
+ANCIEN (comparaison seulement): lieu=Extérieur/Intérieur ; mois=8,9 ; cycles=C2,C3
+AUTRES FICHIERS DU DOSSIER: Créer une grainothèque sauvage.pdf; Livret-pedagogique_Seme-sauvage.pdf; SEME-SAUVAGE_guide_recolte_2018.compressed.pdf
+===== TEXTE INTÉGRAL DE LA FICHE =====
+Créer une grainothèque sauvage
+Objectifs
+• Comprendre le cycle de vie d'une plante, de la graine à la graine.
+• Apprendre à récolter, identifier, sécher et conserver des graines de plantes sauvages locales.
+• Sensibiliser à l'intérêt des plantes sauvages locales pour la biodiversité et à la végétalisation par ces espèces.
+Description
+Contrairement au simple ramassage, il s'agit ici d'identifier la plante émettrice et de conserver les graines pour les semer au printemps suivant, ou de faire des réserves pour nourrir les oiseaux en hiver.
+Récolte
+• À la fin de l'été, quand les graines sont matures (brunes et sèches), de préférence par une journée chaude et ensoleillée.
+• Ne prélever qu'une partie des graines de chaque espèce, réparties sur plusieurs individus, pour ne pas piller le site et garder la diversité génétique.
+• Couper les parties sèches des fleurs au-dessus d'un récipient ; pour les arbres, ramasser au sol.
+Préparation et conservation
+• À plat sur du papier journal, décortiquer les capsules et les gousses pour extraire les graines.
+• Étaler les graines en fine couche sur du papier absorbant, quelques semaines dans un local aéré à l'abri de l'humidité.
+• Conserver dans des enveloppes étiquetées au nom de la plante.
+Matériel : plantes porteuses de graines, récipients, ciseaux, papier journal, papier absorbant, enveloppes, crayon.
+Graines appréciées des oiseaux : tournesol, plantain, souci, bleuet, cardère, monnaie du pape.
+Pourquoi des plantes sauvages locales ? Elles offrent à la faune locale nectar, pollen, feuilles, fruits et bois, alors que les espèces ornementales exotiques sont souvent délaissées. Elles sont aussi plus faciles pour le jardinier. Un livret pédagogique « Sème sauvage » (cycle 3) propose six fiches : la graine et le fruit, le cycle de la plante, la dissémination, plantes sauvages et cultivées, réintroduire la biodiversité, mettre en place une grainothèque.
+===== FIN DE LA FICHE =====

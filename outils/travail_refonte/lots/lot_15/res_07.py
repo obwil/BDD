@@ -1,0 +1,123 @@
+R=[]
+def r(id,th,thj,ty,ty2,tyj,fa,faj,mi,mij,mois,moisj,lieu,lieuj,cyc,cycj,ver):
+    R.append(dict(id=id,th=th,thj=thj,ty=ty,ty2=ty2,tyj=tyj,fa=fa,faj=faj,mi=mi,mij=mij,mois=mois,moisj=moisj,lieu=lieu,lieuj=lieuj,cyc=cyc,cycj=cycj,ver=ver))
+
+r(1578,"T012",
+  "Les élèves mesurent l'eau qu'ils consomment à l'école puis conçoivent un plan pour la conserver : le sujet est l'eau comme ressource naturelle à économiser.",
+  "TY02","TY11",
+  "Ils prédisent, chronomètrent le débit des robinets et calculent leur consommation (mesure), puis discutent et présentent des plans d'action par groupes.",
+  "FA3",
+  "Le but est de changer les gestes de consommation à l'école et à la maison (plan d'action, économies estimées), pas d'apprendre un fait.",
+  "","Lieu Intérieur : aucun milieu à renseigner.",
+  "","La fiche ne demande aucun besoin saisonnier (fontaine, lavabos, toilettes de l'école) : disponible toute l'année.",
+  "","Mesures sur les installations de l'école et discussions en classe : Intérieur est cohérent.",
+  "","Grades 4-8 (9-14 ans) : le cycle 3 indiqué reste cohérent.",
+  "")
+
+r(1579,"T009",
+  "Les groupes enquêtent sur les sources d'énergie renouvelables et non renouvelables, leurs avantages et inconvénients : sujet central, les énergies.",
+  "TY10","TY11",
+  "Chaque groupe fait une recherche documentaire sur une source d'énergie et rédige un rapport (inventaire d'informations), suivie de présentations, de discussions pour/contre et d'affiches.",
+  "FA2",
+  "Les élèves apprennent à identifier les sources d'énergie et leurs impacts : une question de contrôle est possible (renouvelable ou non, avantages, inconvénients).",
+  "","Lieu Intérieur : aucun milieu à renseigner.",
+  "","Recherche documentaire et débat, sans élément naturel saisonnier : toute l'année.",
+  "","Recherche et discussions en classe : Intérieur est cohérent.",
+  "","Parties B et C pour les grades 4-8 (partie A K-3 seulement en introduction) : le cycle 3 reste cohérent.",
+  "")
+
+r(1580,"T012,T088",
+  "Les élèves classent leurs besoins selon les ressources naturelles dont ils viennent, puis comparent le mode de vie traditionnel amérindien, celui des pionniers et le leur (coutumes, récit lakota).",
+  "TY11","TY10",
+  "L'essentiel est la discussion et la comparaison (besoins survie/confort/luxe, jeu de rôle des familles de pionniers, débat sur les attitudes) ; une recherche sur un peuple local en est le complément.",
+  "FA2",
+  "L'objectif est de comprendre que les objets et modes de vie viennent des ressources naturelles et d'en comparer l'usage selon les cultures et les époques.",
+  "","Lieu Intérieur : aucun milieu à renseigner.",
+  "","Discussions, recherche et jeu de rôle sans matériau saisonnier : toute l'année.",
+  "","Travail en classe sur feuilles et tableau : Intérieur est cohérent.",
+  "","Grades 5-8 (10-14 ans) : le cycle 3 indiqué reste cohérent.",
+  "")
+
+r(1581,"T085",
+  "Les élèves étudient les tipis des Indiens des Plaines pour comprendre comment l'habitat reflète le mode de vie et les valeurs d'une culture : aucune feuille plus précise que Cultures.",
+  "TY11","",
+  "Ils analysent images et faits d'une fiche, font des déductions en justifiant par des preuves, puis mettent en commun et discutent ; l'activité repose sur l'analyse de documents.",
+  "FA2",
+  "Le but est de comprendre qu'un habitat traduit un mode de vie (matériaux naturels, climat, valeurs) et de pouvoir le justifier par des indices.",
+  "","Lieu Intérieur : aucun milieu à renseigner.",
+  "","Étude de documents sans élément naturel saisonnier : toute l'année.",
+  "","Fiches de travail en classe : Intérieur est cohérent.",
+  "","Grades 4-8 (9-14 ans) : le cycle 3 indiqué reste cohérent.",
+  "")
+
+r(1582,"T007",
+  "Les élèves examinent des emballages de produits de consommation (matériaux, fonction, recyclable, biodégradable) pour juger de leur impact : sujet, la consommation.",
+  "TY11","TY01",
+  "Les équipes analysent et comparent des emballages, discutent leurs avantages et défauts et présentent leur analyse ; l'examen direct des objets est un complément.",
+  "FA2",
+  "L'objectif annoncé est d'identifier les fonctions des emballages et ceux qui sont recyclables ou biodégradables, ce qui se vérifie par des questions.",
+  "","Lieu Intérieur : aucun milieu à renseigner.",
+  "","Analyse d'emballages apportés de chez soi, sans besoin saisonnier : toute l'année.",
+  "","Analyse d'objets en classe (la sortie au supermarché est une variante) : Intérieur est cohérent.",
+  "","Grades 5-8 (10-14 ans) : le cycle 3 indiqué reste cohérent.",
+  "")
+
+r(1583,"T009",
+  "Les élèves auditent l'électricité utilisée dans leur logement (relevé de compteur, éclairage, chauffage, eau chaude) et cherchent à la réduire : sujet, les énergies et leur économie.",
+  "TY02","",
+  "Ils relèvent le compteur au début et à la fin de la semaine, mesurent températures et courants d'air et calculent la consommation en kWh.",
+  "FA3",
+  "Le but est un plan d'action avec la famille pour réduire la consommation d'énergie et la pollution qui en découle : un changement de comportement.",
+  "","Lieu Intérieur : aucun milieu à renseigner.",
+  "","L'audit se fait sur une semaine quelconque ; la fiche ne fixe aucune saison.",
+  "","L'audit se fait dans le logement : Intérieur est cohérent.",
+  "","Grades 4-8 (9-14 ans) : le cycle 3 indiqué reste cohérent.",
+  "")
+
+r(1584,"T051,T077",
+  "Les élèves lisent les cernes de rondelles de tronc pour estimer l'âge de l'arbre et déduire sécheresse, feu ou maladie, et étiquettent aussi les parties du tronc : croissance et anatomie du végétal.",
+  "TY01","TY10",
+  "Ils examinent et comptent les cernes sur des rondelles et déduisent ce qui s'est passé ; la recherche d'événements historiques pour la frise (partie B) en est le complément.",
+  "FA2",
+  "L'enjeu est de comprendre ce que révèlent les cernes (âge, climat, perturbations) : on peut poser des questions de contrôle (« que signifie un cerne étroit ? »).",
+  "MI00","La fiche utilise des rondelles de bois ou des photocopies et ne cite aucun milieu précis (l'arbre de rue n'est qu'un exemple de l'histoire).",
+  "","Les rondelles de bois séchées se travaillent toute l'année ; aucune saison n'est requise.",
+  "","Rondelles ou photocopies utilisables en classe, un arbre du lieu pouvant servir de prolongement : Intérieur/Extérieur reste adapté.",
+  "","Activité pour grades 3-8 (variante 1-3) : le cycle 3 est cohérent.",
+  "")
+
+r(1585,"T005",
+  "Les élèves comparent les systèmes de transport de leur communauté (énergie, pollution, efficacité) et imaginent un système plus durable : aucune feuille ne convient exactement, on remonte à la réduction des impacts humains.",
+  "TY11","TY05",
+  "La partie A est l'analyse de cartes et la discussion des avantages et inconvénients ; la partie B consiste à concevoir (dessin ou maquette) un transport du futur.",
+  "FA2",
+  "L'objectif est de comprendre les besoins et bénéfices des transports et leurs effets sur l'environnement, pas de produire un objet à emporter.",
+  "MI09","Le travail porte sur les routes, rails, bus et pistes cyclables de la communauté, un milieu construit.",
+  "","Étude de cartes et conception, sans matériau saisonnier : toute l'année.",
+  "","Travail sur cartes en classe, avec repérage possible dans la communauté : Intérieur/Extérieur est acceptable.",
+  "","Activité pour grades 4-8 et variante K-3 : les cycles C2 et C3 sont cohérents.",
+  "Thématique de repli (aucune feuille sur les transports : T005 est large, T008 Pollution ou T009 Energies seraient possibles).")
+
+r(1587,"T067,T062",
+  "Les participants attirent des abeilles mellifères et suivent leur trajet direct vers la ruche : le sujet est une espèce d'arthropode et son déplacement (vol en ligne droite, orientation au soleil).",
+  "TY01","",
+  "Il s'agit de repérer et de suivre les abeilles à vue jusqu'à la ruche (appâts, repères successifs), sans rien rapporter : observation directe.",
+  "FA2",
+  "On comprend comment l'abeille s'oriente, retourne à la ruche en ligne droite et revient à heure fixe, ce qui se contrôle par des questions.",
+  "MI00","Le milieu n'est pas imposé : il faut une zone dégagée pour l'appât ; la ruche est dans un arbre creux sans habitat cité.",
+  "3-10","Besoin : abeilles butineuses actives ; la fiche dit que l'on peut appâter pendant toute la belle saison (début de printemps conseillé mais non obligatoire) ; retenu : mars à octobre, repère Abeilles/pollinisateurs.",
+  "","Le suivi se fait dehors sur le terrain : Extérieur est correct.",
+  "","Le texte ne précise pas de public ; le cycle 3 de la base n'est pas contredit.",
+  "")
+
+r(1588,"T093",
+  "Les enfants observent une rivière ou un ruisseau avec leurs sens (courant, bruits, eau, berges) : le sujet est l'eau courante, pas un être vivant en particulier.",
+  "TY01","",
+  "Ils regardent, écoutent, touchent et consignent leurs observations puis comparent avec leur description imaginée : observation directe d'un cours d'eau.",
+  "FA2",
+  "Ils apprennent à noter précisément ce qu'ils observent et à confronter leurs idées au réel (comme un scientifique), puis à comprendre les parties d'une rivière avec la maquette.",
+  "MI05","L'activité se fait au bord d'une rivière ou d'un ruisseau (une vidéo n'est qu'un recours).",
+  "","Une rivière s'observe toute l'année ; la fiche ne fixe pas de saison.",
+  "","La fiche demande d'aller au bord de la rivière : Extérieur est correct.",
+  "","Public d'enfants non précisé dans l'extrait ; les cycles C2-C3 de la base ne sont pas contredits.",
+  "Fiche partielle : le texte commence par la fin de la fabrication du carnet et s'arrête à l'en-tête d'une autre activité (Crumpled paper watershed) ; l'observation de la rivière est complète.")

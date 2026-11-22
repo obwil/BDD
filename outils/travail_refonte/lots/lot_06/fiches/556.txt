@@ -1,0 +1,10 @@
+ID: 556
+NOM: Classification d'objets en forêt
+FICHIER: C:\Users\moina\Dropbox\Animation\Activités v2\Classification d'objets en forêt\_DESC_Classification d'objets en forêt.pdf (2 page(s), 0 caractères extraits)
+SCAN_A_LIRE_VISUELLEMENT: OUI
+DESCRIPTION_BASE (tronquée, à ne pas utiliser pour classer): Cette activité invite les enfants à récolter divers objets naturels en forêt, puis à les classifier en groupes selon des critères qu'ils définissent eux-mêmes. Chaque groupe présente ensuite son classement aux autres qui tentent de deviner la logique. L'activité propose ensuite un nouveau tri basé s
+ANCIEN (comparaison seulement): lieu=Extérieur ; mois=1,2,3,4,5,6,7,8,9,10,11,12 ; cycles=C1,C2,C3
+AUTRES FICHIERS DU DOSSIER: 
+===== TEXTE INTÉGRAL DE LA FICHE =====
+
+===== FIN DE LA FICHE =====

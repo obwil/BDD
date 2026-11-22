@@ -1,0 +1,10 @@
+ID: 403
+NOM: Sentir les vibrations comme un reptile
+FICHIER: C:\Users\moina\Dropbox\Animation\Activités v2\Sentir les vibrations comme un reptile\_DESC_Sentir les vibrations comme un reptile.png (0 page(s), 0 caractères extraits)
+SCAN_A_LIRE_VISUELLEMENT: OUI
+DESCRIPTION_BASE (tronquée, à ne pas utiliser pour classer): Cette activité propose d'expérimenter la perception des vibrations sonores à travers le corps, à l'aide d'un diapason. Les participants peuvent ainsi ressentir comment les reptiles, tels que la couleuvre, détectent les sons et les vibrations du sol sans posséder d'oreille externe ni de tympan.
+ANCIEN (comparaison seulement): lieu=Extérieur ; mois=1,2,3,4,5,6,7,8,9,10,11,12 ; cycles=C1,C2,C3
+AUTRES FICHIERS DU DOSSIER: 
+===== TEXTE INTÉGRAL DE LA FICHE =====
+
+===== FIN DE LA FICHE =====

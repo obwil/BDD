@@ -1,0 +1,199 @@
+ID: 1109
+NOM: Construire une constellation en trois dimensions pour visualiser la profondeur du ciel
+FICHIER: C:\Users\moina\Dropbox\Animation\Activités v2\Construire une constellation en trois dimensions pour visualiser la profondeur du ciel\_DESC_Construire une constellation en trois dimensions pour visualiser la profondeur du ciel.pdf (2 page(s), 9355 caractères extraits)
+SCAN_A_LIRE_VISUELLEMENT: non
+DESCRIPTION_BASE (tronquée, à ne pas utiliser pour classer): Cette activité propose de construire une maquette tridimensionnelle de la constellation de Cassiopée à l'aide de polystyrène, de pics à brochettes et de boules en papier. L'objectif est de visualiser que les étoiles formant une constellation ne sont pas à la même distance de la Terre et que leur ali
+ANCIEN (comparaison seulement): lieu=Intérieur ; mois=1,2,3,4,5,6,7,8,9,10,11,12 ; cycles=C3
+AUTRES FICHIERS DU DOSSIER: 
+===== TEXTE INTÉGRAL DE LA FICHE =====
+Livret pédagogique Songe d’une Nuit étoilée
+Les étoiles que l’on voit dans le ciel forment des dessins imaginaires. Ces étoiles 
+sont-elles vraiment reliées ensemble ? Sont-elles aussi proches les unes des autres ?
+❚ Matériel
+• une planche de polystyrène 
+de 50 cm x 50 cm x 2 cm ;
+• 5 pics à brochettes de 35 cm de long ;
+• 5 boules de papier de 4 cm de diamètre ;
+• une carte du ciel.
+❚ Déroulement
+1 - Reproduire sur la planche de polystyrène le 
+schéma simplifié de la constellation de Cassiopée. 
+On peut s’aider d’une carte du ciel afin de repro-
+duire la forme exacte.
+2 - Tailler les pics à brochettes en fonction des 
+distances respectives des cinq étoiles principales 
+de la constellation :
+a. Segin = 4 cm (correspond à l’étoile de Cassiopée 
+la plus éloignée de la Terre). Les 4 cm permet-
+tent l’insertion de la boule et l’introduction 
+dans la planche.
+b. Ksora = 25 cm ; c. Cih = 22 cm ; d. Schedar = 
+18 cm ; e. Caph = 25 cm
+3 - Enfoncer les boules de papier à l’extrémité 
+des pics.
+4 - Introduire les autres extrémités des pics en 
+fonction de leur emplacement respectif. 
+Observer la constellation face à la planche (vue de 
+la Terre), puis de côté (vue d’un espace lointain)…
+La célèbre forme du W n’est plus reconnaissable !
+Une constellation en 3D
+I 12
+❚ Explications
+Dans l’espace, les étoiles qui forment le W dans 
+la constellation de Cassiopée ne sont pas proches 
+les unes des autres : l’étoile Ségin est à 520 années-
+lumière de la Terre alors que Ksora et Caph sont 
+11 fois plus proches, à 45 années-lumière de nous, 
+soit 450 000 milliards de kilomètres. Il en est de 
+même pour toutes les autres constellations du ciel 
+qui ne sont en fait que la projection des étoiles sur 
+une sphère imaginaire : la voûte céleste.
+Les figures géométriques que forment les constel-
+lations sont donc des illusions d’optique qui nous 
+cachent la réalité d’un univers en trois dimensions. 
+© Corinne Chérel
+“Ciel, miroir des cultures” (2007)
+Qu’est ce qu’une 
+année lumière ?
+L’année lumière est l’unité 
+qui sert à mesurer les distance 
+entre les planètes. 
+C’est comme le kilogramme 
+pour mesurer une masse ou 
+la seconde pour mesurer 
+le temps. 
+Elle correspond à la distance 
+que parcourt la lumière 
+en une année à la vitesse 
+de 300 000 km/s, soit environ 
+10 millions de millions de km 
+(ou 10 000 milliards de km). 
+On préfère utiliser cette unité 
+car les distances sont toujours 
+très grandes lorsque l’on parle 
+de planètes ou d’étoiles.
+Pour retrouver sa valeur :
+• 1 année = 365 jours = 8760 h 
+= 31 536 000 s 
+• Vitesse lumière 
+= 300 000 km/s (1 milliard km/h)
+Donc :
+1 AL = 300 000 x 31 536 000 
+= 9 460 800 000 000 km
+Soit :
+1 AL = env. 10 000 milliards km
+Association Française d’Astronomie
+Pour en savoir plus 
+et aller plus loin
+Ouvrages
+• Explorer le ciel est un jeu d’enfant et  L’as-
+tronomie est un jeu d’enfant
+Mireille Hartmann (Le Pommier)
+• Le ciel à portée de main
+Pierre CAUSERET, Jean-Luc FOUQUET, 
+(Belin, 2005)
+Web 
+• Les @teliers “Ciel et espace” 
+ateliers.afanet.fr
+Qu’est ce qu’une constellation ?
+Une constellation est un ensemble d’étoiles 
+suffisamment proches les unes des 
+autres vues depuis la Terre, pour qu’une 
+civilisation donnée ait décidé de les relier 
+par des lignes imaginaires, traçant ainsi 
+une figure sur la voûte céleste. C’est une 
+“figure” que semblent tracer certaines 
+étoiles dans le ciel, un assemblage 
+“évident” de points que beaucoup de 
+civilisations d’ailleurs ont identifié de 
+manière identique... sans s’être concerté... 
+(à l’image de la Grande Ourse ou de la 
+ceinture d’Orion).
+29
+I 13 Calendrier astronomique
+Le ciel est parfois le siège de surprenantes manifestations : aurores polaires, 
+étoiles filantes ou comète improbable. Mais certains ballets cosmiques sont 
+d’une régularité à faire pâlir un horloger Suisse. Vous trouverez dans ce 
+calendrier, les événements célestes à ne pas manquer pour agrémenter vos 
+soirées d’observation.
+• Du 1 au 5 janvier
+20 (ou 21) mars
+• Du 15 au 28 avril
+21 juin
+• Du 17 juillet au 24 août
+22 (ou 23) septembre
+• Du 2 octobre au 7 novembre 
+• Du 14 au 17 novembre
+21 décembre
+Tous 
+les 
+mois
+Chaque 
+année
+Pluie d’étoiles filantes :
+“Les Quadrantides” 
+(Pic d’activité : 
+03 janvier)
+Equinoxe 
+de printemps
+Pluie d’étoiles filantes  : “Les Lyrides” (Pic d’activité : 22 avril)
+Solstice
+d’été
+Pluie d’étoiles filantes : “les Perséides” (Pic d’activité : 12 août)
+Equinoxe 
+d’automne
+Pluie d’étoiles filantes : “les Orionides” (Pic d’activité : 21 octobre)
+Pluie d’étoiles filantes : “les Léonides” (Pic d’activité : 17 novembre)
+Solstice 
+d’hiver
+Les phases de 
+la Lune
+Les éclipses de 
+Lune 
+et de Soleil
+Chaque mois la trajectoire de la Terre croise celles de comètes, riches en poussières. Ces “nuages” sont plus ou moins 
+denses et étendus et provoquent à rendez-vous fixes ces fameuses pluies. Les poussières sont appelées météroïdes, une 
+fois attirées par la Terre et vaporisées dans notre atmosphère elles deviennent des météores qui pour les plus grosses 
+atteignent le sol (les météorites). Allongez-vous confortablement pour admirer le maximum d’activité de l’essaim 
+d’étoiles filantes.
+Dans les pays tempérés comme la France, les saisons correspondent à quatre périodes climatiques de l’année d’environ 
+3 mois : printemps, été, automne et hiver. Du fait de l’inclinaison importante de la Terre sur son axe de rotation, les saisons 
+sont très marquées : il fait bien plus chaud en été lorsque le Soleil est plus haut dans le ciel et inversement pour l’hiver… 
+tout le monde l’aura remarqué ! La course de la Terre autour du Soleil décrit une ellipse proche d’un cercle. Sur cette orbite 
+notre planète se trouve pendant l’année en 4 points connus : les deux solstices et les deux équinoxes. La période de mars 
+à mai est idéale pour observer les 7 étoiles principales de la grande Ourse car située au-dessus de nos têtes en première 
+partie de début de nuit. On pourra également repérer une des principales constellations du printemps, le Lion, située 
+au-dessous de la Casserole.
+C’est le jour le plus long. Mais aussi pour les astronomes la période de l’année où pendant 5 jours il ne fait pas réellement 
+nuit, le crépuscule rejoignant l’aube en milieu de nuit. Ce phénomène s’accentue lorsque l’on monte en latitude : les 
+célèbres nuits blanches des pays scandinaves. Même si les nuits sont courtes, l’été est souvent la promesse de nuits claires, 
+profitez-en pour observer les 3 belles d’été (Véga, Déneb et Altaïr), de juin à août, ainsi que la Voie Lactée au plus haut 
+dans le ciel en cette période. 
+Petit test d’acuité visuelle : comptez à l’œil nu le nombre d’étoiles dans l’amas des Pléiades (constellation du Taureau) : 
+vous devriez obtenir de 5 à 7 étoiles dans des conditions moyennes d’observation (cf. “Mesurer la quaité du ciel”, p47). 
+Avec une simple paire de jumelles, l’amas du Taureau dévoilera quelques dizaines d’étoiles. La période de septembre à 
+novembre est également idéale pour observer l’un des objets les plus éloignés visible à l’oeil nu : la galaxie d’Andromède, 
+située à 2,4 AL de la Terre (cf. “Marathon circumpolaire aux jumelles”, p22).
+La durée de la nuit est le double de celle du jour. Profitez-en pour organiser dans votre école ou votre centre de loisirs 
+une observation de la Lune ou du ciel en début ou en fin de journée. De nombreuses constellations aux étoiles très 
+billantes peuplent les nuits d’hiver : ne ratez pas la constellation d’Orion avec les trois étoiles de la ceinture du chasseur 
+et la grande nébuleuse du même nom, observable aux jumelles ou avec un petit instrument, de décembre à février.
+La Lune, astre du jour et de la nuit, nous montre à chaque lever quotidien un nouveau visage. Prenez un simple calendrier 
+et remarquez les quatre principales phases lunaires pour un mois donné. Cette première lecture vous permet de manière 
+rapide et efficace de prévoir vos prochaines observations de la Lune ainsi que les périodes favorables à l’observation du 
+ciel :
+• Premier quartier : la Lune est présente dans le ciel en première partie de nuit, vous pouvez donc imaginer une soirée 
+pour son observation en fin d’après-midi, au crépuscule ou avant minuit. 
+• Pleine Lune : l’astre est visible toute la nuit. Vous pouvez voir à l’œil nu les couleurs et reconnaître les visages de vos 
+compagnons de veillée, mais seules les étoiles très brillantes subsistent dans le ciel. La Lune est éclairée de face, les reliefs 
+sont donc absents et vous ne pourrez observer que les “mers” à sa surface. 
+• Dernier quartier : la Lune est présente dans le ciel en dernière partie de nuit, vous pouvez donc imaginer une obser-
+vation en fin de nuit, à l’aube ou en matinée après le lever du Soleil.
+• Nouvelle Lune : présente dans le ciel diurne mais invisible par l’éclat de notre Soleil. C’est une période propice aux 
+observations des constellations et des objets diffus. 
+Il y a deux éclipses de Lune par an en moyenne sur la moitié de notre planète et deux éclipses de Soleil par an sur une 
+petite bande du globe terrestre d’une centaine de kilomètres de large (vous pourrez trouver des éphémérides sur Internet 
+à l’adresse : www.cieletespace.fr). Les éclipses de Soleil, partielles, annulaires ou totales sont plus rares en un même lieu… 
+La prochaine éclipse totale de Soleil en France est prévue pour l’année 2081. 
+Association Française d’Astronomie
+===== FIN DE LA FICHE =====

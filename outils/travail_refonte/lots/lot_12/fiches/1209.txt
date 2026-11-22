@@ -1,0 +1,10 @@
+ID: 1209
+NOM: Faire rouler un cerceau
+FICHIER: C:\Users\moina\Dropbox\Animation\Activités v2\Faire rouler un cerceau\_DESC_histoire.pdf (2 page(s), 0 caractères extraits)
+SCAN_A_LIRE_VISUELLEMENT: OUI
+DESCRIPTION_BASE (tronquée, à ne pas utiliser pour classer): Cette activité propose de découvrir le jeu traditionnel du cerceau, un divertissement populaire qui a marqué l'enfance dans les années 30-40. Les participants apprennent à faire rouler et à diriger un cerceau ou une roue à l'aide d'un bâton, en développant leur coordination et en pratiquant une acti
+ANCIEN (comparaison seulement): lieu=Extérieur ; mois=3,4,5,6,7,8,9,10 ; cycles=C1,C2,C3
+AUTRES FICHIERS DU DOSSIER: jeu buissonnier5.mp4
+===== TEXTE INTÉGRAL DE LA FICHE =====
+
+===== FIN DE LA FICHE =====

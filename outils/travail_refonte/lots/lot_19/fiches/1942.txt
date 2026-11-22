@@ -1,0 +1,25 @@
+ID: 1942
+NOM: Gestion invasives
+FICHIER: C:\Users\moina\Dropbox\Animation\Activités v2\Gestion invasives\_DESC_Gestion invasives.txt (1 page(s), 1629 caractères extraits)
+SCAN_A_LIRE_VISUELLEMENT: non
+DESCRIPTION_BASE (tronquée, à ne pas utiliser pour classer): Activité pédagogique sur la gestion des espèces exotiques envahissantes. Les participants apprennent à identifier les espèces invasives locales (ailante, phytolaque, ambroisie, robinier, solidage, renouée du Japon) et participent à des actions concrètes de gestion comme l'arrachage et le suivi des z
+ANCIEN (comparaison seulement): lieu=Extérieur ; mois=3,4,5,6,9,10 ; cycles=C3
+AUTRES FICHIERS DU DOSSIER: 2016-populations-exotiques-rapport-vol3.pdf; Ailante; Ambroisie; CEN isère.txt; Communaute-de-communes-Les-Balcons-du-Dauphine.pdf; GENTIANA2023-EEE-liste-statuts_avec_annexes.pdf; Livret-EEE-web_light.pdf; Plantes envahissantes Isère 2021.pdf; Raisin d'amérique; Robinier; Solidage; Zones d'invasives - octobre 2026.jpg; Zones d'invasives - septembre 2024.jpg; Zones d'invasives.psd; _Images
+===== TEXTE INTÉGRAL DE LA FICHE =====
+Gestion invasives
+Objectifs
+• Comprendre ce qu'est une espèce exotique envahissante et pourquoi elle pose problème.
+• Reconnaître quelques espèces invasives locales (ailante, raisin d'Amérique / phytolaque, ambroisie, robinier, solidage, renouée du Japon...).
+• Participer à une action de gestion (arrachage) et à un suivi de zones.
+Description
+Des espèces introduites volontairement ou non peuvent supplanter la végétation naturelle et nuire aux écosystèmes, à la santé ou aux activités humaines. Le dossier regroupe des fiches par espèce : description, recommandations de lutte, suivi des zones d'invasives et fiches d'activité.
+Ailante (Ailanthus altissima)
+• Il supplante la végétation naturelle ; son écorce, ses feuilles et son pollen peuvent provoquer des irritations et des allergies : éviter le contact direct avec la peau.
+• Intervenir le plus tôt possible, avant la floraison, pour éviter la dispersion des graines par le vent.
+• La coupe favorise le drageonnement : les rejets de souche sont nombreux et doivent être arrachés ou fauchés plusieurs fois par an pendant plusieurs années (au moins 5 ans) ; contrôler ensuite régulièrement.
+• Arrachage manuel des semis et plantules (moins de 60 cm) sur sol humide et meuble, en extrayant toutes les racines.
+Raisin d'Amérique (phytolaque d'Amérique)
+Fiche d'activité d'arrachage, calendrier et protocole de gestion.
+Autres ressources : guide d'action contre l'ambroisie, miniguide du robinier, liste des plantes envahissantes de l'Isère, liste des oiseaux invasifs en Isère.
+Matériel de gestion : gants, protections adaptées, sacs pour l'élimination des déchets végétaux.
+===== FIN DE LA FICHE =====

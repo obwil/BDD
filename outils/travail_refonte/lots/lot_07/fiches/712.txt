@@ -1,0 +1,10 @@
+ID: 712
+NOM: Jeu buissonnier - jeu de semis
+FICHIER: C:\Users\moina\Dropbox\Animation\Activités v2\Jeu buissonnier - jeu de semis\_DESC_Jeu buissonnier - awalé.png (0 page(s), 0 caractères extraits)
+SCAN_A_LIRE_VISUELLEMENT: OUI
+DESCRIPTION_BASE (tronquée, à ne pas utiliser pour classer): Cette activité propose de jouer à l'Awalé, un jeu de stratégie traditionnel africain, en plein air lors d'une sortie en forêt. Les participants creusent 2 lignes de 6 trous dans le sol et utilisent des fruits naturels comme des glands ou des noisettes comme pions pour simuler le semis et la récolte.
+ANCIEN (comparaison seulement): lieu=Intérieur/Extérieur ; mois=1,2,3,4,5,6,7,8,9,10,11,12 ; cycles=C2,C3
+AUTRES FICHIERS DU DOSSIER: desktop.ini
+===== TEXTE INTÉGRAL DE LA FICHE =====
+
+===== FIN DE LA FICHE =====

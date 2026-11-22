@@ -1,0 +1,43 @@
+ID: 1204
+NOM: Faire de la peinture avec du savon
+FICHIER: C:\Users\moina\Dropbox\Animation\Activités v2\Faire de la peinture avec du savon\_DESC_Faire de la peinture avec du savon.txt (1 page(s), 4192 caractères extraits)
+SCAN_A_LIRE_VISUELLEMENT: non
+DESCRIPTION_BASE (tronquée, à ne pas utiliser pour classer): Les participants préparent un mélange de peinture, savon et eau, soufflent dans le mélange avec une paille pour créer une mousse colorée, puis pressent une feuille sur la mousse pour y transférer l’empreinte unique des bulles.
+ANCIEN (comparaison seulement): lieu=Intérieur ; mois=1,2,3,4,5,6,7,8,9,10,11,12 ; cycles=C1,C2,C3
+AUTRES FICHIERS DU DOSSIER: Faire de la peinture avec du savon.mp4
+===== TEXTE INTÉGRAL DE LA FICHE =====
+Voici une description d'activité pédagogique inspirée de la vidéo :
+---
+### Art des bulles colorées
+Cette activité ludique et créative permet d'explorer les textures et les mélanges de couleurs en utilisant des bulles de savon. Les participants soufflent dans une préparation colorée pour créer une mousse, puis transfèrent les motifs uniques des bulles éclatées sur du papier, donnant naissance à des œuvres abstraites et originales.
+#### Déroulement étape par étape :
+1. **Préparation de l'espace :** Installer une surface de travail protégée par du papier sulfurisé ou un autre matériau imperméable, car l'éclatement des bulles peut projeter des gouttelettes.
+2. **Préparation des mélanges colorés :** Dans des contenants individuels (bols ou verres peu profonds), mélanger les ingrédients dans les proportions suivantes (exprimées en "parts" pour s'adapter à la quantité souhaitée) :
+ * 1 part de couleur (peinture acrylique, encre liquide ou aquarelle liquide).
+ * 1 part de savon liquide vaisselle.
+ * 2 parts d'eau.
+ * *Note :* Si l'on utilise du colorant alimentaire, en mettre une plus petite quantité car il est très intense. Un savon liquide vaisselle clair est recommandé pour ne pas altérer les couleurs, bien que l'expérimentation avec des savons colorés puisse donner des résultats intéressants.
+3. **Création de la mousse :** À l'aide d'une paille, souffler *doucement* dans le mélange coloré pour générer une mousse abondante. Continuer jusqu'à ce que la mousse déborde légèrement du bord du contenant.
+4. **Transfert des motifs :** Prendre une feuille de papier (papier aquarelle ou papier épais est idéal) et la presser *délicatement* sur la mousse qui déborde. Laisser les bulles se déposer sur la feuille sans la laisser trop longtemps pour éviter que le papier ne soit trop mouillé.
+5. **Révélation et séchage :** Retirer la feuille. Les bulles éclatent, laissant des empreintes et des motifs uniques. Répéter l'opération avec différentes couleurs et contenants pour varier les effets et les tailles de bulles, ou superposer les motifs sur une même feuille. Laisser sécher complètement les œuvres à plat.
+#### Matériel nécessaire :
+* Contenants peu profonds (bols, verres en plastique transparent).
+* Colorants (peinture acrylique, encre liquide, aquarelle liquide, ou colorant alimentaire).
+* Pailles (ou anneaux à bulles).
+* Papier (aquarelle, blanc épais – 70-80 lbs minimum, ou mixed media).
+* Savon liquide vaisselle.
+* Eau.
+* Cuillère à mesurer.
+* Lingettes humides.
+* Matériau de protection pour la surface de travail (ex : papier sulfurisé).
+#### Lieu conseillé :
+L'activité peut être réalisée en **intérieur** ou en **extérieur**, en s'assurant toujours de protéger les surfaces des éventuelles projections de couleur.
+#### Durée estimée :
+Environ 30 à 60 minutes pour la phase de création, sans compter le temps de séchage des feuilles (qui peut varier en fonction de l'humidité et de la quantité de liquide déposée).
+#### Prolongements ou variantes :
+* **Créations thématiques :** Après le séchage, utiliser les feuilles décorées comme fond pour des créations thématiques. Par exemple, découper des formes d'animaux (comme un mouton), de fleurs ou d'arbres dans les papiers bulles colorés et les coller sur un fond uni, puis ajouter des détails au marqueur.
+* **Utilisation en journaling :** Intégrer les papiers bulles colorés dans des carnets de *journal créatif* ou de *journal d'artiste*. Ils peuvent servir de fonds abstraits pour des pages méditatives (avec des couleurs douces et des écritures en spirale) ou pour des compositions plus dynamiques (en découpant et superposant des cercles variés pour créer un arbre aux couleurs du printemps).
+* **Exploration des matériaux :** Essayer différents types de papier ou même des tissus clairs pour observer les variations d'absorption et de rendu des couleurs.
+* **Expérimentation des mélanges :** Varier les proportions de couleur, de savon et d'eau pour voir comment cela affecte la texture de la mousse et l'intensité des motifs.
+* **Variété des bulles :** Utiliser des contenants de différentes tailles et profondeurs pour obtenir des bulles plus ou moins grandes et des motifs plus ou moins aléatoires.
+===== FIN DE LA FICHE =====

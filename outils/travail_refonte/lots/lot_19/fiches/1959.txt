@@ -1,0 +1,24 @@
+ID: 1959
+NOM: POP reptiles
+FICHIER: C:\Users\moina\Dropbox\Animation\Activités v2\POP reptiles\_DESC_POP reptiles.txt (1 page(s), 1606 caractères extraits)
+SCAN_A_LIRE_VISUELLEMENT: non
+DESCRIPTION_BASE (tronquée, à ne pas utiliser pour classer): Activité de suivi scientifique des populations de reptiles selon le protocole national POPReptile « Communauté ». Les participants apprennent à identifier les reptiles communs, à utiliser des méthodes de détection (observation à vue et plaques à reptiles) et à contribuer à un programme de sciences p
+ANCIEN (comparaison seulement): lieu=Extérieur ; mois=3,4,5,6 ; cycles=C3
+AUTRES FICHIERS DU DOSSIER: 05_POTTIER_04-2023_Plaques-a-reptiles_Plume7_99-122.pdf; Créer une plaque d'observation de reptiles.png; Protocole_POPReptile-2025_vf_250131.pdf; Tuto POPReptile (Feat. Groupe Herpétologique Rhône-Alpes) [sbModDAjL-E].mp4
+===== TEXTE INTÉGRAL DE LA FICHE =====
+POP reptiles
+Objectifs
+• Découvrir les reptiles communs et leur biologie (animaux ectothermes, discrets et dépendants de la météo).
+• Connaître le protocole national de suivi POPReptile « Communauté » et ses méthodes (détection à vue, plaques à reptiles).
+• Comprendre les limites des plaques à reptiles pour inventorier ou suivre les reptiles.
+Description
+Le protocole POPReptile « Communauté » (Société herpétologique de France, version 2025) vise à suivre les tendances des populations de reptiles à l'échelle nationale et régionale. En France, environ 1 espèce évaluée sur 5 est en danger, vulnérable ou quasi menacée.
+Protocole
+• Sélectionner une aire contenant au minimum 3 transects avec des microhabitats favorables aux reptiles.
+• Réaliser 6 passages par an, tous les ans, pendant la période de reproduction des espèces cibles (de mars à juin), et noter les espèces rencontrées.
+• Saisir les données sur les plateformes GeoNature dédiées.
+• Méthodes : détection à vue, plaques à reptiles.
+Espèces cibles (reptiles communs) : lézard des murailles, lézard à deux raies, lézard agile, orvet, couleuvre verte et jaune, couleuvre helvétique, couleuvre d'Esculape, coronelle lisse, couleuvre vipérine, etc.
+Plaques à reptiles : cette méthode est souvent utilisée de façon réflexe, mais ses performances sont surestimées, notamment en inventaire ; dans bien des cas, la recherche à vue donne des résultats équivalents ou supérieurs.
+Ressources : protocole POPReptile (2025), article « Les plaques à reptiles : une méthode à côté de la plaque ? », tutoriel vidéo avec le Groupe Herpétologique Rhône-Alpes.
+===== FIN DE LA FICHE =====

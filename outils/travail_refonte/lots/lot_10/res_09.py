@@ -1,0 +1,73 @@
+R=[]
+def r(id,th,thj,ty,ty2,tyj,fa,faj,mi,mij,mois,moisj,lieu,lieuj,cyc,cycj,ver):
+    R.append(dict(id=id,th=th,thj=thj,ty=ty,ty2=ty2,tyj=tyj,fa=fa,faj=faj,mi=mi,mij=mij,mois=mois,moisj=moisj,lieu=lieu,lieuj=lieuj,cyc=cyc,cycj=cycj,ver=ver))
+r(1062,"T007","Le goûter durable (saisonnier, local, zéro déchet) porte sur la consommation responsable et la réduction des déchets d'emballage.",
+  "TY05","TY11","On prépare un goûter (et un bee wrap en option), puis on réfléchit à son apport pour le climat et aux pistes d'action.",
+  "FA3","La finalité est un changement de comportement : « quelles pistes d'action les enfants peuvent-ils mettre en place », charte signée.",
+  "","Lieu intérieur (« en classe ou à la maison ») : pas de milieu.",
+  "","Besoin : aucun matériau naturel saisonnier obligatoire ; « le plus saisonnier possible » est un idéal, pas une contrainte ; retenu : toute l'année.",
+  "Intérieur","La fiche indique « Lieu : en classe ou à la maison » ; la visite à la ferme n'est qu'une option.",
+  "","La fiche dit « tous les degrés » ; C2,C3 reste compatible.","")
+r(1063,"T047,T067","Le jeu fait comprendre la relation entre l'abeille butineuse et la fleur (pollinisation) ; l'abeille est un arthropode dont on décrit la morphologie.",
+  "TY03","","Les enfants jouent le rôle d'abeilles qui butinent, sans les mains, selon une règle collective, sans plateau ni cartes.",
+  "FA2","On peut poser une question de contrôle : quel est le rôle de l'abeille dans la pollinisation ?",
+  "MI00","Aucun milieu cité : fleurs en tissu posées au sol dans un espace assez vaste.",
+  "","Besoin : fleurs en tissu, sirop, pastilles de carton ; rien de saisonnier ; retenu : toute l'année.",
+  "","Fiche sans contrainte intérieur ou extérieur ; Intérieur/Extérieur existant cohérent.",
+  "","Fiche sans public précis ; C1 à C3 plausible.","")
+r(1065,"T047","Le fil rouge est l'interdépendance des espèces et la place de l'humain dans les écosystèmes (pollinisation, intelligence des plantes, biodiversité).",
+  "TY11","TY06","Le cœur est la discussion philosophique en balade (questions, contes), suivie d'un collage de végétaux ramassés.",
+  "FA1","L'objectif affiché est la « reconnexion avec la nature » et l'éveil à sa beauté, plus que l'apprentissage d'un fait.",
+  "MI00","Forêt, parc, mer ou tout espace de verdure sont cités seulement comme exemples.",
+  "","Besoin : balade et éléments végétaux (feuilles, branches, mousse, plumes) disponibles en toute saison, séchage possible ; retenu : toute l'année.",
+  "","Balade extérieure puis collage à la maison : Intérieur/Extérieur correct.",
+  "","Public non précisé (enfants) ; C2,C3 reste plausible.","")
+r(1067,"T076","Les enfants collectent des feuilles, fleurs et brindilles pour composer un tableau : l'objectif est la découverte de la diversité végétale.",
+  "TY06","TY10","Le tableau est un souvenir à valeur esthétique, après une récolte d'éléments naturels dans un périmètre.",
+  "FA5","Chaque enfant repart avec une production : le tableau végétal, éventuellement carte postale.",
+  "MI00","Aucun milieu cité : « périmètre délimité » dans n'importe quel espace.",
+  "","Besoin : éléments d'origine naturelle quelconques (feuilles, brindilles, etc.) ; trouvables en toute saison ; retenu : toute l'année.",
+  "","La récolte se fait dehors, le collage peut se faire dedans ou dehors : Intérieur/Extérieur correct.",
+  "","Fiche sans public précis ; C1 à C3 plausible.","")
+r(1068,"T057,T084","Les besoins des animaux de compagnie relèvent du règne animal, et le sens des responsabilités relève de la citoyenneté.",
+  "TY11","TY10","L'enquête à domicile (recueil de données) nourrit un débat en jeu de rôles sur les avantages et inconvénients d'un animal.",
+  "FA2","On peut poser une question de contrôle sur les besoins de soins de chaque animal ; le but est de les découvrir.",
+  "","Lieu intérieur (classe, maison) : pas de milieu.",
+  "","Besoin : sondage et enquête à la maison, aucun phénomène saisonnier ; retenu : toute l'année.",
+  "","Fiche en classe et à domicile : Intérieur correct.",
+  "","Fiche sans public précis ; C2,C3 reste plausible.","Thématique T057 en repli large : le sujet est la responsabilité envers les animaux de compagnie, lien faible avec la nature sauvage.")
+r(1069,"T008","L'enquête vise à comprendre en quoi les piles usagées sont nocives pour l'environnement et pourquoi les collecter.",
+  "TY10","","Les enfants cherchent des informations dans plusieurs sources pour produire un mini-reportage inspiré de « C'est pas sorcier ».",
+  "FA2","On peut poser des questions de contrôle : de quoi se compose une pile, pourquoi est-elle nocive ?",
+  "","Lieu intérieur (recherche en classe) : pas de milieu.",
+  "","Besoin : recherches documentaires et reportage ; aucune dépendance saisonnière ; retenu : toute l'année.",
+  "","Travail en classe : Intérieur correct.",
+  "","Public non précisé ; C3 plausible pour une recherche documentaire.","")
+r(1070,"T047","Les jeux « chouette et mulot » et « lièvre et renard » font vivre la relation proie-prédateur.",
+  "TY03","","Jeu collectif en cercle, yeux bandés, avec un rôle de proie et de prédateur, sans plateau ni cartes.",
+  "FA2","Le but déclaré est de comprendre la relation proie/prédateur et les techniques de camouflage des animaux.",
+  "MI00","Aucun milieu cité : il faut seulement un lieu assez vaste pour une ronde.",
+  "","Besoin : un cercle d'enfants et un totem ; la mue du lièvre en octobre n'est qu'un exemple d'introduction ; retenu : toute l'année.",
+  "","Jeu de ronde plutôt dehors (« lieu assez vaste ») ; Extérieur existant conservé.",
+  "","Fiche sans public précis ; C1 à C3 plausible.","")
+r(1071,"T060,T072","Le nid est un abri d'oiseau : l'activité explique ce qu'est le nid et comment il est fabriqué.",
+  "TY05","","Les groupes construisent un nid géant à partir de branches et de mousses.",
+  "FA2","La construction sert à comprendre la fonction et la fabrication du nid (le jeu des parents est un prolongement).",
+  "MI00","Aucun milieu précis : les matériaux sont récoltés dans un périmètre défini avec les enfants.",
+  "","Besoin : branches et mousses, trouvables en toute saison ; le jeu parents-oisillons n'est qu'un prolongement ; retenu : toute l'année.",
+  "","Récolte et construction dehors : Extérieur existant conservé.",
+  "","Fiche sans public précis ; C1 à C3 plausible.","")
+r(1073,"T007","La fiche vise une démarche d'éco-consommateur face à la surconsommation et au gaspillage de jouets.",
+  "TY11","TY10","Les enfants cherchent un atelier, écrivent, interviewent un artisan et réalisent un reportage (enquête auprès d'acteurs).",
+  "FA3","Le but est de s'engager dans une démarche d'éco-consommation, avec une action concrète choisie par les enfants.",
+  "MI00","Lieu Intérieur/Extérieur sans milieu naturel : visite d'un atelier ou d'une ludothèque, valeur par défaut.",
+  "","Besoin : recherche, interview, visite ; aucune dépendance saisonnière ; retenu : toute l'année.",
+  "","Travail en classe et visite sur place : Intérieur/Extérieur correct.",
+  "","Public non précisé ; C3 plausible (rédaction, interview, recherche internet).","")
+r(1074,"T076","Les enfants découvrent les couleurs que donnent les plantes et les fleurs d'un champ ou d'une prairie.",
+  "TY06","","Dessiner en écrasant, frottant et pliant des plantes sur du papier : production à valeur expressive.",
+  "FA5","Chaque enfant repart avec une œuvre colorée réalisée avec des végétaux.",
+  "MI02","La fiche demande de délimiter un périmètre « dans un champ, une prairie ».",
+  "4-10","Besoin : herbes et fleurs fraîches d'un champ ; en hiver (11 à 3) la prairie est sans fleurs et l'herbe est sèche ou gelée ; retenu : avril à octobre.",
+  "","Dessin en plein champ : Extérieur existant conservé.",
+  "","Fiche sans public précis ; C1 à C3 plausible.","")

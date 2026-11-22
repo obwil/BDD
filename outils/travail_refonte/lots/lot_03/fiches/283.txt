@@ -1,0 +1,10 @@
+ID: 283
+NOM: Lancer de tronc
+FICHIER: C:\Users\moina\Dropbox\Animation\Activités v2\Lancer de tronc\_DESC_Lancer de tronc.pdf (1 page(s), 0 caractères extraits)
+SCAN_A_LIRE_VISUELLEMENT: OUI
+DESCRIPTION_BASE (tronquée, à ne pas utiliser pour classer): Cette activité propose de pratiquer le "lancer de tronc" écossais, une ancienne tradition celtique. Les participants doivent trouver des branches adaptées dans la forêt et s'entraîner à les lancer, seul ou à plusieurs, pour tester leur force et leur habileté. L'activité incite également à l'observat
+ANCIEN (comparaison seulement): lieu=Extérieur ; mois=1,2,3,4,5,6,7,8,9,10,11,12 ; cycles=C2,C3
+AUTRES FICHIERS DU DOSSIER: 
+===== TEXTE INTÉGRAL DE LA FICHE =====
+
+===== FIN DE LA FICHE =====

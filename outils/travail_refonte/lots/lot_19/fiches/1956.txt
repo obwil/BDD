@@ -1,0 +1,23 @@
+ID: 1956
+NOM: Opérations escargots
+FICHIER: C:\Users\moina\Dropbox\Animation\Activités v2\Opérations escargots\_DESC_Opérations escargots.txt (1 page(s), 1834 caractères extraits)
+SCAN_A_LIRE_VISUELLEMENT: non
+DESCRIPTION_BASE (tronquée, à ne pas utiliser pour classer): Activité de participation à un observatoire scientifique (Opération Escargots) permettant de découvrir et identifier les escargots et limaces des jardins. Les participants placent une planche en bois brut dans leur jardin, puis observent et comptent mensuellement les mollusques qui s'y abritent pour
+ANCIEN (comparaison seulement): lieu=Extérieur ; mois=3,4,5,6,7,8,9,10,11 ; cycles=C3
+AUTRES FICHIERS DU DOSSIER: Observer et recenser les escargots.pdf; escargotsguide.pdf; infos.txt; operation_escargots.pdf; vne_quizescargots.pdf
+===== TEXTE INTÉGRAL DE LA FICHE =====
+Opérations escargots
+Objectifs
+• Découvrir les escargots et les limaces des jardins et apprendre à les identifier (coquille, critères, clé de détermination).
+• Participer à un observatoire scientifique (Opération Escargots, association Noé et Muséum national d'Histoire naturelle).
+• Comprendre l'importance des espaces verts et de leur gestion pour les escargots et limaces.
+Description
+La France compte plus de 400 espèces d'escargots et de limaces. Un mini-guide d'identification propose les espèces communes des jardins (cochlostomes, élégante striée, ambrettes, maillots, clausilies, bulimes, troque élégante, soucoupe commune, hélice des bois...).
+Protocole
+1. Poser une planche en bois brut, non verni et non traité (pas de contreplaqué ni de bois de palette), de 30 à 50 cm de côté et d'au moins 1,5 cm d'épaisseur. Surélever un côté avec un caillou pour que les plus gros puissent s'abriter.
+2. Retirer les coquilles d'escargots morts pour ne pas fausser les comptages.
+3. Attendre au moins 1 mois, puis soulever la planche par beau temps et identifier et compter les escargots, limaces et autres petites bêtes. Compter puis retirer les coquilles vides.
+4. Répéter chaque mois si possible, et transmettre les données aux scientifiques sur vigienature-ecole.fr. Possible toute l'année, mais peu d'escargots en hiver.
+Conseils d'observation : le matin et le soir au printemps et à l'automne, ou après la pluie. Se mettre à quatre pattes avec une loupe. Replacer avec soin les pierres et branches retournées, ne pas emporter d'escargots vivants, ne ramasser que des coquilles vides (rangées dans de petites boîtes). Un quiz d'entraînement permet de s'exercer à la clé de détermination.
+Organisation en groupes : un groupe classe les escargots, un autre les identifie, un autre met du vernis sur les coquilles pour la collection.
+===== FIN DE LA FICHE =====

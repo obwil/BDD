@@ -1,0 +1,10 @@
+ID: 310
+NOM: Course des petites bêtes
+FICHIER: C:\Users\moina\Dropbox\Animation\Activités v2\Course des petites bêtes\_DESC_Course des petites bêtes.pdf (1 page(s), 0 caractères extraits)
+SCAN_A_LIRE_VISUELLEMENT: OUI
+DESCRIPTION_BASE (tronquée, à ne pas utiliser pour classer): Cette activité propose de chasser diverses petites bêtes (insectes, araignées, escargots, vers) pour ensuite organiser une course ludique entre elles sur un espace circulaire. Les participants observent quelle bête est la plus rapide et se questionnent sur les raisons de cette vitesse. Elle vise à d
+ANCIEN (comparaison seulement): lieu=Extérieur ; mois=3,4,5,6,7,8,9,10 ; cycles=C1,C2
+AUTRES FICHIERS DU DOSSIER: 
+===== TEXTE INTÉGRAL DE LA FICHE =====
+
+===== FIN DE LA FICHE =====

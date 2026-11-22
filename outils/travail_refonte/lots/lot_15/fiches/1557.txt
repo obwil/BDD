@@ -1,0 +1,519 @@
+ID: 1557
+NOM: Découverte des habitats d'amphibiens et espèces généralistes ou spécialistes
+FICHIER: C:\Users\moina\Dropbox\Animation\Activités v2\Découverte des habitats d'amphibiens et espèces généralistes ou spécialistes\_DESC_Découverte des habitats d'amphibiens et espèces généralistes ou spécialistes.pdf (3 page(s), 17358 caractères extraits)
+SCAN_A_LIRE_VISUELLEMENT: non
+DESCRIPTION_BASE (tronquée, à ne pas utiliser pour classer): Un jeu pédagogique où les enfants découvrent les habitats d'amphibiens en plaçant des vignettes d'espèces sur un plateau paysager projeté. L'activité aborde les concepts d'espèces généralistes (vivant dans plusieurs habitats) et spécialistes (limitées à un type d'habitat particulier).
+ANCIEN (comparaison seulement): lieu=Intérieur ; mois=1,2,3,4,5,6,7,8,9,10,11,12 ; cycles=C2,C3
+AUTRES FICHIERS DU DOSSIER: S03_cartes especes_imp.pdf; S03_plateau paysage_proj.pdf; S03_vignettes especes_imp.pdf
+===== TEXTE INTÉGRAL DE LA FICHE =====
+11
+LIFE CROAA / LIVRET PÉDAGOGIQUE
+SUPPORT PÉDAGOGIQUE N° 3
+• 1 plateau numérique (S03_plateau paysage_proj.pdf) 1
+Il représente un paysage avec de nombreux habitats différents. 
+> À projeter
+• 40 vignettes numériques rondes « Espèces » 
+(S03_vignettes especes_imp.pdf) 2
+Elles représentent les espèces d’amphibiens à replacer 
+au tableau. L’objectif du jeu étant de souligner le caractère 
+spécialiste ou généraliste des espèces, le nombre de vignettes 
+varie donc ainsi :
+ Alyte accoucheur : 5 
+ Crapaud commun : 8 
+ Grenouille des Pyrénées : 1 
+ Grenouille taureau : 3 
+ Grenouille verte : 4 
+ Rainette verte : 5 
+ Salamandre tachetée : 3 
+ Sonneur à ventre jeune : 2 
+ Triton marbré : 6 
+ Xénope lisse : 3 
+> À imprimer et découper pour une pose sur le tableau au fur 
+et à mesure de l’animation. Cette pose peut se faire à l’aide 
+d’aimants, de pâte à fixe ou de ventouses. 
+• 10 cartes numériques « Espèces » 
+(S03_cartes especes_imp.pdf) 3
+Elles donnent de multiples informations sur les espèces 
+à replacer au tableau. Elles sont à distribuer aux élèves répartis 
+en petits groupes. 
+Elles comportent le nom de l’espèce (nom vernaculaire + nom 
+scientifique), une photo, une énigme permettant d’identifier 
+le ou les milieux qu’elle affectionne et une information 
+« bonus ». 
+Cycle 
+Primaire : CE1 - CE2 - CM1 - CM2 • Collège : 6ème 
+Durée 
+Environ 1h.
+Objectif Ce jeu permet de découvrir les notions de paysages et d’habitats pour les espèces. 
+Les enfants doivent associer un ou plusieurs habitats à différentes espèces d’amphibiens. 
+Les 2 notions suivantes sont abordées : « espèce généraliste » qui se retrouve dans plusieurs 
+habitats et « espèce spécialiste » qui ne vit que dans un seul type d’habitat.
+Support pédagogique n°3 
+Habitats et espèces 
+Habitats et espèces 
+MATÉRIEL 
+1
+2
+3
+x5
+A
+N
+O
+U
+R
+E
+S
+Critères d’identification
+Alyte accoucheur
+Dos gris-brun,
+avec quelques
+tâches sombres
+Œufs portés
+sur le dos
+du mâle
+Peau
+granuleuse
+Museau
+arrondi
+Alyte accoucheur
+Nom
+Alyte accoucheur (Alytes obstetricans)
+Où me trouver ?
+J’aime beaucoup me cacher dans les murs en pierre, 
+les haies... Il m’arrive même parfois d’élire domicile en 
+plein coeur des villes ! J’apprécie aussi l’air frais de la 
+montagne et le bruit des vagues.
+L’info en +
+L’info en +
+Dans notre famille, c’est papa qui s’occupe des œufs ! 
+Dans notre famille, c’est papa qui s’occupe des œufs ! 
+Il les entoure autour de ses pattes arrières 
+Il les entoure autour de ses pattes arrières 
+jusqu’à ce qu’ils soient prêts à éclore.
+jusqu’à ce qu’ils soient prêts à éclore.
+Photo : M. Berroneau
+A
+N
+O
+U
+R
+E
+S
+Critères d’identification
+Rainette verte
+Disques
+adhésifs
+Robe variable, 
+mais généralement 
+vert pomme 
+Bande sombre
+sur les flancs
+Rainette verte
+Nom
+Rainette verte (Hyla arborea)
+Où me trouver ?
+Je raffole des haies qui m’offre des abris sur lesquels 
+je peux grimper. J’apprécie aussi l’air marin et les zones 
+humides des vallées alluviales. Il m’arrive aussi de 
+trouver des cachettes très agréables près des maisons.
+L’info en +
+L’info en +
+J’ai deux cousines, la Rainette ibérique et la Rainette 
+J’ai deux cousines, la Rainette ibérique et la Rainette 
+méridionale, qui me ressemblent comme deux gouttes 
+méridionale, qui me ressemblent comme deux gouttes 
+d’eau ! 
+d’eau ! 
+Photo : D. Troquereau
+A
+N
+O
+U
+R
+E
+S
+Critères d’identification
+Crapaud commun
+Glande très grosse 
+à l’arrière des yeux
+Peau très
+pustuleuse
+Ventre blanc 
+à jaunâtre
+Crapaud commun
+Nom
+Crapaud commun (Bufo bufo)
+Où me trouver ?
+Je ne suis pas difficile, je me sens partout chez moi ! On 
+peut me retrouver dans les forêts, les parcs, les jardins, 
+près des habitations, au bord de la plage et même dans 
+les marais.
+L’info en +
+L’info en +
+Mon cousin, le Crapaud calamite, me ressemble 
+Mon cousin, le Crapaud calamite, me ressemble 
+beaucoup, mais il a une bande verte sur le dos 
+beaucoup, mais il a une bande verte sur le dos 
+que je n’ai pas, et ses yeux sont verts alors 
+que je n’ai pas, et ses yeux sont verts alors 
+que les miens sont orange !
+que les miens sont orange !
+Photo : M. Berroneau
+U
+R
+O
+D
+È
+L
+E
+S
+Critères d’identification
+Salamandre tachetée
+Corps noir tacheté
+de jaune
+Glandes de grande
+taille à l’arrière 
+de la tête
+Bourrelets
+latéraux
+Salamandre tachetée
+Nom
+Salamandre tachetée (Salamandra salamandra)
+Où me trouver ?
+Ce que j’aime le plus, ce sont les forêts, les bois et le 
+bocage parce qu’ils présentent une certaine humidité 
+au sol, ils m’offrent ainsi des abris de premier choix ! Je 
+suis aussi capable de vivre en altitude.
+L’info en +
+L’info en +
+À l’automne, je sors de ma cachette pour rejoindre 
+À l’automne, je sors de ma cachette pour rejoindre 
+un abri où passer l’hiver, C’est alors très facile de 
+un abri où passer l’hiver, C’est alors très facile de 
+m’observer !
+m’observer !
+Photo : M. Berroneau
+A
+N
+O
+U
+R
+E
+S
+Critères d’identification
+Grenouille des Pyrénées
+Tympan
+quasi invisible
+Yeux assez gros
+Peau lisse
+Plis dorsolatéraux
+peu marqués
+Grenouille des Pyrénées
+Nom
+Grenouille des Pyrénées (Rana pyrenaica)
+Où me trouver ?
+Ce que j’aime, c’est la montagne. Mais pas n’importe 
+laquelle : on ne me trouve qu’à l’ouest de la chaîne des 
+Pyrénées.
+L’info en +
+L’info en +
+Je suis la plus petite des grenouilles françaises. 
+Je suis la plus petite des grenouilles françaises. 
+À l’âge adulte, je ne mesure même pas 4 cm !
+À l’âge adulte, je ne mesure même pas 4 cm !
+Photo : M. Berroneau
+A
+N
+O
+U
+R
+E
+S
+Critères d’identification
+Sonneur à ventre jaune
+Ventre noir
+marbré de jaune
+Pupilles en forme 
+de cœur
+Peau
+verruqueuse
+Sonneur à ventre jaune
+Nom
+Sonneur à ventre jaune (Bombina variegata)
+Où me trouver ?
+Mon habitat de prédilection est la forêt, où je suis très 
+fort pour me camoufler, mais j’apprécie aussi les milieux 
+bocagers.
+L’info en +
+L’info en +
+Je suis une espèce très menacée, en déclin en France. 
+Je suis une espèce très menacée, en déclin en France. 
+Pour cette raison, je bénéficie d’un plan d’action 
+Pour cette raison, je bénéficie d’un plan d’action 
+national pour mieux me protéger.
+national pour mieux me protéger.
+Photo : C. Baudran
+A
+N
+O
+U
+R
+E
+S
+Critères d’identification
+Grenouille taureau
+Tympan très
+gros
+Absence de
+plis dorsolatéraux
+Gorge jaune chez le mâle
+et blanche chez 
+la femelle
+Grenouille taureau
+Nom
+Grenouille taureau (Lithobates catesbeianus)
+Où me trouver ?
+Je m’adapte facilement à tous les types de zones 
+humides : des étangs présents dans les vallées 
+alluviales, en passant par les bassins des villes et 
+jusqu’aux mares des milieux bocagers.
+L’info en +
+L’info en +
+Je suis originaire des États-Unis. Si on me trouve en 
+Je suis originaire des États-Unis. Si on me trouve en 
+Europe aujourd’hui, c’est parce que les Hommes m’ont 
+Europe aujourd’hui, c’est parce que les Hommes m’ont 
+rapporté de leurs voyages. Je suis ce qu’on appelle 
+rapporté de leurs voyages. Je suis ce qu’on appelle 
+une 
+une « espèce exotique envahissante »
+« espèce exotique envahissante », 
+, 
+car je dévore tout sur mon passage !
+car je dévore tout sur mon passage !
+Photo : M. Berroneau
+U
+R
+O
+D
+È
+L
+E
+S
+Critères d’identification
+Triton marbré
+Crête dorsale en
+période de reproduction 
+chez le mâle
+Coloration marbrée 
+verte et noire
+Peau
+rugueuse
+Triton marbré
+Nom
+Triton marbré (Triturus marmoratus)
+Où me trouver ?
+Même si je suis discret, il est possible de me trouver 
+dans presque tous les types de milieux, mis à part les 
+milieux secs et montagnards. J’aime les mares avec 
+beaucoup de végétation aquatique, et j’apprécie me 
+cacher sous les souches d’arbre mort qui me protège 
+des prédateurs.
+L’info en +
+L’info en +
+En période de reproduction, le mâle arbore 
+En période de reproduction, le mâle arbore 
+une belle crête de la tête à la queue.
+une belle crête de la tête à la queue.
+Photo : M. Berroneau
+A
+N
+O
+U
+R
+E
+S
+Critères d’identification
+Grenouille verte
+Présence de
+plis dorsolatéraux
+Robe marron à verte,
+parfois traversée dans le dos 
+par une ligne verte claire
+Pattes arrières
+puissantes
+Grenouille verte
+Nom
+Grenouille verte (Pelophylax sp.)
+Où me trouver ?
+J’adore l’eau, on me trouve donc près de zones humides 
+peu profondes et riches en végétation, comme les 
+étangs, mares, lacs ou encore ruisseaux. Je n’aime pas 
+l’altitude ni les forêts. Très aquatique, j’évite les milieux 
+trop secs.
+L’info en +
+L’info en +
+Même si je m’appelle « Grenouille verte », 
+Même si je m’appelle « Grenouille verte », 
+je ne suis pas toujours verte !
+je ne suis pas toujours verte !
+Photo : G. Michelin
+A
+N
+O
+U
+R
+E
+S
+Critères d’identification
+Xénope lisse
+Pattes arrières
+puissantes
+Griffes noires 
+sur trois orteils
+Yeux positionnés 
+sur le dessus de la tête
+Peau lisse
+Bande latérale
+ressemblant 
+à des coutures
+Xénope lisse
+Nom
+Xénope lisse (Xenopus laevis)
+Où me trouver ?
+Je suis capable de m’installer dans toutes les zones 
+humides continentales : mares, étangs, bassins. On 
+me retrouve près des villes, dans les vallées alluviales 
+et dans les prairies bocagères.
+L’info en +
+L’info en +
+Je viens d’Afrique, je suis une espèce introduite. 
+Je viens d’Afrique, je suis une espèce introduite. 
+Il y a longtemps, les humains m’ont rapporté dans 
+Il y a longtemps, les humains m’ont rapporté dans 
+leurs valises car j’étais un de leurs animaux 
+leurs valises car j’étais un de leurs animaux 
+favoris dans les laboratoires.
+favoris dans les laboratoires.
+Photo : D. Troquereau
+LIFE CROAA / LIVRET PÉDAGOGIQUE
+12
+SUPPORT PÉDAGOGIQUE N° 3
+DÉROULÉ DU SUPPORT PÉDAGOGIQUE 
+1 Le plateau est projeté sur votre tableau numérique. L’ensemble des vignettes imprimées et pré-découpées 
+est disposé de manière aléatoire sur le côté. 
+2 Les enfants sont répartis en 10 petits groupes maximum. Une carte espèce est distribuée par groupe. 
+• L’animateur.trice interroge les enfants sur les habitats présents sur le plateau et donne leur définition : 
+Quels habitats reconnaissez-vous sur le plateau ? Suite à chaque description, le nom de l’habitat est inscrit 
+dans l’encadré vide correspondant sur le plateau, à l’aide d’un stylo ou feutre adapté. 
+• Le bocage : paysage agricole façonné par l’Homme, 
+où les parcelles agricoles sont séparées les unes des autres 
+par des haies. 
+• Les coteaux : espaces en pente situés généralement 
+sur les flancs d’une petite colline. 
+• La forêt : habitat constitué de plusieurs centaines d’arbres 
+de plus de 5 m de haut. Les forêts métropolitaines abritent 
+une grande diversité d’espèces : 60 % des mammifères, 
+42 % des oiseaux, 32 % des amphibiens, 28 % des insectes 
+ou encore 64 % des plantes. 
+• Les landes et fourrés : terres sèches ou inondées seulement 
+de façon saisonnière avec un couvert végétal de minimum 30%. 
+• Le littoral : bande de terre constituant la zone comprise 
+entre une étendue maritime et la terre ferme. 
+• Le marais : milieu humide inondé régulièrement.
+• La montagne : zones situées à au moins 700 m d’altitude 
+et/ou une pente au moins égale à 20 %. 
+On dénombre 6 massifs en France métropolitaine : 
+les Alpes, le Massif Central, les Vosges, le Jura, la Corse et les Pyrénées. 
+• La ville : zone urbaine ou péri-urbaine prisée de certaines espèces d’amphibiens qui profitent des quelques 
+espaces verts, points d’eau publics ou privés pour y vivre. Cependant, les animaux y sont emprisonnés 
+entre les bâtiments et les routes. 
+3 Tour à tour, et à l’aide des informations présentes sur les grandes cartes “Espèces”, les groupes doivent replacer les 
+vignettes rondes “Espèces” à/aux emplacement(s) adéquat(s). L’animateur.trice demande à un premier groupe de lire 
+la carte espèce qu’il détient (description et indices mentionnés sur la carte correspondante), puis de venir au tableau 
+positionner la/le(s) vignette(s) correspondante(s) aux bon(s) endroit(s). Puis le groupe suivant choisit une autre 
+espèce, etc. : Dans quel(s) habitat(s) se retrouve [l’espèce] ?
+En fonction des espèces, une ou plusieurs vignettes rondes 
+doivent être positionnées dans les bons habitats :
+ Alyte accoucheur : bocage, coteaux, littoral, montagne 
+et ville (5)
+ Crapaud commun : bocage, coteaux, forêt, landes et fourrés, 
+littoral, marais, montagne et ville (8) 
+ Grenouille des Pyrénées : montagne (1) 
+ Grenouille taureau : bocage, marais et ville (3)
+ Grenouille verte : bocage, littoral, marais et ville (4)
+ Rainette verte : bocage, landes et fourrés, littoral, marais 
+et ville (5)
+ Salamandre tachetée : bocage, forêt et montagne (3)
+ Sonneur à ventre jeune : bocage et forêt (2)
+ Triton marbré : bocage, forêt, landes et fourrés, littoral, 
+marais et ville (6) 
+ Xénope lisse : bocage, marais et ville (3)
+• À la fin de cette étape, une discussion s’installe 
+sur les résultats obtenus. 
+LIFE CROAA / LIVRET PÉDAGOGIQUE
+13
+• Certaines espèces se retrouvent dans plusieurs habitats alors que d’autres ne sont présentes 
+que dans des habitats particuliers : 
+Une « espèce généraliste » peut vivre dans toutes sortes d’habitats et se nourrir de plusieurs ressources. 
+Par exemple, le raton laveur est généraliste : il est omnivore, mange des baies, des insectes, des œufs et de 
+petits animaux ; il est également capable de s’adapter au milieu urbain. 
+Le Crapaud commun est également une espèce généraliste, c’est l’espèce de crapauds la plus répandue en 
+Europe. Il vit à peu près partout en plaine et en forêt, notamment dans les milieux humides mais aussi dans les 
+milieux urbains ; il est carnivore (insectes divers et de petits animaux). 
+Une « espèce spécialiste » ne peut quant à elle vivre que dans un certain type d’habitat. 
+Par exemple, le koala qui ne vit qu’en Australie, ne mange que des feuilles d’eucalyptus. 
+La Grenouille des Pyrénées, uniquement présente dans les Pyrénées, est également une espèce spécialiste. 
+Elle vit dans des torrents frais et oxygénés, forestiers ou en altitude. Elle est uniquement insectivore se 
+nourrissant à la fois de petites bêtes tombées dans l’eau (criquets, mouches) ou vivant dans l’eau (phryganes, 
+éphémères, vers de vase).
+• Certains habitats sont particulièrement favorables aux amphibiens et ils accueillent un plus grand nombre d’espèces : 
+Dans quel(s) milieu(x) retrouve-t-on le plus d’espèces d’amphibiens ? Est-ce un milieu à préserver pour protéger 
+ces espèces ? 
+SUPPORT PÉDAGOGIQUE N° 3
+Qu’est-ce qu’une espèce endémique ?
+Une espèce est dite endémique lorsqu’elle vit exclusivement dans un territoire délimité, et qu’elle n’existe et n’est visible 
+nulle part ailleurs que dans cette zone. En France métropolitaine, on dénombre 3 espèces d’amphibiens endémiques, 
+toutes présentes uniquement en Corse : il s’agit de l’Euprocte de Corse, du Discoglosse corse et de la Salamandre de Corse.
+Qu’est-ce qu’une espèce exotique envahissante ?
+Selon l’Union Internationale pour la Conservation de la nature (UICN), les espèces exotiques envahissantes sont définies 
+comme des animaux, plantes ou d’autres organismes introduits par l’Homme accidentellement ou délibérément hors de 
+leur aire de distribution naturelle, où ils s’établissent et se dispersent, engendrant un impact négatif sur les écosystèmes 
+et les espèces locales.
+Ex. : Le Frelon asiatique a été accidentellement importé d’Asie. Il a colonisé une grande partie de l’Europe et représente 
+une menace mortelle pour les abeilles européennes qui n’ont pas développé de mécanismes de défense contre cette 
+espèce invasive et qui leur est inconnue. Déjà en déclin avec l’utilisation massive des pesticides, les abeilles sont 
+confrontées aujourd’hui à cette nouvelle menace.
+En savoir plus sur les deux espèces exotiques envahissantes d’amphibiens introduites en France et présentées dans 
+cette mallette pédagogique : www.life-croaa.eu/boite-a-outils/
+RESSOURCES PÉDAGOGIQUES
+Liens utiles, pour aller plus loin :
+Liens utiles, pour aller plus loin :
+[Site internet] Le projet LIFE CROAA - www.life-croaa.eu/boite-a-outils/
+[Youtube] 
+[LIFE CROAA] - épisode 1 - Qu’est-ce que le LIFE CROAA ? [3.37 min - accessible pour tous publics] 
+[Youtube] 
+[LIFE CROAA] - épisode 2 - La Grenouille taureau et le Xénope lisse [4.47 min - accessible pour tous publics]
+[Youtube] 
+[LIFE CROAA] - épisode 3 - L’écosystème de la mare [5.02 min - accessible pour tous publics]
+[Youtube] 
+C’est pas Sorcier : les amphibiens [France 3 - 24 min - conseillée pour les enfants du CM1 au collège] 
+[Youtube] 
+C’est pas Sorcier : Ecologie d’une mare [France 3 - 24 min - conseillée pour les enfants du CM1 au collège]
+[France TV] 
+C’est toujours pas sorcier ! S3 E16 “Zones humides” [France TV – 27 min – tous publics]
+[Youtube] 
+J’aménage une mare dans mon jardin [La Minute nature - 3.31 min - conseillée pour les enfants du CM1 au collège]
+[Document] 
+Panorama des services écologiques fournis par les milieux naturels en France, les écosystèmes montagnards 
+[UICN - 20 pages - il vous permettra en tant qu’animateur de bien appréhender la richesse et le fonctionnement 
+des écosystèmes montagnards] 
+[Document] 
+Panorama des services écologiques fournis par les milieux naturels en France, les écosystèmes forestiers 
+[UICN - 24 pages - il vous permettra en tant qu’animateur de bien appréhender la richesse et le fonctionnement 
+des écosystèmes forestiers] 
+[Document] 
+Panorama des services écologiques fournis par les milieux naturels en France, les écosystèmes marins et côtiers 
+[UICN - 28 pages - il vous permettra en tant qu’animateur de bien appréhender la richesse et le fonctionnement 
+des écosystèmes côtiers]
+===== FIN DE LA FICHE =====

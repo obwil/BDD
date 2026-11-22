@@ -1,0 +1,1860 @@
+ID: 206
+NOM: Faire une randonnée nature
+FICHIER: C:\Users\moina\Dropbox\Animation\Activités v2\Faire une randonnée nature\_DESC_Faire une randonnée nature.pdf (52 page(s), 75346 caractères extraits)
+SCAN_A_LIRE_VISUELLEMENT: non
+DESCRIPTION_BASE (tronquée, à ne pas utiliser pour classer): Cette activité consiste en une randonnée pédestre en groupe, conçue pour faire découvrir aux participants le plaisir de la marche en nature. Elle inclut la planification de l'itinéraire, l'orientation via lecture de carte, et l'observation active de la géologie, de la faune et de la flore locales. D
+ANCIEN (comparaison seulement): lieu=Extérieur ; mois=1,2,3,4,5,6,7,8,9,10,11,12 ; cycles=C2,C3
+AUTRES FICHIERS DU DOSSIER: 
+===== TEXTE INTÉGRAL DE LA FICHE =====
+cemea
+c a h i e r
+de la balade
+à la randonnée
+no257
+p r i n t e m p s
+2 0 1 1
+é d i t o r i a l
+un kilomètre à pied…
+1
+introduction
+3
+1. préparation de la randonnée
+4
+1.1 définir son projet
+4
+1-2 responsabilité
+6
+1.2 les moyens à disposition
+7
+1.4 le projet est-il adapté
+18
+1.5 la reconnaissance: un must
+19
+2. finaliser son projet
+20
+2.1 timing
+20
+2.2 variantes et points de fuite
+21
+2.3 animation
+21
+2.4 matériel
+24
+2.5 sécurité physique et affective
+28
+3. quelques jours avant la randonnée
+31
+3.1 revoir son projet
+31
+3.2 check-list
+32
+4. pendant la randonnée
+33
+4.1 marcher en groupe
+33
+4.2 alimentation
+36
+4.3 bobos et autres
+38
+5. après la randonnée
+41
+6. conclusion
+43
+annexe: fiche d’activité au Creux-du-Van
+bibliographie et liens
+46
+liste des cahiers disponibles
+48
+bulletin
+de l’association suisse
+des centres
+d’entraînement aux
+méthodes d’éducation
+active (cemea).
+Il traite de thèmes
+particuliers touchant
+aux domaines
+de l’éducation,
+de la pédagogie
+ou de l’animation,
+il propose des fiches
+techniques d’activités.
+59e année
+paraît trois fois l’an
+copie autorisée uniquement dans
+les limites d’une utilisation privée
+et avec claire mention de la source;
+pour une utilisation publique,
+l’autorisation de l’association suisse
+des cemea est requise.
+rédaction
+administration
+abonnements
+cemea
+11, route des franchises
+1203 genève
+composition typo
+et mise en page
+pierre porre
+édition
+et impression
+médecine & hygiène
+case postale 475
+1225 chêne-bourg
+tirage
+1000 exemplaires
+s o m m a i r e
+é d i t o
+1
+Que l’on soit à pied ou à vélo, que l’on se trouve
+sur une route de campagne ou au sommet d’une
+montagne, savoir s’orienter est essentiel.
+L’orientation et la lecture de carte ne sont pas de la
+magie, même si certains peuples, comme les
+Bédouins dans le désert, parviennent à conserver
+un cap en pleine tempête de sable et sans aucun
+repère visible. L’orientation est surtout affaire
+ d’obser vation. La lecture de carte découle de cette
+science. C’est un domaine régi par des codes de lecture précis.
+Bien avant l’apparition de l’écriture, certains peuples consignaient déjà sur
+des tablettes d’argile les représentations qu’ils se faisaient des contrées
+connues qui les entouraient.
+Aujourd’hui, la carte est devenue un outil indispensable alors que le GPS
+s’apprête à lui succéder. Qu’on soit randonneur chevronné ou touriste, c’est
+un outil formidable pour qui sait le maîtriser. Savoir lire et déchiffrer une
+carte se trouve donc à la base de toute orientation.
+Cependant, d’autres paramètres pour organiser une randonnée restent
+essentiels à prendre en considération pour mener à bien cette entreprise,
+pour qu’elle ne tourne pas au cauchemar et dégoûte vos participants.
+Un brin d’organisation, une envie de découvrir, un bon équipement adapté
+et le tour est joué. Suivez le chemin de ce cahier.
+Bonne lecture.
+Nadine Monney
+u n k i l o m è t r e à p i e d …
+de la balade
+à la randonnée
+rédacteurs:
+Joëlle Von Ballmoos
+et WWF-Suisse
+dessins:
+Bénédicte Sambo
+photographies:
+cemea
+d e l a b a l a d e à l a r a n d o n n é e
+introduction
+Lors d’un camp, une excursion est l’occasion de partir à la découverte de
+nouveaux paysages et d’endroits inconnus. Aller visiter un château, un vil-
+lage, rechercher des traces d’animaux, toutes les occasions sont bonnes
+pour enfiler de bonnes chaussures et partir en excursion. Mais d’ailleurs,
+quelles chaussures faut-il mettre? Combien de temps faut-il compter pour
+la randonnée prévue? Que se passe-t-il s’il commence à pleuvoir au milieu
+de la balade? Et en fait… pourquoi fait-on cette excursion? Bref, vous l’au-
+rez compris, l’organisation d’une excursion ne s’improvise pas. Cette bro-
+chure vous servira de guide pour mettre sur pied une randonnée motivante
+et ludique, mais surtout bien planifiée et bien encadrée! De la lecture de
+carte à l’animation en cours de route en passant par l’équipement et les
+consignes de sécurité, vous trouverez toutes les informations nécessaires à
+la réalisation d’une excursion.
+Cette brochure a été conçue pour vous guider de votre idée de base à la
+finalisation de votre projet. Vous y trouverez toutes les informations essen-
+tielles pour que votre excursion soit planifiée en détail, que la sécurité soit
+au rendez-vous et que vous soyez préparés au mieux aux imprévus!
+Mais les imprévus, justement, comment y faire face? Comment réagir dans
+telle ou telle situation? Peut-on les éviter? Vous ne trouverez pas de solu-
+tions toutes faites à ces questions, mais des pistes de réflexion et des sug-
+gestions car bien souvent, il n’y a pas une seule réponse juste mais «cela
+dépend»: du temps, des enfants, de l’heure, de l’équipement. Les ques-
+tions soulevées dans ce cahier vous permettront d’avoir de bonnes bases
+pour votre réflexion.
+Précision: Par excursion, on parle ici d’une sortie avec une partie «marche»
+ou d’une randonnée. En fait, le terme le plus approprié serait «pro me -
+nade» puisque c’est l’action de «conduire quelqu’un à l’extérieur pour
+donner de l’air, de l’exercice ou pour divertir» (Larousse) et c’est bien de ça
+dont il est question ici! Bien entendu, certaines recommandations tiennent
+du bon sens et s’appliquent également à l’organisation d’une sortie en ville
+avec les transports publics pour aller visiter une exposition ou d’une excur-
+sion à vélo ou en roller.
+3
+c
+a
+h
+i
+e
+r
+c
+e
+m
+e
+a
+n
+o
+2
+5
+7
+1. préparation de la randonnée
+Quelle que soit son expérience, il ne faut jamais négliger la
+préparation d’une randonnée!
+1.1. définir son projet
+Pour définir votre idée et bien démarrer votre projet,
+voici quelques questions à vous poser. Une fois que
+vous y aurez répondu vous aurez déjà un canevas gros-
+sier de votre excursion.
+quels sont les objectifs de la randonnée?
+«Bon… tout le monde met ses souliers de randon-
+née et prend son sac à dos, on part marcher!» A
+part dans un camp de trekking, il y a fort à parier que
+les participants ne montreront pas un enthousiasme
+excessif à l’écoute de cette phrase. En revanche si,
+lors de la présentation du programme, il est ques-
+tion de partir à la recherche des bouquetins, de
+suivre la piste d’un lutin, de découvrir un trésor ou
+d’aller jusqu’à une fabrique de chocolat, les réac-
+tions seront probablement plus positives. C’est au
+travers d’activités, d’aventures et d’expériences que
+vous arriverez à faire découvrir le plaisir de la
+marche aux enfants. Quand vous planifiez votre sor-
+tie, pensez donc aux objectifs que vous voulez
+atteindre.
+quel type de randonnée?
+En fonction des objectifs que vous souhaitez atteindre,
+il est possible de définir trois types de randonnées.
+• La randonnée comme «moyen de transport»: ici la
+randonnée est le moyen d’atteindre un endroit précis
+(un sommet, une cabane, un monument).
+4
+• La randonnée comme «support d’activité»: cette fois, la randonnée
+prendra la forme d’un jeu, d’un rallye ou de toute autre activité ludique,
+par exemple: chasse au trésor, exercice d’orientation, observation de la
+faune et de la flore, etc.
+• La randonnée «sportive»: dans ce cas, c’est l’aspect physique qui
+prime. L’objectif d’une telle randonnée est de faire bouger les partici-
+pants, de développer leur endurance, d’atteindre une certaine altitude,
+etc. Ce type de randonnée n’est pas forcément adapté à des jeunes
+enfants. Elle est à privilégier avec des adolescents ou lors de camps iti-
+nérants.
+quand organiser une randonnée dans le camp?
+Tout dépend du type de randonnée et du but recherché. Quelque soit le
+type de randonnée choisi, si vous prévoyez de faire une marche assez
+longue (plus de 2 ou 3 heures), mieux vaut ne pas la mettre en tout début
+de camp. Dans ce cas-là, il est également recommandé d’organiser une
+petite balade quelques jours avant pour voir comment se débrouillent les
+participants. Sont-ils bien équipés, marchent-ils sans rechigner, suivent-
+ils bien les consignes? Tous ces renseignements vous seront ensuite
+forts utiles pour organiser votre sortie et bien l’encadrer. Les petites
+balades, quant à elles, peuvent être organisées à tout moment.
+d e l a b a l a d e à l a r a n d o n n é e
+5
+Astuce: Dans tous les cas, mieux vaut éviter de commencer un camp par
+une randonnée. En effet, la marche n’est pas une activité qui favorise la
+création d’une dynamique de groupe et les échanges entre plusieurs per-
+sonnes, surtout lorsque les participants ne se connaissent pas au départ.
+où faire une excursion?
+Lors de la préparation du camp, il est conseillé de se renseigner sur la
+région: qu’y a-t-il à voir? Existe-t-il déjà des itinéraires bien balisés, des
+sentiers didactiques? Un tour sur internet, une visite ou un coup de fil à
+l’office du tourisme vous fourniront à coup sûr des aides précieuses
+pour planifier vos excursions. Si vous avez choisi de faire une excursion
+avec une activité comme fil rouge (par exemple, rallye dans le parc du
+château, moulage d’empreinte, énigme à résoudre) ou une thématique
+(les fourmis, les cinq sens, etc.), alors ce sont ces activités qui vont
+déterminer le parcours. Bien évidemment d’autres critères sont à
+prendre en compte, notamment: l’âge et le nombre des participants, les
+compétences de l’équipe d’encadrement, les moyens de transports à
+disposition, etc.
+1.2. responsabilité
+La randonnée étant considérée comme une activité à risques, il est
+important d’être conscient de la responsabilité que vous endossez en
+organisant une excursion. Le principe de précaution prime pour vous
+couvrir en cas d’accident. Vous pourrez mieux vous défendre si vous
+pouvez prouver que vous avez préparé votre excursion en détail et que
+toutes les précautions pour éviter les accidents ont été prises. Il est
+impératif que toute l’équipe soit au clair avec les choix. Il faut savoir
+qu’en cas de problème, il faut pouvoir justifier toutes les décisions qui
+ont été prises.
+Astuce: Il faut toujours avertir quelqu’un (généralement votre orga-
+nisme) du jour de votre excursion et de l’itinéraire planifié. Ainsi, s’il se
+passe quoi que ce soit, une personne extérieure au groupe peut donner
+les renseignements nécessaires. Et si vous modifiez le programme,
+c
+a
+h
+i
+e
+r
+c
+e
+m
+e
+a
+n
+o
+2
+5
+7
+6
+7
+d e l a b a l a d e à l a r a n d o n n é e
+n’oubliez pas d’en avertir cette personne!
+Vous trouverez plus d’information à ce sujet dans la brochure cemea
+«Responsabilité juridique – la responsabilité civile, contractuelle et
+pénale des adultes encadrant des mineurs hors du cadre familial»
+(hors-série, 2009).
+1.3. les moyens à disposition
+Pour affiner votre projet et déterminer, par exemple, le temps de marche
+ou choisir le chemin à emprunter, voici quelques outils utiles que nous
+vous recommandons vivement
+1.3.1. les cartes topographiques
+Lorsqu’on part en balade, il est important d’avoir une carte adaptée à
+votre sortie. Du petit plan distribué à l’office du tourisme à la carte topo-
+graphique très précise, il en existe plusieurs sortes. Le plus important
+pour bien choisir sa carte, c’est de regarder l’échelle. L’échelle est un
+rapport qui indique combien de fois la réalité a été réduite avant d’être
+reportée sur la carte. Ainsi si l’échelle mentionnée sur la carte est de
+1:50'000, cela veut dire qu’un centimètre sur la carte équivaut à 50'000
+cm (500m) dans la réalité. Plus le chiffre après le 1 est petit, plus la carte
+sera précise.
+L’échelle la mieux adaptée à la randonnée est celle dite au 1:25'000 (1 cm
+= 250 m). Il existe des cartes au 1:25'000 pour toute la Suisse. Certaines
+fois, cependant, la région où se déroulera la sortie se situe juste à l’inter-
+section de plusieurs cartes. Il vaut alors la peine de vérifier s’il existe un
+assemblage de la région, c’est-à-dire une carte recouvrant la zone d’in-
+tersection des cartes.
+Vous trouverez également des cartes spéciales pour la randonnée. A
+l’échelle 1:60'000, ces cartes sont un peu moins précises mais tous les
+chemins de randonnées officiels sont marqués en rouge. Certaines fois,
+des indications de pentes sont également données.
+Vous trouverez la liste de toutes les cartes sur le site internet de Swisstopo
+(www.swisstopo.ch).
+Précision: la suite de ce chapitre se réfère à des cartes au 1:25'000.
+quelques conseils pour bien s’en servir
+Avoir une bonne carte de la région dans son sac à dos n’est pas pour
+autant synonyme de sécurité. Pour qu’elle soit utile, il faut savoir la lire
+et en tirer les bonnes informations. Voici quelques notions de base pour
+vous y retrouver.
+les signes conventionnels
+Les signes conventionnels sont des symboles qui donnent des informa-
+tions sur le paysage afin de pouvoir se repérer plus facilement dans le
+terrain. Sur les cartes récentes, il y a une légende avec les principaux
+signes utilisés. Si vous avez une carte plus ancienne, il existe un docu-
+ment de l’Office fédéral de la topographie (cf. bibliographie) qui pré-
+sente tous les signes utilisés.
+8
+c
+a
+h
+i
+e
+r
+c
+e
+m
+e
+a
+n
+o
+2
+5
+7
+On trouve des signes conventionnels de quatre couleurs:
+– noir: toutes les constructions humaines (bâtiments, infrastructures,
+stades, vignes…), les zones rocheuses et la toponymie (nom des lieux),
+– bleu: l’eau de surface, la glace, la neige permanente et les lignes à
+haute tension,
+– brun: les formes du terrain et les téléskis,
+– vert: la végétation.
+quelques signes conventionnels dont il faut se méfier
+– Marais: terrain marécageux non praticable
+– Zones rocheuses (éboulis, parois ou barres rocheuses, etc.): symbolisées
+en noir, les courbes de niveau en sont absentes car la pente est trop raide.
+Si le chemin choisi passe par des zones marquées de ces signes, vous sau-
+rez qu’il y aura des conditions particulières et qu’il faudra faire attention.
+Source: Swisstopo, Signes conventionnels
+routes et chemins
+Ces signes conventionnels sont très importants, ils donnent des indica-
+tions sur le type de chemin. Il vaut mieux éviter les routes autant que
+possible.
+C’est l’état de construction qui détermine la classe. Les signes conven-
+tionnels ne donnent aucune indication sur les aspects juridiques (routes
+privées, interdiction de circuler…).
+De manière générale, les routes symbolisées avec deux traits sont des
+routes importantes où des camions et des cars peuvent circuler.
+Prudence donc! Mieux vaut privilégier les chemins ci-dessous.
+9
+d e l a b a l a d e à l a r a n d o n n é e
+Chemin carrossables entretenus de 4e classe. Les voitures
+peuvent y circuler, mais les croisements ne sont générale-
+ment pas possibles.
+Chemin agricoles, chemin muletiers, pistes cyclables
+Chemin de 6e classe. Chemins pour piétons. Très variable:
+de la bande asphaltée de 2 mètres au sentier de 30 cm de large.
+Trace de sentier: chemin mal visible au sol, mais marqué
+dans le terrain.
+Si vous regardez l’exemple de randonnée à la page 14, vous constaterez
+que, depuis la gare, il faut marcher environ un kilomètre sur une route
+carrossable assez importante (route de 3e classe) avant d’atteindre des
+chemins moins fréquentés. Sachant cela, vous pouvez donc prévoir
+comment vous allez gérer votre groupe sur ce tronçon.
+D’ailleurs, quelles sont les règles de sécurité à respecter lorsqu’on
+marche sur une route?
+Il se peut qu’il faille marcher un petit bout le long d’une route pour
+rejoindre un autre chemin. Dans ce cas, il est indispensable de donner
+des consignes de sécurité très claires et de vérifier qu’elles soient res-
+pectées. Voilà ce que dit l’article 49 de la Loi sur la circulation routière
+au sujet des piétons:
+c
+a
+h
+i
+e
+r
+c
+e
+m
+e
+a
+n
+o
+2
+5
+7
+10
+«1. Les piétons utiliseront le trottoir. A défaut de trottoir, ils longeront le bord
+de la chaussée et, si des dangers particuliers l’exigent, ils circuleront à la file.
+A moins que des circonstances spéciales ne s’y opposent, ils se tiendront sur le
+bord gauche de la chaussée, notamment de nuit à l’extérieur des localités.
+2. Les piétons traverseront la chaussée avec prudence et par le plus court
+ chemin en empruntant, où cela est possible, un passage pour piétons. Ils
+bénéficient de la priorité sur de tels passages, mais ne doivent pas s’y lancer
+à l’improviste.»
+Cependant, pour les piétons circulant en file, c’est l’article 49 de l’ordon-
+nance sur les règles de la circulation routière qui fait foi.
+«1.Les piétons circulant en formation sous conduite emprunteront le trottoir;
+si la circulation des autres piétons en était entravée, ils doivent longer le bord
+droit de la chaussée.
+2.Les longues files sur la chaussée seront sectionnées pour faciliter aux véhi-
+cules les manœuvres de dépassement.»
+Pour traverser: on attend que tout le groupe soit réuni. Deux moniteurs
+se placent sur la route (un de chaque côté du passage) pour faire signe
+aux véhicules. Le groupe traverse et attend de l’autre côté de la route (à
+l’abri, il va sans dire) que tout le monde ait traversé et que le moniteur
+de tête fasse signe de repartir.
+Bien entendu, marcher sur une route relève du bon sens! Ainsi s’il y a
+un mur sur le côté gauche de la route et une zone herbeuse à droite, on
+préféra malgré tout marcher sur la droite de la route.
+courbes de niveau
+Comment représenter le relief (les creux, les bosses, les pentes plus ou
+moins raides) sur une carte en deux dimensions? Avec les courbes de
+niveau. Les courbes de niveau sont des lignes imaginaires qui relient les
+points situés à une même altitude. Elles sont dessinées en brun sur les
+cartes mais ne sont pas visibles sur le terrain! Elles donnent des indica-
+tions à la fois sur le relief et sur l’altitude. La distance verticale entre
+deux courbes s’appelle l’équidistance. Sur les cartes 1 :25'000, elle est de
+10 mètres pour le Plateau et le Jura et de 20 mètres pour les Alpes. Sur les
+cartes au 1 :50'000, elle est toujours de 20m. L’équidistance est indiquée
+11
+d e l a b a l a d e à l a r a n d o n n é e
+en bas des cartes (sous l’échelle, cf. image ci-dessous). Certaines
+courbes de niveau sont tracées en gras, ce sont les courbes directrices.
+Elles représentent généralement les altitudes «rondes» (400m, 1200m,
+2500m par exemple).
+L’espacement entre les courbes de niveau permet d’avoir une idée du ter-
+rain. Plus les courbes de niveaux sont serrées, plus la pente est raide (par
+exemple, le long du sentier des 14 contours). A l’inverse, dans un terrain
+plat, les courbes de niveau seront très espacées (par exemple, au Soliat).
+Grâce à elles, il est donc possible de savoir si le chemin que l’on souhaite
+emprunter monte tranquillement, descend fortement ou est à plat.
+Afin d’apprivoiser ces courbes et de bien comprendre ce qu’elles repré-
+sentent, voici quelques petits exercices. A vous de relier les courbes de
+niveaux et les profils correspondant.
+1.3.2.le dispositif de marche: mode d’emploi et exemple
+Le dispositif de marche, aussi appelé profil de marche, est un outil qui
+vous permet de planifier votre randonnée en détail. Il s’agit d’un tableau
+qui vous aidera à calculer précisément le temps de marche nécessaire.
+On peut, bien évidemment, le remplir à la main et faire les calculs soi-
+même mais il existe aujourd’hui des tableurs Excel qui font (presque)
+c
+a
+h
+i
+e
+r
+c
+e
+m
+e
+a
+n
+o
+2
+5
+7
+12
+feuille d’exercices: formes du terrain
+Echelle d’une carte au 1:25’000 (source: Swisstopo)
+Source: adapté de M. Gurtner, «Lecture de carte»
+Solutions: A2 - B4 - C1 - D3
+d e l a b a l a d e à l a r a n d o n n é e
+13
+tout à votre place, pour autant que vous lui donniez les bonnes indications.
+Un profil vide avec des explications est téléchargeable sur le site de
+Jeunesse et Sport (J+S) (cf. bibliographie).
+Dans ce chapitre et les suivants, les exemples seront tirés d’une randon-
+née au Creux-du-Van effectuée en juillet 2010 lors d’un camp intitulé
+«Grottes, cailloux, fossiles». Le groupe était constitué de 22 enfants
+âgés de 8 ans et demi à 12 ans et de 5 moniteurs.
+Carte au 1 :25’000 n° 1163 Travers, Reproduit avec l’autorisation de Swisstopo (BA110007)
+14
+utilisation du dispositif de marche
+Exemple de randonnée prévue pour un groupe composé de 22 enfants âgés de 8 ½ à 12 ans
+Bonne nouvelle, pour remplir ce tableau, vous n’aurez que 6 informa-
+tions à introduire et le reste se calculera tout seul. Voici les données à
+introduire:
+①Les points clés
+Relevez impérativement les points les plus hauts et les plus bas du par-
+cours. Car sinon vos calculs risquent d’être biaisés. Dans l’exemple ci-
+dessus, imaginez qu’on ait omis de noter l’étape n°4 «Creux-du-Van».
+On aurait eu l’impression qu’entre l’étape n°3 (Pertuis de Bise) à 1374m
+et la n°5 (Cabane bifurcation) à 1250m, ça ne fait que descendre. Or,
+entre les deux points, il y a encore une «bosse» à franchir. En plus de
+ces points, notez également les endroits où il y a un changement de
+pente, les grandes bifurcations et les lieux de pauses ou d’activités.
+c
+a
+h
+i
+e
+r
+c
+e
+m
+e
+a
+n
+o
+2
+5
+7
+15
+d e l a b a l a d e à l a r a n d o n n é e
+Notez ces points dans l’ordre chronologique.
+②L’altitude des points
+Notez l’altitude de chaque point clé dans la cellule correspondante. Le
+tableur Excel calcule la différence d’altitude nécessaire pour obtenir le
+nombre de kme entre les deux points. S’il n’y a pas de cote d’altitude
+indiquée pour le point que vous avez choisi, aidez-vous des courbes de
+niveau pour le déterminer.
+③La distance entre les points
+Mesurez la distance entre les points clés et reportez-les dans le tableur.
+Il y a plusieurs moyens de calculer la distance: avec un curvimètre ou un
+simple bout de ficelle et du papier quadrillé (Attention: ne fonctionne
+qu’avec des carreaux de 4mm: 1 carreau = 100m) ou une réglette topo.
+Curvimètre
+Mesurer la distance
+Reporter la ficelle
+avec une ficelle
+sur un papier quadrillé
+A partir des altitudes et des distances que vous aurez introduites, le
+tableur Excel calculera automatiquement le nombre de kilomètres-
+efforts (kme) que vous allez parcourir. Un kme est une unité de distance
+qui permet de tenir compte à la fois de la distance horizontale et de la
+dénivellation.
+Pour ceux qui veulent en savoir un peu plus
+au sujet des kilomètres-effort
+Pour calculer le temps de marche d’une randonnée, il faut
+connaître la vitesse à laquelle on marche ainsi que la distance à
+parcourir. Mais, on sait tous par expérience qu’il faut plus de
+temps pour faire un kilomètre en montée qu’un kilomètre à plat.
+Alors comment faire pour tenir compte de la pente dans le calcul
+du temps de marche? Pour cela, il existe une unité spéciale:
+le kilomètre-effort, abrégé kme.
+1 kilomètre-effort équivaut à:
+– 1 km à plat ou
+– 100 m de montée ou
+– 150 m de descente raide
+Pour calculer les kilomètres-efforts, il est donc nécessaire de
+connaître la distance horizontale (en kilomètres) et la dénivella-
+tion (en hectomètres ). Petit exemple: si la balade qu’on organise
+fait 4 km en distance horizontale et que le chemin monte de 150 m,
+on arrivera à un total de:
+4 km (distance) + 1,5 hm (dénivelé) = 5,5 kme
+Rien de bien sorcier donc!
+④Les temps de pause
+Notez la durée des pauses prévues en minutes à l’endroit où vous les
+avez prévues.
+⑤L’heure de départ
+Notez l’heure de départ dans la première ligne. Le tableur calcule les
+heures d’arrivée aux différentes étapes en tenant compte des temps de
+pauses.
+Attention: ne remplir que la première ligne.
+c
+a
+h
+i
+e
+r
+c
+e
+m
+e
+a
+n
+o
+2
+5
+7
+16
+d e l a b a l a d e à l a r a n d o n n é e
+⑥Le facteur temps choisi
+Introduisez le facteur temps que vous souhaitez utiliser. Il représente le
+nombre de minute qu’il faut pour parcourir un kilomètre-effort. Plus le
+facteur est élevé, plus la vitesse de marche est lente. Pour le définir, il est
+donc nécessaire d’estimer la vitesse à laquelle on marche. En moyenne,
+cette vitesse s’élève à 4km/h mais elle peut fortement varier en fonction
+de différents éléments, comme le résume le tableau ci-dessous.
+On est plus rapide
+On est plus lent
+En marchant seul
+En groupe
+Le matin, lorsqu’on est reposé
+A midi ou le soir, lorsqu’on est fatigué
+Par temps frais
+Par temps chaud, par vent contraire
+Sans sac ou avec un sac léger
+En portant un sac lourd
+Sur de bons chemins
+Sur des chemins étroits ou mauvais,
+à travers champs
+Dans les terrains de faible déclivité
+A la montée
+Si le groupe est homogène
+Source: adapté de M. Gurtner, «Lecture de carte»
+Aidez-vous du tableau ci-dessous pour déterminer le facteur temps
+adapté à votre groupe. Bien entendu, si vous faites plusieurs randon-
+nées avec le même groupe, vous pourrez vérifier si le facteur choisi cor-
+respond ou non. 
+Groupes
+avec bagages
+sans bagages
+Groupes non entraînés, enfants, grands groupes
+15
+12
+Groupes entraînés, jeunes, petits groupes
+12
+10
+Source: adapté de J+S, brochure «Organiser une randonnée»
+Le numéro ⑦indique le temps de marche sans les pauses. Il est calculé
+en multipliant la distance en kilomètre-effort par le facteur de vitesse.
+Mais le dispositif de marche n’est pas qu’un outil de planification. Il est
+également utile lors de la randonnée pour voir où vous en êtes par rap-
+port à ce qui était prévu. Notez l’horaire réalisé dans la dernière
+17
+c
+a
+h
+i
+e
+r
+c
+e
+m
+e
+a
+n
+o
+2
+5
+7
+18
+colonne. Vous pourrez ainsi voir si le facteur utilisé était adapté, si vous
+aviez prévu trop ou pas assez de pauses etc. Et toutes ces informations
+vous seront utiles lors de vos prochaines randonnées.
+1.4. le projet est-il adapté?
+Vous connaissez maintenant la distance, la dénivellation et le temps de
+marche total. Mais cette randonnée est-elle adaptée aux enfants? Ci-des-
+sous, vous trouverez un tableau qui présente les dénivellations et les
+distances recommandées par tranches d’âge. Ce tableau a été réalisé à
+partir de l’expérience de plusieurs moniteurs. Il est fait pour donner une
+idée de ce qui est facilement faisable. Mais ça ne veut pas dire que des
+enfants de 9 à 12 ans ne peuvent pas marcher plus que 9km. Ainsi, la
+randonnée au Creux-du-Van donnée en exemple faisait plus de 10km et
+avait un dénivelé d’environ 700m et tous les enfants ont tenu la distance
+sans problème.
+La dernière colonne du tableau représente le temps que ferait un adulte
+pour faire le trajet (sans les pauses). En effet, suivant les activités pré-
+vues et la motivation des participants, une balade effectuée en 1h30 par
+un adulte peut facilement prendre toute une journée avec un groupe
+d’enfants.
+Dénivellation
+Distance
+Durée pour un adulte
+(sans pauses)
+6 – 8 ans
++ 200 m
+6 km
+1 h 30 – 2 h
+9 – 12 ans
++ 400 m
+9 km
+2 h – 2 h 30
+13 – 16 ans
+pas entraînés
++ 600 m
+12 km
+3 h – 4 h
+13 – 16 ans
+entraînés
+jusqu’à 1000 m
+15 km
+plus de 4 h
+Astuce: Mieux vaut noter dans la description de l’activité (avant l’inscrip-
+tion) que vous prévoyez de faire des randonnées durant votre camp. Et
+comme le terme «randonnée» peut-être compris de différentes façons,
+préciser le temps de marche approximatif n’est pas superflu. Ainsi les
+parents inscriront les enfants en connaissance de cause.
+d e l a b a l a d e à l a r a n d o n n é e
+1.5. la reconnaissance, un must!
+Après avoir planifié votre excursion sur le papier, il est l’heure de vous
+rendre sur le terrain pour effectuer votre reconnaissance. En effet, les
+cartes suisses sont peut-être d’excellente qualité néanmoins, vous n’au-
+rez pas toujours une version toute récente et il se peut que les chemins
+aient changé ou disparu. Idéalement, la reconnaissance doit se faire
+dans les mêmes conditions que la sortie. Rien ne sert de la faire 6 mois
+avant car tout peut changer dans ce laps de temps.
+Lors de la reconnaissance, il est important de:
+• repérer les passages potentiellement problématiques: rivière à traver-
+ser, passage vertigineux, pente raide, etc.
+• réfléchir aux mesures qui peuvent être prises: marcher à la queue-leu-
+leu, passer un à un, rassurer les enfants, tendre une corde, etc.
+• se demander où l’on pourrait «perdre du temps»: place de jeux où
+les enfants voudront s’arrêter, les passages difficiles où il faudra les
+aider à traverser, etc.
+• prévoir les endroits sûrs où faire les pauses
+• repérer les abris et les points de fuites, chercher les alternatives (che-
+min moins raide, possibilité de raccourcir le trajet, etc.)
+• noter des repères pour le timing, par exemple: lorsqu’on arrive à ce
+croisement, nous avons effectué la moitié du parcours.
+• vérifier si la durée indiquée sur les panneaux jaunes du tourisme
+pédestre correspond à votre rythme.
+• Repérer les endroits dignes d’intérêts (par exemple: fourmilière, lieux
+pour les activités, etc.)
+Pour finir, c’est durant la reconnaissance qu’on pourra se rendre compte
+si la balade prévue est adaptée aux groupes et aux objectifs que l’on veut
+atteindre.
+19
+2. finaliser son projet
+Après avoir défini votre itinéraire, calculé le temps de marche et effectué
+votre repérage, il est nécessaire de penser à tout ce qui va autour de la
+randonnée: prévoir les pauses, les activités, organiser les transports,
+prévoir le matériel, etc. Sans oublier de planifier les plans B.
+2.1. timing
+Grâce à votre profil de marche, vous connaissez la durée effective (sans
+les pauses) de votre randonnée. Mais bien entendu, vous n’allez pas
+effectuer votre parcours d’une traite. Il est donc important de définir un
+timing, ne serait-ce que pour pouvoir réserver les places dans le car pos-
+tal ou dire aux parents à quelle heure ils peuvent venir chercher leur
+enfant. Et pour prévoir un timing, il est nécessaire de prévoir les pauses:
+combien voulez-vous en faire, où, de quelle durée, etc.? On peut distin-
+guer deux types de pauses: celles de longues durées faites pour pique-
+niquer ou organiser une activité et celles de courtes durées faites pour
+se reposer, boire une gorgée et grignoter un biscuit.
+Astuce: Si les longues pauses sont généralement bien planifiées, il n’en
+va pas de soi pour les plus courtes qu’on oublie souvent de prendre en
+considération lorsqu’on prépare son excursion. Ne les oubliez donc pas,
+car elles représentent souvent plus de temps qu’on ne l’imagine. 
+c
+a
+h
+i
+e
+r
+c
+e
+m
+e
+a
+n
+o
+2
+5
+7
+20
+d e l a b a l a d e à l a r a n d o n n é e
+Voici quelques recommandations d’ordre général au sujet des pauses.
+Les pauses sont faites pour pouvoir se reposer! Elles ne servent pas
+juste à attendre les derniers et à repartir aussi tôt. Il faut savoir que les
+enfants se fatiguent plus vite que les adultes mais qu’ils récupèrent éga-
+lement plus vite que nous. Ils ont donc besoin de pauses plus nom-
+breuses mais plus courtes.
+Si des pauses régulières sont nécessaires, il est toutefois contre-productif
+d’en faire trop souvent. Avec des adultes ou des grands enfants, J+S pré-
+conise de faire une première grande pause (20-30 minutes) après envi-
+ron 2 heures de marche. Ensuite, faire une pause toutes les 1 h 30 – 2h.
+Pour terminer, prévoyez toujours une marge de manœuvre. Il est nette-
+ment plus simple (et plus agréable) de prévoir un petit jeu supplémen-
+taire pour faire passer le temps que de devoir courir pour arriver à
+l’heure à la gare!
+2.2. variantes et points de fuite
+Lorsqu’on organise une randonnée, il faut envisager tous les scénarios
+possibles et même tenter de prévoir l’imprévu! Pour ce faire, posez-
+vous toujours les questions suivantes: que fait-on si le temps se
+dégrade durant la randonnée ou si les participants sont épuisés? Peut-
+on raccourcir le chemin? Y a-t-il la possibilité d’interrompre la balade et
+de rentrer en transport public? Où peut-on se mettre à l’abri s’il pleut?
+A partir de quel endroit ne peut-on plus faire demi-tour? Toutes ces
+questions vous obligeront à vous demander quelles sont les variantes
+possibles. Si vous vous êtes préparés à toutes les éventualités, la déci-
+sion sera plus facile à prendre lorsque l’une ou l’autre de ces situations
+se présentera.
+2.3. animation
+Le but de cette brochure n’est pas de vous donner une liste d’activités à
+faire lors d’une excursion mais plutôt de vous amener à réfléchir à l’inté-
+rêt d’une animation et à la façon de la préparer car c’est un point qu’on
+oublie souvent lorsqu’on prépare une sortie.
+21
+c
+a
+h
+i
+e
+r
+c
+e
+m
+e
+a
+n
+o
+2
+5
+7
+22
+Une randonnée peut être une occasion toute trouvée pour faire des ani-
+mations en cours de route, pour sensibiliser à l’environnement. Pour
+cela, pas besoin d’être spécialiste. Il faut juste avoir envie de le faire.
+Mieux vaut prévoir une ou deux activités de réserves au cas où on a sur-
+estimé le temps de marche, s’il faut attendre les transports publics…
+Quelques règles pour l’animation «en cours de route»
+• Prévoir des animations avec peu de matériel (sinon c’est tout ça de
+plus que les moniteurs devront se répartir dans les sacs à dos);
+• Prévoir les activités dans des endroits sûrs: endroit plat, assez large,
+pas de danger à proximité (risque de chute, couloir d’avalanche…);
+• Se mettre à un endroit où tous les participants peuvent vous voir et
+vous entendre afin de ne pas devoir répéter 36x les consignes.
+Astuce: Si le temps est au beau fixe, à vous de vous mettre face au soleil;
+• Prévoir suffisamment de temps: mieux vaut faire une seule activité
+mais prendre le temps de la faire correctement et de bien expliquer les
+consignes que de vouloir à tout prix caser trois activités avant de devoir
+repartir et les faire dans l’urgence;
+• Vérifier l’état d’esprit des participants: s’ils sont exténués, essoufflés,
+affamés, s’ils ont trop froid ou trop chaud, les participants ne seront pas
+attentifs.
+Dans tous les cas, il est impératif de respecter l’endroit où on se trouve
+• Ne pas prévoir d’activité nécessitant la cueillette de plantes dans une
+réserve
+• Ne pas quitter les sentiers, faire du feu uniquement dans les endroits
+prévus à cet effet
+• Ne pas laisser traîner ses déchets (prévoir des petits sacs poubelles
+pour ramasser)
+• Refermer les barrières qu’on ouvre
+Astuce: lorsque le premier moniteur ouvre une barrière, il fait passer un
+message au dernier moniteur pour lui dire de la refermer.
+Vous trouverez plein d’idées d’animations à faire en cours de route dans
+la brochure cemea ou dans d’autres livres (cf. bibliographie).
+23
+d e l a b a l a d e à l a r a n d o n n é e
+Même si vous n’avez pas choisi de faire une randonnée à thème, pour-
+quoi ne pas prévoir quelques petits jeux à faire en cours de route, pen-
+dant la pause, à l’arrêt de bus, histoire de relancer une dynamique.
+Astuces:
+• Pour vous aider dans la planification de vos animations en cours de
+route, vous pouvez remplir une fiche avec toutes les informations. Vous
+trouverez la fiche d’activité pour la randonnée au Creux-du-Van en
+annexe. Dans la réalité, la plupart des activités n’ont pas été effectuées,
+car les participants étaient très intéressés par la géologie et par la
+recherche de fossile. L’équipe a donc décidé de privilégier ces activités et
+a effectué les autres activités à d’autres moments du camp.
+• Lors de grandes excursions ou de marche difficile, mieux vaut éviter
+les jeux de course et autres activités physiques afin que les participants
+ne s’épuisent pas inutilement!
+pour ceux qui veulent avoir quelques idées d’activités à faire en excursion.
+Voici trois exemples de jeux que vous pourrez réaliser sans matériel et
+adapter à vos besoins:
+• écrire son prénom
+Proposer à chaque personne de choisir un lieu pour «écrire» son pré-
+nom à partir de ce qu’elle trouve dans la nature. Lorsque tout le monde
+a terminé, chaque participant présente ce qu’il a réalisé au groupe et, s’il
+le désire, il explique sa démarche.
+Cette activité permet une première découverte des matériaux qui se
+trouvent sur le terrain. Les possibilités de création sont vastes.
+(Source: adapté du cahier-cemea n°248 «Créations éphémères dans la nature, une invitation
+au land art»)
+• Name Echo
+Placez-vous en cercle. Il s’agit de dire son prénom d’une manière origi-
+nale en associant la parole avec un mouvement ou un geste. Tour à tour,
+les participants se présentent. Pour chaque prénom, le groupe répète à
+l’unisson en copiant la manière utilisée.
+(Source: cahier-cemea n°255 «60 jeux coopératifs»)
+• la chasse au trésor
+Cette activité se fait en cours de route. L’objectif est de rechercher des
+objets naturels à partir d’une liste. Cette dernière sera élaborée soigneu-
+sement afin que les enfants puissent observer attentivement ce qui les
+entoure et que tout soit trouvable. Voici quelques exemples de trésors
+mais les possibilités sont infinies:
+Une plume, une feuille de hêtre, exactement 10 exemplaires de quelque
+chose, trois sortes de graines différentes, quelque chose de rond, cinq
+morceaux de détritus laissé par l’homme, quelque chose qui fait du
+bruit, quelque chose qui vous rappelle un souvenir, etc.
+(Source: adapté de J. Cornell «Vivre la nature avec les enfants»)
+2.4. matériel
+Si vous prévoyez une randonnée lors de votre camp, il est important
+d’avertir les participants et leurs parents afin qu’ils puissent s’équiper
+correctement. Il vaut la peine d’ajouter un paragraphe dans la circulaire
+pour préciser le matériel adéquat (chaussures, vêtements, sac…)
+équipement des enfants
+– Sac à dos: réglable, max 15-20% du poids corporel*
+– Bonnes chaussures adaptées aux chemins que l’on va emprunter**
+– Vêtements adaptés (plusieurs couches superposables, habits qui
+sèchent vite, assez / pas trop chaud…)
+– Protection contre le soleil (crème + casquette ou chapeau + lunettes)
+– Imperméable (suivant où a lieu l’excursion, le temps peut changer
+très vite)
+– Gourde (voir chapitre nourriture)
+– Casse-croûte, pique-nique, goûter
+comment faire pour que tout le monde ait le bon matériel?
+Dans tous les cas il faut mettre une liste du matériel nécessaire avec la cir-
+culaire. Si un équipement spécifique est nécessaire, veillez à le mettre bien
+en évidence (en gras, en premier…). Ci-dessous, voici le texte que je mets
+dans les circulaires de camp où de grandes randonnées sont prévues.
+Il est également conseillé d’avertir les parents que les enfants qui n’ont
+pas le matériel adéquat ne pourront pas participer à l’activité.
+c
+a
+h
+i
+e
+r
+c
+e
+m
+e
+a
+n
+o
+2
+5
+7
+24
+d e l a b a l a d e à l a r a n d o n n é e
+Si vous organisez une rencontre avec les parents avant le camp, profitez-
+en pour prendre le matériel souhaité avec vous afin de leur montrer ce
+que vous voulez précisément.
+25
+c
+a
+h
+i
+e
+r
+c
+e
+m
+e
+a
+n
+o
+2
+5
+7
+pour ceux qui veulent en savoir plus sur le matériel adéquat…
+Pour les camps itinérants ou si vous avez prévu une ou plusieurs
+grosses randonnées durant votre camp, voici quelques conseils à
+transmettre aux participants avant la randonnée (par exemple sur la
+circulaire), pour vous assurer que tous soient bien équipés.
+* Choisir son sac dos:
+Le dos doit être réglé, adapté à la taille de l’enfant, les sangles pas plus
+larges que ses épaules, une ceinture de hanche est indispensable afin
+d’avoir un appui sur celles-ci et pas uniquement sur les épaules. Une
+sangle de poitrine permet d’éviter que les sangles d’épaules ne tombent
+(s’il est bien réglé, ce ne doit pas être le cas!) Dans tous les cas: testez-le!
+** Choisir ses chaussures de randonnée:
+La tige doit être montante et tenir la cheville (les chaussures basses sont
+déconseillées, même de montagne). Les chaussures doivent être étanches
+et entretenues (cire ou produit adapté au type: Gore-Tex ou cuir).
+Si vous devez vous équiper, un bon magasin de sport devrait sans pro-
+blèmes pouvoir répondre à vos questions concernant le matériel.
+Malgré tout, il arrive fréquemment, voire toujours, qu’au moins un enfant
+soit mal équipé. Comment éviter cela ou comment réagir dans ce cas.
+Voici plusieurs conseils:
+• Le premier jour, prévoyez assez de temps avant le départ pour vérifier
+le matériel à ce moment-là. Si vous constatez qu’il manque quelque
+chose de très important, les parents peuvent éventuellement encore
+l’apporter ou l’envoyer au lieu de camp rapidement.
+• Prévoir le coup à l’avance et prendre des réserves. Ceci se prête bien
+pour le «petit matériel» comme par exemple: des casquettes, des
+boîtes en plastiques, des foulards, des gourdes, etc.
+• Demander aux autres participants si quelqu’un a l’objet manquant à
+double, mais c’est assez peu probable.
+• Dans tous les cas, n’attendez pas le dernier moment! Vérifiez toujours
+le matériel bien avant la sortie afin d’avoir le temps de vous organiser:
+emprunter ou acheter le matériel, prendre des décisions, réorganiser
+l’équipe ou la sortie, etc.
+26
+d e l a b a l a d e à l a r a n d o n n é e
+27
+Si vous constatez peu avant l’activité qu’un enfant n’est pas équipé
+comme vous l’aviez demandé et que vous n’avez pas pu lui trouver du
+matériel adéquat, vous devez vous demander s’il peut participer à l’acti-
+vité prévue. Par exemple: si l’enfant n’a pas de chaussures de randon-
+née montante mais des bonnes baskets et que le chemin que vous allez
+emprunter est en bon état, assez large et sec, vous pouvez le laisser par-
+ticiper. En revanche s’il a plu (ou que de la pluie est prévue), que le che-
+min est étroit et très irrégulier, il est fortement déconseillé de partir avec
+de mauvaises chaussures. Cela implique bien évidemment qu’un moni-
+teur reste avec ce participant au chalet ou qu’il ne fasse qu’une partie du
+chemin. Dans ce cas-là, il est très important de bien s’organiser dans
+l’équipe pour se répartir les rôles.
+équipement moniteurs (en plus de l’équipement mentionné ci-dessus)
+– Pharmacie
+– Fiches médicales + médicaments de chaque enfant si besoin
+– Téléphone mobile
+– Liste des numéros de téléphone
+– Carte et itinéraire
+– Crème solaire
+– Matériel d’animation (voir chapitre animation)
+– Sucre de raisin pour redonner un peu d’énergie
+– Suffisamment de boisson (réserve pour les enfants: comptez 1 à 2dl
+par enfant)
+– Billets pour les transports
+– Argent pour les imprévus
+– Couteau de poche
+– Sacs plastiques pour ramasser les déchets
+– Mouchoirs et/ou PQ pour les besoins urgents
+(Source: Adapté de J+S-Kids, «Randonnée avec des enfants»)
+Attention, si le groupe se sépare, il est important de prévoir le matériel
+en plusieurs exemplaires.
+c
+a
+h
+i
+e
+r
+c
+e
+m
+e
+a
+n
+o
+2
+5
+7
+28
+2.5. sécurité physique et affective
+Même si toutes les conditions sont réunies pour que tout se passe bien,
+il se peut que l’on sorte de la zone de confiance pour une raison ou une
+autre. Si un enfant se sent en danger (physique ou affectif), il va avoir
+peur, être stressé, ne plus vouloir avancer, etc. et cela peut poser des
+problèmes. La peur la plus fréquente en balade est le vertige, mais ce
+n’est pas la seule. Les animaux (vaches, abeilles, etc.) peuvent aussi être
+sources d’angoisses et il ne faut pas non plus négliger la peur de ne pas
+être capable d’arriver au bout. Voici quelques exemples de situations
+potentiellement problématiques et quelques conseils pour les éviter ou y
+faire face.
+vertige
+Lorsqu’un enfant a peur du vide ou de passer un pont, il est nécessaire
+de la prendre en considération et de ne pas se moquer ou brusquer l’en-
+fant qui en souffre. Deux cas de figure peuvent se présenter. Dans le pre-
+mier cas, l’endroit vertigineux peut être évité. Le problème est donc faci-
+lement résolu: il suffit de passer ailleurs. Dans le deuxième cas, la partie
+vertigineuse est un passage obligé pour atteindre la destination. Il faut
+alors trouver une solution pour que le participant puisse passer dans les
+meilleures conditions possibles. Voici quelques recommandations:
+• Assurer une bonne prise des mains et des pieds, si possible s’asseoir
+• Chercher à rassurer par la conversation, ne pas brusquer le partici-
+pant, prendre le temps nécessaire
+• Eviter de tourner la tête à l’extrême
+• Chercher des objets fixes bien marqués dans le champ de vision latéral
+• Eviter ce qui fausse la perception visuelle: photographier, observer à
+la jumelle, regarder passer les nuages
+• Placer le participant entre deux moniteurs (un devant et un derrière) et
+lui dire de se concentrer sur le sac à dos du moniteur qu’il a en face de lui.
+(Source: adapté de la revue «Les Alpes» n° 6/2008)
+Astuces
+Pour éviter la zone potentiellement problématique, on peut essayer de
+prévoir un itinéraire de réserve lors de la reconnaissance. Afin de prévoir
+d e l a b a l a d e à l a r a n d o n n é e
+le problème, on peut demander aux parents si leur enfant souffre de ver-
+tige dans la fiche médicale.
+stress de ne pas y arriver
+Certains participants peuvent avoir l’impression de ne pas être capables
+d’arriver au bout, de ne pas avoir le physique nécessaire. Ils peuvent
+alors chercher des excuses pour ne pas participer ou pour «traîner der-
+rière». Pour savoir si ce n’est qu’une excuse ou s’il y a un réel problème,
+un moniteur, si possible celui avec qui l’enfant a le meilleur contact, doit
+discuter avec lui. Voici un exemple concret qui s’est déroulé lors de la
+randonnée au Creux-du-Van mentionnée plus haut.
+Lors de la randonnée, une jeune de 12 ans a remarqué, après une heure
+de marche, qu’elle avait oublié de prendre son médicament contre des
+douleurs articulaires le matin (alors que d’habitude elle se gérait toute
+seule). Précisons que cela s’est passé en pleine montée et qu’il y avait
+encore environ une heure de marche avant d’arriver au sommet. Elle a
+alors commencé à stresser et à se persuader qu’elle allait avoir mal,
+qu’elle n’arriverait jamais en haut. Du coup, elle s’arrêtait toutes les cinq
+minutes car elle avait la gorge serrée et n’arrivait plus à respirer. Les
+monitrices qui fermaient la marche se sont arrêtées un moment avec elle
+pour la rassurer et lui permettre de se calmer. Puis elles l’ont motivée et
+tout le monde est reparti. En chemin, les encouragements des monitrices
+ont fait leur effet et l’adolescente est arrivée en haut sans problème. Elle
+n’a plus repensé à son médicament oublié durant tout le reste de la ran-
+donnée et a gambadé comme un chamois tout le reste du chemin!
+troupeaux de vaches:
+Lorsqu’on se balade dans le Jura ou dans les Alpes en été, il arrive assez
+souvent que le chemin de randonnée passe par un pâturage où paissent
+des vaches. Les points ci-dessous vous donneront quelques conseils
+pour que la rencontre entre l’homme et l’animal se passe au mieux
+(texte tiré d’un article du Quotidien Jurassien paru le 14.08.2007)
+• Tout d’abord il s’agit, dans la mesure du possible, de ne pas quitter les
+chemins de randonnée.
+• Le fait de passer tranquillement et discrètement à une distance de 20 à
+29
+30
+c
+a
+h
+i
+e
+r
+c
+e
+m
+e
+a
+n
+o
+2
+5
+7
+30 mètres des animaux permet à ceux-ci de ne pas se sentir agressés. Si tou-
+tefois la distance devait être inférieure, s’assurer que les veaux se trouvent
+entre leurs mères et le randonneur et non le contraire.
+• Il ne faut en aucun cas effrayer les animaux ni les regarder directement
+dans les yeux.
+• D’autre part, il est vivement recommandé de les laisser en paix et ne pas
+les toucher. Surtout ne jamais caresser les veaux.
+• En observant le troupeau, il est possible de détecter les attitudes mena-
+çantes: des vaches qui baissent la tête, grattent le sol ou mugissent.
+• Si d’aventure ce sont les animaux qui s’approchent du promeneur, celui-ci
+doit rester calme, ne pas tourner le dos et quitter lentement le pâturage.
+• Ne jamais suivre de trop près un troupeau se déplaçant.
+• Il est également possible de se munir d’un bâton afin de forcer le respect
+des bovidés. Dans ce cas toutefois, il ne faut pas l’agiter inutilement. En cas
+de nécessité absolue, donner un coup précis sur le museau du bovin le plus
+agressif.
+En conclusion, quoi qu’il arrive, il faut impérativement prendre le temps
+d’écouter les peurs de l’enfant, de le rassurer et de l’encourager. Mais
+surtout, il faut savoir garder son calme et ne pas paniquer!!! La peur se
+communique. Si les moniteurs sont stressés, les enfants le ressentent et
+vont également perdre leur calme.
+3. quelques jours avant la randonnée
+Lorsqu’on prépare son excursion, on prévoit toujours des conditions
+idéales. Mais le jour J, est-ce toujours le cas?
+3.1. revoir son projet
+Malgré une très bonne préparation en amont et une planification par-
+faite sur le papier, il faut tenir compte de modifications qui peuvent sur-
+venir au dernier moment. Ces imprévus peuvent être classés en trois
+catégories:
+le groupe
+Le jour prévu pour l’excursion, les participants sont fatigués. Ou alors, il
+n’y a pas une bonne dynamique dans le groupe voire ils n’aiment pas
+marcher ou n’ont pas le bon matériel.
+le terrain
+Entre le moment de la reconnaissance et la randonnée, il peut y avoir eu
+des intempéries et le terrain n’est plus praticable. Il peut également y
+avoir des travaux en cours et le chemin est interdit d’accès (chasse, tirs,
+abattages d’arbre).
+la météo
+La météo est capricieuse et peut changer au dernier moment. Plusieurs
+possibilités de se renseigner existent.
+• www.meteosuisse.ch
+• Téléphone au 162 -> Bulletins météo 5 fois par jour
+(50 centimes/appel + 50 centimes/minute)
+• Bulletin Romandie: 0900 522 160
+• Bulletin Alpes romandes: 0900 522 168
+• Météocall (informations individuelles): 0900 162 666
+(3 francs + 1.50 franc/minute)
+Tous ces éléments font qu’il faudra peut-être modifier la balade, décider
+de la faire un autre jour, voire même l’annuler. Cette dernière décision,
+d e l a b a l a d e à l a r a n d o n n é e
+31
+c a h i e r c e m e a n
+0
+2 5 7
+32
+n’est pas forcément facile à prendre mais dans ces cas-là, il faut en pre-
+mier lieu penser à la sécurité des participants et à leur plaisir!
+3.2. check-list
+Comme lorsqu’on fait ses commissions, il peut être utile de faire une
+liste des points importants afin de ne rien laisser au hasard lors de votre
+randonnée. Voici un exemple de check-list adapté de celle qu’utilisent les
+chefs de course du Club alpin suisse.
+Votre randonnée est bien planifiée si vous pouvez répondre par «oui»
+aux affirmations suivantes:
+• L’itinéraire est clair et je l’ai bien en tête.
+• J’ai cherché les passages clés et j’ai choisi la tactique pour les franchir.
+• J’ai prévu des alternatives au cas où mes prévisions ne correspon-
+draient pas à la réalité.
+• Mon plan de course est réaliste (horaire, capacités personnelles, équi-
+pement, etc.).
+• Les conditions actuelles (météo, terrain) permettent de faire cette
+course.
+• Les moniteurs et les participants sont en forme et je me sens en
+confiance pour encadrer cette activité.
+• La conduite du groupe est clairement définie. Tous les participants
+sont bien informés et motivés.
+• J’ai noté tous les numéros d’urgences et tous les moniteurs sont au
+clair quant aux mesures de sécurité et à la procédure de secours.
+• J’ai fait la liste du matériel nécessaire et vérifié que tout le monde soit
+bien équipé.
+• Quelqu’un est informé de notre excursion, de l’itinéraire et de l’ho-
+raire prévu.
+(Source: Adapté d’après «Formulaire de planification pour les courses estivales» du CAS)
+d e l a b a l a d e à l a r a n d o n n é e
+4. pendant la randonnée
+Bien s’équiper, bien s’alimenter, bien s’hydrater et savoir s’adapter font
+partie des règles essentielles de sécurité en randonnée!
+Quand on part en balade, et particulièrement en grande randonnée, il
+est important de présenter le programme aux participants. Dire qu’on va
+se promener un petit moment alors qu’on a prévu une randonnée de 4
+heures n’incitera pas le groupe à aller de l’avant. Au contraire, ils
+demanderont en permanence, où on va et quand on arrive. Il faut res-
+ponsabiliser les participants en fonction de leur âge. Leur expliquer les
+objectifs de la sortie, la durée et la difficulté. Dès le début, il est égale-
+ment important d’exposer clairement les règles de sécurité que vous
+souhaitez appliquer.
+En plus de ces indications, voilà ce à quoi il faut veiller juste avant de partir:
+• Vérifier que tout le monde soit là
+• Vérifier que chacun est correctement équipé
+• Dire aux participants d’aller aux toilettes
+• Vérifier que les participants ne soient ni trop ni trop peu habillés sous
+peine de devoir s’arrêter après 10 minutes car ils ont trop chaud / froid.
+• Donner les consignes de sécurité: personne ne dépasse le premier
+moniteur, marcher à la queue-leu-leu le long de la route, ne pas courir…
+Astuce:
+Bien entendu, tout ceci prend du temps. Si vous devez prendre un bus
+ou un train, prévoyez un bon quart d’heure voire même une demi-heure
+de marge. En effet, il est plus facile d’organiser un petit jeu sur le quai de
+la gare que de faire courir tout un groupe pour ne pas rater le train!
+4.1. marcher en groupe
+organisation du groupe
+Dans un groupe, tout le monde ne marche pas au même rythme. Il faut
+donc réfléchir à la façon d’organiser le groupe: marche-t-on tous
+ensemble ou fait-on des petits groupes en fonction du rythme? Si vous
+avez déjà fait une sortie avec le même groupe, cette décision peut déjà
+33
+être prise au départ, mais ce n’est pas toujours le cas. Bien entendu,
+vous pouvez également prendre la décision de séparer le groupe en
+cours de route. Dans ce cas, il faut prévoir un endroit où tout le groupe
+se retrouve. Il faut également que tous les accompagnants connaissent
+l’itinéraire et soient au clair avec les instructions et que chaque petit
+groupe soit correctement équipé, notamment d’une pharmacie (au
+moins un minimum «vital», comme par exemple des pansements et du
+désinfectant), d’un natel etc.
+Comment se répartit-on les tâches parmi les moniteurs? Dans tous les
+cas, il faut un mono devant et un autre derrière. Le moniteur qui marche
+devant est responsable de l’itinéraire et chargé de donner le rythme. Il
+doit de temps en temps regarder en arrière et voir ce qu’il se passe. S’il
+constate que le groupe est trop étiré, il doit être capable de ralentir le
+rythme. C’est donc mieux que ça ne soit pas le meilleur marcheur qui
+soit devant! Lorsqu’il y a des bifurcations, il attend que tout le monde
+soit là afin que personne ne parte sur un faux chemin. Le moniteur qui
+marche en tête doit bien connaître le tracé, il doit avoir la carte et savoir
+où faire les pauses. Les autres moniteurs se répartissent dans le groupe
+pour garder une vue d’ensemble et un moniteur est désigné pour fermer
+la marche!
+c a h i e r c e m e a n
+0
+2 5 7
+34
+d e l a b a l a d e à l a r a n d o n n é e
+rythme de marche et pauses
+Adapter l’allure au plus faible: voilà la règle de base pour fixer le rythme!
+On a généralement tendance à partir trop vite au risque de s’essouffler
+et d’être fatigué après peu de temps déjà. Il est donc recommandé de
+partir gentiment et de maintenir une allure tranquille lors du premier
+quart d’heure en tout cas. Il faut un moment avant de trouver son
+«rythme de croisière», chaque fois qu’on s’arrête plus de deux minutes,
+le rythme cardiaque ralentit et il faut le faire «repartir» quand on se
+remet en route.
+Les pauses peuvent être plus ou moins longues, mais doivent toujours
+être faites dans un endroit sécurisé où tout le groupe a la place. Veillez à
+choisir si possible des endroits avec des arbres ou des buissons pour
+permettre les «arrêts pipi».
+Lors des pauses, il y a plusieurs choses auxquelles il faut veiller:
+• Donner des informations (une fois que tout le monde est là): durée
+de la pause, est-ce l’heure du pique-nique? Est-il possible de s’éloigner
+du lieu de rassemblement pour aller jouer? Y a-t-il une animation pré-
+vue? Etc.;
+• Rappeler aux participants de boire, surtout en été ou lors de grande
+randonnée;
+• Vérifier que tout va bien, tant au niveau physique (bobos, cloques…)
+que mental;
+• Dire aux participants de remettre un pull car on a vite froid lorsqu’on
+s’arrête, surtout après avoir transpiré;
+• Profiter de la pause pour: remettre de la crème solaire, aller aux toi-
+lettes, etc.
+• Pour les moniteurs, vérifier le timing réel par rapport à celui prévu par
+le dispositif de marche afin d’adapter la suite si besoin (faire un jeu de
+plus à la pause suivante ou au contraire ne pas s’arrêter à la place de
+jeux, voire prendre le bus un arrêt avant celui qui était prévu).
+Bref… la pause n’est pas forcément de tout repos pour les accompa-
+gnants! Et avant de repartir, vérifiez que tout le monde soit là!
+35
+4.2. alimentation
+Lors de randonnée ou d’activités physiques de longue durée, il faut faire
+attention à ne pas avoir la fringale. Faites des pauses toutes les heures
+et profitez-en pour manger un petit truc. Mieux vaut manger régulière-
+ment de petites quantités que de faire un gros repas et d’avoir de la
+peine à digérer. En effet, manger trop, trop gras ou trop sucré va sur-
+charger l’estomac. Variez ce que vous offrez aux enfants afin qu’ils ne se
+lassent pas, mais évitez les aliments qui s’écrasent au fond du sac
+(bananes) ou qui fondent (chocolat).
+Voici quelques exemples pour varier les en-cas et les pique-niques: pain
+d’épice, mélange de noix et de fruits secs, rebibes de viande séchée etc.
+Lors de grandes excursions, pensez à prendre une petite bouteille de
+coca et du sucre de raisin pour redonner un peu d’énergie en cas de
+fatigue et de faiblesse passagère.
+organisation des pique-niques
+Lorsqu’on parle de pique-nique, on s’imagine souvent des sandwichs,
+des chips et une pomme ou du chocolat. Ceci va très bien s’il ne faut
+qu’un seul pique-nique dans la semaine. Mais si vous partez en excur-
+sion tous les jours, les enfants risquent de se lasser du «jambon-
+beurre» assez vite. Avec un peu d’imagination, on peut facilement varier
+les plaisirs: grillades, salades diverses, buffet froid, melon… Les idées ne
+manquent pas, mais elles demandent un peu d’organisation.
+Les salades qui se prêtent le mieux aux transports sont sans conteste les
+salades: de riz, de pâtes, de pommes de terre et de légumineuses. Il
+sera nettement plus délicat de transporter une salade verte et des
+tomates! Pour vous simplifier le travail, adaptez les salades au menu du
+soir précédent. Vous avez prévu un gratin de macaroni? Proposez une
+bonne salade de pâtes le lendemain. Attention toutefois à ne pas mettre
+exactement les mêmes ingrédients dans la salade que dans le menu du
+soir précédent!
+Si vous décidez de proposer des salades pour le pique-nique, il faut pen-
+ser à leur transport et à leur fraîcheur. Le plus simple est de demander
+aux enfants de prendre avec eux une boîte en plastique pouvant contenir
+une portion de salade ainsi que des couverts. Précisez dans la circulaire
+36
+c a h i e r c e m e a n
+0
+2 5 7
+d e l a b a l a d e à l a r a n d o n n é e
+qu’il faut que les couverts soient réutilisables et que le tout doit être
+marqué au nom de l’enfant. Pensez également à leur demander de
+prendre une gourde (minimum 1 litre). Selon le camp, il peut être utile
+de demander aux enfants de prendre un thermos ou alors une gourde
+dans laquelle on peut mettre du thé chaud (le PET ne supporte pas très
+bien la chaleur!)
+Astuces
+Voici quelques façons de préparer les pique-niques.
+• Sous forme de buffet «tout prêt»: sur une table sont disposés tous
+les ingrédients nécessaires (sandwichs, carottes, petit en-cas, boîtes de
+37
+salade, etc.). Les enfants passent les uns après les autres et se servent. Il
+faut toutefois qu’un moniteur surveille que les participants ne prennent
+ni trop ni trop peu.
+• Sandwich ou salades à faire soi-même: le matin, pendant ou juste
+après le petit-déjeuner, les enfants font eux-mêmes leur(s) sandwich(s)
+ou leur salade. L’avantage, c’est que chacun met ce qu’il veut dans son
+sandwich ou sa salade (fromage, jambon, parfait, légumes, mou-
+tarde…). Mais là également, un moniteur doit surveiller que tout le
+monde se soit servi.
+• Distribution personnelle: les moniteurs préparent un tas par enfant
+sur une table et chaque enfant emballe tout son tas avant de partir. Cela
+permet de vérifier que tout le monde ait pris son pique-nique.
+• Pique-nique «en vrac». On peut également répartir le pain, le fromage,
+le melon, les paquets de biscuits, etc. dans les différents sacs. Ainsi cha-
+cun prend ce qu’il a la place de prendre. Le risque: que personne ne
+veuille prendre les choses les plus grosses et les plus lourdes. On peut
+alors les couper en plusieurs parts ou porter soi-même ce qu’il reste!
+• Le soir avant, demander aux participants de vous apporter leur
+gourde et leur boîte en plastique pour pouvoir les remplir le soir même
+ou le matin tôt.
+Après la balade, n’oubliez pas de demander aux participants de vider
+leur sac et de laver les gourdes et les boîtes en plastique. Car sinon…
+gare aux fruits écrasés au fond du sac ou à l’odeur de thé fermenté dans
+la gourde!
+4.3. bobos et autres
+Beaucoup de bobos peuvent être évités en faisant attention. Même si on
+espère toujours que tout se passe sans encombre, il vaut la peine de
+prévoir une procédure de secours, afin d’être prêt à réagir si quelque
+chose se produit. On peut par exemple faire une petite fiche avec les
+numéros de natel de tous les moniteurs, les numéros des personnes de
+contact ou coordinateurs de l’association, ainsi que les principaux
+numéros d’urgence (117, 118, 144, 112, 1414,). Il faut également se rensei-
+c a h i e r c e m e a n
+0
+2 5 7
+38
+d e l a b a l a d e à l a r a n d o n n é e
+gner sur les problèmes médicaux dont souffrent les enfants (asthme,
+rhume des foins, allergies…). Si vous avez des enfants «potentiellement
+à risques», vérifiez que vous avez les bons médicaments avec vous et
+que les enfants aient leurs propres médicaments (ou que vous les pre-
+niez avec). Voici encore quelques petits trucs pour éviter les bobos.
+cloques
+Demander aux enfants d’aller tester leurs chaussures avant le début du
+camp. S’il y a déjà des pressions, mettre un pansement avant l’appari-
+tion de la cloque. Utiliser des chaussettes adaptées.
+coup de soleil
+Mettre de la crème, casquette obligatoire, lunettes de soleil vivement
+recommandées. Boire beaucoup pour éviter de se déshydrater, faire les
+pauses à l’ombre et remettre régulièrement de la crème solaire.
+piqûres
+Si vous vous baladez dans une région où il y a des moustiques, ou des
+taons, il vaut la peine de mettre du répulsif avant de partir. Attention,
+certains produits sont très forts et il n’est pas recommandé de les utili-
+ser trop souvent sur des enfants. Le mieux est de prévoir un répulsif
+adapté à l’âge des participants.
+39
+c a h i e r c e m e a n
+0
+2 5 7
+40
+Avant de partir, renseignez-vous s’il y a beaucoup de tiques dans la
+région. Si la réponse est oui, quelques simples précautions peuvent évi-
+ter beaucoup de désagrément. Mettre du répulsif, mettre des pantalons
+longs et clairs. Si on doit marcher dans de la végétation un peu haute:
+mettre le bas du pantalon dans les chaussettes.
+En ce qui concerne les piqûres de guêpe et d’abeille, le répulsif n’est pas
+efficace. Faire attention surtout pendant les pique-niques (abeilles sur le
+goulot de la gourde, guêpe sur le jambon du sandwich…) Il est égale-
+ment recommandé de ne pas marcher à pieds nus dans l’herbe.
+foulures, entorses
+Avoir des chaussures montantes qui tiennent bien la cheville, faire atten-
+tion sur les chemins irréguliers…
+Si malgré tout un problème «médical» survient, se référer au cahier
+cemea n°231 «Questions de santé en camps de vacances» ou toute autre
+brochure sur les premiers secours.
+d e l a b a l a d e à l a r a n d o n n é e
+5. après la randonnée
+Vous voilà de retour au chalet après une belle journée d’excursion. Tout
+s’est bien déroulé, les participants se sont bien amusés même s’ils sont
+contents d’être de retour au chalet. Mais pour vous le travail ne s’arrête
+pas là! Voici une petite check liste des différentes tâches à effectuer une
+fois rentrés:
+• Ranger les restes de pique-nique: vider et laver les gourdes et les boîtes
+en plastique, mettre les déchets à la poubelle, etc.
+• S’il a plu ou que le terrain était mouillé: sécher les habits, voire les nettoyer
+• Vérifier que les participants prennent une douche et se changent
+• Récupérer et ranger le matériel d’animation
+• Préparer le repas
+Bien évidemment, le dernier point est très important: il s’agit de prépa-
+rer un repas équilibré pour redonner de l’énergie à tout le monde mais
+pas trop long à préparer pour l’équipe de moniteurs. A moins que vous
+n’ayez un cuistot, ne prévoyez donc pas un gratin pour lequel il faudrait
+peler 10kg de pommes de terre!
+Astuces:
+Pour sécher les chaussures: mettez du papier journal à l’intérieur pour
+pomper l’humidité. Ne les mettez pas trop prêt d’une source de chaleur
+directe car cela pourrait les abîmer.
+Pour le repas: prévoyez un menu qui peut se préparer le jour avant et
+qu’il ne reste plus qu’à réchauffer ou à mettre au four.
+En ce qui concerne les activités du soir ou du lendemain, mieux vaut
+prévoir des animations assez calmes si vous avez fait un gros effort
+durant votre excursion. Néanmoins, les enfants reprennent plus vite des
+forces que les adultes. Ne soyez donc pas étonnés de les voir courir une
+heure à peine après être rentrés!
+N’oubliez pas non plus de faire un bilan de la sortie, de comparer ce qui
+41
+était prévu avec ce qui a été réalisé. Est-ce que tout s’est déroulé comme
+prévu? Qu’est-ce qui n’a pas joué? Votre calcul du temps de marche
+était-il correct? Sur le profil de marche, il y a une colonne prévue pour
+noter le temps de marche effectif. Ainsi vous saurez ce qu’il faut modi-
+fier pour une prochaine excursion!
+c a h i e r c e m e a n
+0
+2 5 7
+42
+d e l a b a l a d e à l a r a n d o n n é e
+6. conclusion
+La méthode utilisée dans cette brochure est un mélange de plusieurs
+façons de faire et d’expériences personnelles. Vous trouverez d’autres
+façons de faire, dans d’autres organismes (méthode 3x3 de J+S, organi-
+sation d’une course de montagne du Club Alpin Suisse CAS, recomman-
+dations de la Fédération Rhône-Alpes de protection de la nature
+FRAPNA…). N’hésitez pas à aller jeter un coup d’œil à ces méthodes
+selon vos envies et vos besoins afin de trouver celle qui vous correspond
+le mieux.
+Vous avez maintenant toutes les clés en main pour préparer une ran-
+donnée bien organisée, sécurisée et ludique. Malgré tout, si vous ne
+vous sentez pas encore prêts pour organiser une randonnée par vous-
+même, ce n’est pas une raison pour ne pas organiser de randonnée du
+tout. Vous pouvez par exemple en faire quelques-unes avec d’autres per-
+sonnes plus expérimentées car, comme le dit le proverbe «c’est en for-
+geant qu’on devient forgeron». Ou alors, il existe de nombreuses aides
+possibles. Renseignez-vous dans les offices du tourisme, sur internet,
+etc. Néanmoins, les règles concernant la préparation et la conduite de
+l’excursion restent quand même valables!
+Bonne route!
+43
+annexe
+fiche d’activité
+de la randonnée au Creux-du-Van
+objectif(s)
+découvrir le Creux-du-Van, sa géologie, sa faune et sa flore
+Responsable de l’activité: tous
+Nombre de participants: 22
+Nombre d’encadrants: 5
+Durée: toute la journée
+Lieu: Creux-du-Van
+matériel
+– Equipement de randonnée (NPO protection soleil et pluie), pique-nique
+– Cartes, enveloppes, timbres, scotch double-face, colle, stylos et feutres
+– Marteau, HCl, loupe, sable oolithique, tableau blanc
+– Boîtes à œufs vides
+– Jumelles, livres (flore, faune…)
+déroulement
+8h32: départ du train
+8h52: arrivée à Noiraigue, début de la randonnée
+1. Les Œillons: début du sentier des 14 contours. Donner les consignes
+de sécurité (rester sur le chemin, marcher en petit groupe, un mono
+devant, ne pas prendre les raccourcis). Boire et grignoter quelque chose
+avant d’entamer la montée.
+En cours de route, les enfants regardent attentivement autour d’eux et
+ils doivent trouver différents objets (quelque chose de dur, en forme de
+cœur, de rouge, de doux…).
+2. Pertuis de Bise: Arrivée en haut du sentier des 14 contours. Petite pause.
+Confection des cartes postales naturelles: les enfants collent des élé-
+ments naturels sur une carte à l’aide de scotch double-face ou de colle et
+l’écrivent à leurs parents. Attention aux plantes toxiques ou protégées!
+c a h i e r c e m e a n
+0
+2 5 7
+44
+d e l a b a l a d e à l a r a n d o n n é e
+Donner les consignes de sécurité pour la suite de la rando (ne pas cou-
+rir, ne pas s’approcher du bord, ne pas se pousser…).
+3. Marche au bord du Creux-du-Van
+Explications géologiques: roches, fossiles, couches, plissement, érosion,
+phénomènes karstiques (montrer les lapiez et les dolines). Rendre les
+enfants attentifs à la flore et à la faune (bouquetins?).
+4. Pique-nique
+Après le pique-nique, descente par le sentier du Single. Attention au pre-
+mier bout qui est raide et glissant -> marche en petits groupes (1 mono
+et 4-5 enfants). En cours de route (vers la table): calcaire oolithique
+(observation à la loupe, comparaison avec du sable oolithique).
+5. Fontaine froide: fontaine à 4°C toute l’année (explication éboulis froid)
+Jeu du Memory avec les boîtes à œufs: les enfants se mettent par deux.
+L’un va remplir sa boîte avec différents objets naturels puis la montre à
+l’autre et la referme. Ce dernier doit alors essayer de retrouver les objets
+qu’il a vus. Après, on inverse les rôles.
+6. Ferme Robert
+Goûter, histoire de l’ours et explication du bloc erratique.
+17h01: départ du train (ou 17h36)
+17h24: arrivée à Buttes (ou 18h00)
+variante ou activité de rechange en cas de mauvais temps
+Si temps moyen ou terrain mouillé: randonnée Noiraigue – Champ du
+Moulin avec recherche de fossiles.
+Si pluie et pas moyen d’inverser les activités: visite des mines d’asphalte
+à Travers.
+45
+bibliographie et liens
+• idées de randonnées
+– www.randonature.ch liste de sentiers didactiques en Suisse romande
+avec mini-brochure téléchargeable et coordonnées GPS. Différentes
+thématiques sont abordées: Culture-tradition / flore-faune-écologie /
+géologie-géomorphologie / histoire-architecture / Insolite
+– www.randonner.ch site des chemins de randonnée pédestre marqués
+par les panneaux jaunes
+– www.myswitzerland.ch Information sur les différentes régions de
+Suisse et les attractions touristiques
+• planification de la randonnée
+– M. Gurtner, Lecture de carte, Office fédéral de la topographie et Club
+Alpin Suisse, 1997.
+– J. von Dach, P. Lehner, Sport de camp / Trekking, Organiser une ran-
+donnée, Office fédéral du sport Macolin, 2004.
+– http://www.jugendundsport.ch Différents documents à télécharger:
+profil de marche, aide-mémoire «Randonnée avec des enfants»
+– http://map.geo.admin.ch Cartes topographiques suisses online à dif-
+férentes échelles. Possibilité d’imprimer. Attention les cartes imprimées
+ne sont pas exactement à la bonne échelle!
+– http://www.sac-cas.ch/index.php?id=1114&L=1
+Club Alpin Suisse,
+Formulaire de planification pour les courses estivales
+• animation
+– Joseph Cornell, Les joies de la nature, Editions Jouvence, 1992
+– Joseph Cornell, Vivre la nature avec les enfants, Editions Jouvence, 1995
+– Cahier-cemea, n°231, Activités nature pour tous… tous nos sens en éveil, 2003
+– Cahier-cemea, n°239, Jeux de piste et grands jeux, 2005
+– Cahier-cemea, n°248, Créations éphémères dans la nature, une invitation
+au land art, 2008
+– Cahier-cemea, n°255, 60 jeux coopératifs, 2010
+– Franziska Wüthrich, Les Alpes, pour accompagner vos randonnées,
+Editions du CAS, 2005
+c a h i e r c e m e a n
+0
+2 5 7
+46
+d e l a b a l a d e à l a r a n d o n n é e
+• autres
+– Cahier-cemea, n°231, Questions de santé en camps de vacances, 2003
+– Cahier-cemea, hors-série, Responsabilité juridique - la responsabilité civile,
+contractuelle et pénale des adultes encadrant des mineurs hors du cadre
+familial, 2009
+– FRAPNA, La sécurité des sorties nature: ça se prépare, 1999
+– Journal «Les Alpes» du CAS, Acrophobie et vertige, Quand l’altitude
+vire au cauchemar, juin 2008
+– http://alpen.sac-cas.ch/fr/archiv/2008/200806/af_2008_06_05.pdf
+– http://www.provalterbi.ch Comment se comporter avec les vaches, article
+du Quotidien Jurassien paru le 14 août 2007
+47
+cemea
+c a h i e r
+de la laine cardée
+à la laine feutrée
+no 252
+é t é 2 0 0 9
+cemea
+c a h i e r
+de l’atteinte
+à l’intégrité corporelle
+aux abus sexuels
+no 253
+a u t o m n e 2 0 0 9
+bulletin d’abonnement et/ou de commande de cahier-cemea
+171
+Le Petit Milieu Personnel, une approche différente de la nature
+5.–
+175
+Mirlitons, sifflets, pipoirs et flûtes
+5.–
+191
+Eduquer aux vacances, les colonies vers le troisième millénaire
+5.–
+195
+Rondes et jeux chantés
+5.–
+–––
+Cassette audio «Les rondes et jeux chantés du Cahier no 195»
+7.–
+198
+De l’accoutumance à l’eau à… la natation
+5.–
+199
+Trois réflexions sur les centres de vacances:
+les enfants abusés, les émotions des moniteurs, l’évaluation
+5.–
+201
+Chouette, il pleut!
+5.–
+202
+Pleins feux sur le soleil!
+5.–
+206
+Photographie sans appareil
+5.–
+208
+Maquillage, savons et bulles de savon
+5.–
+210
+Intégration (réimpression)
+4.–
+211
+Rythmes de vie en camps de vacances
+5.–
+213
+Cuisine en plein air, cuisine itinérante
+5.–
+214
+Les jeux sportifs
+5.–
+216
+Colonies et camps de vacances: bref historique
+gratuit
+217
+Boule de neige
+5.–
+219
+Fabriquez, bricolez… en papier
+5.–
+220
+Frisbee: du jeu de plage aux jeux sportifs
+8.–
+222
+Responsable de centres de vacances
+(le cahier des charges, le projet pédagogique, l’équipe…)
+8.–
+223
+A l’école, on apprend; en vacances, on vit.
+gratuit
+225
+La cuisine en camps de vacances
+8.–
+226
+Cahier de jeux
+8.–
+228
+Responsable de centres de vacances
+(les règles de vie, la discipline, animer une activité…) (réimpression)
+4.–
+229
+Bricolages faciles et sympas
+8.–
+231
+Questions de santé en centres de vacances
+8.–
+232
+Activités nature pour tous… nos sens en éveil
+8.–
+233
+L’organisation des camps de vacances pour adolescents
+8.–
+234
+Chanter, créer et jouer en musique, c’est facile!
+8.–
+234.1
+CD accompagnant le cahier 234: Chanter, créer et jouer en musique, c’est facile!
+12.–
+235
+Comment raconter des histoires
+10.–
+236
+Bricolages volants
+10.–
+237
+Et si on faisait du cirque?
+10.–
+238
+Mettons-nous en mouvement
+10.–
+239
+Jeux de piste et grands jeux
+10.–
+24o+241
+Gestion écologique d’un camp – I & II
+(les 2 numéros)
+16.–
+242
+Autorité et punition (réimpression)
+4.–
+244
+La cuisine avec les enfants et quelques recettes
+10.–
+245
+Activités créatrices autour de la cueillette?
+10.–
+246
+Bricorecyclages
+10.–
+247
+Quel avenir pour les camps de vacances?
+10.–
+248
+Créations éphémères dans la nature, une invitation au land art
+10.–
+249
+A propos du développement de l’enfant
+10.–
+250
+Le lieu de camp : des espaces à vivre
+10.–
+hors série
+Responsabilité juridique
+10.–
+251
+découvrir l’eau en dix expériences
+10.–
+252
+de la laine cardée à la laine feutrée
+10.–
+253
+de l’atteinte à l’intégrité corporelle aux abus sexuels
+10.–
+254
+créer soi-même des marionnettes
+10.–
+255
+60 jeux coopératifs
+10.–
+256
+animer un atelier d’improvisation théâtrale
+10.–
+*Frais de port en sus. Prix en francs suisses.
+"
+A retourner à cemea, 11, route des franchises, 1203 genève
+ j e m ’ a b o n n e au cahier-cemea (35.– francs par année)
+ je commande les a n c i e n s n u m é r o s suivants: …………………………………….....
+mme   m.   nom et prénom………….................…………………………………………………………………………….
+adresse complète......…………………………………………………………………………………………………………………………….
+date……………...………………………………………….. signature …………………………………………………………………………….....
+cahiers-cemea d i s p o n i b l e s
+cemea
+c a h i e r
+animer un atelier
+d’improvisation
+théâtrale
+no 256
+h i v e r 2 0 1 0
+le cahier-cemea
+paraît trois fois
+par année
+chaque numéro
+traite d’un thème
+particulier touchant
+aux domaines
+de l’éducation ou
+de la pédagogie
+cemea
+c a h i e r
+créer soi-même
+d e s m a r i o n n e t t e s
+no 254
+p r i n t e m p s 2 0 1 0
+cemea
+c a h i e r
+6 0 j e u x
+c o o p é r a t i f s
+no 255
+a u t o m n e 2 0 1 0
+association suisse des cemea (as cemea)
+11, route des franchises, 1203 genève
+tél. (022) 940 17 57
+groupement genevois
+cemea-ge
+11, route des franchises
+1203 genève
+tél. (022) 940 17 57
+e-mail: cemea-ge@bluewin.ch
+nadine monney, coordinatrice
+groupement vaudois
+cemea-vd
+av. de beaulieu 9
+1004 lausanne
+tél. (021) 661 32 32
+fax (021) 661 32 33
+e-mail: cemea-vd@bluewin.ch
+ludovic jegat, coordinateur
+delegazione ticino
+via agostino maspoli 37
+6850 mendrisio
+tél.-fax (091) 630 28 78
+e-mail: info@cemea.ch
+internet: www.cemea.ch
+anna maria nava, consulenza e segretariato
+centre de
+cemea
+documentation
+11, route des franchises
+1203 genève
+tél. (022) 940 17 57
+r e t r o u v e z
+l e s
+c e m e a
+s u r
+l a
+t o i l e
+www.formation-cemea.ch
+Cahiers-CEMEA
+11, route des Franchises
+1203 Genève
+===== FIN DE LA FICHE =====

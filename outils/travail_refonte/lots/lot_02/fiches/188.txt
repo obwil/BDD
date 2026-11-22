@@ -1,0 +1,10 @@
+ID: 188
+NOM: Missions secrètes de récoltes d'éléments naturels
+FICHIER: C:\Users\moina\Dropbox\Animation\Activités v2\Missions secrètes de récoltes d'éléments naturels\_DESC_Missions secrètes de récoltes d'éléments naturels.png (0 page(s), 0 caractères extraits)
+SCAN_A_LIRE_VISUELLEMENT: OUI
+DESCRIPTION_BASE (tronquée, à ne pas utiliser pour classer): Les participants, divisés en petits groupes, reçoivent des missions secrètes pour récolter divers éléments naturels. Ces missions peuvent concerner la forme, la couleur ou la texture des objets. Après la récolte, chaque groupe présente ses trouvailles, et les autres tentent de deviner la mission sec
+ANCIEN (comparaison seulement): lieu=Extérieur ; mois=1,2,3,4,5,6,7,8,9,10,11,12 ; cycles=C1,C2,C3
+AUTRES FICHIERS DU DOSSIER: 
+===== TEXTE INTÉGRAL DE LA FICHE =====
+
+===== FIN DE LA FICHE =====

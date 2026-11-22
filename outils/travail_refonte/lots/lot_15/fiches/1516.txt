@@ -1,0 +1,51 @@
+ID: 1516
+NOM: Construire une lunette d'observation aquatique pour étudier l'écosystème
+FICHIER: C:\Users\moina\Dropbox\Animation\Activités v2\Construire une lunette d'observation aquatique pour étudier l'écosystème\_DESC_Construire une lunette d'observation aquatique pour étudier l'écosystème.pdf (2 page(s), 1551 caractères extraits)
+SCAN_A_LIRE_VISUELLEMENT: non
+DESCRIPTION_BASE (tronquée, à ne pas utiliser pour classer): Fabrication d'une lunette aquatique avec un récipient plastique cylindrique : découpe d'un grand trou dans le fond et dans le couvercle, pose d'un film plastique souple sur le couvercle. La lunette est plongée couvercle en bas dans les eaux peu profondes d'un lac ou d'une mare, permettant d'observer
+ANCIEN (comparaison seulement): lieu=None ; mois=4,5,6,7,8,9 ; cycles=C1,C2,C3
+AUTRES FICHIERS DU DOSSIER: 
+===== TEXTE INTÉGRAL DE LA FICHE =====
+WORDS TO KNOW
+density:
+density: a measure of how closely packed items are.
+UNDERWATER VISION
+SUPPLIES
+* cylindrical plastic container
+with a lid, such as a reusable
+food container
+* scissors
+* plastic wrap
+* science journal and pencil
+Scientists use powerful microscopes to observe underwater
+life forms. In this activity, make your own water scope for
+use in a pond or lake.
+Caution: Always have an adult with you when you are
+near lakes and ponds.
+1 Have an adult help you cut a large hole in the bottom of
+the plastic container, leaving just a half-inch lip of plastic
+around the bottom. Do the same with the lid, again leaving
+about a half-inch of plastic.
+2 Cover the top of your container with a piece of plastic
+wrap, leaving it a little loose.
+3 Put the lid on over the top of the plastic wrap. This is the
+bottom of your scope.
+4 Holding the bottom, the end with the plastic wrap down,
+use the scope to look into the clear shallows of a lake or
+pond. Be sure to keep the top of the scope above water. What
+do you see?
+THINK ABOUT IT! Record your observations in your
+science journal. What do you notice about the
+environment? Did you see any animals? Plant life?
+You’ve just discovered an ecosystem! What changes
+from one part of the lake or pond to the other?
+WORDS TO KNOW
+environment:
+environment: a natural area with animals, plants, rocks,
+soil, and water.
+ecosystem:
+ecosystem: a community of living and nonliving things
+and their environment. Living things are plants,
+animals, and insects. Nonliving things are soil, rocks,
+and water.
+===== FIN DE LA FICHE =====

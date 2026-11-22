@@ -1,0 +1,14 @@
+ID: 505
+NOM: Créer de l'art avec des ombres
+FICHIER: C:\Users\moina\Dropbox\Animation\Activités v2\Créer de l'art avec des ombres\_DESC_Créer de l'art avec des ombres.txt (1 page(s), 961 caractères extraits)
+SCAN_A_LIRE_VISUELLEMENT: non
+DESCRIPTION_BASE (tronquée, à ne pas utiliser pour classer): Les participants collectent des objets naturels (branches, feuilles, pierres, fleurs) et les posent sur du papier en plein soleil. Ils tracent le contour des ombres projetées pour créer une composition artistique. L’activité peut se renouveler à différents moments de la journée pour observer les var
+ANCIEN (comparaison seulement): lieu=Extérieur ; mois=1,2,3,4,5,6,7,8,9,10,11,12 ; cycles=C1,C2,C3
+AUTRES FICHIERS DU DOSSIER: 19e946f98fc5964e55eb1746fb3a613f_1000x.webp; 83978946bd13357f5567788bb5ff4b6e.jpg; Créer de l'art avec des ombres.jpg; Créer de l'art avec des ombres2.jpg; e0c72c7796ee3aba4163569babfd4295.jpg; images.jpg; shadow-drawing-1_902e8ab0-82f1-41fe-99e7-162d162843e0_600x600.webp
+===== TEXTE INTÉGRAL DE LA FICHE =====
+Créer de l'art avec des ombres
+Les participants placent des objets naturels (branches, feuilles, pierres, fleurs, plumes...) sur une feuille de papier posée au sol en plein soleil. Ils tracent ensuite le contour de l'ombre projetée par chaque objet pour créer une composition artistique. Les ombres peuvent être superposées, orientées, combinées pour former des formes abstraites ou des silhouettes. L'activité peut se renouveler à différents moments de la journée pour observer les variations d'ombres selon l'angle du soleil.
+Objectif : Explorer la notion d'ombre et de lumière à travers une démarche artistique, développer la créativité et l'observation des phénomènes naturels.
+Matériel : Feuilles de papier, crayons ou feutres, objets naturels collectés sur place (branches, feuilles, fleurs, pierres, plumes).
+Conditions : Activité nécessitant du soleil. Se pratique en extérieur, au sol ou sur une table. Adaptée à toutes saisons dès qu'il y a du soleil.
+===== FIN DE LA FICHE =====

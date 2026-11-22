@@ -1,0 +1,71 @@
+ID: 1071
+NOM: Construire un nid d'oiseau géant en équipe pour comprendre le nid
+FICHIER: C:\Users\moina\Dropbox\Animation\Activités v2\Construire un nid d'oiseau géant en équipe pour comprendre le nid\_DESC_Construire un nid d'oiseau géant en équipe pour comprendre le nid.pdf (2 page(s), 2332 caractères extraits)
+SCAN_A_LIRE_VISUELLEMENT: non
+DESCRIPTION_BASE (tronquée, à ne pas utiliser pour classer): Les enfants, répartis en petits groupes, sont invités à récolter des matériaux naturels (branches, mousses, etc.) pour construire un nid d'oiseau géant, suffisamment grand pour qu'ils puissent s'y installer. L'activité permet de comprendre la fonction du nid et sa construction, et peut être prolongé
+ANCIEN (comparaison seulement): lieu=Extérieur ; mois=3,4,5,6,7,8,9,10,11 ; cycles=C1,C2,C3
+AUTRES FICHIERS DU DOSSIER: 
+===== TEXTE INTÉGRAL DE LA FICHE =====
+MATÉRIEL
+CONSTRUCTION D’UN NID D’OISEAU GÉANT
+« NID VU, NID CONNU »
+45 min
+INTRODUCTION: 
+Tous les éléments 
+proviennent de la 
+nature 
+Ramener des nids trouvés dans la nature afin d'expliquer ce qu'est le nid pour l'oiseau et 
+comment il est fabriqué. L'activité peut-être agrémentée de l'histoire du roitelet (cf p.62). 
+DÉROULEMENT DE L'ACTIVITÉ: 
+- Répartir les enfants en petits groupes dans un périmètre défini avec eux. 
+- Leur demander d'aller récolter des branches, mousses et tout ce qui est susceptible de 
+permettre la création de leur nid. 
+- Créer un nid assez grand pour qu'ils puissent se mettre à l'intérieur : commencer par la 
+structure, puis affiner le centre du nid avec des petits éléments pour le côté douillet. 
+- Prendre le temps de faire une visite des nids de chaque groupe. 
+POUR ALLER PLUS LOIN: 
+Il est intéressant de mettre en place par la suite un jeu dans lequel des enfants jouent le 
+rôle des parents et les autres les oisillons. Les parents doivent aller chercher de la 
+nourriture pour leurs petits, qui doivent se faire les plus discrets possible pendant ce 
+temps. 
+aO 
+aO cO 
+oO 
+E:J> 
+CONSTRUCTION D'UN NID D'OISEAU GÉANT 
+« NID VU NID CONNU > 
+MATÉRIEL 
+Tous les éléments 
+proviennent de la 
+nature 
+INTRODUCTION : 
+Ramener des nids trouvés dans la nature afin d'expliquer ce qu'est le nid pour l'oiseau et 
+comment il est fabriqué. L'activité peut-être agrémentée de l'histoire du roitelet (cf p.62). 
+DÉROULEMENT DE L'ACTIVITÉ : 
+- Répartir les enfants en petits groupes dans un périmètre défini avec eux. 
+- Leur demander d’aller récolter des branches, mousses et tout ce qui est susceptible de 
+permettre la création de leur nid. 
+- Créer un nid assez grand pour qu'ils puissent se mettre à l’intérieur : commencer par la 
+structure, puis affiner le centre du nid avec des petits éléments pour le côté douillet. 
+- Prendre le temps de faire une visite des nids de chaque groupe. 
+POUR ALLER PLUS LOIN : 
+Il est intéressant de mettre en place par la suite un jeu dans lequel des enfants jouent le 
+rôle des parents et les autres les oisillons. Les parents doivent aller chercher de la 
+nourriture pour leurs petits, qui doivent se faire les plus discrets possible pendant ce 
+temps. 
+JOUER DANS ETAVEC LA NATURE
+,0 
+,,,, 
+,o 
+,c-, ,,,, -
+-
+'I;;, 
+0 ,,,,, 
+45 
+~ 
+lblb1l 
+~ 
+~ 
+lblb1l 
+45
+===== FIN DE LA FICHE =====

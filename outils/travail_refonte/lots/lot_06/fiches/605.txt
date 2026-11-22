@@ -1,0 +1,10 @@
+ID: 605
+NOM: Voir comme un aigle
+FICHIER: C:\Users\moina\Dropbox\Animation\Activités v2\Voir comme un aigle\_DESC_Voir comme un aigle.docx (1 page(s), 564 caractères extraits)
+SCAN_A_LIRE_VISUELLEMENT: non
+DESCRIPTION_BASE (tronquée, à ne pas utiliser pour classer): Cette activité simple invite les participants à tester leur propre acuité visuelle en s'éloignant progressivement d'un fil coloré attaché à un support jusqu'à ce qu'il ne soit plus visible. Le but est de mesurer cette distance pour ensuite la comparer à la vision exceptionnelle d'un aigle, qui peut 
+ANCIEN (comparaison seulement): lieu=Extérieur ; mois=1,2,3,4,5,6,7,8,9,10,11,12 ; cycles=C1,C2,C3
+AUTRES FICHIERS DU DOSSIER: 
+===== TEXTE INTÉGRAL DE LA FICHE =====
+Yeux d'aigle À quel point vos yeux sont-ils perçants par rapport à ceux d’un aigle ? Voici un moyen simple de le savoir. Attachez un morceau de fil ou de fil de couleur vive autour d'un poteau ou d'un arbre. Maintenant, marchez en arrière. Arrêtez-vous lorsque vous ne voyez plus le fil. Jusqu’où peut-on aller avant de ne plus le voir ? Un aigle peut résoudre ce problème jusqu’à 10 fois plus loin que vous. En d’autres termes, si vous pouviez à peine voir le fil à 150 pieds (50 mètres), un aigle peut repérer ce même fil à 1 500 pieds (500 mètres) de distance !
+===== FIN DE LA FICHE =====

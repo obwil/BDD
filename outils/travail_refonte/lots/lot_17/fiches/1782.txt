@@ -1,0 +1,16 @@
+ID: 1782
+NOM: jeu des trains humains accrocher décrocher
+FICHIER: C:\Users\moina\Dropbox\Animation\Activités v2\jeu des trains humains accrocher décrocher\_DESC_jeu des trains humains accrocher décrocher.txt (1 page(s), 430 caractères extraits)
+SCAN_A_LIRE_VISUELLEMENT: non
+DESCRIPTION_BASE (tronquée, à ne pas utiliser pour classer): Jeu dynamique où les participants forment des chaînes humaines en se tenant par la taille et se déplacent en courant. Un joueur libre essaie de s'accrocher à l'arrière d'une chaîne, déclenchant le décrochage du joueur en tête qui doit alors s'accrocher à une autre chaîne.
+ANCIEN (comparaison seulement): lieu=Extérieur ; mois=1,2,3,4,5,6,7,8,9,10,11,12 ; cycles=C1,C2
+AUTRES FICHIERS DU DOSSIER: 
+===== TEXTE INTÉGRAL DE LA FICHE =====
+NOM : Locomotive
+CATÉGORIE : Jeux dynamiques
+ÂGE : Tout âge
+LIEU : Extérieur
+PARTICIPANTS : 10 à 20
+DÉROULEMENT :
+Les groupes se tiennent par la taille et se déplacent en courant. Un joueur reste seul et court pour s'accrocher à l'arrière d'une des locomotives. Lorsqu'il est accroché, il crie « Go ! » ; le participant qui est à la tête de la locomotive doit se décrocher et partir s'accrocher à l'arrière d'une autre locomotive.
+===== FIN DE LA FICHE =====

@@ -1,0 +1,45 @@
+ID: 926
+NOM: Construire et utiliser des dés forestiers
+FICHIER: C:\Users\moina\Dropbox\Animation\Activités v2\Construire et utiliser des dés forestiers\_DESC_Construire et utiliser des dés forestiers.txt (1 page(s), 4667 caractères extraits)
+SCAN_A_LIRE_VISUELLEMENT: non
+DESCRIPTION_BASE (tronquée, à ne pas utiliser pour classer): Les participants fabriquent leurs propres dés en bois (bouts de bois taillés avec face plate et face arrondie) et jouent au Puluque, jeu de société traditionnel guatemaltèque : sur un plateau de brindilles, ils déplacent des feuilles-pions et cherchent à capturer celles de l’adversaire.
+ANCIEN (comparaison seulement): lieu=Extérieur ; mois=1,2,3,4,5,6,7,8,9,10,11,12 ; cycles=C1,C2,C3
+AUTRES FICHIERS DU DOSSIER: Construire et utiliser des dés forestiers.mp4
+===== TEXTE INTÉGRAL DE LA FICHE =====
+Voici la description de l'activité pédagogique nature "Le Puluque" :
+**Description synthétique de l'activité**
+Le Puluque est un jeu de société traditionnel originaire du Guatemala, adapté ici avec des éléments naturels. Les participants construisent leurs propres dés et utilisent des feuilles comme pions sur un plateau de jeu improvisé avec des brindilles. L'objectif est de capturer les pions adverses pour les faire prisonniers et remporter la partie.
+**Déroulement étape par étape**
+1. **Préparation du plateau de jeu :**
+ * Disposer 10 brindilles ou petits bâtons de taille similaire (environ 15 à 20 cm de long) en parallèle sur une surface plane et stable. Ces brindilles délimitent 9 couloirs ou "cases" de jeu.
+ * Chaque joueur (ou équipe) choisit 5 feuilles d'espèces différentes (par exemple, 5 feuilles de noisetier pour un joueur et 5 feuilles de lierre pour l'autre) qui serviront de pions.
+ * Les joueurs placent leurs 5 pions sur la première case de leur côté respectif du plateau.
+2. **Fabrication des dés forestiers :**
+ * Chaque joueur prépare 4 petits bouts de bois d'environ 3 à 4 cm de long.
+ * À l'aide d'un couteau (manipulé par un adulte ou sous surveillance stricte), chaque bout de bois est taillé aux deux extrémités pour les rendre plates.
+ * Chaque bout de bois est ensuite fendu dans la longueur, créant ainsi deux faces distinctes : une face arrondie (le "dos") et une face plate (le "ventre").
+ * **Règles des dés :** Lorsqu'un dé est lancé, la face plate vers le haut compte 1 point, et la face arrondie vers le haut compte 0 point. Si les 4 dés tombent tous sur leur face arrondie, le joueur marque un score spécial de 5 points.
+3. **Règles du jeu Puluque :**
+ * Les joueurs lancent les 4 dés simultanément. Le score total est la somme des points obtenus.
+ * Le joueur choisit une de ses feuilles et l'avance d'un nombre de cases égal à son score. Chaque espace entre deux brindilles représente une case.
+ * **Capture :** Si une feuille arrive sur une case déjà occupée par une feuille adverse, la feuille adverse est "capturée" et mise de côté. Le joueur ayant effectué la capture rejoue immédiatement.
+ * **Mouvement et blocage :** Il est interdit de placer deux feuilles de la même équipe sur la même case. Si le score obtenu amène la feuille sur une case déjà occupée par l'une de ses propres feuilles, le joueur doit choisir une autre de ses feuilles à déplacer. Si aucune de ses feuilles ne peut être déplacée sans enfreindre cette règle, le joueur passe son tour.
+ * **Libération des prisonniers :** Lorsqu'une feuille atteint la dernière case du plateau (derrière le dernier bâtonnet), elle est remise sur la première case du joueur. Ce dernier récupère également toutes les feuilles adverses qu'il avait capturées ("ses prisonniers") et peut les remettre en jeu comme ses propres pions au prochain tour. Le joueur rejoue.
+ * **Fin de partie :** La partie se termine lorsqu'un joueur a capturé toutes les feuilles de son adversaire.
+**Matériel nécessaire**
+* 10 brindilles ou petits bâtons (environ 15-20 cm)
+* 10 feuilles d'espèces distinctes (5 par joueur/équipe, de préférence avec des formes et couleurs différentes pour faciliter l'identification)
+* 4 petits bouts de bois pour les dés (environ 3-4 cm)
+* 1 couteau (pour la fabrication des dés, à manipuler par un adulte)
+**Lieu conseillé**
+Extérieur (forêt, jardin, parc, cour d'école, etc.), sur une surface plane et dure (muret, banc, table, sol stabilisé) permettant d'aligner les brindilles et de lancer les dés.
+**Durée estimée**
+* Préparation du matériel (fabrication des dés incluse) : 20 à 30 minutes.
+* Jeu : 30 à 60 minutes par partie, selon la stratégie des joueurs et le déroulement.
+**Prolongements ou variantes**
+* **Varier les pions :** Utiliser d'autres éléments naturels pour les pions (glands, petits cailloux, coquilles d'escargots, petites pommes de pin, etc.) pour explorer différentes textures et formes.
+* **Créer un plateau thématique :** Personnaliser les cases du plateau avec des dessins, des symboles ou des messages liés à la nature (ex: "Rencontre avec un écureuil, avance de 2 cases", "Obstacle naturel, recule de 1 case").
+* **Développer l'imaginaire :** Encourager les joueurs à inventer une histoire ou un scénario autour des feuilles et de leur parcours sur le plateau, stimulant ainsi la créativité et la narration.
+* **Jeu en équipe :** Adapter le jeu pour plusieurs équipes, favorisant la collaboration et la stratégie collective.
+* **Observation guidée :** Avant de collecter les feuilles, faire un petit temps d'observation pour identifier les arbres et les plantes locales, et discuter des caractéristiques de leurs feuilles.
+===== FIN DE LA FICHE =====

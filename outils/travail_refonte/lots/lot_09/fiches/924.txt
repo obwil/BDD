@@ -1,0 +1,43 @@
+ID: 924
+NOM: Cliquet en bambou
+FICHIER: C:\Users\moina\Dropbox\Animation\Activités v2\Cliquet en bambou\_DESC_Cliquet en bambou.txt (1 page(s), 3184 caractères extraits)
+SCAN_A_LIRE_VISUELLEMENT: non
+DESCRIPTION_BASE (tronquée, à ne pas utiliser pour classer): Fabrication artisanale d’un cliquet (carracla) en bambou : sélection et découpe d’une section de bambou, réalisation de rainures longitudinales, fabrication d’un pignon en bois et assemblage sur axe métallique. L’instrument produit un son caractéristique lorsqu’on le fait tourner.
+ANCIEN (comparaison seulement): lieu=Extérieur ; mois=1,2,3,4,5,6,7,8,9,10,11,12 ; cycles=C2,C3
+AUTRES FICHIERS DU DOSSIER: Cliquet en bambou.mp4
+===== TEXTE INTÉGRAL DE LA FICHE =====
+Voici une description d'activité pédagogique basée sur la vidéo :
+Cette activité propose la fabrication artisanale d'un cliquet traditionnel, également connu sous le nom de "carracla", à partir de bambou. Elle offre l'opportunité de s'initier aux techniques simples de travail du bois et du bambou, tout en créant un instrument de percussion historique et fonctionnel.
+**Déroulement étape par étape :**
+1. **Préparation du corps du cliquet :**
+ * Sélectionner une section de bambou d'environ 20-30 cm, comportant un nœud fermé à une extrémité.
+ * À l'aide d'un couteau ou d'une hachette, couper la section de bambou.
+ * Nettoyer l'intérieur et lisser les bords coupés pour éviter les échardes.
+ * Réaliser des rainures longitudinales sur une partie de la section de bambou à l'aide d'une lame de scie ou d'un couteau affûté. Ces rainures serviront à l'engrenage du pignon.
+2. **Fabrication du pignon (la roue dentée) :**
+ * Dans une petite pièce de bois ou de bambou, tailler un petit disque.
+ * À l'aide d'un couteau, découper des dents régulières sur le pourtour du disque pour former une roue dentée. Il est possible de s'aider d'un support en bois pour faciliter la taille.
+3. **Assemblage du cliquet :**
+ * Percer un trou traversant le corps en bambou, au-dessus des rainures précédemment réalisées, de manière à ce qu'il croise l'espace des rainures.
+ * Insérer le pignon dans les rainures du bambou.
+ * Passer une tige métallique fine ou un fil de fer à travers les trous du bambou et du pignon, afin de créer un axe qui permettra au pignon de tourner. L'extrémité de la tige peut être légèrement aplatie pour empêcher le pignon de glisser.
+4. **Test de l'instrument :**
+ * Faire tourner le cliquet pour vérifier que le pignon frotte correctement sur les rainures et produit un son clair et régulier.
+**Matériel nécessaire :**
+* Section de bambou (diamètre et longueur adaptés, avec un nœud)
+* Couteau de brousse ou couteau à bois
+* Hachette ou petite scie (pour la coupe initiale)
+* Lame de scie (pour les rainures longitudinales)
+* Petit morceau de bois ou de bambou (pour le pignon, une bobine de fil en bois peut être une alternative pour le pignon)
+* Support en bois (optionnel, pour faciliter la taille du pignon)
+* Tige métallique fine ou fil de fer (pour l'axe)
+**Lieu conseillé :**
+* Extérieur (jardin, cour, sous un abri) ou atelier en intérieur. Le travail du bambou peut générer des copeaux.
+**Durée estimée :**
+* Variable en fonction de l'habileté et des outils, mais prévoir au moins 1 à 3 heures pour une réalisation soignée.
+**Prolongements ou variantes :**
+* **Contexte culturel :** Discuter de l'usage traditionnel des cliquets dans différentes cultures, notamment lors de célébrations religieuses (Semaine Sainte) ou festives (carnavals), où ils remplaçaient parfois les cloches ou servaient à faire du bruit joyeusement.
+* **Exploration des matériaux :** Essayer d'utiliser d'autres types de bois ou de végétaux pour fabriquer des instruments similaires ou d'autres jouets simples.
+* **Sécurité :** Insister sur les règles de sécurité lors de l'utilisation des outils coupants.
+* **Création artistique :** Proposer de décorer les cliquets une fois terminés.
+===== FIN DE LA FICHE =====

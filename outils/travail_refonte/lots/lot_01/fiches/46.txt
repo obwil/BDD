@@ -1,0 +1,760 @@
+ID: 46
+NOM: Prévoir le temps
+FICHIER: C:\Users\moina\Dropbox\Animation\Activités v2\Prévoir le temps\_DESC_Le manuel de la vie sauvage ou revivre par la nature (Alain Saury) (Z-Library) (1).pdf (7 page(s), 33701 caractères extraits)
+SCAN_A_LIRE_VISUELLEMENT: non
+DESCRIPTION_BASE (tronquée, à ne pas utiliser pour classer): Cette activité invite les participants à apprendre à prévoir le temps en observant la nature, s'inspirant des méthodes ancestrales des marins et des paysans. Elle combine la fabrication d'instruments simples comme une girouette, un néphoscope et un hygromètre à pomme de pin, avec l'étude des nuages,
+ANCIEN (comparaison seulement): lieu=Intérieur/Extérieur ; mois=1,2,3,4,5,6,7,8,9,10,11,12 ; cycles=C2,C3
+AUTRES FICHIERS DU DOSSIER: 
+===== TEXTE INTÉGRAL DE LA FICHE =====
+b) Le baromètre anéroïde 
+Il est composé d'une cuvette en tôle émaillée vidée d'air. 
+Les ondulations et un ressort empêchent la pression de l'air 
+de raplatir. Quand la pression de l'air augmente. elle se dilate, 
+quand elle décroît, elle se comprime. Ces variations sont 
+transmises à une aiguille oscillant sur un cadran par un 
+système d'engrenages et de leviers. 
+Couvercle 
+ondulé 
+Schéma du baromètre métallique 
+14. La direction du vent 
+a) La girouette 
+Elle détermine la direction des vents au sol. Pour la 
+fabriquer, prendre une plaque de métal de 30 x 20 cm, la 
+placer sur un axe vertical ; une flèche contrepoids l'équili-
+brera tout en indiquant la direction du vent. Afin d'assurer la 
+mobilité à l'ensemble de l'appareil, on peut placer à sa base 
+une perle de verre. On complétera l'instrument par l'indica-
+"ion des points cardinaux. 
+b) Le népboscope 
+La girouette. 
+CARCASSE EN FIL Dé FER 
+TISS()S IMPERMÉABLE 
+PERLE EN VERRE 
+11 détermine la direction des vents en altitude. Pour le 
+fabriquer, dessiner une rose des vents (étoile à 32 divisions 
+correspondant aux 32 aires du vent sur le cadran de la 
+boussole) en blanc sur un carton foncé de 20 cm de diamètre ; 
+se munir d'un carré de verre de 20 cm de côté et découper un · 
+carré sombre de mêmes dimensions en laissant un trou de 
+20 cm de diamètre, de façon à obtenir un cache que l'on 
+placera sur le verre. La rose des vents est visible à travers la 
+vitre mais la réflexion est sufftsante pour y voir les nuages. 
+Pour évaluer la vitesse de ces nuages, placer perpendiculai-
+rement à la surface du miroir un fort fù de fer bouclé (pour 
+servir d'œilleton) piqué à une de ses extrémités dans un 
+bouchon (la hauteur du fil étant de 20 cm). Une fois le ftl 
+installé, guetter l'arrivée du nuage par l'œilleton car il est 
+u:nportant qu'il passe par le centre du miroir ; au moment où 
+celui-ci passe au point voulu, déclencher le chronomètre ; 
+J'arrêter quand le début du nuage arrivera à l'extrémité du 
+prévoir le temps 
+miroir. Cela terminé, il ne reste plus qu'un simple calcul à 
+faire. 
+Ex. : Un nuage à l'altitude de 1 200 rn a mis 2 mn pour 
+traverser le miroir; 1 200: 120 = 10 m/s, ce qui correspond 
+au degré 6 de l'echelle de Beaufort. 
+Le néphoscope. 
+1 : œilleton - 2 : bouchon 
+,._ ____ 1 
+3 : papier adhésif sur les quatre côtés. 
+4 : cache - 5 : verre. 
+6 : rose des vents. 
+E 
+E 
+0 
+0 
+N 
+2 
+·~-------- 2oomm,-------+~ 
+c) L'échelle de Beaufort 
+3 
+4 
+5 
+La vitesse des vents au sol peut s'estimer en notant leur 
+action sur les objets environnants. 
+ESTIMATION DES VENTS D' APRES L'ECHEUE BEAUFORT 
+km/ h 
+Symboles sur 
+Chiffre 
+Description 
+Observation 
+les cartes 
+Beaufort 
+nœud. 
+du temps 
+0 ~ 
+calme 
+la fumée s'élève 
+@ calme 
+1 
+verticalement 
+1 ~ 
+très légère 
+la fumée dérive 
+@ calme 
+3 !lrise 
+lentement 
+2 ~ 
+légère brise les feuilles 
+l5 nœuds 
+6 
+frémissent 
+3 ~ 
+petite brise feuilles et brin-
+\ 10 nœuds 
+0 
+dilles agitées 
+4 ~ 
+11-16 jolie brise 
+lés .petites branches 
+sont agitées 
+\115 nœuds 
+.s 
+2~ 
+bonne brise les arbustes se 
+\\20 nœuds 
+17-21 
+balancent 
+6 ~ 
+vent frais 
+les grasses branches 
+\\l25 nœ uds 
+22-27 
+sont agitées 
+~ 
+les arbres tout en· 
+m30 nœuds 
+7 
+28-33 grand frais 
+tiers sont agités 
+8 ~ 
+coup de ven 
+les petites branches 
+~\135 nœuds 
+34-40 
+des arbres se cassent 
+~ 
+fort coup de les branches se 
+~~145 n.œuèls 
+9 
+vent 
+cassent 
+7 
+~ 
+les arbres se cas-
+10 
+48-55 tempête 
+sent et sont renversés ~50 nœuds 
+~ 
+violente 
+dommages étendus 
+~60nœuds 
+11 
+56-63 tempête 
+12 
+1~ 
+64-71 ouragan 
+très gros dommages 
+~\70 nœuds 
+25 
+comprendre le temps 
+LES PREVISIONS EMPIRIQUES 
+15. Les animaux météorologiques 
+a) Les animaux baromètres 
+Une grenouille tenue captive au fond d'un bocal indique la 
+pluie si elle reste au fond. et le beau temps si elle grimpe à une 
+echelle prévue à cet effet. 
+La sangsue, placée dans un bocal. annonce le beau temps 
+si elle se roule en spirale, la tempête si elle reste au fond du 
+récipient, la pluie si elle remonte a la surface. 
+L'araignée annonce le beau temps par la longueur de ses 
+fùs : lorsqu'il doit pleuvoir. elle les raccourcit et les laisse dans 
+cet état tant que le temps est incertain. 
+b) Les manifestations des animaux en prévision du 
+beau temps 
+Les chauves-souris volent en silence : les chouettes 
+hululent : le rossignol s'égosille: les grenouilles et les 
+crapauds chantent le soir: les lézards quittent leurs trous : les 
+chats se lancent à fond de train dans l'appartement ou le 
+jardin : les insectes volent en altitude. poursuivis par les 
+hirondelles : les chèvres cabriolent ; le coq chante à des 
+heures irregulières e[ bat des ailes le matin. 
+c) Les manifestations des animaux en prévision du 
+mauvais temps 
+Les escargot~ sortent toutes cornes dehors : les limaces 
+visitent les plates-bandes : les papillons frôlent les vitres : les 
+\'aches se rassemblent : le. chat se passe la patte derrière 
+l'oreille; le coq caquette vers 10 h 30 du soir : les abeilles 
+regagnent leurs ruches ; les poissons sautent hors de l'eau : 
+les porcs jouect et eparpillent leurs litières ; les chèvres 
+deviennent belliqueuses : les insectes volent bas ainsi que les 
+hirondelles qui s'en nourrissent. 
+d) Les manifestations des animaux en prévision de 
+l'orage 
+l.es mouches se sentant oppressées. piquent et se posent 
+n'importe où ; tes moustiques et les fourmis se réfugient dans 
+les maisons : les poules gênees par les pucerons se roulent 
+dans la poussière. 
+N.B. : il existe une plante, la carline. de la famille des 
+composacécs. qui, la nuit et par temps de pluie. se dresse et 
+rupprochc ses bractècs. protégeant ainsi les fleurs de :son 
+capitule. Cette particularité lui a donné son nom commun de 
+baromètre. 
+16. Les saisons 
+a) Les étapes des saisons 
+Printemps, été, automne. hiver se succèdent inlassable-
+ment et marquent de façon coloree tous nos moindres 
+souvenirs. et toutes les époques ont connu des chaleurs et des 
+froids excessifs. Quand on replie, l'une sur l'autre les deux 
+moitiés de l'année. on découvre l'etonnante symétrie qui 
+existe entre les mois: janvier-juillet (plein été. plein hiver) : 
+fevrier-août (grand froid. grande chaleur) ; mars-septembre 
+(fin de l'hiver. fin de l'éte) : avril-octobre (premiers baur-
+26 
+geons. premières feuilles mortes}: mai-novembre (fleurs de 
+vic, fleurs de tombes): juin-decembre (lumière. obscurite). 
+Elles apportent des changements atmosphériques et s'accom-
+pagnent de proverbes issus des campagnes. qui seules étaient 
+suffisamment marquées par l'alternance des mois pour en 
+retirer le maximum de savoir. 
+b) Dictons et adages par mois de l'année 
+Janvier 
+11 Année neigeuse. année {romenteuse. 11 
+u A nnée venteuse. a11née pomm11use. 11 
+u Gelr!e.s en janvier, blé dans lq grrmier. 11 
+rr S 'li ne pleur pas en )an vier. il faut étayer le grenier. 11 
+11 L'or du soleil en janvier est 1111 or qu'i/faw envier. JI 
+u S'il tonne en janvier. leB I011tli1S 011 j11mier. JI 
+Février 
+11 Le court et le [iévreux..f<!vrier 11! plus courr des mois est de 
+tom le plus pire a la fois. " 
+u Février n 'est ;a mais si dur si méchanr qu ïlne nous fasse 
+don de 7 ;ours de prilllemps. JI 
+u Rosée a la chandeleur: hiver a sa dernière heure. n 
+u Neige de février brtile le ble. 11 
+r< Jamais groseillier feuillé sans février passé JI 
+Mars 
+11 Février remplie les (os.~es: c'est ci mars de les assécher. 11 
+11 Vem de.s rameaux ne finit pas cor. 11 
+u Paqu11.s 1111 vient jamais sans feuilles. 11 
+u Pliques pluvieuses. souvem fromenteuses. ~> 
+11 Mars vemeux. ver[i?ers pommeux. 11 
+u Pluie de mars n'engraisse ni oies ni jars. 11 
+la rigueur de l'hiver s'estimait pour les bergers à la 
+proportion mâles/ femelles que donne l'agnelage: en effet. si 
+les màlcs sont nombreux. J'hiver sera long et rigoureux. la 
+nature mettant frein aux futures naissances pour l'ajuster à 
+ses possibilites. Le nombre de peaux d'oignons prevoit aussi 
+par leur épaisseur la durée d'un hiver. 
+A n il 
+u Gelée au mois d'avril er en mai. misère nous prédit au 
+vrai. JI 
+u Chène qui pèle en avril. pèle deux fois. 11 
+11 Brebis et abeilles en avril s'effrayent. 11 
+11 A v ri/ prépare les épi .s. 11 
+uA v rif et mai de l'annee font seuls la destinée. JI 
+11 En avril commq l'ell/émt, ce que tu aimes. ce que w 
+attends. donne-le d'un seul élan. 11 
+Mai 
+u Mai re tient droit en avam. pour le porter en avalll. 11 
+11 Mai joli. gai et venteux prOifll!l atlf~trrile el plamure11X. 11 
+11 En mai, blé er vin nait. JI 
+11 Bourbes en mai épis en ao1it. 11 
+u Bourgeons de mai remplit le chai. 11 
+11 Chaleur de mai, verdit la haie. 11 
+11 Pluie de mai grandit /'herbeue, mais c 'esr un signe de 
+di.setre. 11 
+u Au mois de mai. le seigle déborde la haie. 11 
+Juin 
+a Comme l'ami .fidèle .~C/IlS cesse reviens à l'essentiel. 11 
+11 Mai. juin, juillet. ne garde pas ta bouche au sec. 11 
+11 Soleil de juin luit le grand matin. 11 
+11 Pluie de Saint -Jean enlève noisertes et glands. 11 
+11 Blé .fleuri à la Saint-Barnabé, abondance ec qualite. 11 
+11 Quand il pleut à la Sailli-Médan, il plew 40 jours plus 
+tard. 11 
+Juillet 
+<< Comme l'or .fin se purifie au creuset. ton poids d 'égoïsme 
+se brûle en juillet. li 
+u L 'été pour la moisson l'cuaomne pour le vin. 1> 
+(( Quand en ete le coq boil, la pluie 11 'est pas loin de là. )) 
+Août 
+« Il ne .faut pas sortir la .faucille après août. 11 
+11 Pluie d 'a01itjàit tn([(es et marrons. 11 
+<< Pluie des premiers jours d'août, peu de regain en tout. )1 
+Septembre 
+<< Quand on est passé le 20 septembre, l'aïeule reste dans sa 
+chambre. )! 
+<r A la Sainte-Croix, cueille tes pommes et gaule te.5 noix. 11 
+« De la Saint-Michel à la Toussaint, le labour en train. 11 
+u Si la cigale chante en septembre, n'achète pas blé pour 
+revendre. li 
+Octobre 
+<t Quand l'octobre prend sa .fin, dans les cuves esr le 
+raisin. 11 
+<t A la Saim-Placide, le verger est vide. 11 
+c< Octobre gelé, chenilles trépassées. » 
+Novembre 
+<t De la Toussaintjusqu'à l'A vent.jamais trop de pluie ni de 
+•eni. li 
+<t Après trois gelées blanches, l'eau en avalanche. 11 
+,, La Toussail1t venue, adieu la charrue. 1> 
+<f A la Sainre-Catherine, cout bois prend racine. 11 
+Décembre 
+u Après Noël. bise nouvelle. 11 
+f< Froid dur annonce les épis murs. li 
+u Le temps des 12 jours après Noë!.fait le temps des 12 mois 
+Je l'an. n 
+.. 
+r< L'esprit sain est vent, tempète, sm(ffle, il a un corps 
+météorologique. Les météores sont sacrés. La science qui 
+prétend en épuiser l'analyse et les enfermer dans des lois n'est 
+que blasphème et dérision. 
+(( Le vent sm([//e où il veut, et tu entends sa voix mais tu ne 
+sais ni d'ail il vient ni oû il va 11, a dit Jésus à Nicodème. C'est 
+nourquoi la météorologie est vouée à l'échec. Ses prévisions 
+!>Ont constamment ridiculisées par les .faits parce qu 'elles 
+constiluenr une atteinte au libre arbitre de l'esprit. Et il ne faut 
+pas s'écomzer de cette sanct(flcation des metéores que je 
+revendique. En vérité, tout est sacré. Vouloir distinguer parmi 
+les choses un domaine profane et matériel au-dessus duquel 
+plallerait le monde sacre, c'est simplement avouer une 
+certaine cécité et en cerner les limites. Le ciel mathématique 
+des astronomes est sacre parce que c'est le lieu du Père. La 
+cerre des hommes est sacrée parce que c'est le lieu du Fils. 
+Entre les deux, le ciel brouillé et imprévisihle de la 
+météorologie est le lieu de l'esprit et fait lien entre le ciel 
+paternel et la terre filiale. C'est une sphère vivante et 
+bruissame qui enveloppe la terre comme un manchon plein 
+d'humeur et de tourbillons. et ce manchon est esprit, semence 
+et parole. 11 (Michel Tournier : Les Météores, Gallimard.) 
+.. 
+prévoir le temps 
+17. Les nuages 
+Quand l'air se refroidit. la vapeur d·eau se condense pour 
+former les nuages. Le .froni est formé de nuages élevé.<; et 
+moyens ; le corps de nuages moyens et inférieurs: les marges 
+de nuages élevés et moyens : la trai'ne de nuages de toutes 
+espèces. On les classe suivant leur altitude et leur type de 
+formation. 
+a) Les nuages de haute altitude 
+Ils sont formés essentieUement de cristaux de glace : ce 
+sont les marges ou fronts. 
+-
+Les cirrus ( 15 000 à 8 000 1nl : aLlure de panaches de. 
+filaments fibreux (queux de chats). d'un éclat soyeux très 
+léger. les annonciateurs de changements de temps. Les 
+Normands les surnommaient tirant d'eau, car ils ànnoncent 
+en efTet la pluie dans un délai de 12 à 24 heures. 
+-
+Les cirro-stratus ( 1 l 000 â. 6 000 rn) : voile Fin blan-
+châtre. Le Soleil ou la Lune vus à travers sont entourés d'un 
+halo ; les ombres sur le sol sont toujours visibles. Annoncia-
+teurs de mauvais temps. 
+-
+Les cirro-cumuJus (6 000 à 7 000 m) : nuages formés 
+de petites balles serrées, souvent alignés ou en rides comme 
+les vagues sur le sable. 
+b) Les nuages d'altitude moyenne (ou corps) 
+-
+Les altocumulus (3 000 m): forment des balles plus 
+grosses que les précédentes. avec ombre : alignements de gros 
+27 
+comprendre le temps 
+galets laissant apparaître le bleu du ciel. Ils produisent le 
+phénomène de la couronne qui a un rayon dix fois plus petit 
+que celui du halo. 
+-
+Les altostratus (6 000 à 3 500 m) : voile épais sans 
+halo. laissanL voir la Lune et le Soleil comme à travers un 
+verre dépoli. 
+c) Les nuages de basse altitude (corps ou zone de 
+liaison) 
+-
+Les nimbo-stratus (2 000 à 800 m) : couleur gris 
+sombre. ils ne possèdent aucune forme précise mais 
+seulement des différences d'opacité. 
+-
+Les straro-cumulus (2 500 à 1 500 m) : galets flous et 
+gris avec des parties sombres. Ils sc joignent parfois. 
+28 
+-
+Les stratus (1 200 à 500 m): couche nuageuse uni-
+forme. sombre. Ils peuvent s'étendre jusqu'au sol et donner 
+naissance au brouillard. 
+d) Les nuages d'altitudes diverses (ou traînes à 
+développement vertical) 
+-
+Les cumulus (2 500 à 1 000 m): nuages arrondis, 
+ressemblant à des choux-fleurs. Ce sont les nuages de beau 
+temps. Ils donnent parfois naissance aux cumulo-nimbus. 
+Les cumulo-nimbus ( 1 200 à 15 000 m) : gigantesque 
+cumulus. le cumulo-nimbus a une hauteur prodigieuse. Sa 
+base est sombre. et sa partie supérieure souvent fibreuse. Sa 
+puissance et sa façon de manier l'averse. la grêle ou la foudre 
+en font le roi incontesté de l'armée des nuages. 
+Les nuages avancent suivant la 'force des vents qui les 
+poussent. Il existe un appareil simple pour suivre leur marche 
+qui est une plaque réOéchissante, obtenue en posant un 
+morceau de verre à vitres sur un papier noir, le tout encastré 
+dans une planchette portant les directions de la rose des vents . 
+• 
+• 
+18. L'astre solaire 
+Sïl est le dispensateur de la pluie et du beau temps. nous 
+pouvons déduire de son observation (a son lever et à son 
+coucher) des prévisions à court terme. 
+A son lever, s'il est rouge et pâlit jusqu'au blanc. la pluie 
+lombera vers midi ou dans l'après-midi. 
+Au coucher, quand il se trouve à l'Ouest. si au même 
+moment des nuages noirs apparaissent. il pleuvra le 
+lendemain ; même prévision s'il se couche derrière une haie 
+de nuages noirs. S'il disparaît dans un ciel pur. il fera beau le 
+lendemain; s'il se couche dans un nuage rouge vif. il fera 
+beau mais il y aura du vent. 
+19. La Lune 
+a) Méthode de prédiction 
+Lorsqu'elle s'entonre d'un halo, la pluie ne saurait tarder. 
+Pour prévoir le temps à J'aide de la Lune, il suffit de connaître 
+quelques données très simples. La lunaison dure 28 jours ; si 
+a nouvelle lune a lieu avant midi. il faut noter matin. midi et 
+,;oir. le temps du quatrième jour qui suit; si la nouvelle lune a 
+Jeu l'après-midi, notez le temps du cinquième jour. Le temps 
+.,.bservé le matin sera celui du premier quartier. celui observé 
+aux environs de midi sera celui du premier quartier jusqu'à la 
+pleine lune, et celui observé le soir sera celui de la pleine lune 
+usqu'au dernier quartier. 
+b) Les cornes de la Lune 
+L'observation des cornes de la Lune fournit des prévisions 
+~ur le temps qu'il fera durant les 28 jours de sa lunaison. Si la 
+nouvelle lune a lieu le matin, observez le satellite à son 
+roisième ou quatrième jour ; si elle a lieu l'après-midi. 
+'observer à son cinquième jour. 
+Notons d'abord ses différentes couleurs: quand elle est 
+pure et resplendissante dans un ciel sans voiles. c'est 
+ynonyme de beau temps : rougeâtre il y aura du vent : 
+..ombre de la pluie. 
+A son troisième jour de lunaison, quand ses pointes sont 
+effilées et nettes il fera beau ; émoussées et pâles : petite pluie 
+abattra grand vent A son quatrième jour, si les pointes 
+orésentent le même aspect, le pronostic est renforcé. Quand 
+sa corne supérieure s'incline. le vent viendra du Nord ; quand 
+elle est relevée, il viendra du Sud. Si le troisième jour. elle est 
+entourée d'un halo vaporeux qui la rend indistincte. il y aura 
+des pluies ; si, de plus, elle est rougeâtre. il y aura de l'orage. 
+d'autant plus violent que sa couleur sera rouge. Le quatrième 
+:our. si le halo brille il y aura pluie el vent ; quand. à son 
+.ever. la corne supérieure est noirâtre. les pluies précéderont 
+la pleine lune. Quand la Lune est brouillée. il pleuvra pendant 
+les 28 jours de La lunaison. 
+· 
+20. La Lune et ses influences, par Gilbert de 
+Cham bertrand (1) 
+a) Signes de beau et de mauvais temps 
+« ... Voici un petit tableau qui résume les phénomènes qui 
+précèdent le beau et le mauvais temps. Tel de ces signes, 
+considéré isolément. peut être trompeur. La réunion de 
+plusieurs d'entre eux entraine une probabilité qui avoisine la 
+1. Extrait de l'ouvrage du même titre. avec l'aimable autorisa-
+lion de la Maison r ustique. 
+prévoir le temps 
+certitude. Certes, ce système de prévision du temps n'est pas 
+nouveau. et il ne permet pas de conjectures à longue 
+échéance. Mais tel qu'il est. iJ rend. en attendant mieux. 
+quelques services. 
+· 
+· 
+-
+Signes de beau temps: ciel pàle et brumeux au lever 
+du Soleil ; vents du Nord ou de l'Est, fixes, ou tournant dans 
+le sens de la marche du Soleil ; nuages blancs à contours nets, 
+isolés les uns des autres ; baromètre en hausse lente et 
+continue. avec oscillations diurnes régulières : horizon clair. 
+coucher du Soleil visible et net. Les fumées se dissipent très 
+vite dans l'air ; les oiseaux volent haut. chantent tôt le matin ; 
+les mouches volent tard après le coucher du Soleil. La Lune 
+est nette et claire. les extrémités du croissant se détachent 
+bien. 
+-
+Signes de mauvais temps : ciel brouillé. rougeàtre au 
+lever du Soleil ; vents du Sud ou de l'Ouest, tournant dans le 
+sens opposé à la marche du Soleil ; nuages confus ou 
+pommelés. en bande uniforme à l'horizon; barometre en 
+baisse. ou en hausse rapide après une baisse accentuée; Soleil 
+se couchant derrière un rideau de nuages ou parmi des 
+nuages pourprC-<; foncés. Les fumées se dissipent lentement; 
+les oiseaux volent à ras de terre : les chats se frottent le 
+museau ; les cicatrices et les rhumatismes font souffrir 
+davantage ceux qui en sont atteints. La Lune est voilée, avec 
+couronne ou halo ; les pointes du croissant sont floues. 
+Enfin. il est encore un élément utile. c'est le diagramme. Il 
+suffit de relever matin et soir. sur un papier quadrillé préparé 
+pour cet usage. au-dessus l'indication du baromètre, et au-
+dessous celle du thermomètre. Chaque série de points est 
+réunie par des traits, comme pour les feuil.les de température 
+des malades. 
+· 
+Trois cas se présentent : 
+1) La marche des deux instruments est parallèle ; les 
+lignes montent ensemble, descendent ensemble. ou restent 
+horizontales. Le temps continue sans changement. 
+2) Les lignes tendent à se rapprocher l'une de l'autre ; le 
+baromètre descend et le thermomètre monte. Si le mouve-
+ment est lent, peu sensible, il annonce le beau temps : s'il est 
+brusque, il précède un orage; s'il se produit par oscillations. il 
+présage l'arrivée du mauvais temps. 
+3) Les lignes tendent à s'éloigner l'une de l'autre ; le 
+baromètre monte et le thermomètre descend. Cela est 
+toujours l'annonce du beau Lemps. Toutefois. on peut 
+craindre qu'il soit de courte durée si le mouvement 
+d'éloignement des lignes est brusque. 
+b) Un temps ((poussant» 
+Pour terminer. il nous reste à interrdger un visage du 
+temps qui n'est pas le moins cmieux, celui que les paysans 
+appellent le temps « poussant». Il m'a été donné de le voir 
+face à face. avec une grande netteté, dam la matinée du 
+30 avril 1941. Quelques jours auparavant j'avais semé une 
+planche de navets, et. au début de la matinée. c'est-à-dire vers 
+7 heures. aucune trace de germination n'était encore visible. 
+A 10 heures, revoyant la même planche. je constatai avec une 
+vive surprise que tous les sillom étaient marqués par les 
+navets soudainement apparus, et ayant acquis au cours de ces 
+trois heures une taille invraisemblable. 
+Le même phénomène s'était produit dans toute la région. 
+car dans l'après-midi, j'entendis, a la mairie de la commune 
+dont je dépendais, située à 6 kilomètres environ, l'instituteur-
+secrétaire ,tériioigner de la même surprise quïl avait eue. lui 
+aussi, le matin, dans son jardin. 
+29 
+comprendre le temps 
+n est assez probable quïci encore les corps célestes sont eu 
+jeu. 
+Voici la carte géocentrique du ciel de ce jour vers 9 heures. 
+Vue géocentrique du ciel du 30 avril 1941. 
+Plusieurs choses y retiennent l'attention. La première est de 
+trouver juste à l'ascendant le passage de Jupiter, que la 
+cosmologie chinoise nous a présenté comme le seigneur du 
+Printemps et de la Végétation. le maitre avec le Soleil. du 
+secteur Est. La deuxième est de voir, sur l'ascendant, le rare 
+amas de six corps: Uranus, Jupiter. Saturne. Vénus. Soleil. 
+Mercure. qui dans l'ordre opposé, viennent d'émerger l'un 
+après l'autre, en moins de deux heures. de l'horizon. La 
+troisième est de trouver la ligne des Nœuds lunaires (ou 
+Dragon) exactement conjointe au diamètre équinoxial. dont 
+l'importance est apparue à chaque tournant de cette étude. 
+La quatrième enfin. et non la moins importante sans doute. 
+est de constater que l'axe de la génération. presque conjoint à 
+la ligne des apsides lunaires, vient de basculer sur J'horizon. 
+Vers 7 h 30, il époqsait absolument le plan terrestre : le 
+JO• degré était à l'ascendant et le 21 o• au de.~cendant. Or. tes 
+navets qont je parle avaient été semés sous le dispositif 
+inverse : le 21 oe degré était à l'ascendant et le 30" au 
+descendant... 
+Tel est. soit dit en passant. le dispositif le plus actif que mes 
+observations rn 'aient révélé pour les semjs et plantations : le 
+passage du signe du Scorpion à l'horizon oriental. surtout si la 
+Lune s'y trouve. ou si, à défaut. elle se trouve dans le Cancer 
+ou le.s Poissons. 
+On remarquera peut-être ici l'ouverture de l'arc majeur. 
+qui semble porter le Mi.lieu-du-Ciel vers l'horizon occidental. 
+Cela tient à la latitude géographique du lieu de l'observation 
+(49° N). fort différente de celle de la Guadeloupe ( 16° N). Le 
+Milieu-du-Ciel est invariablement le point d'intersection du 
+méridien supérieur et de l'écliptique. C'est le ciel qui e.<;t 
+partagé en deux parties égales. et non point le Zodiaque. Par 
+suite de l'obliquité de l'écliptique, la portion du Zodiaque qui 
+émerge de J'horizon est rarement partagée d'une façon égale 
+par le méridien supérieur. Tantôt la partie orientale est plus 
+grande que la partie occidentale, tantôt c'est le contraire. 
+30 
+c) Participation lunaire 
+Revenons à notre investigation. La Lune joue-t-eUe un rôle 
+dans le temps poussanc ? En faveur de cette hypothèse. 
+constatons qu'elle est en période croissante. qu'elle est au 
+maximum de sa latitude négative. qu'elle vient de franchir 
+l'Apogée. Elle paraît donc se trouver dans des conditions 
+d'inOuence pour ainsi dire opposées à celles qui ont 
+caractérisé la trombe électrique du 2 janvier 1869 signalée 
+par le docteur Batby Berquin. Si, d'un côté, elle apportait le 
+mauvais temps, on peut trouver rationnel que ce soit le beau 
+Lemps qui se manifeste de l'autre coté. o·autant plus que. 
+dans la matinée du 30 avril l 94 1 . comme dans la soirée du 
+2 janvier 1869 lorsque le calme réapparut, nous la trouvons à 
+une trentaine de degrés sous l'horizon oriental, à cette place 
+signalée par le docteur Stetson, où· elle favoriserait particuliè-
+rement les transmissions radiophoniques. 
+d) Participation planétaire 
+Par ailleurs. il faut constater ici qu'il est à la quadrature du 
+Soleil, ce qui correspond. en disposition héliocentrique, à sa 
+quadrature avec la Terre. condition de moindre influence. 
+marée de morte-eau. 
+Enfin. le 30 avril 1941 . Mercure allait passer à son apogée. 
+et Vénus elle aussi venait de franchir son apogée, ce qui 
+plaçait les deux planètes inférieures à notre opposition. de 
+J'autre côté du Soleil. 
+Tels sont les caractères multiples qui ont marqué le temps 
+« poussant >> du 30 avril 194 1 . Bien d'autres observations 
+seraient nécessaires avant de dégager des conclusions. Une 
+probabilité s'impose cependant avec une force croissante. 
+celle de la solidarité interplanétaire. » 
+21. Le sol fait le climat, par Maxime Guillaume 
+( 1) 
+Tout être vivant mobile et libre recherche toujours le 
+biompe qui lui est le plus favorable. Le sol vivant mais 
+immobile ne peut qu'induire le climat à lui aussi le plus 
+favorable. 
+Le dictionnaire Larousse en 7 volumes édité vers 1906 
+indique au mot Sahara : 
+11 C'est au climat du Sahara qu'il falll à peu près 
+exclusivement imputer son caractère désertique qui semble 
+n'avoir pas tot!iours existé. 11 
+Ce que l'auteur dit du Sahara. il aurait pu le dire également 
+de tous les déserts de l'Ancien Monde. car ils se ressemblent 
+tous et ont tous à peu près le même climat. 
+L'auteur aurait même pu écrire avec autant de raison : 
+<< C'est à son climat éminemment propice à la production 
+vegétale que l'Amazonie doit sa merveilleuse forêt vierge. » 
+Le climat apparaîtrait alors comme un impondérable 
+atmosphérique mystérieux, gouvernant la planéte selon son 
+boo plaisir. usant d'une sévérité extrême à l'égard des déserts 
+de sable et d\m favoritisme éhonté à l'égard des forêts 
+vierges. 
+En réalité, il n'en est rien. Le climat ne gouverne rien. il est 
+au contraire, semble-t-il, entièrement gouverné. Il est 
+gouverné d'abord par le Soleil, c'est-à-dire par la latitude. Il 
+est gouverné ensuite par le sol, selon son état. Quand l'état du 
+sol est désertique. stérilisé. inexistant comme dans les :léserts 
+1. Reproduit avec l'aimable amorisalion de Vie el Action. 
+Vence. 
+de sable, le climat devient desertique, sec et torride. Quand 
+!"étal du sol est extrêmement fertile. extrêmement apte à 
+produire la végétation comme en Amazonie, le climat devient 
+..:minemment propice au développement de cette végétation. 
+L'Etat de Ceara. au Nord-Est du Rrésil. situé à la même 
+.ttitude que le cœur de l'Amazonie. jouissait du même climat 
+..:t etait couvert de forêt vierge comme l'Amazonie jusqu'à 
+arrivée des conquérants portugais au XVIe siècle. 
+Ces conquérants défrichèrent ct se livrèrent à la culture 
+:nensive de la canne à sucre. La découverte du sucre de 
+>etterave les obligea à abandonner la canne à sucre pour le 
+• -oton. Ces deux cultures épuisèrent abondamment le sol 
+.u·on ne s'occupait pas de restaurer. 
+Quand le sol ne fut plus apte à produire le coton. on le livra 
+l'elevage avec quantité de troupeaux en surnombre. Il se 
+roduisil alors une certaine année une anomalie climatique. 
+o:s saisons sèches ct les saisons pluvieuses s'étaient 
+l'qu'alors régulièrement succédé: cette année-la. la saison 
+.:ks pluies ne vint pas. Les trois saisons sèches consécutives 
+·oduisirent des désastres immenses parmi les bêres et les 
+·"'ns. Il y eut des morts sans nombre parmi les unes et les 
+. ·res. Depuis ce temps, .périodiquement. tous les 4. 5 ou 
+Jns. la même anomalie climatique se reproduit: une 
+.. '\.:hercsse catastrophique désole le pays. 
+Le sol de ce pays est passé peu à peu de l'état fertile à l'état 
+t;emi-Stérile et le climat est passé peu à peu de l'état pluvieux 
+cc faibles écarts de température à l'état mi-sec avec grands 
+...... rts. La détérioration du climat a suivi la déchéance du sol. 
+.11 ne J'a pas précédée ni provoquée. 
+Cest l'homme qui a ruiné les climats des déserL<; ainsi que 
+. ui de l'Etat r:!e Ceara en ruinant les sols. 
+l est l'absence cc rhomme qui a permis au sol d'Amazonie 
+• devenir extrêmement fertile et apte à produire la 
+.:!etation en abondance et en même temps apte à créer le 
+mat approprié. 
+...c climat. semble-t-il, n'est rien en soi : il est une 
+no;equcnce. un effet. une création du sol selon son état. 
+Charles Fourier avait compris cette propriété du sol dont 
+-nporlancc est extrême. Dans l'Harmonie universelle et le 
+lanstère. il écrit : 
+De ces divers moyens (radoucir la tempérawre aux 
+:ms polaires), je n'en l'eux exposer qu'un seul... c 'est le 
+finage atmosphérique par voie de culture intégrale du 
+he La thèse n'est point neuve. iln )• aura de nel!{ que les 
+e/oppements imprévus que Je vais lui donner. 
+Je ne spéculerai que .~ur l'évidence matérielle. sur des 
+II\ bien notoires et bien intelligibles, sur l'exten.~ion du 
+J\'llil agricole dejà exercé avec succès par l'Europe. 
+'rtdoustan et fa Chine. On sait combien la température de ces 
+, •i.~ régions 1 'emporte sur cellf!s des autres comrées du globe, 
+sa!u/irtté. béntgnllé er moyem; de fécondité. Ailleurs. la 
+~etat ion est contrariéf! par des excès perpélllels :de là vient 
+t la vigne ne peut crorire sur les coteaux de Pensylvanie 
+~ ·rtn à fa mème latiwde que Naples. et qu'elle prospère à 
+~~a~·ence, ville située JO degrés plu.<; haut mais sous une 
+r•1tospftère déjà ra.f]inde que l'on appelle 11 climat fait n ou 
+'•rmén. 
+Il/Gill. pour degager/es deux pa.<;ses du Nord des glaces 
+Il {eS OhSl/'l/e/11, e{ever fe g{o/Je entier à cet éTal de climat fait 
+, pleine culture ... on y gagnera de plus une garantie de 
+, mpérature.s nua,'1C<!es exemptes d 'excès et de lransitions 
+tbires ... car il est avéré que, dans les comrées les plus 
+emées, la température se dégrade par le ravage des furèts. 
+moin le midi de la France et mème la France entière dont le 
+mat depuis un demi-siècle 11 'est plus reconnaissable . ... il est 
+•S qu'avdré que les défrichemelll.s peuvent modifier la 
+npérature. qu'elle est, comme les terres. 1111 champ livré à 
+prévoir le temps 
+l'industrie humaine ... Il .faut faire graver en lettre.s d'or que 
+l'air est un champ soumis aussi bien que les terres à 
+l'exploitation industrielle . 
+u La detérioration des climats va de niveau avec la 
+dépravation des sociétés... on ne trouve dans les sciences 
+COIIIIIII!S aucune théorie sur cette restauration climatique. ,, 
+Cette appellation de « climat fait» ou « formé >> ne semble 
+pas être de Charles Fourier (il se serait exprimé différemment) 
+mais de quelqu'un d'autre puisque. dit-il. la thèse n'est point 
+neuve . 
+Quand il parle d'élever le globe entier à cel état de climat 
+fait ou pleine culture, il pense à la culture de son temps, à 
+base de fumier, qui était fertilisante ou plutôt qui maintenait 
+la fertilité alors que la culture moderne à base d'engrais 
+chimiques est stérilisante. 
+Lorsqu'il dit: t< Il faudrait faire graver en lettres d'or que 
+l'air est un champ soumis aussi bien que les terres â 
+l'exploitation industrielle n, il montre l'importance extrême 
+qu'il attache à cette question de climat. On ne trouve. dit-il. 
+dans les sciences connues aucune théorie sur cette restaura-
+tion climatique. 
+Cette restauration climatique se fera lorsqu'on substituera 
+une agriculture fertilisante à l'agriculture stérilisante qui sévit 
+aujourd'hui, quand on nourrira convenablement le sol de 
+végétation. quand on lui donnera les pailles au lieu de les 
+brûler, quand on évitera avec soin la surcharge des pâturages . 
+Le sol est tellement appauvri qu'il ne produit plus dans son 
+sein l'aliment propre â la végétation vivante. On y supplée par 
+un apport toujours plus important d'engrais chimiques. ce 
+qui prouve que le sol s'appauvrit de plus en plus. Il nt: 
+régularise plus le climat. il n'induit plus dans l'atmosphère le 
+bon climat indispensable a la végétation. de sorte que 
+périodiquement des départements sont déclarés sinistrés pour 
+cause de climat défectueux . 
+22. Evolution et involution 
+Dans le corps de ce chapitre il nous est arrive d'aborder la 
+déviation apparente d'un astre ou aberration des étoiles fixes. 
+Il semble tout à fait logique que cette notion d'apparence 
+contenue dans aberration ait élargi le sens de ce mot jusqu'à 
+hallucination ou égarement des sens. Le : << Si je ne vois pas, 
+je ne croirai pas ... 11 de saint Thomas ressemble bien à la 
+déviation apparente d'un astre ; la réponse de Jésus : 
+<< Heureux ceux qui croiront sans avoir vu 11, consacre la foi et 
+la tromperie apportées par nos sens infirmés par l"égotisme. 
+Une des émissions de la Caméra invisible a parfaitement 
+mis en évidence l'aberration des témoignages humains : sur 
+20 personnes mises en présence d'un individu auquel on en 
+substi:uait un autre -
+très différent- par le subterfuge du 
+passage d'un grand panneau porté par des déménageurs, une 
+seule sur les 20 s'aperçut de la mystification ; toutes les autres 
+demeurèrent inébranJables : elles n'avaient vu qu'un seul et 
+même individu. 
+Cette sorte d'aberration est fort bien définie par Uexklill : 
+u Reçu pendant longtemf1S chez un ami, j'avais tol(jours 
+devam moi, à table, 1111 pot û eau en terre. Un jour le 
+domestique, ayant brisé la cruche, l'avait remplacéf! par ww 
+carafe de verre. Lorsque pendant le repas je cherchai la 
+cruche, je ne vis pas la carafe de verre. Ce n'est que lorsque 
+mon ami m'eut assuré que l'eau se trouvai! toujours à la 
+mème place que divers éclats lumineux épars sur les couteaux 
+et les assiettes se rassemblèrellf pour donner forme à la carafe 
+31
+===== FIN DE LA FICHE =====

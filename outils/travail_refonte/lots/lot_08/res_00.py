@@ -1,0 +1,73 @@
+R=[]
+def r(id,th,thj,ty,ty2,tyj,fa,faj,mi,mij,mois,moisj,lieu,lieuj,cyc,cycj,ver):
+    R.append(dict(id=id,th=th,thj=thj,ty=ty,ty2=ty2,tyj=tyj,fa=fa,faj=faj,mi=mi,mij=mij,mois=mois,moisj=moisj,lieu=lieu,lieuj=lieuj,cyc=cyc,cycj=cycj,ver=ver))
+r(751,"T080,T055","Les 72 cartes-questions portent sur la dispersion des graines (cartes rouges), la formation du fruit après pollinisation et fécondation (violettes) et la diversité des fruits.",
+  "TY04","","Le support principal est un plateau de 30 cases avec trois paquets de cartes-questions, des jetons et un dé.",
+  "FA2","Le jeu est « d'évaluation » : l'objectif écrit est d'évaluer les connaissances, et chaque carte permet une question de contrôle.",
+  "MI00","Aucun milieu n'est cité, le jeu se pose sur n'importe quelle table ou surface.",
+  "","Aucun besoin saisonnier : un jeu de cartes et de plateau avec réponses écrites, sans fruits ni fleurs à collecter.",
+  "","Plateau et cartes jouables dehors comme dedans : Intérieur/Extérieur existant conservé.",
+  "","Public « 7 ans et + » : cohérent avec C2,C3.","")
+r(752,"T036,T082","Il s'agit de comprendre l'évolution du vivant et la classification des espèces par ancêtres communs, sur l'arbre du vivant (aucune feuille de la branche évolutive ne couvre ce sujet général, d'où T036 et la taxonomie T082).",
+  "TY03","","Les enfants incarnent la vie et courent de plot en plot pour récupérer des cartes d'espèces et d'ancêtres communs, avec une règle d'équipe (pas de retour en arrière).",
+  "FA2","Les objectifs sont de comprendre l'évolution et la classification, avec une évaluation sur poster où les groupes encadrent les groupes d'espèces.",
+  "MI00","Le jeu se fait « face aux tipis » avec des plots et aucun milieu précis n'est cité.",
+  "","Aucun besoin saisonnier : affiche, cartes et plots, sans élément naturel à collecter.",
+  "","Jeu de plots et d'affiche praticable dehors (face aux tipis) comme dans une salle : l'existant est conservé.",
+  "","Public « CM » : correspond à C3.","")
+r(754,"T013","Le jeu fait comprendre l'effet de serre naturel et celui induit par les activités humaines, responsable des changements climatiques.",
+  "TY03","","Les élèves jouent les rayons du soleil et les gaz à effet de serre dans un jeu de poursuite avec règle d'équipe.",
+  "FA2","Les objectifs écrits sont que les élèves comprennent le mécanisme de l'effet de serre et son lien avec les changements climatiques.",
+  "MI00","Le terrain se délimite avec cordes, craie ou cerceau dans la cour ou la salle, sans milieu cité.",
+  "","Aucun besoin saisonnier : cordes, craie et sautoirs suffisent, toute l'année.",
+  "","Les variantes se jouent en cour ou en salle de gymnastique : Intérieur/Extérieur conservé.",
+  "","La fiche indique « Cycles 1 et 2 », identique à l'existant.","")
+r(755,"T067","Les cartes représentent la petite faune du quotidien (insectes, araignées, mollusques, myriapodes) et le but est d'apprendre à la reconnaître ; les insectes et araignées vont dans Arthropodes.",
+  "TY04","","Un jeu de mémory dont le support principal est un jeu de cartes à retourner pour trouver les paires.",
+  "FA2","L'objectif est d'apprendre à reconnaître la petite faune locale, avec phase d'identification.",
+  "","Lieu Intérieur : aucun milieu.",
+  "","La fiche précise « réalisable toutes saisons, en intérieur » et le jeu n'utilise que des cartes.",
+  "","La fiche dit « en intérieur » : valeur existante conservée.",
+  "","Public « tous les âges » : les cycles C1 à C3 existants conviennent.","")
+r(756,"T016","Le jeu met en relation les inventions de la nature (velcro de la bardane, peau de requin, gecko…) et leurs applications humaines, soit le biomimétisme.",
+  "TY04","","Mémory à paires de cartes à retourner, la carte réponse étant lue à voix haute.",
+  "FA2","L'objectif est de comprendre que la biodiversité invente des techniques que l'homme réutilise.",
+  "MI00","Aucun milieu cité, le jeu se pose sur une table ou au sol.",
+  "","Aucun besoin saisonnier : cartes à découper et à retourner.",
+  "","Un jeu de cartes se joue dehors comme dedans : Intérieur/Extérieur conservé.",
+  "","La fiche vise les classes de CM1 et CM2, soit C3, compris dans C2,C3 existant.","")
+r(757,"T072","Il s'agit d'apprendre à reconnaître les oiseaux communs et leurs noms.",
+  "TY04","","Mémory à paires de cartes (nom et illustration), avec deux niveaux de difficulté.",
+  "FA2","L'objectif est de reconnaître les oiseaux communs et leurs noms, avec une question de contrôle possible sur chaque carte.",
+  "","Lieu Intérieur : aucun milieu.",
+  "","La fiche précise « réalisable toutes saisons, en intérieur » et le jeu n'utilise que des cartes.",
+  "","La fiche dit « en intérieur » : valeur existante conservée.",
+  "","Public « tous les âges » : C1 à C3 existants conviennent.","")
+r(758,"T069","Les rôles tournent autour du loup, de sa famille et du braconnier, mais le contenu est un jeu de déduction et de vote sans apprentissage naturaliste explicite : T069 est une thématique de rattachement faute de mieux.",
+  "TY03","","Jeu de rôle collectif avec cartes-rôles secrètes, tours de nuit et de jour et vote ; les cartes ne sont qu'un moyen de distribuer les rôles.",
+  "FA2","La fiche ne cherche pas de ressenti ni d'action : les rôles (couple reproducteur, braconnier, naturaliste) et les pistes « pour aller plus loin » sur le loup visent à faire connaître le thème du loup.",
+  "MI00","Seule une ambiance forestière est évoquée, sans lieu précis.",
+  "","Aucun besoin saisonnier : jeu de cartes et de rôles.",
+  "","La fiche dit « intérieur (salle) ou extérieur » : Intérieur/Extérieur conservé.",
+  "","Aucun public précisé (8 à 24 joueurs) : C2,C3 existants plausibles.","Contenu surtout ludique : thématique T069 et famille FA2 choisies faute de mieux, à confirmer (jeu de déduction à thème nature).")
+r(760,"T015,T006","Le jeu compare un pommier sans coccinelles, avec coccinelles et avec insecticides pour montrer le rôle des coccinelles auxiliaires et les effets secondaires des pesticides.",
+  "TY11","","Les trois lignes du temps sont ordonnées puis discutées par un débat guidé, avec choix final collectif (se déplacer vers la ligne retenue).",
+  "FA2","Les objectifs écrits sont de faire réfléchir aux effets des pucerons et des pesticides et à l'équilibre apporté par les coccinelles, avec réponses attendues.",
+  "","Lieu Intérieur : aucun milieu.",
+  "","La fiche travaille sur des dessins posés sur trois tables, sans élément naturel ni saison imposée.",
+  "","Dessins sur tables avec débat : Intérieur conservé.",
+  "","La fiche prévoit le jeu dès la 1ère primaire et approfondit dès la 4e primaire : cohérent avec C2,C3.","")
+r(761,"T062,T047","L'épervier avec handicaps traite la migration des passereaux (stratégies, dangers, migration en groupe) et la prédation, la bio-accumulation de pesticides et l'équilibre proies-prédateurs.",
+  "TY03","","Jeu d'épervier de 45 min où les enfants incarnent passereaux, éperviers et chasseur, avec règles de handicaps.",
+  "FA2","Le retour explicatif apporte des notions (saturation de prédateurs, bio-accumulation, pyramide trophique) et des stratégies de migration.",
+  "MI00","Le terrain de migration n'a pas de milieu précisé.",
+  "2-5,7-11","Besoin : le thème est la migration des oiseaux ; la fiche ne donne pas de saison mais la thématique est un phénomène de l'année : migration prénuptiale (2-5) et postnuptiale (7-11) du repère, aucune restriction à l'hiver plein.",
+  "","Le jeu est extérieur (« Jeu 2 (extérieur) ») : valeur existante conservée.",
+  "","Aucun public précisé : C2,C3 existants plausibles.","Mois déduits de la thématique migration (repères du référentiel) ; l'ancien 3-5,9-10 était plus étroit et la fiche ne fixe aucune date.")
+r(762,"T072,T058","Les joueurs devinent un oiseau en interrogeant sa morphologie (bec, queue, pattes, plumage…), ce qui travaille les oiseaux et leur anatomie.",
+  "TY04","","Jeu « Qui est-ce ? » avec plateau et cartes d'oiseaux tirées au sort.",
+  "FA2","Le jeu sert à apprendre le vocabulaire de la morphologie des oiseaux et à identifier des espèces, avec fiches descriptives.",
+  "MI00","Aucun milieu cité, le jeu se joue sur plateau.",
+  "","Aucun besoin saisonnier : plateau, cartes et fiche morphologie.",
+  "","Jeu de plateau jouable dedans comme dehors : Intérieur/Extérieur conservé.",
+  "","Aucun public précisé : C2,C3 existants plausibles.","")

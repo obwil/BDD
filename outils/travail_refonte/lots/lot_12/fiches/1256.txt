@@ -1,0 +1,10 @@
+ID: 1256
+NOM: Réaliser un affût
+FICHIER: C:\Users\moina\Dropbox\Animation\Activités v2\Réaliser un affût\_DESC_Affût oiseau.txt (1 page(s), 0 caractères extraits)
+SCAN_A_LIRE_VISUELLEMENT: OUI
+DESCRIPTION_BASE (tronquée, à ne pas utiliser pour classer): L'activité consiste à construire et installer un affût (cachette) pour observer discrètement les animaux sauvages (oiseaux, mammifères, amphibiens) dans leur milieu naturel, de jour comme de nuit. Elle peut inclure l'utilisation de techniques d'appel pour attirer la faune et vise à étudier leurs com
+ANCIEN (comparaison seulement): lieu=Extérieur ; mois=1,2,3,4,5,6,7,8,9,10,11,12 ; cycles=C1,C2,C3
+AUTRES FICHIERS DU DOSSIER: APPEAUX CHEVREUIL FEMELLE.mp4; APPEAUX RENARD - HB CALLS.mp4; Démonstration d'appeaux pour la chasse du renard.mp4; y2mate.com - Attirer un renard_360p.mp4
+===== TEXTE INTÉGRAL DE LA FICHE =====
+
+===== FIN DE LA FICHE =====

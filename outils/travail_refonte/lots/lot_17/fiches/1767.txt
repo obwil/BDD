@@ -1,0 +1,19 @@
+ID: 1767
+NOM: jeu de se tenir la main pour être protégé
+FICHIER: C:\Users\moina\Dropbox\Animation\Activités v2\jeu de se tenir la main pour être protégé\_DESC_jeu de se tenir la main pour être protégé.txt (1 page(s), 765 caractères extraits)
+SCAN_A_LIRE_VISUELLEMENT: non
+DESCRIPTION_BASE (tronquée, à ne pas utiliser pour classer): Jeu dynamique de poursuite inspiré du chat-souris où les participants se tiennent la main pour se protéger du poursuivant. Deux personnes se tenant la main deviennent intouchables pendant 3 secondes, après quoi elles doivent se séparer et redeviennent vulnérables. Le jeu favorise la cohésion et la c
+ANCIEN (comparaison seulement): lieu=Extérieur ; mois=1,2,3,4,5,6,7,8,9,10,11,12 ; cycles=C1,C2,C3
+AUTRES FICHIERS DU DOSSIER: 
+===== TEXTE INTÉGRAL DE LA FICHE =====
+NOM : Les intouchables
+CATÉGORIE : Jeux dynamiques (variante chat-souris)
+ÂGE : Tout âge
+LIEU : Extérieur
+PARTICIPANTS : 10 à 15
+DÉROULEMENT :
+Une personne désignée essaie d'attraper les autres. Mais le poursuivi peut se réfugier auprès d'un camarade et lui prendre la main. Les deux personnes qui se tiennent sont alors intouchables pendant 3 secondes (comptées haut et fort). Ce temps passé, elles doivent obligatoirement se séparer et deviennent à nouveau vulnérables.
+Il est possible de s'accrocher à plusieurs, tout en respectant la règle des 3 secondes. Le jeu devient alors très difficile pour le chat.
+VARIANTE :
+Au lieu de se prendre la main pour se protéger, on peut se serrer dans les bras l'un de l'autre, toujours en respectant la règle des 3 secondes.
+===== FIN DE LA FICHE =====

@@ -1,0 +1,10 @@
+ID: 1542
+NOM: Dessiner par dessus les nuages
+FICHIER: C:\Users\moina\Dropbox\Animation\Activités v2\Dessiner par dessus les nuages\_DESC_Infos.docx (1 page(s), 377 caractères extraits)
+SCAN_A_LIRE_VISUELLEMENT: non
+DESCRIPTION_BASE (tronquée, à ne pas utiliser pour classer): Activité artistique en deux temps : photographier des nuages, les imprimer, puis dessiner par-dessus pour faire émerger des personnages, animaux ou formes cachés. Des éléments de dessin (yeux, bouche, mains, bras) peuvent être fournis pour guider les enfants. Une variante propose des plaques de plex
+ANCIEN (comparaison seulement): lieu=None ; mois=1,2,3,4,5,6,7,8,9,10,11,12 ; cycles=C1,C2,C3
+AUTRES FICHIERS DU DOSSIER: Images d'inspi
+===== TEXTE INTÉGRAL DE LA FICHE =====
+On prend en photo des nuages, puis on les imprime et on dessine par-dessus. On peut donner des éléments de dessin (yeux, bouche, main, bras) pour aider les enfants à dessiner. On pourrait aussi imaginer avoir des plaques de plexiglas sur lesquelles les enfants dessinent directement, avec un support pour maintenir fixe les plaques et les enfants s’allongeraient pour dessiner.
+===== FIN DE LA FICHE =====

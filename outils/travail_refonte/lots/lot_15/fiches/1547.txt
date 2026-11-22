@@ -1,0 +1,205 @@
+ID: 1547
+NOM: Atelier cycle vie amphibiens et classification interactive
+FICHIER: C:\Users\moina\Dropbox\Animation\Activités v2\Atelier cycle vie amphibiens et classification interactive\_DESC_Atelier cycle vie amphibiens et classification interactive.pdf (4 page(s), 10788 caractères extraits)
+SCAN_A_LIRE_VISUELLEMENT: non
+DESCRIPTION_BASE (tronquée, à ne pas utiliser pour classer): Atelier pédagogique interactif destiné aux élèves du primaire (CP au CM2) portant sur le cycle de vie des amphibiens. À l'aide d'un plateau numérique projeté et de vignettes illustrant les différents stades de développement, les enfants reconstituent les cycles de vie d'une grenouille (Anoures) et d
+ANCIEN (comparaison seulement): lieu=None ; mois=1,2,3,4,5,6,7,8,9,10,11,12 ; cycles=C2
+AUTRES FICHIERS DU DOSSIER: S02_plateau cycle vie_proj.pdf; S02_vignettes stades_imp.pdf
+===== TEXTE INTÉGRAL DE LA FICHE =====
+7
+LIFE CROAA / LIVRET PÉDAGOGIQUE
+SUPPORT PÉDAGOGIQUE N° 2
+• 1 plateau numérique (S02_plateau cycle vie_proj.pdf) 1
+Il se compose de deux dessins représentant le milieu de vie 
+des amphibiens (terrestre et aquatique), un pour les amphibiens 
+à queue (les Urodèles) et un pour les amphibiens sans queue 
+(les Anoures). Des zones blanches indiquent l’emplacement 
+des vignettes « Stades » et « Vocabulaire ».
+> À projeter
+• 14 vignettes numériques rondes “Stades” 
+(S02_vignettes stades_imp.pdf) 2
+Elles représentent 7 stades successifs du développement de 2 
+espèces d’amphibiens (la Grenouille taureau et le Triton marbré) : 
+œuf(s), têtard/larve, têtard/larve avec des pattes, juvénile/jeune, 
+femelle, mâle, adultes en reproduction.
+> À imprimer et découper pour une pose sur le tableau au fur et à mesure de l’animation. Cette pose peut se faire 
+à l’aide d’aimants, de pâte à fixe ou de ventouses. Si l’animateur.trice le souhaite, d’autres vignettes peuvent être 
+imprimées et distribuées à des groupes d’élèves pour une meilleure visibilité de chacun des stades.
+Cycle 
+Primaire : CP - CE1 - CE2 - CM1 - CM2 
+Durée 
+30 à 40 min.
+Objectif Découvrir et comprendre le cycle de vie des amphibiens : différents stades de développement 
+d’une grenouille et d’un triton. Reconnaître les amphibiens : certains ayant une queue 
+(les tritons et les salamandres, composant la famille des Urodèles) et d’autres n’en possédant 
+pas (les grenouilles et les crapauds, regroupés dans la famille des Anoures).
+Support pédagogique n°2 
+Le cycle de vie des amphibiens 
+Le cycle de vie des amphibiens 
+MATÉRIEL 
+DÉROULÉ DU SUPPORT PÉDAGOGIQUE 
+1
+2
+1
+Le plateau est projeté sur votre tableau numérique. L’ensemble des vignettes imprimées et pré-découpées 
+est disposé à côté. 
+2
+L’animateur.trice propose aux enfants de décrire ce qu’ils voient. 
+• Le poster est composé de 2 zones : une pour le cycle de vie de la grenouille et une autre pour le cycle de vie 
+du triton. Chaque partie comprend une partie aquatique (avec de l’eau) et une partie terrestre (sur terre), 
+où il faut venir positionner correctement les différents stades de vie.
+3
+Le mot « amphibiens » est expliqué par l’animateur.trice
+• Le terme « amphibien » provient du grec ancien : “amphi” signifie “double” et “bios” signifie “vie”, en rapport 
+aux 2 modes de vie aquatique (à l’état larvaire) et terrestre (à l’état adulte) de ces animaux. En effet, les petits 
+des amphibiens vivent dans l’eau, alors que les adultes vivent sur terre.
+• Les termes correspondants (« double » & « vie ») sont à écrire à l’aide d’un stylo ou feutre adapté dans les encadrés 
+vides (amphibiens) prévus à cet effet. 
+• L’animateur.trice propose également aux enfants de décrire les différences qu’ils observent entre la grenouille 
+et le triton, en montrant quelques vignettes : Connaissez-vous ces animaux ? Quelles différences observez-vous ?
+4
+Le mot « Anoures » est expliqué par l’animateur.trice
+• Les Anoures sont des amphibiens sans queue, qui sont principalement carnivores avec un régime alimentaire 
+basé sur de petits invertébrés.
+• Les termes correspondants (« sans » & « queue ») sont à écrire à l’aide d’un stylo ou feutre adapté 
+dans les encadrés vides (Anoures) prévus à cet effet. 
+• Mis à part les grenouilles, quelles autres espèces d’amphibiens font partie des Anoures (sans queue) ? Les crapauds.
+Urodèles
+Anoures
+LIFE CROAA / LIVRET PÉDAGOGIQUE
+8
+SUPPORT PÉDAGOGIQUE N° 2
+5
+Le mot « Urodèles » est expliqué par l’animateur.trice
+• Le terme « Urodèle » provient du grec ancien : « ourá » signifie « queue » et « dễlos » signifie « visible », 
+ces animaux conservent donc leur queue à l’âge adulte. Les Urodèles ressemblent à des lézards, mais leur corps 
+n’est pas recouvert d’écailles, ils ont la peau lisse et humide et possèdent de courtes pattes sans griffes 
+qui leur permettent de se déplacer en marchant.
+• Les termes correspondants (« avec » & « queue ») sont à écrire à l’aide d’un stylo ou feutre adapté 
+dans les encadrés vides (Urodèles) prévus à cet effet.
+• Mis à part les tritons, quelles autres espèces d’amphibiens font partie des Urodèles (avec queue) ? Les salamandres.
+Partie « Anoures » (à gauche du plateau)
+6
+Cycle de vie des Anoures (reproduction)
+• L’animateur.trice propose aux enfants de décrire les différentes étapes du cycle 
+de vie des Anoures, en commençant par la vignette où 2 adultes se reproduisent.
+• Chez les Anoures, on appelle la reproduction un « Amplexus » : le mâle monte 
+sur la femelle et dépose sa semence sur les œufs dès leur expulsion, 
+la fécondation est donc externe. Dans certains cas, les deux partenaires 
+peuvent conserver cette position pendant plusieurs jours.
+• Positionner la vignette « Reproduction » sur le tableau 
+(partie aquatique).
+7
+Cycle de vie des Anoures (œufs)
+• À partir de la vignette montrant des Anoures en train 
+de se reproduire, demander aux enfants quelle vignette 
+décrit le stade suivant (œufs).
+• Les œufs sont pondus dans l’eau en grande quantité, 
+car la plupart des Anoures femelles abandonnent leurs œufs 
+après la ponte (risque accru de prédation). Une fois pondus, 
+les œufs poursuivent leur développement embryonnaire 
+avant l’éclosion. 
+• Positionner la vignette « œufs » sur le tableau (partie aquatique).
+8
+Cycle de vie des Anoures (têtard)
+• À partir de la vignette montrant des œufs d’Anoures, demander aux enfants 
+quelle vignette décrit le stade suivant (petit têtard et grand têtard).
+• Lors de l’éclosion, les œufs deviennent des larves aquatiques appelées têtards. 
+Ils ont généralement un corps ovale allongé et une queue aplatie verticalement 
+qu’ils utilisent pour nager. Les têtards utilisent des branchies pour respirer. 
+• Positionner les 2 vignettes « têtards » sur le tableau (partie aquatique).
+9
+Cycle de vie des Anoures (métamorphose du têtard)
+• À partir des vignettes montrant des têtards d’Anoures, demander aux enfants 
+quelle vignette décrit le stade suivant (jeune métamorphosé).
+• Toutes les parties du corps du têtard vont progressivement 
+se métamorphoser, jusqu’à ce qu’il sorte de l’eau et prenne 
+la forme d’un adulte : il développe des poumons, sa queue 
+se rétrécit et ses pattes postérieures sont complétées par 
+des pattes antérieures. Il peut maintenant quitter l’eau et 
+explorer les habitats terrestres. 
+• Positionner la vignette « Juvénile » sur le tableau (partie terrestre).
+10 Cycle de vie des Anoures (adulte)
+• À partir de la vignette montrant un jeune Anoure métamorphosé, 
+demander aux enfants quelle vignette décrit le stade suivant 
+(adultes mâle et femelle).
+• Chez les Anoures, le mâle est généralement plus petit que la femelle. 
+L’adulte se déplace en sautant à l’aide de ses solides pattes postérieures. 
+La plupart des Anoures adultes vivent en eau douce et sur le sol, mais certaines 
+espèces sont capables de vivre sous terre ou encore dans les arbres !
+• Positionner les 2 vignettes « Adultes » sur le tableau (partie terrestre).
+LIFE CROAA / LIVRET PÉDAGOGIQUE
+9
+SUPPORT PÉDAGOGIQUE N° 2
+Partie « Urodèles » (à droite du plateau)
+11 Cycle de vie des Urodèles (reproduction)
+• L’animateur.trice propose aux enfants de décrire les différentes étapes du cycle 
+de vie des Urodèles, en commençant par la vignette où 2 adultes se reproduisent.
+• Chez les Urodèles, le mâle fait la cour à la femelle. Si elle l’accepte, il va ensuite 
+déposer sa semence dans une cavité que l’on appelle « spermatophore » : 
+la fécondation est donc interne.
+• Positionner la vignette « Reproduction » sur le tableau 
+(partie aquatique).
+12 Cycle de vie des Urodèles (œufs)
+• À partir de la vignette montrant des Urodèles en train 
+de se reproduire, demander aux enfants quelle vignette 
+décrit le stade suivant (œufs).
+• Les Urodèles pondent leurs œufs un par un et les accrochent 
+sur la végétation aquatique. Une fois pondus, les œufs 
+poursuivent leur développement embryonnaire avant l’éclosion. 
+• Positionner la vignette « œufs » sur le tableau (partie aquatique).
+13 Cycle de vie des Urodèles (larve)
+• À partir de la vignette montrant des œufs d’Urodèles, demander aux enfants 
+quelle vignette décrit le stade suivant (petite larve et grande larve).
+• Chez les Urodèles, les larves ont la même forme que les adultes. 
+Elles présentent cependant des branchies externes leur permettant de respirer. 
+Les larves des Urodèles se nourrissent de petits invertébrés aquatiques : 
+vers, petits crustacés, copépodes, daphnies… 
+• Positionner les 2 vignettes « larves » sur le tableau (partie aquatique).
+14 Cycle de vie des Urodèles (métamorphose de la larve).
+• À partir des vignettes montrant des larves d’Urodèles, demander aux enfants 
+quelle vignette décrit le stade suivant (jeune métamorphosé).
+• Les larves perdent leurs branchies, laissant place à des poumons 
+(la respiration devient à la fois pulmonaire et cutanée). La peau 
+s’épaissit, les pattes se développent. Le jeune métamorphosé 
+peut maintenant quitter l’eau et explorer les habitats terrestres. 
+• Positionner la vignette « Juvénile » sur le tableau (partie terrestre).
+15 Cycle de vie des Urodèles (adulte)
+• À partir de la vignette montrant un jeune Urodèle métamorphosé, 
+demander aux enfants quelle vignette décrit le stade suivant 
+(adultes mâle et femelle).
+• À l’état adulte, les Urodèles se distinguent par un corps allongé, 
+une queue massive et des pattes antérieures et postérieures de même taille. 
+Une fois adultes, on peut retrouver ces animaux sous des souches d’arbres, 
+dans des tas de bois morts, ou sous la mousse des forêts.
+• Positionner les vignettes « Adultes » sur le tableau (partie terrestre).
+LIFE CROAA / LIVRET PÉDAGOGIQUE
+10
+SUPPORT PÉDAGOGIQUE N° 2
+Liens utiles, pour aller plus loin :
+Liens utiles, pour aller plus loin :
+[Site internet] Le projet LIFE CROAA - www.life-croaa.eu/boite-a-outils/ 
+[Site internet] Un dragon dans mon jardin 
+[Programme de sciences participatives porté par la 
+Société Herpétologique de France et les CPIE] - www.undragon.org 
+[Youtube] 
+C’est pas Sorcier : les amphibiens 
+[France 3 - 24 min - conseillée pour les enfants du CM1 au collège]
+[Youtube] 
+Comment le têtard se transforme-t-il en grenouille ? 
+[Francetvinfo. 04.03 min, adaptée à un public de collégiens]
+[Youtube] 
+Un dragon dans nos mares 
+[MarieWild. 15 min. Focus sur les tritons (urodèles), 
+adaptée à un public de collégiens]
+[Youtube] 
+Les Urodèles à travers les yeux d’un terrariophile passionné 
+[30 millions d’amis. 5 min, adaptée à un public de collégiens]
+[Article] 
+Crapaud et grenouille : quelle est la différence ? 
+[Futura Planète - article accessible aux collégiens]
+Le saviez-vous ?
+Toutes les espèces d’Anoures et d’Urodèles présentes en France sont protégées, il est donc interdit de capturer 
+ou de déplacer des individus, à tous les stades de leur développement.
+RESSOURCES PÉDAGOGIQUES
+===== FIN DE LA FICHE =====

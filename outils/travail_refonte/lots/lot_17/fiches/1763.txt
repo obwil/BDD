@@ -1,0 +1,16 @@
+ID: 1763
+NOM: jeu de sculpter une pose humaine les yeux fermés
+FICHIER: C:\Users\moina\Dropbox\Animation\Activités v2\jeu de sculpter une pose humaine les yeux fermés\_DESC_jeu de sculpter une pose humaine les yeux fermés.txt (1 page(s), 520 caractères extraits)
+SCAN_A_LIRE_VISUELLEMENT: non
+DESCRIPTION_BASE (tronquée, à ne pas utiliser pour classer): Jeu créatif où un sculpteur aux yeux fermés doit reproduire la pose d'un modèle en guidant la « pâte à modeler » (une troisième personne) par le toucher. Le sculpteur ouvre ensuite les yeux pour comparer son interprétation avec la pose originale.
+ANCIEN (comparaison seulement): lieu=Intérieur/Extérieur ; mois=1,2,3,4,5,6,7,8,9,10,11,12 ; cycles=C1,C2,C3
+AUTRES FICHIERS DU DOSSIER: 
+===== TEXTE INTÉGRAL DE LA FICHE =====
+NOM : Les sculptures
+CATÉGORIE : Jeux d'expression / créatifs
+ÂGE : Tout âge
+LIEU : Intérieur / Extérieur
+PARTICIPANTS : 10 à 15 (équipes de 3)
+DÉROULEMENT :
+Une personne fait le sculpteur, une autre fait le modèle et la dernière est la pâte à modeler. Le modèle prend une position pendant que le sculpteur a les yeux fermés. Le sculpteur tente ensuite de refaire le modèle dans la pâte à modeler en touchant le modèle et en ayant toujours les yeux fermés. Lorsqu'il croit que c'est pareil, il ouvre les yeux et compare.
+===== FIN DE LA FICHE =====

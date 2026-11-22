@@ -1,0 +1,82 @@
+ID: 1094
+NOM: Préparer une tisane de plantes pour découvrir l'infusion végétale
+FICHIER: C:\Users\moina\Dropbox\Animation\Activités v2\Préparer une tisane de plantes pour découvrir l'infusion végétale\_DESC_Préparer une tisane de plantes pour découvrir l'infusion végétale.pdf (2 page(s), 2036 caractères extraits)
+SCAN_A_LIRE_VISUELLEMENT: non
+DESCRIPTION_BASE (tronquée, à ne pas utiliser pour classer): Cette activité invite les participants à récolter des bourgeons de conifères (pin sylvestre, épicéa, sapin) pour préparer une tisane par infusion dans de l'eau chaude. L'objectif est de découvrir les plantes médicinales et leurs usages, notamment pour soigner les maux de gorge et la toux, et d'expér
+ANCIEN (comparaison seulement): lieu=Intérieur/Extérieur ; mois=5 ; cycles=C2,C3
+AUTRES FICHIERS DU DOSSIER: 
+===== TEXTE INTÉGRAL DE LA FICHE =====
+MATÉRIEL
+INFUSION VÉGÉTALE
+« SAINTE TISANE »
+30 min
+-Thermos 
+- Eau 
+- Gobelets 
+Pour cette activité, l'exemple est basé sur les pousses d'épicéa et de sapin. Correspondant 
+à la pousse de l'année, ils se récoltent en mai et se repèrent par leur couleur vert clair. 
+INTRODUCTION: 
+Aborder la multitude de plantes médicinalesque la nature nous offre. La tisane de sapin 
+peut être utilisée afin de soigner les maux de gorge et la toux. 
+PRÉPARATION: 
+Remplir un ou des thermos d'eau chaude. 
+DÉROULEMENT DE L'ACTIVITÉ: 
+Récolter des bourgeons de pin sylvestre, d'épicéa ou de sapin. 
+- Mettre dans l'eau chaude 1 à 2 poignées de plantes récoltées. 
+- Laisser infuser, filtrer et déguster. 
+POUR ALLER PLUS LOIN: 
+Un bon nombre de plantes peuvent être utilisées en tisane suivant l'époque et les 
+disponibilités. Pour les conserver, il faut les faire sécher. On peut citer les fleurs 
+d'aspérule, la reine des prés ou encore le tussilage. 
+aO 
+aO cO 
+oO 
+E:J> 
+æP 
+P 
+INFUSION VEGETALE 
+« SAINTE TISANE > 
+MATÉRIEL 
+- Thermos 
+- Eau 
+- Gobelets 
+Pour cette activité, l'exemple est basé sur les pousses d’épicéa et de sapin. Correspondant 
+à la pousse de l’année, ils se récoltent en mai et se repèrent par leur couleur vert clair. 
+INTRODUCTION : 
+Aborder la multitude de plantes médicinalesque la nature nous offre. La tisane de sapin 
+peut être utilisée afin de soigner les maux de gorge et la toux. 
+PRÉPARATION : 
+Remplir un ou des thermos d’eau chaude. 
+DÉROULEMENT DE L'ACTIVITÉ : 
+Récolter des bourgeons de pin sylvestre, d’épicéa ou de sapin. 
+- Mettre dans l’eau chaude 1 à 2 poignées de plantes récoltées. 
+- Laisser infuser, filtrer et déguster. 
+POUR ALLER PLUS LOIN : 
+Un bon nombre de plantes peuvent être utilisées en tisane suivant l’époque et les 
+disponibilités. Pour les conserver, il faut les faire sécher. On peut citer les fleurs 
+d’aspérule, la reine des prés ou encore le tussilage. 
+DÉCOUVERTE SENSORIELLE
+33 
+[Ldbl] 
+c=dl 
+c=dl 
+[Ldbl] 
+= 
+~ 
+g 
+~ 
+~ 
+[Ldbl] 
+~ 
+[Ldbl] 
+~ 
+~ 
+[Ldbl] 
+~ 
+~ 
+g 
+~ 
+'[Ldbl] 
+~ 
+33
+===== FIN DE LA FICHE =====

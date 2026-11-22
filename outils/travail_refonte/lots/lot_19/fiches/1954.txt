@@ -1,0 +1,25 @@
+ID: 1954
+NOM: Observatoire des saisons
+FICHIER: C:\Users\moina\Dropbox\Animation\Activités v2\Observatoire des saisons\_DESC_Observatoire des saisons.txt (1 page(s), 2208 caractères extraits)
+SCAN_A_LIRE_VISUELLEMENT: non
+DESCRIPTION_BASE (tronquée, à ne pas utiliser pour classer): Programme de sciences participatives permettant aux élèves de suivre régulièrement au fil de l'année les stades de développement (phénologie) d'arbres, arbustes ou plantes herbacées marqués selon l'échelle BBCH. Les observations sont enregistrées sur le terrain, saisies sur le site de l'Observatoire
+ANCIEN (comparaison seulement): lieu=Extérieur ; mois=1,2,3,4,5,6,9,10,11,12 ; cycles=C3
+AUTRES FICHIERS DU DOSSIER: 641719848_1231629062425251_5084158287671581682_n.jpg; 9202097-texture-ecorce-d-arbre-photo.jpg; Calendrierphenologique_amphibiensreptiles.png; Calendrierphenologique_arbresarbustesODS.pdf; Calendrierphenologique_herbacees.png; Calendrierphenologique_insectes.png; Calendrierphenologique_oiseaux.png; Capture d’écran 2026-10-14 093709.jpg; Chamagnieu; Cycle phénologique du chêne.png; Echelle BBCH.png; ExpeODS interpretation_des_observations_phenologiques.pdf; Fiche élève arbre ODS.pdf; Fiches_pheno_ODS_2021.pdf; Gemini_Generated_Image_2hrgt82hrgt82hrg.jpg
+===== TEXTE INTÉGRAL DE LA FICHE =====
+Observatoire des saisons
+Objectifs
+• Découvrir la phénologie (les événements saisonniers du vivant : débourrement, floraison, fructification, jaunissement des feuilles) et les sciences participatives.
+• Observer régulièrement des arbres, arbustes ou plantes herbacées et noter les stades observés.
+• Analyser et interpréter les observations (comparaison entre espèces, climats, zones géographiques) et comprendre l'effet du climat.
+Description
+Programme de sciences participatives de l'Observatoire des Saisons (ODS) : les élèves suivent au fil de l'année les stades de développement d'individus marqués, selon l'échelle BBCH.
+Étapes
+1. Identifier et sélectionner des individus (arbres et arbustes) ou des zones (plantes herbacées), avec des élèves de cycle 3, à la bonne période.
+2. Marquer les individus et zones pour les retrouver à chaque période et chaque année (marquage ou élément distinctif accroché).
+3. Observer régulièrement et remplir la fiche de terrain : espèce, individu, date, stade BBCH ; fiche élève avec nom courant et scientifique, circonférence du tronc à hauteur de poitrine, hauteur, exposition (N, S, E, O), degré d'isolement de l'arbre (non isolé, moyennement isolé, totalement isolé).
+4. Saisir les observations sur le site de l'ODS et les analyser.
+Stades à observer (exemple) : bourgeon dormant, début d'éclatement des bourgeons, feuilles qui sortent, 10 % puis 50 % des feuilles étalées, fleurs visibles, 10 % puis 50 % de fleurs épanouies, fruits à taille maximale, fruits mûrs, 10 % puis 50 % de feuilles qui changent de couleur.
+Expérience d'analyse : « Interprétation des observations phénologiques », pour le cours moyen et le collège, 2 à 4 h en intérieur : comparer deux espèces, deux climats ou deux zones, construire des graphiques, mutualiser les données.
+Kit pédagogique : 9 séances de 45 à 50 min pour les cycles 3 et 4, réparties de septembre à début juin (observer dans la cour, découvrir la phénologie, formuler un problème et des hypothèses, protocole, sorties, analyse, restitution).
+Ressources : catalogue de 91 espèces, calendriers phénologiques (arbres et arbustes, herbacées, insectes, oiseaux, amphibiens et reptiles), échelle BBCH, fiches d'identification.
+===== FIN DE LA FICHE =====

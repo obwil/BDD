@@ -1,0 +1,12 @@
+ID: 178
+NOM: Apprendre à identifier une feuille
+FICHIER: C:\Users\moina\Dropbox\Animation\Activités v2\Apprendre à identifier une feuille\_DESC_Idées d'activités.txt (1 page(s), 277 caractères extraits)
+SCAN_A_LIRE_VISUELLEMENT: non
+DESCRIPTION_BASE (tronquée, à ne pas utiliser pour classer): Cette activité propose de récolter des feuilles, puis de travailler en équipe pour en définir les caractéristiques. L'objectif est qu'une équipe décrive une feuille et que l'autre tente de l'identifier parmi une collection.
+ANCIEN (comparaison seulement): lieu=Extérieur ; mois=3,4,5,6,7,8,9,10 ; cycles=C1,C2,C3
+AUTRES FICHIERS DU DOSSIER: 200013.jpg; 200014.jpg; 200015.jpg; 200016.jpg; 200021.jpg; 200022.jpg; 200023.jpg; 200025.jpg
+===== TEXTE INTÉGRAL DE LA FICHE =====
+récolter des feuilles (définir la zone, carré d'inventaire ou autre, définir le milieu, définir le nombre à récolter, le temps)
+afficher les guides des formes de la feuille
+définir les caractéristiques de la feuille et l'autre équipe doit déterminer si elle a la feuille ou non
+===== FIN DE LA FICHE =====

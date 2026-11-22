@@ -1,0 +1,10 @@
+ID: 244
+NOM: Compter la ficaire avec le plus de pétales
+FICHIER: C:\Users\moina\Dropbox\Animation\Activités v2\Compter la ficaire avec le plus de pétales\_DESC_Compter la ficaire avec le plus de pétales.png (0 page(s), 0 caractères extraits)
+SCAN_A_LIRE_VISUELLEMENT: OUI
+DESCRIPTION_BASE (tronquée, à ne pas utiliser pour classer): Les enfants sont invités à délimiter une zone de 1m² dans un tapis de ficaires en forêt pour compter le nombre de fleurs présentes. Ils participent ensuite à un défi pour trouver la ficaire possédant le plus de pétales, sans cueillir la fleur, et comparent leurs résultats.
+ANCIEN (comparaison seulement): lieu=Extérieur ; mois=3,4,5 ; cycles=C1,C2,C3
+AUTRES FICHIERS DU DOSSIER: 
+===== TEXTE INTÉGRAL DE LA FICHE =====
+
+===== FIN DE LA FICHE =====

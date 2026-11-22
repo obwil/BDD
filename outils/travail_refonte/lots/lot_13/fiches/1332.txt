@@ -1,0 +1,38 @@
+ID: 1332
+NOM: Construire et expérimenter la vis d'Archimède pour comprendre son principe
+FICHIER: C:\Users\moina\Dropbox\Animation\Activités v2\Construire et expérimenter la vis d'Archimède pour comprendre son principe\_DESC_Construire et expérimenter la vis d'Archimède pour comprendre son principe.pdf (2 page(s), 1595 caractères extraits)
+SCAN_A_LIRE_VISUELLEMENT: non
+DESCRIPTION_BASE (tronquée, à ne pas utiliser pour classer): Les participants construisent une vis d'Archimède miniature à l'aide d'une paille, de cure-pipes et d'acétate. Ils expérimentent ensuite cette construction en transférant du sucre entre deux bols, simulant ainsi le déplacement de l'eau. L'activité permet de comprendre le principe de cette ancienne i
+ANCIEN (comparaison seulement): lieu=Intérieur ; mois=1,2,3,4,5,6,7,8,9,10,11,12 ; cycles=C2,C3
+AUTRES FICHIERS DU DOSSIER: 
+===== TEXTE INTÉGRAL DE LA FICHE =====
+Fournitures
+cure­pipes  en  
+acétate  ou  en  plastique  transparent,  ruban  
+adhésif  
+pour  dossiers,  bols
+La  vis  d'Archimède  est  une  invention  vieille  de  2 000  ans.  Elle  a  été  inventée  par  le  
+savant  grec  qui  a  également  découvert  le  phénomène  de  flottaison.  La  vis  d'Archimède  
+sert  à  acheminer  l'eau  des  zones  basses  vers  les  canaux  d'irrigation.
+À  l'avenir,  une  nanoéponge  pourrait  fournir  de  l'eau  potable  aux  pays  pauvres.  Fixée  
+aux  robinets,  cette  éponge  retient  les  impuretés  dans  ses  minuscules  pores  lorsque  
+l'eau  coule.
+paille
+sucre
+1.  Enfoncez  une  extrémité  du  cure­pipe  dans  la  paille  pour  la  fixer.
+Vis  d'Archimède
+Machine Translated by Google
+Éléments  à  observer :  
+Lorsque  la  tige  tourne,  que  se  passe­t­il  au  point  le  plus  bas  et  au  point  le  plus  haut  
+de  la  spirale ?
+3.  Enroulez  fermement  un  morceau  d'acétate  autour  de  la  vis  pour  former  un  cylindre.
+2.  Enroulez  le  cure­pipe  autour  de  la  paille  pour  former  la  vis.
+certain  que  l'espace  entre  les  spirales  est  régulier.
+4.  Versez  le  sucre  dans  un  bol  et  insérez  la  vis  d'Archimède  en  biais.  Tournez  la  vis,  et  
+non  le  cylindre,  et  observez  le  sucre  monter.  Vous  pouvez  ensuite  le  verser  dans  un  
+deuxième  bol.  Utilisez  la  vis  d'Archimède  pour  transférer  tout  le  sucre  d'un  bol  à  
+l'autre.
+Fixez­le  avec  du  ruban  adhésif.  Il  ne  doit  pas  être  trop  serré,  mais  la  vis  doit  encore  
+pouvoir  tourner.
+Machine Translated by Google
+===== FIN DE LA FICHE =====

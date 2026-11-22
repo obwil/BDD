@@ -1,0 +1,71 @@
+ID: 1005
+NOM: Puzzle de poissons
+FICHIER: C:\Users\moina\Dropbox\Animation\Activités v2\Puzzle de poissons\_DESC_puzzle-de-poissons.pdf (14 page(s), 1895 caractères extraits)
+SCAN_A_LIRE_VISUELLEMENT: non
+DESCRIPTION_BASE (tronquée, à ne pas utiliser pour classer): Cette activité propose aux participants de reconstituer des puzzles de six espèces de poissons différentes (saumon, alose, mulet, lamproie, truite, anguille). Les joueurs lancent un dé pour prendre les pièces correspondantes aux numéros, en deux variantes de jeu axées sur la reconnaissance et la mém
+ANCIEN (comparaison seulement): lieu=Intérieur ; mois=1,2,3,4,5,6,7,8,9,10,11,12 ; cycles=C1,C2,C3
+AUTRES FICHIERS DU DOSSIER: 
+===== TEXTE INTÉGRAL DE LA FICHE =====
+Règle du jeu
+A partir de 3 ans
+Matériel
+Un dé avec les chiffres de 1 à 6.
+Les 6 pièces du puzzle pour chaque joueur et un plan de jeu 
+représentant le poisson.
+Organisation
+Atelier dirigé de 4 à 6 élèves. Autant d’élèves que de puzzles. 
+6 puzzles différents.
+JEU 1
+Il s’agit de reconstituer le saumon, l’alose, le mulet, la lamproie, 
+la truite ou l’anguille.
+Chaque joueur place son plan de jeu devant lui.
+Lancer le dé, dire sa valeur et prendre la pièce du puzzle qui 
+correspond au nombre indiqué par le dé. Si la pièce est déjà 
+placée sur le puzzle, passer son tour.
+JEU 2
+Il s’agit de retourner toutes ses pièces de puzzle du côté 
+non visible. Les pièces sont mélangées et disposées devant 
+chaque joueur du côté des écritures chiffrées.
+Lancer le dé, dire sa valeur et prendre la pièce du puzzle qui 
+correspond au nombre indiqué par le dé.
+Retourner la pièce pour valider. Si c’est la même valeur que 
+celle qui est indiquée par le dé qui apparaît, laisser la pièce 
+retournée face poisson visible. Sinon, remettre la pièce côté 
+écriture chiffrée.
+Alose feinte
+Conception : A. Baisez
+Réalisation : N. Martet - P. Camacho
+Alose feinte
+Conception : A. Baisez
+Réalisation : N. Martet - P. Camacho
+ANGUILLE
+Conception : A. Baisez
+Réalisation : N. Martet - P. Camacho
+ANGUILLE
+Conception : A. Baisez
+Réalisation : N. Martet - P. Camacho
+LAMPROIE
+Conception : A. Baisez
+Réalisation : N. Martet - P. Camacho
+LAMPROIE
+Conception : A. Baisez
+Réalisation : N. Martet - P. Camacho
+MULET
+Conception : A. Baisez
+Réalisation : N. Martet - P. Camacho
+MULET
+Conception : A. Baisez
+Réalisation : N. Martet - P. Camacho
+SAUMON
+Conception : A. Baisez
+Réalisation : N. Martet - P. Camacho
+SAUMON
+Conception : A. Baisez
+Réalisation : N. Martet - P. Camacho
+truite de mer
+Conception : A. Baisez
+Réalisation : N. Martet - P. Camacho
+truite de mer
+Conception : A. Baisez
+Réalisation : N. Martet - P. Camacho
+===== FIN DE LA FICHE =====

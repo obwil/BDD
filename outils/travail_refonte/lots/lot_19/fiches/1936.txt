@@ -1,0 +1,24 @@
+ID: 1936
+NOM: Fabriquer un pierrier
+FICHIER: C:\Users\moina\Dropbox\Animation\Activités v2\Fabriquer un pierrier\_DESC_Fabriquer un pierrier.txt (1 page(s), 1738 caractères extraits)
+SCAN_A_LIRE_VISUELLEMENT: non
+DESCRIPTION_BASE (tronquée, à ne pas utiliser pour classer): Activité de construction d'un tas de pierres ou d'un muret en pierre sèche pour créer un habitat pour la petite faune. Les participants apprennent quelles espèces (insectes, reptiles, amphibiens, oiseaux, mammifères) colonisent ces structures et comment les orienter pour accueillir la biodiversité.
+ANCIEN (comparaison seulement): lieu=Extérieur ; mois=1,2,3,4,5,6,7,8,9,10,11,12 ; cycles=C3
+AUTRES FICHIERS DU DOSSIER: Fabriquer.pdf
+===== TEXTE INTÉGRAL DE LA FICHE =====
+Fabriquer un pierrier
+Objectifs
+• Comprendre pourquoi un tas de pierres ou un muret en pierre sèche est un abri précieux pour la petite faune.
+• Savoir quelles espèces le colonisent (insectes, araignées, oiseaux, reptiles, amphibiens, mammifères).
+• Construire un pierrier ou un muret bien orienté.
+Description
+Des pierres isolées dans un coin du jardin, sorties du sol ou extraites en creusant une mare, peuvent recevoir une deuxième vie en devenant un aménagement pour la petite faune. Un petit tas de pierres se réalise en quelques minutes ; un muret en pierre sèche demande plus de temps et de technique. Plus le pierrier ou le muret est grand, plus il a de chances d'accueillir des espèces variées.
+Qui l'utilise ?
+• Insectes, gastéropodes, arachnides : proies pour d'autres animaux.
+• Oiseaux : les rougequeues noirs et à front blanc se perchent au sommet et chassent les insectes ; le rouge-gorge et le troglodyte mignon y trouvent araignées et insectes. Ils peuvent aussi y nicher si les cavités sont assez grandes.
+• Mammifères : le hérisson s'y régale de carabes, de limaces et d'autres proies.
+• Reptiles : les pierres emmagasinent la chaleur et la restituent après le coucher du soleil, ce qui aide ces animaux ectothermes à se thermoréguler ; elles servent aussi de zone de repos et d'hibernation. Un muret orienté au sud est plus propice pour se réchauffer tôt, au nord pour la fraîcheur en été.
+• Amphibiens (grenouilles, crapauds, tritons, salamandres) : ils régulent les limaces du potager, apprécient la partie nord d'un muret (humidité, fraîcheur) et y passent l'hiver à l'abri du gel, surtout si une mare est proche.
+Conseil
+Un muret avec des interstices à sa base permet aux amphibiens d'y passer l'hiver en sécurité.
+===== FIN DE LA FICHE =====

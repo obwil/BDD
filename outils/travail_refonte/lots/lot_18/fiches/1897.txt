@@ -1,0 +1,95 @@
+ID: 1897
+NOM: Simulation météo pour comprendre éclairs et tonnerre
+FICHIER: C:\Users\moina\Dropbox\Animation\Activités v2\Simulation météo pour comprendre éclairs et tonnerre\_DESC_Simulation météo pour comprendre éclairs et tonnerre.pdf (3 page(s), 3943 caractères extraits)
+SCAN_A_LIRE_VISUELLEMENT: non
+DESCRIPTION_BASE (tronquée, à ne pas utiliser pour classer): Les enfants simulent la formation des éclairs et du tonnerre en créant de l'électricité statique. En frottant une assiette en aluminium sur un sac plastique, ils produisent une petite étincelle (éclair) et un bruit (tonnerre), reproduisant ainsi les phénomènes naturels à l'échelle du laboratoire.
+ANCIEN (comparaison seulement): lieu=Intérieur ; mois=1,2,3,4,5,6,7,8,9,10,11,12 ; cycles=C2,C3
+AUTRES FICHIERS DU DOSSIER: 
+===== TEXTE INTÉGRAL DE LA FICHE =====
+36 
+FICHE 12 - LES ÉCLAIRS ET LE TONNERRE 
+6-9 ans 1 heure 
+Lieu 
+À l’intérieur 
+Thématique 
+Météo 
+Matériel 
+o Assiettes 
+en 
+aluminium 
+o Pâte à modeler 
+o Sacs en 
+o plastique 
+o Fourchettes 
+o Photos 
+d’orages 
+L’activité en bref 
+Les jeunes découvrent comment se forment les éclairs et le tonnerre. 
+Déroulement 
+ Animez une discussion sur le tonnerre et les éclairs. Demandez 
+aux jeunes comment se forment ces phénomènes, pourquoi le 
+tonnerre arrive toujours après l’éclair. Au besoin, montrez-leur des 
+images d’orages spectaculaires. 
+ Formez des équipes de deux jeunes et expliquez-leur qu’ils auront 
+à simuler le tonnerre et l’éclair. 
+ Distribuez à chaque équipe une assiette en aluminium, de la 
+pâte à modeler, un sac en plastique et une fourchette. 
+ Les jeunes font une boule avec la pâte à modeler et la collent 
+solidement au centre de l’assiette. À partir de ce moment, ils ne 
+doivent plus toucher l’assiette. 
+ Éteignez les lumières. 
+ Les jeunes soulèvent l’assiette en la tenant uniquement par la 
+boule de pâte à modeler. Ils glissent le sac en plastique sous 
+l’assiette, puis frottent vigoureusement celle-ci sur le sac en 
+plastique durant une minute. 
+ Un jeune soulève l’assiette et l’autre approche une fourchette. 
+ Observez et écoutez : les jeunes viennent de créer un minuscule 
+éclair suivi de deux coups de tonnerre. 
+ Faites un retour sur l’activité et expliquez comment se forment le 
+tonnerre et les éclairs. Au besoin, profitez-en pour parler des 
+peurs des jeunes face à ces phénomènes naturels. 
+37 
+(SUITE fiche 12) 
+Explication scientifique 
+En frottant l’assiette sur le sac en plastique, on produit de 
+l’électricité statique. Dans la nature, lorsque surviennent de 
+brusques changements de température, les nuages se gonflent 
+d’eau et se chargent de cette même électricité statique. Lorsqu’un 
+nuage est 
+trop rempli d’électricité statique, il doit s’en 
+débarrasser et c’est à ce moment qu’il produit une décharge : 
+l’éclair. L’éclair est une étincelle identique à celle que les jeunes 
+produisent dans l’expérience ci-dessus, mais en beaucoup plus 
+gros. L’éclair est toujours accompagné d’un bruit : le tonnerre. Ce 
+dernier est semblable au bruit entendu au cours de l’expérience, 
+mais en beaucoup plus fort. On entend toujours le tonnerre 
+quelques secondes après avoir vu l’éclair, car la lumière voyage 
+plus vite que le son dans l’air. Ainsi, les deux se produisent au 
+même moment, mais la lumière de l’éclair nous parvient plus 
+rapidement que la détonation du tonnerre. Plus le délai entre 
+l’éclair et le tonnerre est court, plus l’orage est proche. 
+38 
+Saviez-vous que… 
+ Le mot orage vient de l’ancien mot français ore qui signifiait 
+« vent »? L’orage est le nom donné à l’ensemble du phénomène, 
+alors que le tonnerre désigne le bruit qui accompagne l’éclair. 
+L’éclair se définit par une manifestation lumineuse d’une 
+décharge électrique. La foudre est la combinaison de l’éclair et du 
+tonnerre. 
+ On peut prévoir un orage lorsqu’on voit un cumulonimbus? C’est 
+en effet un nuage de tempête, foncé et très épais. Dans ce nuage, 
+il y a des vents rapides qui créent de l’électricité de polarité 
+négative. Or, la nature tend toujours à entrer en équilibre, et 
+justement la Terre est chargée positivement. L’énergie négative 
+du nuage se fraie un chemin jusqu’à la terre en utilisant l’air et 
+divers objets (ex. : immeuble, arbre) comme conducteur; c’est ce 
+qu’on appelle la foudre. 
+ Le dicton « Ça sent l’orage! » est fondé sur le plan scientifique? 
+L’orage a bel et bien une odeur caractéristique. C’est une odeur 
+d’ozone. Les éclairs modifient les molécules de l’air en les 
+séparant et en les liant, ce qui peut produire de l’ozone. L’ozone 
+est une molécule contenant trois atomes d’oxygène (03). On ne 
+sent l’ozone que s’il y a eu des éclairs. Des substances sécrétées 
+par les plantes et certaines bactéries du sol donnent aussi une 
+odeur à la pluie.
+===== FIN DE LA FICHE =====

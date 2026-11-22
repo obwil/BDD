@@ -1,0 +1,19 @@
+ID: 768
+NOM: Shut the box (activité médiévale)
+FICHIER: C:\Users\moina\Dropbox\Animation\Activités v2\Shut the box (activité médiévale)\_DESC_Shut the box (activité médiévale).txt (1 page(s), 1368 caractères extraits)
+SCAN_A_LIRE_VISUELLEMENT: non
+DESCRIPTION_BASE (tronquée, à ne pas utiliser pour classer): Shut the box est un ancien jeu de dés, d'origine anglaise et populaire en Normandie depuis le XIIIe siècle. Les joueurs lancent deux dés pour fermer des cases numérotées de 1 à 12, en utilisant les nombres des dés, leur somme, ou une décomposition de la somme. Le but est de fermer le maximum de case
+ANCIEN (comparaison seulement): lieu=Intérieur/Extérieur ; mois=1,2,3,4,5,6,7,8,9,10,11,12 ; cycles=C1,C2,C3
+AUTRES FICHIERS DU DOSSIER: 
+===== TEXTE INTÉGRAL DE LA FICHE =====
+Shut the box est un vieux jeu de pub anglais au cours duquel les joueurs font des paris sur l’issue du jeu. Il a aussi été populaire auprès des marins de Normandie et d’autres régions de la côte atlantique française, et même en Espagne. On en trouve en effet des traces au XIIIe῀siècle sur une miniature espagnole.
+Ce jeu est également efficace pour apprendre à compter aux jeunes enfants. On peut se le procurer dans certaines boutiques spécialisées[5].
+Un, deux ou plusieurs.
+Moyenne.
+Un jeu (généralement, il comporte neuf cases, mais je présente la version à douze cases, car elle convient mieux à la somme des dés), deux dés.
+Fermer le plus grand nombre de cases possible.
+Au début, toutes les cases numérotées de 1 à 12 sont ouvertes. Le joueur roule les dés. S’il a, par exemple, un 5 et un 4, il peut soit fermer les cases 5 et 4, décomposer la somme des deux dés (9) donc fermer les cases 3, 4 et 2, ou fermer la case 9. Le joueur poursuit ses lancers jusqu’à ce qu’il ne puisse plus fermer de cases correspondant au nombre donné par les dés.
+Il compte ses points de la façon suivante῀: le nombre de cases restées ouvertes (pour les plus jeunes) ou la somme des chiffres des cases restées ouvertes.
+C’est au tour de son adversaire de faire la même chose.
+Le joueur qui atteint un certain nombre de cases restées ouvertes ou une somme convenue à l’avance perd.
+===== FIN DE LA FICHE =====

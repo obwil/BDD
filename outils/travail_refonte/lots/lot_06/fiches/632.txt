@@ -1,0 +1,44 @@
+ID: 632
+NOM: Mesurer la mare
+FICHIER: C:\Users\moina\Dropbox\Animation\Activités v2\Mesurer la mare\_DESC_Mesurer la mare.pdf (1 page(s), 1405 caractères extraits)
+SCAN_A_LIRE_VISUELLEMENT: non
+DESCRIPTION_BASE (tronquée, à ne pas utiliser pour classer): Cette activité propose aux élèves de réaliser le plan et le profil d'une mare en mesurant sa profondeur et l'inclinaison de ses pentes. L'objectif est de comprendre comment ces facteurs abiotiques influencent la présence et l'établissement de la végétation, de la flore et de la faune aquatique.
+ANCIEN (comparaison seulement): lieu=Extérieur ; mois=3,4,5,6,7,8,9,10 ; cycles=C3
+AUTRES FICHIERS DU DOSSIER: 
+===== TEXTE INTÉGRAL DE LA FICHE =====
+Le plan de la mare
+Objectifs
+Dresser le profil de la mare pour pouvoir démontrer l'importance de la 
+profondeur et de l'inclinaison des pentes pour l'établissement de la végétation.
+Matériel
+- 2 cordes marquées tous les 10 cm, plus longues que la plus grande longueur de 
+la mare
+- carnet de notes
+- 2 piquets solides nommés A et B (pour fixer la corde)
+- Plusieurs petits tuteurs de 30 cm environ (tronçons de noisetier ou sureau)
+- Règle graduée de 50 cm, compas
+- Papier millimétré et matériel de dessin
+Déroulement
+Enfoncez dans le sol les 2 piquets - A et B - sur le plus grand côté de la mare 
+(voir dessin) à une distance suffisante de la mare pour ne pas trouer la bâche 
+de la mare.
+Choisissez une échelle simple à utiliser avec les élèves (ex:1 cm = 1 m ou 2 cm=1m) 
+en fonction de la taille de la mare. 
+Choisissez les points de mesure où vous installerez les tuteurs. Relevez la 
+distance qui existe entre ces différents points et les piquets A et B et reportez-les 
+sur votre croquis à l'aide de votre compas à partir des points A et B que vous aurez 
+matérialisés sur votre dessin. N'oubliez pas de convertir à l'échelle choisie vos 
+mesures.
+Remarque : plus la mare comporte des berges sinueuses plus les points de 
+relevés seront nombreux.
+ Mesures des facteurs abiotiques de la mare
+A
+B
+Tuteurs
+Corde graduée tous les 10 cm
+Fiche activité
+A20
+Extrait de 
+„sortons la mare 
+de l'oubli“ WWF
+===== FIN DE LA FICHE =====

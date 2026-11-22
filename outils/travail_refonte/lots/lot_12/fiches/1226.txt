@@ -1,0 +1,38 @@
+ID: 1226
+NOM: Jeu de plateau - len choa
+FICHIER: C:\Users\moina\Dropbox\Animation\Activités v2\Jeu de plateau - len choa\_DESC_Jeu de plateau - len choa.txt (1 page(s), 3228 caractères extraits)
+SCAN_A_LIRE_VISUELLEMENT: non
+DESCRIPTION_BASE (tronquée, à ne pas utiliser pour classer): Len Choa (« Tigre et Léopards ») est un jeu de plateau asiatique pour 2 joueurs. Sur un plateau triangulaire, le tigre tente d’éliminer les 6 léopards en sautant par-dessus, tandis que les léopards cherchent à l’encercler.
+ANCIEN (comparaison seulement): lieu=Intérieur/Extérieur ; mois=1,2,3,4,5,6,7,8,9,10,11,12 ; cycles=C2,C3
+AUTRES FICHIERS DU DOSSIER: Jeu de Len Choa.mp4
+===== TEXTE INTÉGRAL DE LA FICHE =====
+Voici la description de l'activité pédagogique :
+**Nom de l'activité :** Jeu de plateau Len Choa (Tigre et Léopards)
+**Description synthétique :**
+Le Len Choa, aussi appelé "Tigre et Léopards", est un jeu de plateau traditionnel de stratégie pour deux joueurs. Sur un plateau triangulaire divisé en plusieurs points, un joueur incarne le tigre et tente d'éliminer les léopards en sautant par-dessus. L'autre joueur, à la tête de six léopards, cherche à encercler le tigre pour l'empêcher de bouger.
+**Déroulement étape par étape :**
+1. **Préparation du plateau :** Dessiner ou imprimer un plateau de jeu représentant un triangle isocèle divisé en six points de jonction (un au sommet, deux au milieu, trois à la base). Ces points servent d'emplacements pour les pions et les lignes indiquent les chemins de déplacement.
+2. **Attribution des rôles :** Un joueur est désigné "le tigre" et l'autre "les léopards".
+3. **Mise en place initiale :**
+ * Le joueur "tigre" place son unique pion au sommet du triangle.
+ * Le joueur "léopards" place ensuite ses six pions un par un sur les autres points libres du plateau. Après chaque placement d'un pion léopard, le tigre peut effectuer un déplacement s'il le souhaite et si c'est possible.
+4. **Déroulement du jeu :** Une fois tous les pions placés, les joueurs alternent leurs tours de jeu.
+ * **Tigre :** Peut déplacer son pion d'un point à un point adjacent en suivant les lignes. Le tigre peut également "sauter" par-dessus un léopard adjacent si le point situé juste derrière (sur la même ligne) est libre. Le léopard "sauté" est alors éliminé du jeu.
+ * **Léopards :** Peuvent déplacer un de leurs pions d'un point à un point adjacent en suivant les lignes. Les léopards ne peuvent ni sauter, ni éliminer le tigre.
+5. **Conditions de victoire :**
+ * **Le tigre gagne** s'il élimine un nombre suffisant de léopards (généralement trois ou quatre) de sorte que les léopards ne puissent plus l'encercler.
+ * **Les léopards gagnent** s'ils parviennent à encercler complètement le tigre, l'empêchant de faire tout mouvement ou saut valide.
+**Matériel nécessaire :**
+* Un plateau de jeu "Len Choa" (peut être dessiné sur papier, carton ou directement au sol).
+* Un pion de couleur distincte pour le tigre.
+* Six pions d'une autre couleur pour les léopards.
+* (Facultatif) Matériel de dessin (feuille, crayon, bâton, craie) si le plateau est à créer sur place.
+**Lieu conseillé :** Les deux (Intérieur ou Extérieur). Le jeu peut être pratiqué sur table ou sur un plateau dessiné au sol.
+**Durée estimée :**
+* Préparation du plateau (si dessiné) : 5-10 minutes.
+* Une partie : 10-20 minutes.
+**Prolongements ou variantes :**
+* **Création naturelle :** Les participants peuvent créer le plateau en traçant les lignes avec des bâtons ou des cordes au sol et en utilisant des éléments naturels comme pions (galets pour le tigre, feuilles pour les léopards, etc.).
+* **Plateau géant :** Réaliser le plateau à grande échelle au sol et inciter les participants à être eux-mêmes les "pions" (tigre et léopards) pour une expérience de jeu grandeur nature.
+* **Variation de difficulté :** Ajuster le nombre de léopards au départ ou modifier la topologie du plateau pour varier la complexité du jeu.
+===== FIN DE LA FICHE =====

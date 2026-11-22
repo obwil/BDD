@@ -1,0 +1,22 @@
+ID: 1933
+NOM: Etablir un indice de biodiversité potentielle
+FICHIER: C:\Users\moina\Dropbox\Animation\Activités v2\Etablir un indice de biodiversité potentielle\_DESC_Etablir un indice de biodiversité potentielle.txt (1 page(s), 1586 caractères extraits)
+SCAN_A_LIRE_VISUELLEMENT: non
+DESCRIPTION_BASE (tronquée, à ne pas utiliser pour classer): Activité d'évaluation de la capacité d'accueil d'un boisement pour la biodiversité à travers l'Indice de Biodiversité Potentielle (IBP Kids). Les enfants observent et notent des critères écologiques (essences autochtones, structure végétale, bois morts, arbres à microhabitats, milieux ouverts et aqu
+ANCIEN (comparaison seulement): lieu=Extérieur ; mois=1,2,3,4,5,6,7,8,9,10,11,12 ; cycles=C2,C3
+AUTRES FICHIERS DU DOSSIER: Chercher_231001_0.pdf; Conduite d'animation IBP Kids - ML2024.pdf; IBP KIDS -version diffusion livret.pdf; IBP KIDS -version diffusion.pdf; IBP_4pages.pdf; IPB pro; ibp_quiz_decouverte_210901.pdf; infos.txt
+===== TEXTE INTÉGRAL DE LA FICHE =====
+Etablir un indice de biodiversité potentielle
+Objectifs
+• Comprendre ce qu'est la biodiversité et ce qui permet à la faune, la flore et les champignons de vivre en forêt (un habitat et de la nourriture).
+• Évaluer la capacité d'accueil d'un boisement avec l'Indice de Biodiversité Potentielle (IBP Kids, 6-12 ans, CNPF / INRAE).
+• Identifier ce que le forestier peut améliorer pour accueillir encore plus d'êtres vivants.
+Description
+Animation de 2 à 6 h, adaptable avec l'enseignant, pour 30 enfants au maximum par animateur. Les enfants notent des critères (facteurs) de l'IBP dans leur carnet de terrain « IBP Kids » : essences d'arbres autochtones, structure verticale de la végétation (nombre de strates), gros bois morts sur pied et au sol, très gros arbres vivants, arbres porteurs de dendro-microhabitats, milieux ouverts fleuris, milieux aquatiques, milieux rocheux et ancienneté de l'état boisé.
+Préparation
+• Choisir un lieu qui permet d'illustrer les facteurs : peuplement diversifié, quelques bois morts sur pied et au sol, arbres à microhabitats (prévoir des photos des microhabitats absents).
+• Délimiter un périmètre d'environ 0,5 à 1 ha avec des repères visuels (rubalise) pour que les adultes restent à distance raisonnable pendant l'exercice en autonomie.
+• Préparer les impressions (ancienneté de la forêt avec la carte de l'État-major, par exemple).
+Matériel : carnet de terrain IBP Kids, mètre ruban, éventuellement un compas forestier (pour le présenter seulement).
+Ressources : fiches de définition et de relevé de l'IBP, quiz découverte de l'IBP (10 questions).
+===== FIN DE LA FICHE =====

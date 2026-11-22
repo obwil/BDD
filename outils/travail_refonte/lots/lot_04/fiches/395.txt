@@ -1,0 +1,82 @@
+ID: 395
+NOM: Créer une carte postale sonore
+FICHIER: C:\Users\moina\Dropbox\Animation\Activités v2\Créer une carte postale sonore\_DESC_Créer une carte postale sonore.pdf (1 page(s), 3165 caractères extraits)
+SCAN_A_LIRE_VISUELLEMENT: non
+DESCRIPTION_BASE (tronquée, à ne pas utiliser pour classer): Cette activité invite les participants à créer une cartographie sonore d'un espace, qu'il soit urbain ou rural. Ils explorent des lieux pour documenter et rechercher les sons ambiants, puis fabriquent une carte intégrant de l'électronique interactive et du papier. L'objectif est d'offrir une nouvell
+ANCIEN (comparaison seulement): lieu=Intérieur/Extérieur ; mois=1,2,3,4,5,6,7,8,9,10,11,12 ; cycles=C2,C3
+AUTRES FICHIERS DU DOSSIER: 
+===== TEXTE INTÉGRAL DE LA FICHE =====
+Créer une cartographie sonore est un moyen d’explorer ou de découvrir un espace, urbain ou 
+rural. La sélection des lieux à documenter et la recherche des sons sur place donnent un nouveau 
+point de vue sur notre environnement. Enfin, la fabrication de la carte, qui mêle électronique 
+interactive et papier, permettra à tous d’écouter ce patrimoine !
+FABRIQUER 
+UNE CARTOGRAPHIE SONORE
+OBJECTIFS
+En se promenant, les participants découvrent 
+le patrimoine local, les techniques de prise 
+de son, d’électronique simple, ou encore la 
+création de maquettes et de dessins.
+FICHE TECHNIQUE
+Public : à partir de 8 ans. 
+Activités : recherche, promenade, prise de 
+son, montage, maquettes, électronique.
+Dépenses : achat d’une ou plusieurs cartes 
+Touch Board ou Makey Makey.
+Matériel nécessaire : enregistreur ou 
+tablette ou smartphone, papier, crayons ou 
+feutres, ciseaux, ordinateur, carte Touch 
+Board ou Makey Makey, fil électrique, 
+enceinte ou casque audio, attaches 
+parisiennes ou peinture conductive, pinces 
+crocodile.
+Outils existants : Audacity, Soundplant 
+si utilisation d’une carte Makey Makey, 
+tutoriel de La Fabulerie.
+Temps conseillé : 2 ateliers de 1/2 journée.
+- Les tutoriels vidéo de la Fabulerie : https://
+lafabulerie.com/ressourcerie/tutoriels-video
+- Cartographies sonores en ligne : https://aporee.org/
+maps/ et https://citiesandmemory.com/sound-map
+- Les kits pédagogiques de la Fabulerie : https://
+lafabulerie.com/ressourcerie/kits-pedagogiques
+Ressources pour aller plus loin
+Numérique sans écran
+  1er atelier (1/2 journée) :
+  30 min : le groupe détermine un périmètre et 
+choisit les lieux qui seront explorés. Ils doivent 
+être accessibles facilement et rapidement.
+  30 min : les participants effectuent des recherches sur 
+ces lieux en utilisant des ressources numériques et 
+imprimées ou en racontant leurs propres expériences. 
+L’approche narrative est déterminée : historique ou 
+actuelle, personnelle ou générale, réelle ou imaginaire.
+  1 heure : le groupe enregistre des ambiances sur 
+les lieux sélectionnés. L’objectif de cette étape 
+est de prendre le temps d’écouter la ville ou la 
+nature, d’être attentif aux différents éléments et 
+aux hiérarchies qui composent le spectre sonore.
+  2e atelier (1/2 journée) :
+  30 min : les participants reprennent leurs recherches 
+et les associent à leurs découvertes de la balade pour 
+écrire le texte qui sera raconté pour chaque lieu.
+  45 min : chaque participant enregistre son 
+texte dans un espace silencieux et l’associe sur 
+Audacity à l’ambiance du lieu correspondant. 
+Dans le même temps, les autres participants 
+commencent à rassembler les matériaux visuels 
+de la carte : photos, dessins, cartes, textures 
+et matériaux divers symbolisant les lieux.
+  1 heure : création et assemblage de la cartographie. 
+Pose des attaches parisiennes et installation de la 
+carte électronique, de l’enceinte et des fils électriques.
+  15 min : test et écoute de la cartographie, 
+retour général sur les nouvelles perspectives 
+d’exploration du territoire.
+déroulé type
+/ Face 2 - p.20
+Une fiche proposée par 
+LA FABULERIE
+Contact : Théo Radakovitch, 
+Référent Numérique
+===== FIN DE LA FICHE =====

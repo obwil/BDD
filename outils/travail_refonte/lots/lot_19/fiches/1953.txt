@@ -1,0 +1,24 @@
+ID: 1953
+NOM: Nichoirs à écureuil
+FICHIER: C:\Users\moina\Dropbox\Animation\Activités v2\Nichoirs à écureuil\_DESC_Nichoirs à écureuil.txt (1 page(s), 1362 caractères extraits)
+SCAN_A_LIRE_VISUELLEMENT: non
+DESCRIPTION_BASE (tronquée, à ne pas utiliser pour classer): Activité de construction de nichoirs adaptés aux écureuils roux selon des plans fournis. Les participants apprennent les besoins spécifiques de l'écureuil en matière de reproduction et d'abri, puis construisent des nichoirs fonctionnels en bois résistant à l'humidité. Deux modèles sont proposés : un
+ANCIEN (comparaison seulement): lieu=Intérieur/Extérieur ; mois=1,2,3,4,5,6,7,8,9,10,11,12 ; cycles=C3
+AUTRES FICHIERS DU DOSSIER: Grand Nichoir de REPRODUCTION-A1 plan.pdf; Nichoir balcon 3D entree dessous - A1 pieces.jpg; Nichoir balcon 3D entree dessous - A1 pieces.pdf; Nichoir balcon 3D entree dessous-A3 perspective unique  01.jpg; Nichoir balcon 3D entree dessous-A3 perspective unique  02.jpg; Nichoir balcon 3D entree dessous-A3 perspective unique  03.jpg; Nichoir balcon 3D entree dessous-A3 perspective unique  04.jpg; Nichoir balcon 3D entree dessous-A3 perspective unique  05.jpg; Nichoir balcon 3D entree dessous-A3 perspective unique  06.jpg; Nichoir balcon 3D entree dessous-A3 perspective unique  08.jpg; Nichoir balcon 3D entree dessous-A3 perspective unique  09.jpg; Nichoir balcon 3D entree dessous-A3 perspective unique  10.jpg; Nichoir balcon 3D entree dessous-A3 perspective unique  11.jpg; Nichoir balcon 3D entree dessous-A3 perspective unique  12.jpg; Nichoir balcon 3D entree dessous-A3 perspective unique  13.jpg
+===== TEXTE INTÉGRAL DE LA FICHE =====
+Nichoirs à écureuil
+Objectifs
+• Comprendre les besoins de l'écureuil roux pour se reproduire et s'abriter.
+• Construire un nichoir sur mesure à partir d'un plan.
+• Choisir les matériaux adaptés au plein air.
+Description
+Deux plans de nichoirs sont disponibles : un grand nichoir de reproduction et un nichoir à balcon (entrée par-dessous le balcon).
+Avantages de ces nichoirs
+• Isolés, à l'abri du vent, et protégés des prédateurs : un mur intérieur cache l'écureuil et empêche les petits de tomber.
+• De nombreux supports pour l'apprentissage de la grimpe, et un petit coin de stockage de la nourriture.
+• Bien ventilés par de petits trous en haut ; le trou d'entrée est orienté vers le bas pour empêcher la pluie d'y entrer.
+• Un grand espace confortable (pour le grand nichoir : environ 45 × 45 cm au sol, 68 cm de hauteur).
+• Une plaque métallique extérieure empêche les prédateurs d'agrandir le trou pour attraper l'écureuil, les pics verts et autres rongeurs.
+Matériaux : bois résistant à l'humidité (pin, mélèze, chêne, cèdre rouge, contreplaqué marin). Ne pas utiliser de contreplaqué ordinaire ni d'aggloméré, qui gonflent avec l'humidité et la pluie. Épaisseur du bois d'au moins 2 cm (renforcement possible pour une meilleure isolation).
+Plans : « Grand nichoir de reproduction » et « Nichoir à balcon » (dessins 2D/3D de Patrick Lam, sans copyright).
+===== FIN DE LA FICHE =====

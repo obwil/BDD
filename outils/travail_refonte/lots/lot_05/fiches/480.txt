@@ -1,0 +1,10 @@
+ID: 480
+NOM: Réaliser un bracelet de pissenlit
+FICHIER: C:\Users\moina\Dropbox\Animation\Activités v2\Réaliser un bracelet de pissenlit\_DESC_Réaliser un bracelet de pissenlit.png (0 page(s), 0 caractères extraits)
+SCAN_A_LIRE_VISUELLEMENT: OUI
+DESCRIPTION_BASE (tronquée, à ne pas utiliser pour classer): Cette activité propose aux participants de confectionner un bracelet, un collier ou une couronne à partir de tiges de pissenlit. Il s'agit de cueillir une tige, de couper la fleur, puis d'enfiler les extrémités de la tige creuse l'une dans l'autre pour former des anneaux.
+ANCIEN (comparaison seulement): lieu=Extérieur ; mois=3,4,5,6 ; cycles=C1,C2,C3
+AUTRES FICHIERS DU DOSSIER: 
+===== TEXTE INTÉGRAL DE LA FICHE =====
+
+===== FIN DE LA FICHE =====

@@ -1,0 +1,176 @@
+ID: 1101
+NOM: Utiliser un outil pour mesurer la noirceur du ciel et analyser son environnement lumineux
+FICHIER: C:\Users\moina\Dropbox\Animation\Activités v2\Utiliser un outil pour mesurer la noirceur du ciel et analyser son environnement lumineux\_DESC_Utiliser un outil pour mesurer la noirceur du ciel et analyser son environnement lumineux.pdf (3 page(s), 7263 caractères extraits)
+SCAN_A_LIRE_VISUELLEMENT: non
+DESCRIPTION_BASE (tronquée, à ne pas utiliser pour classer): Cette activité propose d'utiliser une gamme de gris, un outil visuel simple, pour mesurer la "noirceur" du ciel nocturne. Elle vise à évaluer la qualité du ciel en fonction de la pollution lumineuse et à sensibiliser à la dégradation du ciel étoilé due à l'éclairage urbain.
+ANCIEN (comparaison seulement): lieu=Extérieur ; mois=1,2,3,4,5,6,7,8,9,10,11,12 ; cycles=C2,C3
+AUTRES FICHIERS DU DOSSIER: 
+===== TEXTE INTÉGRAL DE LA FICHE =====
+Livret pédagogique Songe d’une Nuit étoilée
+Un outil pour mesurer 
+la “noirceur” du ciel
+AFA
+Information
+La première donnée correspond 
+à la densité par plage, 
+la seconde donnée à l’équivalence 
+en % de l’aplat (noir).
+Pour en savoir 
+plus et aller plus 
+loin
+Ouvrages
+• La nuit et son univers
+Textes et documents pour la 
+classe (1975) n° 878
+Web 
+• Cartes et atlas de la qualité de 
+ciel 
+http://avex.org.free.fr/cartes-
+pl/france/visuel/visuel.html
+• Infos juridiques, conseils, état 
+des lieux 
+www.anpcen.fr
+• Le Jour de la Nuit 
+www.lejourdelanuit.org
+Par une nuit sans Lune et ciel clair, plus la plage de noir sera grande plus votre ciel sera de meilleure qualité. 
+C’est un outil pour mesurer la “noirceur” des ciels que vous rencontrerez, mais aussi un moyen de convaincre ou de sensibiliser 
+vos amis, votre entourage, sur la disparition du ciel nocturne sous l’éclairage urbain entre autres… 
+Cette gamme de gris peut aussi vous permettre de tester la fidélité de votre chaîne graphique (en photographiant la gamme 
+de gris et en la comparant à son résultat sur l’écran ou un tirage papier).
+Cette gamme de gris doit 
+permettre d’apprécier la qualité 
+du ciel nocturne et de 
+la comparer, avec d’autres sites, 
+à partir d’une même référence. 
+A
+1,41
+0,67
+0
+100%
+82%
+0%
+B
+1,43
+1,08
+0,80
+0,56
+0,30
+0
+100%
+96%
+88%
+75%
+52%
+0%
+C
+1,45
+1,29
+1,13
+1,00
+0,88
+0,77
+0,68
+0,55
+0,42
+0,29
+0,16
+0
+100%
+99%
+96%
+94%
+90%
+86%
+81%
+74%
+63%
+49%
+30%
+0%
+A
+B
+C
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+12
+51
+Patrimoine de l’humanité, le ciel est partagé par tous, 
+en tous lieux, à tous les âges, il est universel et sans fron-
+tière. Mais depuis quelques dizaines d’années, 
+nous faisons le triste constat de la dégradation partielle 
+de cette fenêtre ouverte sur l’Univers. 
+L’Association Française d’Astronomie édite une nouvelle 
+exposition de 14 posters “Songe d’une nuit étoilée”. 
+Après “Ciel, miroir des cultures” et “Reflets de ciel”, 
+ce 3ème opus aborde le rapport ambigu que notre société 
+entretient avec la nuit. Notre connaissance du ciel se 
+développe au fur et à mesure que nous l’effaçons sous les 
+mégawatts de lumière. Elle pose la question des enjeux 
+de mieux éclairer nos cités.
+Commande : sur www.afanet.fr ou 17, rue Emile deuscth de la Meurthe 75014 PARIS
+14 posters quadri 70 x 100 — coût : 60 € l’ex. + 17 € de port 
+SONGE D’UNE NUIT éTOILéE 
+TitrePartie
+Iquisquibus recto modipsu ndiossi tasimus dolupta tioreicit 
+ullum everitiatis quam nuscium volorehendae nonest eius 
+exerum quibust venderiberci simperibus consequid que pos 
+invera ea quatium latio beriori onsent volore et fuga. Atiunt, 
+te dus aut libeaquodis ut reperferferi comnia inctibus core-
+ria speliqu iasped maximi, il ipienda dem nostrunt dolorest 
+aut que pra con ra commolo cone doluptio qui aborit volu-
+piet maxim quiatecae. Gendendi offic te eatium, tecum quis 
+venis venditius que qui culpa suntia velia volores restem.
+Réseau Ecole et Nature
+Le Réseau Ecole et Nature (REN) est une association française reconnue d’intérêt général et agréée jeunesse et éducation 
+populaire. Elle met en relation un grand nombre d’acteurs de l’éducation à l’environnement (EE) afin de mieux travailler ensemble 
+dans le sens d’un développement durable. Le REN est né en 1983, lorsque des enseignants, des animateurs, des responsables 
+environnement de l’administration sensibles aux atteintes portées à la nature et ayant une pratique pédagogique dans le domaine 
+de l’environnement, ont eu envie de mettre en commun leurs réflexions, leurs actions et leurs projets éducatifs.
+Rapidement il s’est élargi à une grande diversité d’acteurs. Il réunit aujourd’hui 27 réseaux territoriaux d’EE (régionaux 
+-GRAINE- et départementaux), des structures locales, des associations nationales, des individus ainsi que des collectivités et 
+des entreprises, engagés à toutes les échelles du territoire pour le développement de l’EEDD.
+Le REN s’est donné pour but de développer l’EEDD en favorisant les relations et la mutualisation entre les acteurs (rencontres 
+nationales et régionales, co-formations, sites Internet collaboratifs, listes de diffusion…), en créant des outils (dispositifs éducatifs 
+« Rouletaboule » sur les déchets et « Ricochets » sur l’eau, ouvrages collectifs…), en apportant un appui à la pérennisation des 
+associations d’EEDD et en participant à la mise sur pied d’une représentation nationale de l’EEDD à travers le Collectif 
+français pour l’éducation à l’environnement vers un développement durable (CFEEDD).
+Réseau École et Nature
+474, allée Henri II de Montmorency 34000 Montpellier — Tél. : 04 67 06 18 70 – Fax : 04 67 92 02 58 — Web : www.reseauecoleetnature.org
+AFA
+Association française d’astronomie
+PARTAGER DE NOUVEAUX HORIZONS
+Plus qu’une association au seul service de ses membres, l’Afa agit pour donner au plus grand nombre l’envie et les moyens de 
+découvrir le ciel et ses représentations, de pratiquer l’astronomie et de s’intéresser aux concepts et aux méthodes scientifiques. 
+Par la découverte et le partage des connaissances, l’Afa souhaite contribuer à rendre le citoyen acteur de son savoir. Au travers 
+de l’astronomie, elle veut favoriser le développement de la curiosité, du raisonnement et de l’esprit critique, dans une approche 
+résolument interculturelle et interdisciplinaire.
+Elle met en réseau des lieux de pratiques (clubs, stations de nuit, centres de formation astronomique, astroclubs juniors), 
+développe des ressources numériques (@teliers, astropacks) et des stages d’initiation pour les plus jeunes (la Petite Ourse) 
+et édite la revue Ciel & Espace.
+Elle initie et coordonne de nombreuses actions de sensibilisation à l’astronomie vers un large public, comme les « Nuits 
+des étoiles », et soutient divers acteurs sociaux dans la mise en place d’activités astronomiques dans les quartiers (Ciel des 
+quartiers, Ciel Miroir des Cultures, Portes ouvertes sur les étoiles). 
+Depuis 1995, l’AFA met en place des actions et des réflexions autour de la protection du ciel nocturne et de la pollution 
+lumineuse. S’il paraît évident que la communauté des astronomes amateurs est concernée, les conséquences de la dispa-
+rition de la nuit nous concernent tous. L’impact est à la fois culturel, biologique et énergétique.
+Effacer le ciel revient à faire la part belle à la pensée magique. Permettre de ne pas être écrasé par de seuls obscurantismes, de 
+réfléchir sur la cosmogonie, la distinction entre créationnisme et représentation scientifique ne mérite-t-il pas de respecter les 
+preuves de la nature de notre Univers ? De ménager à tous un accès direct à la connaissance sensible ? Il faut réapprendre à nos 
+concitoyens à ne plus avoir peur de l’obscurité et de la nuit, faire comprendre l’enjeu de mieux éclairer nos cités. C’est une action 
+culturelle, écologique et énergétique qui s’inscrit évidemment dans l’éducation à l’environnemenvt vers un développement durable.
+Association française d’astronomie
+17 rue Emile Deutsch de la Meurthe 75014 Paris — Téléphone : 01 45 89 81 44 - Fax. : 01 45 65 08 95
+Web : www.afanet.fr - www.cieletespace.fr 
+La réalisation de ce livret a été soutenue par le Conseil Régional d’Ile-de-France et le Ministère de la Culture et de la Communication
+Reconnue d’utilité publique 
+Association française d’astronomie
+===== FIN DE LA FICHE =====

@@ -1,0 +1,10 @@
+ID: 111
+NOM: Retrouver le chemin, la piste, ou l'endroit en nature
+FICHIER: C:\Users\moina\Dropbox\Animation\Activités v2\Retrouver le chemin, la piste, ou l'endroit en nature\_DESC_test de l'égaré.docx (1 page(s), 655 caractères extraits)
+SCAN_A_LIRE_VISUELLEMENT: non
+DESCRIPTION_BASE (tronquée, à ne pas utiliser pour classer): Cette activité propose plusieurs variantes pour développer les compétences d'orientation et de repérage en milieu naturel. Les participants peuvent s'aventurer seuls pour retrouver un point de départ, ou explorer un parcours les yeux bandés, seul ou en groupe, afin de le retracer ou de retrouver un 
+ANCIEN (comparaison seulement): lieu=Extérieur ; mois=1,2,3,4,5,6,7,8,9,10,11,12 ; cycles=C2,C3
+AUTRES FICHIERS DU DOSSIER: Retrouver le chemin ou l'endroit en nature.pdf; desktop.ini
+===== TEXTE INTÉGRAL DE LA FICHE =====
+Le Test de l'Égaré Cette activité teste individuellement les compétences d'orientation en environnement naturel. Instructions: Chaque participant choisit un point sur un sentier et y place un marqueur Ils s'enfoncent seuls dans la végétation jusqu'à un nombre prédéterminé de pas Quand ils ne peuvent plus voir leur point de départ, ils font demi-tour et tentent de retrouver leur marqueur Une fois tous revenus, partagez les expériences et les observations Cette activité révèle comment la peur peut désorienter, comment les repères qui avaient du sens dans un sens deviennent étranges dans l'autre, et comment ce qui semble "droit" ne l'est souvent pas.
+===== FIN DE LA FICHE =====

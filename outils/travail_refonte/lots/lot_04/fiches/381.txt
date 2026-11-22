@@ -1,0 +1,10 @@
+ID: 381
+NOM: Fabriquer des mailloches
+FICHIER: C:\Users\moina\Dropbox\Animation\Activités v2\Fabriquer des mailloches\_DESC_Fabriquer des mailloches.pdf (4 page(s), 0 caractères extraits)
+SCAN_A_LIRE_VISUELLEMENT: OUI
+DESCRIPTION_BASE (tronquée, à ne pas utiliser pour classer): Cette activité propose de fabriquer des mailloches en utilisant une variété de matériaux, y compris des éléments naturels comme des noix ou du bois, et des matériaux de récupération comme des bouchons de champagne ou des chambres à air. Elle détaille différents modes opératoires pour créer des têtes
+ANCIEN (comparaison seulement): lieu=Intérieur/Extérieur ; mois=1,2,3,4,5,6,7,8,9,10,11,12 ; cycles=C2,C3
+AUTRES FICHIERS DU DOSSIER: 
+===== TEXTE INTÉGRAL DE LA FICHE =====
+
+===== FIN DE LA FICHE =====

@@ -1,0 +1,17 @@
+ID: 1715
+NOM: jeu de former une lettre un chiffre ou un animal avec son corps
+FICHIER: C:\Users\moina\Dropbox\Animation\Activités v2\jeu de former une lettre un chiffre ou un animal avec son corps\_DESC_jeu de former une lettre un chiffre ou un animal avec son corps.txt (1 page(s), 499 caractères extraits)
+SCAN_A_LIRE_VISUELLEMENT: non
+DESCRIPTION_BASE (tronquée, à ne pas utiliser pour classer): Les participants, organisés en équipes de 3 ou 4, utilisent leur corps pour former collectivement des lettres, des chiffres, des animaux ou des objets. L'animateur propose ce qui doit être formé et les équipes ont 2 minutes ou plus pour se positionner et créer la forme demandée avec leurs corps.
+ANCIEN (comparaison seulement): lieu=Intérieur/Extérieur ; mois=1,2,3,4,5,6,7,8,9,10,11,12 ; cycles=C1,C2,C3
+AUTRES FICHIERS DU DOSSIER: 
+===== TEXTE INTÉGRAL DE LA FICHE =====
+NOM : Formez-moi
+CATÉGORIE : Jeux d'expression / créatifs
+ÂGE : Tout âge
+LIEU : Intérieur / Extérieur
+PARTICIPANTS : Équipes de 3 ou 4
+DÉROULEMENT :
+L'animateur demande aux équipes de former soit un animal, un objet, un chiffre ou une lettre. Chaque équipe a 2 minutes ou plus pour se placer et former ensemble ce qui est demandé.
+Très bonne activité pour les petits avec les chiffres ou les lettres. Lorsqu'ils sont plus vieux, on peut demander à 2 ou 3 équipes de former un petit mot ou un nombre.
+===== FIN DE LA FICHE =====

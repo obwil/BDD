@@ -1,0 +1,10 @@
+ID: 718
+NOM: Dispersion des graines
+FICHIER: C:\Users\moina\Dropbox\Animation\Activités v2\Dispersion des graines\_DESC_Associations.txt (1 page(s), 0 caractères extraits)
+SCAN_A_LIRE_VISUELLEMENT: OUI
+DESCRIPTION_BASE (tronquée, à ne pas utiliser pour classer): Cette activité permet aux participants de découvrir la diversité des graines des plantes qui les entourent et d'appréhender les stratégies végétales de dissémination. Ils effectuent un premier classement des graines par ressemblance, puis un second en fonction de leurs modes de dispersion.
+ANCIEN (comparaison seulement): lieu=Intérieur/Extérieur ; mois=1,2,3,4,5,6,7,8,9,10,11,12 ; cycles=C1,C2,C3
+AUTRES FICHIERS DU DOSSIER: Jeu des graines - graines.pdf; Jeu des graines - mode dissemination.pdf
+===== TEXTE INTÉGRAL DE LA FICHE =====
+
+===== FIN DE LA FICHE =====

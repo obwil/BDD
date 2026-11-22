@@ -1,0 +1,10 @@
+ID: 412
+NOM: Encre invisible au jus de citron
+FICHIER: C:\Users\moina\Dropbox\Animation\Activités v2\Encre invisible au jus de citron\_DESC_Encre invisible au jus de citron.docx (1 page(s), 515 caractères extraits)
+SCAN_A_LIRE_VISUELLEMENT: non
+DESCRIPTION_BASE (tronquée, à ne pas utiliser pour classer): Cette activité propose de fabriquer une encre invisible en utilisant du jus de citron. Après avoir écrit un message avec le jus et l'avoir laissé sécher, le message est révélé par chauffage, le jus s'oxydant et caramélisant pour devenir visible en brun. L'activité permet de comprendre le principe de
+ANCIEN (comparaison seulement): lieu=Intérieur ; mois=1,2,3,4,5,6,7,8,9,10,11,12 ; cycles=C2,C3
+AUTRES FICHIERS DU DOSSIER: 
+===== TEXTE INTÉGRAL DE LA FICHE =====
+Encre invisible au jus de citron Principe : Le jus de citron s'oxyde et caramélise à la chaleur, devenant visible (brun). Réalisation : Presser un citron, filtrer le jus Écrire avec un coton-tige ou pinceau fin sur papier blanc Laisser sécher complètement (invisible) Révéler en chauffant : fer à repasser, bougie (à distance), four doux Le message apparaît en brun Intérêt pédagogique : Introduction à l'oxydation, messages secrets historiques (espionnage). Variantes : Jus d'oignon, lait, miel fonctionnent aussi.
+===== FIN DE LA FICHE =====

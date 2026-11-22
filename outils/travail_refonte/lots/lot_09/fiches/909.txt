@@ -1,0 +1,16 @@
+ID: 909
+NOM: Avancée en autonomie, solitaire
+FICHIER: C:\Users\moina\Dropbox\Animation\Activités v2\Avancée en autonomie, solitaire\_DESC_Avancée en autonomie.txt (1 page(s), 824 caractères extraits)
+SCAN_A_LIRE_VISUELLEMENT: non
+DESCRIPTION_BASE (tronquée, à ne pas utiliser pour classer): Cette activité invite chaque enfant à parcourir seul un sentier balisé en pleine nature, sans la présence d'adultes ou d'autres enfants. L'objectif est de le confronter à la solitude et à l'environnement naturel pour développer sa vigilance et son attention.
+ANCIEN (comparaison seulement): lieu=Extérieur ; mois=1,2,3,4,5,6,7,8,9,10,11,12 ; cycles=C2,C3
+AUTRES FICHIERS DU DOSSIER: desktop.ini
+===== TEXTE INTÉGRAL DE LA FICHE =====
+Conseils pour une promenade végétale en solo réussie
+Cet exercice est conçu pour un petit groupe d'enfants accompagnés de deux adultes. Voici la meilleure façon de l’aborder :
+Trouvez un sentier sécuritaire sans éperons sur au moins 500 mètres.
+Un adulte reste avec les enfants tandis que l'autre part en premier pour déposer les cartes.
+Définissez des attentes verbales claires et reformulez-les sur la première carte avec des suggestions telles que « Allez-y seul et en silence » et « Laissez les cartes là où vous les trouvez ».
+Renvoyez les randonneurs à intervalles d’une minute. Encouragez-les à utiliser tous leurs sens et à poser une question une fois le groupe réuni.
+Prévoyez une activité tranquille pour occuper le groupe pendant que chacun attend son tour sur le sentier ou attend les autres à la fin du sentier.
+===== FIN DE LA FICHE =====

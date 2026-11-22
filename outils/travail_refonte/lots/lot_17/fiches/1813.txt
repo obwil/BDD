@@ -1,0 +1,35 @@
+ID: 1813
+NOM: jeu du sorcier qui transforme les joueurs touchés en statues
+FICHIER: C:\Users\moina\Dropbox\Animation\Activités v2\jeu du sorcier qui transforme les joueurs touchés en statues\_DESC_jeu du sorcier qui transforme les joueurs touchés en statues.txt (1 page(s), 2724 caractères extraits)
+SCAN_A_LIRE_VISUELLEMENT: non
+DESCRIPTION_BASE (tronquée, à ne pas utiliser pour classer): Jeu de poursuite où des sorciers transforment les joueurs touchés en statues immobiles. Les autres joueurs peuvent libérer leurs camarades en rampant sous les jambes écartées des statues. Le jeu demande esquives, accélérations et stratégies collectives.
+ANCIEN (comparaison seulement): lieu=Intérieur/Extérieur ; mois=1,2,3,4,5,6,7,8,9,10,11,12 ; cycles=C3
+AUTRES FICHIERS DU DOSSIER: 
+===== TEXTE INTÉGRAL DE LA FICHE =====
+Nom : Les sorciers
+Catégorie : Jeu de déplacement / poursuite / expression corporelle
+Âge : CE-CM (cycles 3-4, environ 8-12 ans)
+Lieu : Gymnase, cour, salle suffisamment grande
+Nombre de participants : Grand groupe (classe entière)
+Matériel : Foulards ou dossards de couleur pour distinguer les sorciers
+DÉROULEMENT :
+Les enfants se déplacent librement dans un espace clairement délimité. Deux ou trois « sorciers » (leur nombre dépend de l'importance du groupe) poursuivent les autres joueurs. Ces sorciers se distinguent par un foulard accroché au bras, ou par un dossard de couleur.
+Les joueurs touchés par les sorciers sont transformés en « statues » à l'endroit où ils ont été touchés. Ils restent debout immobiles, jambes écartées.
+Les joueurs qui n'ont pas encore été touchés peuvent délivrer leurs camarades. Pour cela, ils doivent passer en rampant entre les jambes des statues, sous le pont.
+OBJECTIFS PÉDAGOGIQUES :
+- Sollicitation cardiaque et pulmonaire
+- Prise d'information variée : voir tous les joueurs et le champ de jeu
+- Variété et intensité des déplacements : esquiver, contourner, alterner arrêts et déplacements
+- Élaboration d'une tactique pour délivrer les statues
+- Pour les sorciers : conception de stratégies pour statufier le plus rapidement possible les autres joueurs
+OBSERVATIONS :
+Ce jeu, également connu des enfants sous le nom de « la puce », oblige à un ajustement constant des déplacements. L'espace de jeu étant très encombré et les obstacles mobiles, il demande beaucoup de disponibilité, exige le traitement de données multiples : situer, localiser les sorciers tout en tenant compte des autres joueurs qui évoluent et des statues à délivrer. L'enchaînement d'actions — courir, s'accroupir, ramper, se relever — sollicite l'équilibre des enfants. Le danger permanent représenté par les sorciers impose une grande rapidité de mouvement.
+VARIANTE / TÂCHE 1 :
+Les joueurs touchés doivent adopter une forme corporelle autre que la forme précédente (debout, jambes écartées). Les « délivreurs » doivent passer sous le nouveau pont.
+Exemples :
+- à quatre pattes, visage vers le sol : il faut passer sous le ventre de la statue
+- à quatre pattes, visage vers le ciel : il faut passer sous le dos de la statue
+- avec trois appuis (deux jambes et un bras), sur le flanc : il faut passer sous les côtes de la statue
+Objectifs de la variante : Sollicitation de l'imagination des joueurs pris pour la constitution des ponts. Maîtrise de l'équilibre pour la statue qui doit conserver son attitude jusqu'à une hypothétique délivrance.
+Consigne particulière : Exiger de la part des joueurs qui ne sont pas encore pris et des poursuivants qu'ils évitent les ponts — interdiction de passer au-dessus !
+===== FIN DE LA FICHE =====

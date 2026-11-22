@@ -1,0 +1,27 @@
+ID: 1967
+NOM: STOC - EPOC
+FICHIER: C:\Users\moina\Dropbox\Animation\Activités v2\STOC - EPOC\_DESC_STOC - EPOC.txt (1 page(s), 1727 caractères extraits)
+SCAN_A_LIRE_VISUELLEMENT: non
+DESCRIPTION_BASE (tronquée, à ne pas utiliser pour classer): Activité de suivi des populations d'oiseaux communs par des points d'écoute de 5 minutes. Les participants apprennent à identifier et noter toutes les espèces d'oiseaux vues et entendues, ainsi qu'à saisir les données via l'application NaturaList. Cette activité s'inscrit dans les programmes STOC et
+ANCIEN (comparaison seulement): lieu=Extérieur ; mois=3,4,5,6,7 ; cycles=C3
+AUTRES FICHIERS DU DOSSIER: EPOC - LPO (Ligue pour la Protection des Oiseaux) - Agir pour la biodiversité.pdf; EPOC-Fiche-terrain.pdf; EPOC-Fiche_protocole.pdf; EPOC-ODF-Fiche_protocole.pdf; Epocprotocole20170308.pdf
+===== TEXTE INTÉGRAL DE LA FICHE =====
+STOC - EPOC
+Objectifs
+• Découvrir les suivis d'oiseaux communs (STOC et EPOC) et leur utilité pour la conservation.
+• Apprendre à réaliser un point d'écoute de 5 minutes en notant toutes les espèces vues et entendues.
+• Saisir les données avec l'application NaturaList.
+Description
+• STOC (suivi temporel des oiseaux communs) : détermine les tendances des populations.
+• EPOC (Estimation des Populations d'Oiseaux Communs, lancé en 2017 par la LPO et le Muséum national d'Histoire naturelle) : estime les effectifs nicheurs des espèces communes, et complète le STOC.
+Protocole EPOC
+• Période : du 1er mars au 31 juillet, de préférence entre 30 minutes et 4 heures après le lever du soleil.
+• Point d'écoute et d'observation de 5 minutes, que l'observateur positionne lui-même ; un seul passage suffit.
+• C'est une liste complète : on note tous les individus de toutes les espèces détectées, avec leur distance (classes 0-25 m, 25-100 m, 100-200 m, plus de 200 m, ou en transit) et le sexe (mâle, femelle, couple, indéterminé).
+• Idéalement, plusieurs EPOC dans une maille de 10 km sur 10 km, dans tous les habitats, tout au long du printemps.
+• Saisie : application NaturaList (module EPOC, avec position précise) ou VisioNature sur le web.
+EPOC-ODF
+Variante plus stricte : 5 points tirés au hasard dans une maille de 10 km sur 10 km, 3 passages par printemps (1er-31 mars, 1er avril-8 mai, 9 mai-15 juin, espacés d'au moins 30 jours), chacun composé de 3 EPOC de 5 minutes successifs et indépendants. Inscription préalable auprès du coordinateur local pour obtenir les points d'écoute.
+Matériel : jumelles, application NaturaList, fiche terrain.
+Public : personnes sachant reconnaître les oiseaux communs à vue et à l'oreille.
+===== FIN DE LA FICHE =====

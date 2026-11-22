@@ -1,0 +1,10 @@
+ID: 353
+NOM: Mikado pour oiseaux
+FICHIER: C:\Users\moina\Dropbox\Animation\Activités v2\Mikado pour oiseaux\_DESC_Mikado pour oiseaux.png (0 page(s), 0 caractères extraits)
+SCAN_A_LIRE_VISUELLEMENT: OUI
+DESCRIPTION_BASE (tronquée, à ne pas utiliser pour classer): Cette activité propose de créer un jeu de mikado en utilisant des éléments naturels comme des brindilles, roseaux et branches. Les participants doivent ensuite ramasser ces éléments à l'aide d'outils variés (pinces, doigts) qui simulent la prise de nourriture par différents becs d'oiseaux.
+ANCIEN (comparaison seulement): lieu=Extérieur ; mois=1,2,11,12 ; cycles=C1,C2,C3
+AUTRES FICHIERS DU DOSSIER: 
+===== TEXTE INTÉGRAL DE LA FICHE =====
+
+===== FIN DE LA FICHE =====

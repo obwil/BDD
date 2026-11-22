@@ -1,0 +1,10 @@
+ID: 80
+NOM: Observer les fleurs qui se ferment la nuit
+FICHIER: C:\Users\moina\Dropbox\Animation\Activités v2\Observer les fleurs qui se ferment la nuit\_DESC_Observer les fleurs qui se ferment la nuit.txt (1 page(s), 0 caractères extraits)
+SCAN_A_LIRE_VISUELLEMENT: OUI
+DESCRIPTION_BASE (tronquée, à ne pas utiliser pour classer): Cette activité invite à observer le comportement nocturne de certaines fleurs qui se ferment à la tombée de la nuit. Elle permet de comprendre l'adaptation des végétaux aux cycles jour/nuit.
+ANCIEN (comparaison seulement): lieu=Extérieur ; mois=4,5,6,7,8,9 ; cycles=C1,C2,C3
+AUTRES FICHIERS DU DOSSIER: 
+===== TEXTE INTÉGRAL DE LA FICHE =====
+
+===== FIN DE LA FICHE =====

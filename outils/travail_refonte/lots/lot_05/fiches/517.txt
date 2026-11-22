@@ -1,0 +1,57 @@
+ID: 517
+NOM: Fabriquer une station d'épuration
+FICHIER: C:\Users\moina\Dropbox\Animation\Activités v2\Fabriquer une station d'épuration\_DESC_Fabriquer une station d'épuration.pdf (1 page(s), 1754 caractères extraits)
+SCAN_A_LIRE_VISUELLEMENT: non
+DESCRIPTION_BASE (tronquée, à ne pas utiliser pour classer): Cette activité invite les enfants à construire en groupe une station d'épuration miniature à l'aide de bouteilles et de matériaux filtrants. Ils devront concevoir un schéma de filtration, tester différentes combinaisons de sable, charbon actif, grillage et tissu, puis observer les résultats sur la p
+ANCIEN (comparaison seulement): lieu=Intérieur ; mois=1,2,3,4,5,6,7,8,9,10,11,12 ; cycles=C3
+AUTRES FICHIERS DU DOSSIER: 
+===== TEXTE INTÉGRAL DE LA FICHE =====
+FICHE SEANCE ANIMATION 
+Centre de Plein Air de Villeurbanne/Chamagnieu
+Intitulé de la séance : fabriquer une station d’épuration miniature
+Niveau/Age
+cycle 3
+Effectif par séance
+classe entière 
+Lieu
+Durée de la séance
+1H
+Objectifs de la séance
+-
+appréhender les difficultés rencontrées dans le traitement pour mieux protéger cette 
+ressource 
+-
+comprendre l’importance de la filtration pour nettoyer l’eau
+Déroulement 
+Au début de la séance, les enfants rappellent ce qu’ils ont réussi à faire 
+lors de la précédente ( ils ont réussi à nettoyer les matières solides 
+insolubles et non miscibles ). 
+Cette fois ci, le médiateur amène 2 nouveaux matériaux : le sable et le 
+charbon actif. 
+Il propose aux enfants de se remettre en groupe et de dessiner un 
+schéma de filtration. Les élèves sont obligés d’emboiter des petites 
+bouteilles d’eau mais ils ont le choix de ce qu’ils mettent à l’intérieur des 
+bouteilles et de l’ordre. 
+Comme pour la séance précédente, dès que les groupes ont fini leur 
+schéma, ils peuvent prendre le matériel nécessaire et tester leurs 
+hypothèses. 
+Une fois la station assemblée, ils peuvent mettre de l’eau tout en haut et 
+regarde ce qu’il se passe. 
+A la fin, chaque groupe explique aux autres l’ordre des filtrations et le 
+résultat obtenu (eau claire, propre, sale…). Ils observent que l’eau est 
+moins sale, que les éléments non miscibles et non solubles ont disparu. 
+Ils concluent donc qu’il est possible de la rendre propre mais qu’il faudra 
+sûrement d’autres procédés pour la rendre potable. 
+Matériel 
+• 4 petites bouteilles d’eau vide par groupe
+• sable
+• charbon actif
+• grillage 
+• filtre à café
+• tissu
+Aménagement 
+(espace-installation)
+1 table avec le matériel
+les enfants sont disposés en petits 
+groupes
+===== FIN DE LA FICHE =====

@@ -1,0 +1,14 @@
+ID: 934
+NOM: Cueillir des orties
+FICHIER: C:\Users\moina\Dropbox\Animation\Activités v2\Cueillir des orties\_DESC_Cueillir des orties.txt (1 page(s), 1117 caractères extraits)
+SCAN_A_LIRE_VISUELLEMENT: non
+DESCRIPTION_BASE (tronquée, à ne pas utiliser pour classer): Les participants apprennent à reconnaître et à cueillir des orties sans se piquer, en utilisant la technique de pincement ferme dans le sens de la tige. L’activité s’accompagne d’explications sur le mécanisme des poils urticants et sur les usages de l’ortie (alimentaire, textile, médicinale).
+ANCIEN (comparaison seulement): lieu=Extérieur ; mois=3,4,5,6,7,8,9 ; cycles=C1,C2,C3
+AUTRES FICHIERS DU DOSSIER: Cueillir des orties.png; desktop.ini; videoplayback.mp4
+===== TEXTE INTÉGRAL DE LA FICHE =====
+Cueillir des orties
+Les participants apprennent à reconnaître et à cueillir des orties sans se piquer, en utilisant différentes techniques : pincer fermement les feuilles supérieures entre le pouce et l'index en remontant le long de la tige (les poils urticants se couchent dans le sens de la cueillette), ou se passer la paume de la main dans les cheveux avant de cueillir (la kératine protège). L'activité s'accompagne d'explications sur la biologie de l'ortie, ses poils urticants et leur fonctionnement, ainsi que ses usages (alimentaire, textile, médicinale). Les orties cueillies peuvent ensuite être utilisées dans une autre activité (soupe, tisane, teinture...).
+Objectif : Surmonter la peur d'une plante mal-aimée, comprendre le mécanisme d'urticance, découvrir les usages de l'ortie et développer la confiance en soi dans la nature.
+Matériel : Orties sur place, gants en option pour les plus jeunes ou pour les premières tentatives.
+Conditions : Activité réalisable au printemps et en été (jeunes pousses de préférence). En extérieur, là où poussent des orties. Adaptée à partir de 5-6 ans avec encadrement.
+===== FIN DE LA FICHE =====

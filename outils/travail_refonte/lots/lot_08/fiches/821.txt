@@ -1,0 +1,10 @@
+ID: 821
+NOM: Fabriquer un imitateur de tambour de pic
+FICHIER: C:\Users\moina\Dropbox\Animation\Activités v2\Fabriquer un imitateur de tambour de pic\_DESC_Fabriquer un imitateur de tambour de pic (racleur).pdf (1 page(s), 0 caractères extraits)
+SCAN_A_LIRE_VISUELLEMENT: OUI
+DESCRIPTION_BASE (tronquée, à ne pas utiliser pour classer): Cette activité propose de fabriquer deux types d'instruments de musique à partir de segments de Renouée du Japon : un racleur à encoches et des tubes résonnants. L'objectif est d'expérimenter la production de sons variés en frottant, soufflant ou percutant le bois, afin d'imiter le tambourinage du p
+ANCIEN (comparaison seulement): lieu=Intérieur/Extérieur ; mois=1,2,3,4,5,6,7,8,9,10,11,12 ; cycles=C2,C3
+AUTRES FICHIERS DU DOSSIER: 
+===== TEXTE INTÉGRAL DE LA FICHE =====
+
+===== FIN DE LA FICHE =====

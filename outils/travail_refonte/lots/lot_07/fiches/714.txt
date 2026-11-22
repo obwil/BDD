@@ -1,0 +1,23 @@
+ID: 714
+NOM: Jeu de nym (activité médiévale)
+FICHIER: C:\Users\moina\Dropbox\Animation\Activités v2\Jeu de nym (activité médiévale)\_DESC_Jeu de nym (activité médiévale).txt (1 page(s), 1753 caractères extraits)
+SCAN_A_LIRE_VISUELLEMENT: non
+DESCRIPTION_BASE (tronquée, à ne pas utiliser pour classer): Cette activité propose un jeu ancien appelé 'Jeu de Nym', qui se joue avec de simples bâtonnets ou cailloux. Les deux joueurs retirent à tour de rôle des bâtonnets de différents paquets, le but étant de forcer l'adversaire à prendre le dernier bâtonnet.
+ANCIEN (comparaison seulement): lieu=Intérieur/Extérieur ; mois=1,2,3,4,5,6,7,8,9,10,11,12 ; cycles=C2,C3
+AUTRES FICHIERS DU DOSSIER: 
+===== TEXTE INTÉGRAL DE LA FICHE =====
+Je ne connais pas l’origine ni l’histoire de ce jeu, mais il est pratiqué un peu partout dans le monde depuis très longtemps. Agréable à jouer, il peut être constitué de simples cailloux ou de branches, peu importe῀: cela fait très époque.
+Deux.
+Courte.
+Seize bâtonnets.
+Forcer l’adversaire à prendre le dernier bâtonnet.
+Les joueurs placent les bâtonnets en quatre paquets de la façon suivante, en respectant les nombres῀:
+/////// ///// /// /
+Ils tirent ensuite au sort celui des deux qui commencera la partie. Puis, à tour de rôle, chacun retire tous les bâtonnets d’un même paquet ou quelques-uns seulement. Le gagnant est celui qui oblige son adversaire à prendre le dernier bâtonnet, peu importe dans quel paquet il se trouve.
+Variantes:
+- Ce jeu consiste à enlever 1, 2 ou 3 bâtonnets à chaque tour. Le vainqueur est celui qui peut jouer en dernier.
+- On peut imaginer une variante de la version de Fort Boyard où celui qui prend le dernier objet perd, la stratégie est de laisser un nombre d'objets congru à 1 modulo 4 (c’est-à-dire : 1, 5, 9, 13...). En fait, on se ramène au cas précédent en considérant que le but du jeu est de prendre l'avant-dernier objet.
+- Le jeu de Nim classique ou jeu de Marienbad a été rendu célèbre par un film d'Alain Resnais de 1961, L'année dernière à Marienbad. Il est constitué de plusieurs tas. Chaque joueur choisit le tas de son choix, et dans ce tas, prend le nombre d'allumettes de son choix.
+- Le jeu de Grundy se joue en séparant l'un des tas en deux tas de tailles distinctes, jusqu'à ce qu'il ne reste que des tas à un ou deux objets.
+- Le jeu de Wythoff se joue à deux tas. Chaque joueur réduit d'un même nombre d'objets les deux tas à la fois, ou bien réduit un seul tas du nombre d'objets qu'il veut.
+===== FIN DE LA FICHE =====

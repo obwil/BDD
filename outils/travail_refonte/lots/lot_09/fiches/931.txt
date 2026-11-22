@@ -1,0 +1,10 @@
+ID: 931
+NOM: Créer une carte sonore
+FICHIER: C:\Users\moina\Dropbox\Animation\Activités v2\Créer une carte sonore\_DESC_Capture d'écran 2024-03-16 200806.png (0 page(s), 0 caractères extraits)
+SCAN_A_LIRE_VISUELLEMENT: OUI
+DESCRIPTION_BASE (tronquée, à ne pas utiliser pour classer): Les participants s'isolent dans un environnement naturel et écoutent attentivement les sons qui les entourent. Ils cartographient ces sons sur une feuille en indiquant leur provenance, leur distance et leur nature. L'activité inclut ensuite un partage et une discussion collective pour comparer les p
+ANCIEN (comparaison seulement): lieu=Extérieur ; mois=1,2,3,4,5,6,7,8,9,10,11,12 ; cycles=C1,C2,C3
+AUTRES FICHIERS DU DOSSIER: Les_animaux_nocturnes_fiches_d_activite_Pandamobile18-21 (1).pdf; cible_acoustique_annexe.pdf; livret_la_nature_la_nuit_frapna.pdf; print.jpg; y2mate.com - Sound Maps Activity_480p.mp4
+===== TEXTE INTÉGRAL DE LA FICHE =====
+
+===== FIN DE LA FICHE =====

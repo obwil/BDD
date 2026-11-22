@@ -1,0 +1,10 @@
+ID: 512
+NOM: Observer les points d'appel du paysage
+FICHIER: C:\Users\moina\Dropbox\Animation\Activités v2\Observer les points d'appel du paysage\_DESC_infos et retours d'activité.docx (1 page(s), 246 caractères extraits)
+SCAN_A_LIRE_VISUELLEMENT: non
+DESCRIPTION_BASE (tronquée, à ne pas utiliser pour classer): Les participants jouent à un "chat perché" inversé où l'objectif est d'identifier un élément marquant du paysage, de courir le plus vite possible jusqu'à celui-ci, puis d'en nommer un nouveau pour l'enfant suivant. L'activité se conclut par une phase d'identification collective des éléments observés
+ANCIEN (comparaison seulement): lieu=Extérieur ; mois=1,2,3,4,5,6,7,8,9,10,11,12 ; cycles=C2,C3
+AUTRES FICHIERS DU DOSSIER: desktop.ini
+===== TEXTE INTÉGRAL DE LA FICHE =====
+On démarre avec un enfant qui cible qqch et tous les enfants y vont. Pour le choix de l’enfant suivant ça discrimine ceux qui ne courent pas vite et ce n’est pas le but, donc mieux vaut faire en sorte que l’adulte choisisse la prochaine personne.
+===== FIN DE LA FICHE =====

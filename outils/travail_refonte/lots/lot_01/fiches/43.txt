@@ -1,0 +1,13 @@
+ID: 43
+NOM: Réfléchir aux couleurs que nous voyons
+FICHIER: C:\Users\moina\Dropbox\Animation\Activités v2\Réfléchir aux couleurs que nous voyons\_DESC_Réfléchir aux couleurs que nous voyons.txt (1 page(s), 1658 caractères extraits)
+SCAN_A_LIRE_VISUELLEMENT: non
+DESCRIPTION_BASE (tronquée, à ne pas utiliser pour classer): Cette activité invite à explorer la perception visuelle et la profondeur en réalisant une expérience simple : s'asseoir, fermer un œil pendant plusieurs minutes, puis comparer la vision entre les deux yeux. Elle mène à une réflexion sur la subjectivité des couleurs, la physiologie de l'œil et les di
+ANCIEN (comparaison seulement): lieu=Extérieur ; mois=1,2,3,4,5,6,7,8,9,10,11,12 ; cycles=C2,C3
+AUTRES FICHIERS DU DOSSIER: 
+===== TEXTE INTÉGRAL DE LA FICHE =====
+À votre endroit magique
+Oeil de pirate ! : Arrgghh ! Voici une activité de pirate qui vous fait réfléchir aux couleurs que vous voyez !
+Tout en étant assis tranquillement dans votre endroit magique, fermez un œil et couvrez-le avec votre main. Laissez votre main là pendant au moins trois minutes. Observez votre endroit à travers votre seul œil ouvert. Vous remarquez quelque chose ? Vous avez perdu la perception de la profondeur. Les prédateurs comme les faucons, les hiboux et les humains ont besoin de voir en trois dimensions pour attraper leurs proies. Chaque œil offre un angle unique.
+Après trois minutes, passez d’un œil à l’autre en ouvrant un œil, puis l’autre. Faites cela à plusieurs reprises. Que remarquez-vous ? Les nuances de couleurs ont complètement changé entre vos yeux ! C’est parce qu’une pupille (la tache noire au milieu de vos yeux) s’est dilatée – est devenue plus grande – lorsque vous l’avez fermée. Lorsque vous rouvrez les yeux, le monde paraît plus lumineux à travers cet œil. L’autre œil, avec une pupille plus petite, crée des nuances plus foncées. Alors, quelle couleur est réelle ? Pensez-vous que tous les humains voient exactement dans les mêmes nuances ? Nous, les humains, pouvons distinguer entre deux à trois millions de nuances de couleurs. De nombreux insectes, comme les abeilles, peuvent voir au-delà du spectre visible et détecter la lumière ultraviolette. Pour les abeilles, les fleurs ont des motifs et des couleurs totalement différents. Par exemple, la lumière ultraviolette révèle souvent des rayures sur les pétales qui guident les abeilles affamées vers le nectar. (Voir la section couleurs, figure 47.)
+===== FIN DE LA FICHE =====

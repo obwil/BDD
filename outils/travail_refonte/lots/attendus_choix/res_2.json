@@ -1,0 +1,146 @@
+[
+ {
+  "id": 356,
+  "cycles": {
+   "C1": [
+    568,
+    526,
+    522,
+    534
+   ]
+  },
+  "justification": "Fabrication du mikado (tailler et peindre des batons, choix d outils et de materiaux), jeu a plusieurs avec decompte des points.",
+  "doute": ""
+ },
+ {
+  "id": 671,
+  "cycles": {
+   "C1": [
+    503,
+    498,
+    564,
+    565,
+    472
+   ],
+   "C2": [
+    648,
+    604
+   ]
+  },
+  "justification": "Histoire racontee sur le lapin de garenne (ecoute, vocabulaire de la rabouillere, vie et developpement du lapereau, comportements).",
+  "doute": "Pas d activite de production, uniquement ecoute d un recit."
+ },
+ {
+  "id": 1025,
+  "cycles": {
+   "C3": [
+    751,
+    756,
+    757,
+    749
+   ]
+  },
+  "justification": "Brainstorming sur la notion de loi : regles, droits et devoirs, ecoute et justification de points de vue, respect d autrui.",
+  "doute": "Fiche concue pour le college (cycle 4) ; attendus C3 choisis par defaut."
+ },
+ {
+  "id": 1082,
+  "cycles": {
+   "C1": [
+    551,
+    534
+   ]
+  },
+  "justification": "Visualiser 50 m avec des enfants couches bout a bout : comparer des longueurs et denombrer (1-2H/3-4H).",
+  "doute": "Peu d attendus C1 sur les mesures ; aucun attendu EDD C1 sur le climat/glaciers."
+ },
+ {
+  "id": 1265,
+  "cycles": {
+   "C2": [
+    631,
+    640,
+    635
+   ]
+  },
+  "justification": "Permis d utilisation d outils dangereux (Opinel, scie, secateur) : regles de securite, regles collectives, maitrise du geste.",
+  "doute": "Fiche scannee, lue visuellement (pages 1-2)."
+ },
+ {
+  "id": 1595,
+  "cycles": {
+   "C1": [
+    470,
+    472,
+    526
+   ]
+  },
+  "justification": "Observation et classement d images de plantes/animaux (PreK-1) pour percevoir la diversite du vivant, avec collage.",
+  "doute": ""
+ },
+ {
+  "id": 1685,
+  "cycles": {
+   "C3": [
+    743,
+    749,
+    717
+   ]
+  },
+  "justification": "Jeu d expression corporelle en groupes : improvisation, se produire devant les autres, reagir a un evenement et cooperer.",
+  "doute": ""
+ },
+ {
+  "id": 1731,
+  "cycles": {
+   "C1": [
+    522,
+    496,
+    520
+   ]
+  },
+  "justification": "Mimes individuels et par equipes (metiers, mots) : communiquer sans parole, cooperer en equipe, sequences d actions corporelles.",
+  "doute": "Attendus C1 peu adaptes au mime non verbal."
+ },
+ {
+  "id": 1838,
+  "cycles": {
+   "C1": [
+    486,
+    491,
+    492,
+    526
+   ]
+  },
+  "justification": "Observer et decrire les constructions et lieux de sa communaute puis les presenter de facon creative (dessin, maquette, photo).",
+  "doute": ""
+ },
+ {
+  "id": 1893,
+  "cycles": {
+   "C3": [
+    705,
+    706,
+    780,
+    697,
+    814
+   ]
+  },
+  "justification": "Simulation de consommation de carburant : modes de transport, ressources energetiques, ecogestes, calculs de distances et de consommation.",
+  "doute": ""
+ },
+ {
+  "id": 2012,
+  "cycles": {
+   "C2": [
+    607,
+    606
+   ],
+   "C3": [
+    717
+   ]
+  },
+  "justification": "Courte presentation orale avec echange et mini-jeu de question/hypothese autour de la Fete de la science.",
+  "doute": "Activite tres courte sans contenu disciplinaire precis ; choix minimaux."
+ }
+]

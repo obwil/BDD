@@ -1,0 +1,10 @@
+ID: 235
+NOM: Faire un relevé de nids
+FICHIER: C:\Users\moina\Dropbox\Animation\Activités v2\Faire un relevé de nids\_DESC_Faire un relevé de nids.png (0 page(s), 0 caractères extraits)
+SCAN_A_LIRE_VISUELLEMENT: OUI
+DESCRIPTION_BASE (tronquée, à ne pas utiliser pour classer): Cette activité invite les participants à devenir des détectives de la nature en observant et enquêtant sur les nids d'oiseaux. Elle propose de suivre discrètement les nichées au printemps et de ramasser les vieux nids tombés en automne ou en hiver pour les étudier, tout en respectant un code de bonn
+ANCIEN (comparaison seulement): lieu=Extérieur ; mois=3,4,5,6,9,10,11 ; cycles=C1,C2,C3
+AUTRES FICHIERS DU DOSSIER: 
+===== TEXTE INTÉGRAL DE LA FICHE =====
+
+===== FIN DE LA FICHE =====

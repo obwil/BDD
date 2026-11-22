@@ -1,0 +1,215 @@
+[
+ {
+  "id": 293,
+  "nom": "Jeu des 10s",
+  "fiche": "C:\\Users\\moina\\Dropbox\\Outils\\BDD activités\\_OUTIL\\outils\\travail_refonte\\lots\\lot_03\\fiches\\293.txt",
+  "cycles_a_completer": [
+   "C2"
+  ],
+  "attendus_deja_attribues": [
+   "[470] C1 Formuler des interrogations, a partir de l'observation, pour identifier quelques",
+   "[472] C1 Prendre conscience de la richesse de la biodiversite dans son environnement proc",
+   "[496] C1 Communiquer avec les adultes et avec les autres enfants par le langage, en se fa",
+   "[497] C1 S'exprimer dans un langage oral syntaxiquement correct et precis.",
+   "[498] C1 Utiliser le lexique appris en classe de facon appropriee.",
+   "[501] C1 Pratiquer divers usages de la langue orale : raconter, decrire, evoquer, expliqu",
+   "[717] C3 Participer de facon constructive aux echanges avec d'autres eleves dans un group",
+   "[766] C3 Raconter ou decrire un fait historique, un espace ou un phenomene geographique e",
+   "[784] C3 Caracteriser la richesse, l'unite et la diversite actuelle et passee du vivant.",
+   "[806] C3 Decrire un ecosysteme et caracteriser les interactions qui s'y deroulent."
+  ],
+  "dossier": "file:///C:/Users/moina/Dropbox/Animation/Activités v2/Jeu des 10s"
+ },
+ {
+  "id": 475,
+  "nom": "Percevoir l'air",
+  "fiche": "C:\\Users\\moina\\Dropbox\\Outils\\BDD activités\\_OUTIL\\outils\\travail_refonte\\lots\\lot_05\\fiches\\475.txt",
+  "cycles_a_completer": [
+   "C3"
+  ],
+  "attendus_deja_attribues": [
+   "[496] C1 Communiquer avec les adultes et avec les autres enfants par le langage, en se fa",
+   "[498] C1 Utiliser le lexique appris en classe de facon appropriee.",
+   "[501] C1 Pratiquer divers usages de la langue orale : raconter, decrire, evoquer, expliqu",
+   "[604] C2 Conserver une attention soutenue lors de situations d'ecoute ou d'echanges et ma",
+   "[605] C2 Dans les differentes situations de communication, produire des enonces clairs en",
+   "[606] C2 Pratiquer les formes de discours attendues -- notamment raconter, decrire, expli",
+   "[607] C2 Participer avec pertinence a un echange (questionner, repondre a une interpellat"
+  ],
+  "dossier": "file:///C:/Users/moina/Dropbox/Animation/Activités v2/Percevoir l'air"
+ },
+ {
+  "id": 978,
+  "nom": "Tout savoir sur les fleurs et les abeilles",
+  "fiche": "C:\\Users\\moina\\Dropbox\\Outils\\BDD activités\\_OUTIL\\outils\\travail_refonte\\lots\\lot_10\\fiches\\978.txt",
+  "cycles_a_completer": [
+   "C1"
+  ],
+  "attendus_deja_attribues": [
+   "[648] C2 Connaitre des caracteristiques du monde vivant, ses interactions, sa diversite.",
+   "[574] C2 Decrire quelques interactions entre l'humain et les autres etres vivants pour ex",
+   "[575] C2 Apprehender la biodiversite comme bien commun et etre sensible aux incidences de",
+   "[576] C2 Proposer des actions simples favorables a la preservation de la biodiversite en ",
+   "[580] C2 Representer les relations alimentaires entre les organismes vivants, notamment e",
+   "[592] C2 Identifier des liens entre l'alimentation, les besoins des etres humains et la g",
+   "[604] C2 Conserver une attention soutenue lors de situations d'ecoute ou d'echanges et ma",
+   "[605] C2 Dans les differentes situations de communication, produire des enonces clairs en",
+   "[606] C2 Pratiquer les formes de discours attendues -- notamment raconter, decrire, expli",
+   "[607] C2 Participer avec pertinence a un echange (questionner, repondre a une interpellat",
+   "[617] C2 Realiser et donner a voir, individuellement ou collectivement, des productions p",
+   "[672] C3 Identifier differents enjeux lies a la preservation de la biodiversite a l'echel",
+   "[673] C3 Participer a une action concrete collective ou individuelle de preservation de l",
+   "[674] C3 Apprehender la biodiversite comme un bien commun.",
+   "[677] C3 Faire un lien entre la consommation de produits locaux, de saison et issus d'une",
+   "[719] C3 Lire et comprendre des textes et des documents (textes, tableaux, graphiques, sc",
+   "[755] C3 Prendre en charge des aspects de la vie collective et de l'environnement et deve",
+   "[784] C3 Caracteriser la richesse, l'unite et la diversite actuelle et passee du vivant.",
+   "[788] C3 Decrire le cycle de vie d'une plante a fleurs et celui d'un animal.",
+   "[807] C3 Mettre en evidence la place et l'interdependance de differents etres vivants dan",
+   "[808] C3 Caracteriser les consequences d'une action humaine sur un ecosysteme."
+  ],
+  "dossier": "file:///C:/Users/moina/Dropbox/Animation/Activités v2/Tout savoir sur les fleurs et les abeilles"
+ },
+ {
+  "id": 1060,
+  "nom": "Analyse_de_recit_Identifier_limpact_climatique_des_gestes_quotidiens",
+  "fiche": "C:\\Users\\moina\\Dropbox\\Outils\\BDD activités\\_OUTIL\\outils\\travail_refonte\\lots\\lot_10\\fiches\\1060.txt",
+  "cycles_a_completer": [
+   "C1"
+  ],
+  "attendus_deja_attribues": [
+   "[577] C2 Etre sensible aux incidences de son comportement sur son environnement et sa san",
+   "[588] C2 Expliquer les incidences de son comportement sur la qualite et sur la disponibil",
+   "[591] C2 Etre sensibilise aux incidences de ses consommations, par exemple consommation d",
+   "[593] C2 Avoir conscience de l'impact des actions individuelles sur la reduction des dech",
+   "[594] C2 Imaginer des solutions et mettre en oeuvre une action concrete pour reduire le g",
+   "[605] C2 Dans les differentes situations de communication, produire des enonces clairs en",
+   "[607] C2 Participer avec pertinence a un echange (questionner, repondre a une interpellat",
+   "[609] C2 Lire et comprendre des textes varies, adaptes a la maturite et a la culture scol",
+   "[612] C2 Rediger un texte d'environ une demi-page, coherent, organise, ponctue, pertinent",
+   "[658] C2 Identifier quelques interactions elementaires entre mode de vie et environnement",
+   "[683] C3 Identifier et justifier les ecogestes pour une consommation alimentaire responsa",
+   "[699] C3 Identifier le role de l'urbanisation dans le changement climatique (chauffage, t",
+   "[705] C3 Differencier des choix possibles de moyens de deplacement en fonction de leur im",
+   "[706] C3 Identifier et justifier le choix d'un moyen de transport durable dans une situat",
+   "[697] C3 Identifier et justifier des ecogestes en lien avec l'usage des ressources.",
+   "[717] C3 Participer de facon constructive aux echanges avec d'autres eleves dans un group",
+   "[718] C3 Lire, comprendre et interpreter un texte litteraire adapte a son age et reagir a",
+   "[755] C3 Prendre en charge des aspects de la vie collective et de l'environnement et deve",
+   "[756] C3 Exercer une aptitude a la reflexion critique pour construire son jugement.",
+   "[808] C3 Caracteriser les consequences d'une action humaine sur un ecosysteme."
+  ],
+  "dossier": "file:///C:/Users/moina/Dropbox/Animation/Activités v2/Analyse_de_recit_Identifier_limpact_climatique_des_gestes_quotidiens"
+ },
+ {
+  "id": 1098,
+  "nom": "Représenter la diffusion de la lumière dans l’atmosphère",
+  "fiche": "C:\\Users\\moina\\Dropbox\\Outils\\BDD activités\\_OUTIL\\outils\\travail_refonte\\lots\\lot_11\\fiches\\1098.txt",
+  "cycles_a_completer": [
+   "C2",
+   "C3"
+  ],
+  "attendus_deja_attribues": [],
+  "dossier": "file:///C:/Users/moina/Dropbox/Animation/Activités v2/Représenter la diffusion de la lumière dans l’atmosphère"
+ },
+ {
+  "id": 1548,
+  "nom": "Chercher le printemps",
+  "fiche": "C:\\Users\\moina\\Dropbox\\Animation\\Activités v2\\Chercher le printemps\\_DESC_Chercher le printemps.pdf",
+  "cycles_a_completer": [
+   "C1",
+   "C2",
+   "C3"
+  ],
+  "attendus_deja_attribues": [],
+  "dossier": "C:\\Users\\moina\\Dropbox\\Animation\\Activités v2\\Chercher le printemps"
+ },
+ {
+  "id": 1677,
+  "nom": "Jeu d'exploration pour identifier des motifs en extérieur",
+  "fiche": "C:\\Users\\moina\\Dropbox\\Outils\\BDD activités\\_OUTIL\\outils\\travail_refonte\\lots\\lot_16\\fiches\\1677.txt",
+  "cycles_a_completer": [
+   "C1"
+  ],
+  "attendus_deja_attribues": [
+   "[670] C2 Reconnaitre, nommer, decrire, reproduire, construire quelques figures geometriqu",
+   "[671] C2 Reconnaitre et utiliser les notions d'alignement, d'angle droit, d'egalite de lo",
+   "[817] C3 Reconnaitre et utiliser quelques relations geometriques (notions d'alignement, d",
+   "[815] C3 (Se) reperer et (se) deplacer dans l'espace en utilisant ou en elaborant des rep",
+   "[738] C3 Realiser, seul ou a plusieurs, un parcours dans plusieurs environnements inhabit",
+   "[759] C3 Justifier ses choix plastiques et rendre compte, a l'oral ou a l'ecrit, du chemi",
+   "[716] C3 Realiser une courte presentation orale en prenant appui sur des notes ou sur dia"
+  ],
+  "dossier": "C:\\Users\\moina\\Dropbox\\Animation\\Activités v2\\Jeu d'exploration pour identifier des motifs en extérieur"
+ },
+ {
+  "id": 1723,
+  "nom": "jeu de la marionnette guidée par des fils de laine par un marionnettiste",
+  "fiche": "C:\\Users\\moina\\Dropbox\\Outils\\BDD activités\\_OUTIL\\outils\\travail_refonte\\lots\\lot_17\\fiches\\1723.txt",
+  "cycles_a_completer": [
+   "C3"
+  ],
+  "attendus_deja_attribues": [
+   "[520] C1 Construire et conserver une sequence d'actions et de deplacements, en relation a",
+   "[521] C1 Coordonner ses gestes et ses deplacements avec ceux des autres, lors de rondes e",
+   "[531] C1 Proposer des solutions dans des situations de projet, de creation, de resolution",
+   "[566] C1 Situer et nommer les differentes parties du corps humain, sur soi ou sur une rep",
+   "[632] C2 Mobiliser le pouvoir expressif du corps, en reproduisant une sequence simple d'a",
+   "[633] C2 S'adapter au rythme, memoriser des pas, des figures, des elements et des enchain",
+   "[638] C2 Respecter autrui : accepter et respecter les differences ; respecter les engagem",
+   "[643] C2 Participer et prendre sa place dans un groupe."
+  ],
+  "dossier": "C:\\Users\\moina\\Dropbox\\Animation\\Activités v2\\jeu de la marionnette guidée par des fils de laine par un marionnettiste"
+ },
+ {
+  "id": 1825,
+  "nom": "Leçon sur la prévention et la gestion des feux de forêt",
+  "fiche": "C:\\Users\\moina\\Dropbox\\Outils\\BDD activités\\_OUTIL\\outils\\travail_refonte\\lots\\lot_18\\fiches\\1825.txt",
+  "cycles_a_completer": [
+   "C1",
+   "C2"
+  ],
+  "attendus_deja_attribues": [
+   "[672] C3 Identifier differents enjeux lies a la preservation de la biodiversite a l'echel",
+   "[673] C3 Participer a une action concrete collective ou individuelle de preservation de l",
+   "[704] C3 Participer a une action concrete de transformation ou preservation de son enviro",
+   "[695] C3 Pratiquer une demarche d'investigation pour comprendre les benefices d'une gesti",
+   "[697] C3 Identifier et justifier des ecogestes en lien avec l'usage des ressources.",
+   "[755] C3 Prendre en charge des aspects de la vie collective et de l'environnement et deve",
+   "[716] C3 Realiser une courte presentation orale en prenant appui sur des notes ou sur dia",
+   "[717] C3 Participer de facon constructive aux echanges avec d'autres eleves dans un group",
+   "[756] C3 Exercer une aptitude a la reflexion critique pour construire son jugement.",
+   "[804] C3 Differencier la meteorologie du climat.",
+   "[806] C3 Decrire un ecosysteme et caracteriser les interactions qui s'y deroulent."
+  ],
+  "dossier": "C:\\Users\\moina\\Dropbox\\Animation\\Activités v2\\Leçon sur la prévention et la gestion des feux de forêt"
+ },
+ {
+  "id": 1882,
+  "nom": "Rallye boussole pour apprendre l'orientation",
+  "fiche": "C:\\Users\\moina\\Dropbox\\Outils\\BDD activités\\_OUTIL\\outils\\travail_refonte\\lots\\lot_18\\fiches\\1882.txt",
+  "cycles_a_completer": [
+   "C1"
+  ],
+  "attendus_deja_attribues": [
+   "[668] C2 Se situer dans l'espace et decrire sa position ou celle d'un objet en utilisant ",
+   "[643] C2 Participer et prendre sa place dans un groupe.",
+   "[640] C2 Respecter les regles de la vie collective.",
+   "[815] C3 (Se) reperer et (se) deplacer dans l'espace en utilisant ou en elaborant des rep",
+   "[738] C3 Realiser, seul ou a plusieurs, un parcours dans plusieurs environnements inhabit",
+   "[739] C3 Connaitre et respecter les regles de securite qui s'appliquent a chaque environn"
+  ],
+  "dossier": "C:\\Users\\moina\\Dropbox\\Animation\\Activités v2\\Rallye boussole pour apprendre l'orientation"
+ },
+ {
+  "id": 2009,
+  "nom": "Rendez-vous - Nuits des étoiles",
+  "fiche": "C:\\Users\\moina\\Dropbox\\Animation\\Activités v2\\Rendez-vous - Nuits des étoiles\\_DESC_Rendez-vous - Nuits des étoiles.docx",
+  "cycles_a_completer": [
+   "C2",
+   "C3"
+  ],
+  "attendus_deja_attribues": [],
+  "dossier": "C:\\Users\\moina\\Dropbox\\Animation\\Activités v2\\Rendez-vous - Nuits des étoiles"
+ }
+]

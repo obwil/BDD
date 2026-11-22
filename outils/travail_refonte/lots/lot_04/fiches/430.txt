@@ -1,0 +1,25 @@
+ID: 430
+NOM: Conte sur le cœur
+FICHIER: C:\Users\moina\Dropbox\Animation\Activités v2\Conte sur le coeur\_DESC_texte.txt (1 page(s), 614 caractères extraits)
+SCAN_A_LIRE_VISUELLEMENT: non
+DESCRIPTION_BASE (tronquée, à ne pas utiliser pour classer): L’animateur lit ou récite un poème-conte sur les états du cur (« mon cur est une fenêtre », « un toboggan », « une flaque »...). Le texte ouvre un espace de parole sur les émotions, la vulnérabilité et la résilience, en s’appuyant sur des métaphores naturelles.
+ANCIEN (comparaison seulement): lieu=Extérieur ; mois=1,2,3,4,5,6,7,8,9,10,11,12 ; cycles=C1,C2,C3
+AUTRES FICHIERS DU DOSSIER: 10.jpg; 11.jpg; 12.jpg; 13.jpg; 14.jpg; 15.jpg; 16.jpg; 17.jpg; 18.jpg; 2.jpg; 3.jpg; 4.jpg; 5.jpg; 6.jpg; 7.jpg
+===== TEXTE INTÉGRAL DE LA FICHE =====
+Mon cœur est une fenêtre
+mon cœur est un toboggan
+mon coeur peut être fermé ou être ouvert en grand
+un jour c'est une flaque, un jour c'est une tache
+Des fois, il est nuageux et rempli d'eau qu'il crache
+certains jours, il est petit
+Mais petit il peut grandir
+et grandir
+et grandir
+il y a des jours où c'est une barrière entre moi et le monde
+il y a des jours où c'est un murmure qui peut à peine être entendu
+il y a des jours où il est brisé
+mais ce qui est brisé peut se réparer, et un cœur fermé peut encore s'ouvrir à nouveau
+mon cœur est une ombre, une lumière et un guide
+fermé ou ouvert
+c'est moi qui décide
+===== FIN DE LA FICHE =====

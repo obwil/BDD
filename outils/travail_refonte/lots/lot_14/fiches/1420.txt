@@ -1,0 +1,142 @@
+ID: 1420
+NOM: Qui mange qui
+FICHIER: C:\Users\moina\Dropbox\Animation\Activités v2\Qui mange qui\_DESC_01 - Livret péda LPO.pdf (3 page(s), 6239 caractères extraits)
+SCAN_A_LIRE_VISUELLEMENT: non
+DESCRIPTION_BASE (tronquée, à ne pas utiliser pour classer): L'activité propose plusieurs jeux pour découvrir et comprendre les régimes alimentaires et les relations trophiques entre les êtres vivants. Elle aborde la notion de chaînes et réseaux alimentaires, la pyramide écologique, la classification animale, et permet de simuler l'impact de perturbations hum
+ANCIEN (comparaison seulement): lieu=Intérieur/Extérieur ; mois=1,2,3,4,5,6,7,8,9,10,11,12 ; cycles=C2,C3
+AUTRES FICHIERS DU DOSSIER: Cartes identites (tout).pdf
+===== TEXTE INTÉGRAL DE LA FICHE =====
+A2 - Qui mange qui ?
+Objectifs :
+- Découvrir les régimes alimentaires (carnivore, herbivore, omnivore) et la chaîne
+alimentaire de la haie et du jardin
+- Comprendre les relations alimentaires entre les animaux et les végétaux, les chaînes
+alimentaires, qui mange qui ?
+- Appréhender la notion de classification animale
+Matériel :
+> " Cartes d'identité " : à choisir en fonction des élèves, de
+l’environnement de l’école, des séquences précédentes]
+> Prévoir : système d'attache des cartes (fil élastique par exemple),
+chronomètre
+Règle du jeu :
+Activité 1 : Qui est qui ?
+L'animateur forme des équipes de 2 joueurs. Une carte “animal” est fixée dans le dos de chaque
+participant. Dans chaque binôme, les joueurs connaissent l'animal de leur équipier, mais pas
+le leur. Ils se posent alors alternativement des questions fermées (réponse par “oui” ou par
+“non”) afin de découvrir leur identité. Quand un participant a découvert son identité, il
+récupère sa carte.
+> Variante “Time’s up”: les enfants sont répartis en 2 ou 3 équipes. La partie se déroule
+en 3 manches de 30 secondes durant lesquelles chaque équipe devra découvrir le plus
+d’espèces possible, parmi une pioche de 40 cartes.
+- Manche n°1 : un joueur de l’équipe 1 fait deviner le
+plus d’espèces possible à ses équipiers, en parlant, en
+décrivant l’espèce, en racontant une anecdote. Puis
+c’est au tour de l’équipe 2, et ainsi de suite jusqu'à ce
+que la pioche soit épuisée.
+- Manche n°2 : pour faire deviner l’espèce, le joueur
+ne doit utiliser qu’un seul mot.
+- Manche n°3 : enfin, le joueur n'a plus le droit de
+prononcer le moindre mot, il doit mimer l’espèce.
+On fait le compte des points à la fin de chaque manche.
+C’est l’équipe qui rassemble le plus de points sur les
+trois manches qui gagne la partie.
+15min
+10
+Activité 2 : Les réseaux trophiques
+Chaque participant a la carte d'un animal accrochée par un fil élastique autour du cou et les
+cartes des végétaux sont disposées au sol. Chacun doit retrouver sa nourriture .
+Les carnivores posent leur main sur l’épaule d’une de leurs proies (pour symboliser : "Je mange ]").
+Les herbivores ramassent une carte “végétal” et la gardent dans leurs mains.
+Si l’animal mange des végétaux et des animaux, il réalise les deux actions.
+Aller plus loin :
+Quand le réseau trophique est construit, l'animateur fait intervenir un élément perturbateur et
+entame le débat.
+Exemples d’éléments perturbateurs :
+> Un agriculteur épand sur un champ des pesticides qui polluent la haie ou le chemin et les
+plantes qui y poussent. Les plantes meurent et les herbivores disparaissent, puis les
+carnivores...
+> Une classe fait un énorme bouquet de fleurs. Il n’y a plus de fleurs, plus de papillons,
+plus d’abeilles. Les oiseaux insectivores disparaissent à leur tour...
+> Une classe ramasse toutes les pommes de pin pour réaliser des décorations de Noël. Il
+n’y a plus d’écureuils, de mulots, de sittelles...
+L'animateur interroge les participants sur l’impact de l’élément perturbateur sur le réseau
+trophique. Les insecticides tuent les insectes, donc les participants qui représentent des insectes
+sortent du réseau ; les insectivores ne trouvent plus d’insectes, ils sortent donc aussi du réseau ]
+11
+Activité 3 : La pyramide écologique
+1ère partie :
+Préparation. L’animateur aura dessiné sur le sol quatre zones :
+1 - Plantes - 2 - Herbivores - 3 - Prédateurs - 4 - Super prédateurs
+Les participants choisissent une carte d’animal ou de végétal.
+Naturellement, les enfants vont choisir des animaux, voire des
+superprédateurs, mais pas ou peu de végétaux. Puis ils se
+placent dans les zones dessinées correspondantes.
+L’animateur interroge les joueurs pour savoir s’il y a
+suffisamment de nourriture pour chacune des espèces.
+(Il risque de manquer des proies et des plantes).
+Le but est d’établir un équilibre alimentaire : pour cela,
+il faut beaucoup de végétaux pour un ou deux
+superprédateurs.
+15min
+20min
+Activité 4 : L'équilibre de l'écosystème
+Matériel supplémentaire :
+> Prévoir : Grand carré de tissu permettant de placer tout le groupe autour (environ 4m2) -
+balle en mousse
+L’animateur distribue la carte d'un animal à chacun des participants et il invite ceux-ci à se
+répartir autour du carré de tissu. Puis, il nomme un à un chaque animal et son lien avec le
+milieu. Dès qu'un enfant entend le nom de son animal, il attrape le tissu d'une main tout en
+conservant sa carte de l'autre. Le tissu tenu progressivement par tous les enfants représente
+alors la trame reliant l’ensemble des organismes de l’écosystème. Une balle est posée sur le
+tissu et les participants ne doivent pas la faire tomber.
+L’animateur fait intervenir des éléments perturbateurs (cf. Activité 2) entraînant la disparition
+de certaines espèces qui, lâchant ainsi progressivement le tissu, rendent l’équilibre de plus en
+plus précaire. Quand la balle tombe, l’écosystème est déséquilibré.
+2ème partie :
+L’animateur demande aux participants de choisir le plus grand prédateur du jeu. On définit
+ensuite le nombre de ses proies et ainsi de suite jusqu’aux végétaux. Puis les enfants se placent
+dans les cases correspondantes.
+Cela permet de montrer la grande quantité de végétaux nécessaires pour la présence d’un seul
+prédateur.
+> Variante des gobelets
+> Prévoir : gobelets - élastiques
+L'animateur fixe une "carte d'identié" sur chaque gobelet à l'aide d'un élastique. Il demande à
+chaque élève de prendre un gobelet. Les participants découvrent alors quel animal ou végétal ils
+représentent. On réunit les enfants autour d’une surface que l’on définit alors comme leur milieu
+de vie. On construit la pyramide en plaçant les végétaux d’abord, puis les herbivores, ensuite les
+carnivores et enfin les super-prédateurs. On constate alors que les gobelets représentant les
+animaux d’un rang supérieur ne peuvent être posés que si la ressource en végétaux ou en
+proies est en quantité suffisante.
+Enfin, on introduit la carte de l’homme dans le jeu. On se rend compte que l’homme, au même
+titre que les rapaces ou les grands carnivores, est un super-prédateur, tout en étant omnivore.
+Nombre de cartes
+à distribuer selon
+le nb d'enfants
+Super-prédateur
+Prédateur
+Herbivore
+Détritivore ou
+décomposeur
+30
+2
+4
+1 4
+1 0
+25
+2
+3
+1 2
+8
+20
+1
+3
+9
+7
+1 5
+1
+2
+8
+4
+12
+10min
+===== FIN DE LA FICHE =====

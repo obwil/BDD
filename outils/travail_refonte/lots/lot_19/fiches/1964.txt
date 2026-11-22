@@ -1,0 +1,24 @@
+ID: 1964
+NOM: Sauvages de ma rue
+FICHIER: C:\Users\moina\Dropbox\Animation\Activités v2\Sauvages de ma rue\_DESC_Sauvages de ma rue.txt (1 page(s), 1780 caractères extraits)
+SCAN_A_LIRE_VISUELLEMENT: non
+DESCRIPTION_BASE (tronquée, à ne pas utiliser pour classer): Activité de science participative permettant aux élèves d'identifier et d'inventorier les plantes sauvages présentes dans un espace urbain (rue, cour, terrasse). Les participants utilisent une clé de détermination et l'application Pl@ntNet pour reconnaître les espèces, puis transmettent leurs donnée
+ANCIEN (comparaison seulement): lieu=Extérieur ; mois=1,2,3,4,5,6,7,8,9,10,11,12 ; cycles=C3
+AUTRES FICHIERS DU DOSSIER: Clé de détermination du guide Sauvages de ma rue national.pdf; infos.txt; sauvages_de_ma_rue.pdf
+===== TEXTE INTÉGRAL DE LA FICHE =====
+Sauvages de ma rue
+Objectifs
+• Observer et reconnaître les plantes sauvages d'une rue, d'une cour ou d'un espace urbain.
+• Apprendre à utiliser une clé de détermination et à se servir de Pl@ntNet.
+• Contribuer à un programme de recherche (Tela Botanica et Muséum national d'Histoire naturelle) sur la répartition des plantes en ville.
+Description
+Projet à la fois pédagogique (animé par Tela Botanica) et scientifique : les données permettent de mieux comprendre la répartition des espèces végétales en ville, l'influence des espaces verts, même minuscules comme les pieds d'arbres, et des structures urbaines. Il n'est pas nécessaire d'être botaniste.
+Protocole
+1. Choisir une zone à inventorier (rue entière, portion de rue, cour d'établissement...) et compléter la localisation sur la fiche de terrain. Pour une cour ou une terrasse, le préciser dans les notes lors de la saisie.
+2. Reconnaître toutes les espèces présentes dans la zone, avec la clé de détermination associée au livre « Sauvages de ma rue ».
+3. Saisir les données sur le site vigienature-ecole.fr.
+Possible toute l'année ; les plantes sont plus faciles à reconnaître en fleurs, à la rentrée ou au printemps.
+Matériel par groupe de 3-4 élèves : fiche de terrain, clé de détermination, livre « Sauvages de ma rue », de quoi écrire, appareil photo (option macro, facultatif).
+Clé de détermination : classe les plantes par type (arbres et arbustes, fougères et prêles, poacées, plantes à fleurs) puis par forme des fleurs (5 pétales, 4 pétales, symétrie bilatérale, tubes, ombelle, grappe, capitule, glomérule) et des feuilles.
+Conseils : bien apprendre aux enfants à se servir de Pl@ntNet ; utiliser des feuilles imprimées pour qu'ils écrivent dessus ; maîtriser le protocole d'envoi des données avant l'activité.
+===== FIN DE LA FICHE =====

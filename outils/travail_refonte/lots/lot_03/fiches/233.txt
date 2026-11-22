@@ -1,0 +1,10 @@
+ID: 233
+NOM: Dessiner les constellations
+FICHIER: C:\Users\moina\Dropbox\Animation\Activités v2\Dessiner les constellations\_DESC_Dessiner les constellations.png (0 page(s), 0 caractères extraits)
+SCAN_A_LIRE_VISUELLEMENT: OUI
+DESCRIPTION_BASE (tronquée, à ne pas utiliser pour classer): Les participants fabriquent un cadre avec du papier transparent, puis l'utilisent pour observer le ciel nocturne. Ils dessinent les étoiles et les constellations qu'ils souhaitent sur le papier à l'aide d'un stylo phosphorescent, pour ensuite encadrer leur création et la faire briller dans l'obscuri
+ANCIEN (comparaison seulement): lieu=Extérieur ; mois=1,2,3,4,5,6,7,8,9,10,11,12 ; cycles=C2,C3
+AUTRES FICHIERS DU DOSSIER: 
+===== TEXTE INTÉGRAL DE LA FICHE =====
+
+===== FIN DE LA FICHE =====

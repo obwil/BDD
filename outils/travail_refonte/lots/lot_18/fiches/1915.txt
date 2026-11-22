@@ -1,0 +1,24 @@
+ID: 1915
+NOM: Arbres remarquables - dendro-microhabitats
+FICHIER: C:\Users\moina\Dropbox\Animation\Activités v2\Arbres remarquables - dendro-microhabitats\_DESC_Arbres remarquables - dendro-microhabitats.txt (1 page(s), 1887 caractères extraits)
+SCAN_A_LIRE_VISUELLEMENT: non
+DESCRIPTION_BASE (tronquée, à ne pas utiliser pour classer): Activité d'inventaire et d'identification des dendro-microhabitats (petites structures et cavités) présents sur les arbres remarquables en forêt. Les enfants par deux utilisent un guide d'identification pour repérer différents types de microhabitats (trous de pics, cavités, fentes d'écorce, champign
+ANCIEN (comparaison seulement): lieu=Extérieur ; mois=1,2,3,4,10,11,12 ; cycles=C2,C3
+AUTRES FICHIERS DU DOSSIER: Arbres remarquables - microhabitats 2.pdf; Arbres remarquables - microhabitats.pdf; Fiche recto verso.pdf; Guide enfant livret.pdf; Guide enfant.pdf; Inaturalist; Merlin; Naturalist; Plantnet; infos.txt
+===== TEXTE INTÉGRAL DE LA FICHE =====
+Arbres remarquables - dendro-microhabitats
+Objectifs
+• Comprendre ce qu'est un arbre remarquable et un dendro-microhabitat (la « petite maison » d'un ou plusieurs êtres vivants sur un arbre).
+• Repérer et identifier les dendro-microhabitats à l'aide d'un guide enfant.
+• Comprendre pourquoi inventorier ces microhabitats : conserver les arbres-habitats et estimer la qualité de la forêt pour les différentes espèces, afin de renforcer sa résistance et sa résilience.
+Description
+Activité qui fonctionne très bien quand les arbres n'ont plus de feuilles. Le mot « microhabitat » : « micro » = tout petit, « habitat » = maison. Les microhabitats sont classés en familles selon leur formation, leur localisation sur l'arbre et les êtres vivants qu'ils abritent : trous de pics, cavités remplies de terreau ou d'eau (dendrotelmes), fentes et décollements d'écorce, plages sans écorce, champignons, mousses, gourmands et broussins, blessures, etc.
+Déroulé
+1. On présente ce qu'est un arbre remarquable et ce que sont les dendro-microhabitats (définitions dans les guides).
+2. On choisit une zone délimitée de la forêt.
+3. Les enfants sont par deux : l'un tient le guide des dendro-microhabitats, l'autre complète la fiche. Chaque enfant trouve au maximum 3 arbres et note tous les microhabitats de chacun. Les rôles s'échangent quand les trois arbres sont trouvés.
+4. Quand un duo a identifié un arbre, un adulte valide les résultats et enregistre les coordonnées GPS et le numéro de l'arbre sur la fiche.
+5. On termine en passant en revue tous les microhabitats découverts, éventuellement avec un petit jeu de béret qui relie animaux et microhabitats.
+Matériel : guide enfant des dendro-microhabitats (livret), fiche recto verso de relevé, GPS ou téléphone, crayons.
+Ressources : catalogue des dendromicrohabitats (Integrate+), mini-guide des dendro-microhabitats (DGE-Forêt, CNPF, Dynafor).
+===== FIN DE LA FICHE =====

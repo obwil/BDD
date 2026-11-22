@@ -1,0 +1,10 @@
+ID: 124
+NOM: Capteurs d'odeurs
+FICHIER: C:\Users\moina\Dropbox\Animation\Activités v2\Capteurs d'odeurs\_DESC_Faire des capteurs d'odeurs (éponges), odeurs de la nature.txt (1 page(s), 0 caractères extraits)
+SCAN_A_LIRE_VISUELLEMENT: OUI
+DESCRIPTION_BASE (tronquée, à ne pas utiliser pour classer): Cette activité propose aux enfants de fabriquer des "capteurs d'odeurs" à l'aide de petits morceaux d'éponge humidifiés. Ils sont ensuite invités à tapoter ces éponges sur divers éléments naturels comme des feuilles, de l'écorce ou des champignons afin de capturer et d'apprécier les parfums de la na
+ANCIEN (comparaison seulement): lieu=Extérieur ; mois=3,4,5,6,7,8,9,10 ; cycles=C1,C2,C3
+AUTRES FICHIERS DU DOSSIER: 
+===== TEXTE INTÉGRAL DE LA FICHE =====
+
+===== FIN DE LA FICHE =====

@@ -1,0 +1,30 @@
+ID: 1787
+NOM: jeu du cambrioleur qui se faufile dans une maison formée par des corps
+FICHIER: C:\Users\moina\Dropbox\Animation\Activités v2\jeu du cambrioleur qui se faufile dans une maison formée par des corps\_DESC_jeu du cambrioleur qui se faufile dans une maison formée par des corps.txt (1 page(s), 2166 caractères extraits)
+SCAN_A_LIRE_VISUELLEMENT: non
+DESCRIPTION_BASE (tronquée, à ne pas utiliser pour classer): Jeu coopératif d'expression corporelle où des enfants forment une « maison » avec leurs corps (bras, jambes, buste) appuyés contre un mur ou le sol, tandis qu'un « cambrioleur » doit se faufiler à travers cet espace sans toucher les éléments constitutifs. L'activité développe la souplesse, l'équilib
+ANCIEN (comparaison seulement): lieu=Intérieur ; mois=1,2,3,4,5,6,7,8,9,10,11,12 ; cycles=C1,C2,C3
+AUTRES FICHIERS DU DOSSIER: 
+===== TEXTE INTÉGRAL DE LA FICHE =====
+NOM : Le cambrioleur (jeu n°24)
+SOURCE : 40 jeux pour l'expression corporelle à l'école, Anne-Marie Venner, Éditions Retz
+CATÉGORIE : Expression corporelle – souplesse, équilibre, coopération
+ÂGE / NIVEAU : Maternelle → CM
+LIEU : Salle avec mur ou sol disponible
+NOMBRE DE PARTICIPANTS : Groupes de 3 ou 4
+MATÉRIEL : Aucun
+DÉROULEMENT :
+Se joue à trois ou quatre. Deux joueurs prennent appui contre le mur en créant un volume, un espace complexe. Cet espace est délimité par les bras, les jambes, le buste des joueurs qui s'organisent pour figurer une « maison ». Ce volume est la maison dans laquelle l'intrus va essayer de pénétrer. Le joueur qui est le « cambrioleur » doit s'introduire dans la maison « sans éveiller les soupçons et sans déclencher le système d'alarme ».
+OBJECTIFS :
+- Pour les joueurs qui matérialisent la maison : garder une attitude, concevoir une « habitation », un volume inviolable.
+- Pour le cambrioleur : faire preuve de souplesse, de mobilité dans ses déplacements. Cette situation provoque la production de formes variées, d'équilibres subtils, de coordinations originales, de dissociations fines.
+TÂCHE 1 : Plan vertical – utiliser un mur comme support.
+Observations : les déplacements sont du type reptations sur le dos, sur le ventre, sur le flanc.
+TÂCHE 2 : Plan horizontal – utiliser le sol comme support.
+Observations : les déplacements sont du type reptations sur le dos, sur le ventre, sur le flanc.
+TÂCHE 3 : Un joueur extérieur comptabilise le nombre de touches faites par le cambrioleur pour réussir son intrusion : chaque fois que le cambrioleur touche un élément de la maison (ex. : le bras d'un joueur qui « fait » la maison), cet élément touché émet un « dring ». Le cambrioleur qui aura touché le moins souvent les « murs » de la maison aura gagné.
+Niveau tâche 3 : CP → CM.
+OBSERVATIONS GÉNÉRALES :
+Le maître doit veiller aux dimensions de la maison. Les enfants ont tendance à construire des volumes restreints, des maisons inviolables.
+Au CP, les maisons sont souvent représentées par des ponts ventraux ou dorsaux. Après quelques tentatives, les appuis se diversifient et les positions deviennent moins symétriques.
+===== FIN DE LA FICHE =====

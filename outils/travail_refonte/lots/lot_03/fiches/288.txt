@@ -1,0 +1,382 @@
+ID: 288
+NOM: Jeu de carte sur la quantité de CO2 émise par les aliments
+FICHIER: C:\Users\moina\Dropbox\Animation\Activités v2\Jeu de carte sur la quantité de CO2 émise par les aliments\_DESC_Jeu de carte sur la quantité de CO2 émise par les aliments.pdf (9 page(s), 6987 caractères extraits)
+SCAN_A_LIRE_VISUELLEMENT: non
+DESCRIPTION_BASE (tronquée, à ne pas utiliser pour classer): Ce jeu de cartes éducatif utilise les règles du jass pour sensibiliser à l'empreinte carbone des aliments. Chaque carte représente une denrée avec la quantité de CO2 émise par sa production, les aliments à faible impact ayant une valeur élevée dans le jeu et ceux à fort impact une valeur basse. Les 
+ANCIEN (comparaison seulement): lieu=Intérieur ; mois=1,2,3,4,5,6,7,8,9,10,11,12 ; cycles=C2,C3
+AUTRES FICHIERS DU DOSSIER: 
+===== TEXTE INTÉGRAL DE LA FICHE =====
+1
+© WWF Suisse 
+Juillet 2012
+Ce jeu se joue avec des cartes de jass sur lesquelles est indiquée 
+la quantité de CO2 émise par les différents aliments. Les denrées 
+alimentaires dont la production provoque peu de gaz à effet de serre 
+sont représentées sur les cartes valant le plus (l’as, le roi, etc.) et 
+arborent un ou deux smileys. A l’autre bout de l’échelle, les aliments 
+qui consomment beaucoup d’énergie, comme la viande et les pro-
+duits carnés issus d’une production intensive sont représentés sur 
+les cartes valant le moins. 
+1) Jetez un coup d’œil aux cartes du jeu: quelles sont 
+les denrées alimentaires représentées sur les 
+FDUWHVGHIRUWHYDOHXUHWTXHOOHVVRQWFHOOHV¿JX-
+rant sur les cartes de faible valeur? Quelles sont 
+les plus nocives pour le climat? Le jeu commence 
+juste après.
+2) Le but du jeu est de ne jamais se classer dernier, 
+tour après tour. Car celui qui obtient le moins de 
+points perd l’une de ses 3 vies. Et celui qui perd sa 
+dernière vie est éliminé. Le dernier qui reste en jeu 
+gagne la partie.
+3) Au début de chaque tour, chaque joueur reçoit 3 
+cartes. Le joueur qui distribue a le droit de prendre 
+les 3 premières cartes du paquet restant et de les 
+regarder. Il peut décider de jouer avec elles ou de 
+les échanger contre 3 autres cartes. Les cartes qu’il 
+refuse sont découvertes et placées sur la table. La 
+donne change à chaque tour.
+4) Le jeu commence. Celui qui a la main peut échan-
+ger une carte ou tout son jeu contre celles qui sont 
+découvertes sur la table. Il peut aussi «passer», 
+c’est-à-dire ne rien faire. Le but est d’accumuler 
+le plus possible de cartes semblables, c’est-à-dire 
+des cartes de même couleur ou de même valeur. 
+Si tous les joueurs passent lors d’un même tour, 
+les cartes posées sur la table sont ramassées et 3 
+autres sont découvertes.
+5) Un tour se termine quand:
+ a. Un joueur obtient 3 as ou l’as, le 3 et la dame de 
+la même couleur. Dans ce cas, le jeu se termine 
+immédiatement au moment où il annonce «super-
+climat».
+ b. Un joueur annonce «stop». Dans ce cas, tous 
+les joueurs, à l’exception de l’auteur de l’annonce, 
+peuvent jouer encore une fois.
+6) Le joueur qui a récolté le moins de points perd 
+l’une de ses 3 vies. Voici la valeur des différentes 
+«mains»: 3 as = 33 points, l’as, le roi et la dame 
+de la même couleur = 32 points, 3 cartes sem-
+blables = 31 points, 2 ou 3 cartes de la même cou-
+leur (sauf la combinaison as, roi et dame) valent 
+autant que l’addition de leurs valeurs respectives: 
+les cartes numériques valent le chiffre indiqué, le 
+10 = 10, le valet, la dame et le roi = 10, l’as = 11. Le 
+jeu dure jusqu’au moment où il ne reste plus qu’un 
+joueur «en vie». Ce dernier est déclaré vainqueur.
+Les jeux éducatifs du WWF «L’appétit vient en jouant»
+Cartes de jass CO2
+Déroulement
+Objectif
+Etre capable de reconnaître les 
+aliments qui provoquent de fortes 
+émissions de gaz à effet de serre
+Age
+A partir de 8 ans
+Lieu
+En classe
+Matériel 
+Jeu de cartes (en annexe) 
+Durée
+20 minutes
+Un jeu conçu en collaboration avec Eaternity
+Eaternity prône les repas respectueux du climat. Son but est d’expliquer à un large 
+public les rapports entre alimentation et changements climatiques en se fondant sur 
+GHVGRQQpHVVFLHQWL¿TXHVHWGHSURPRXYRLUXQHDOLPHQWDWLRQYDULpHHWpTXLOLEUpH
+A
+A
+Pommes
+Eg–CO2 par 100g
+22g
+Pommes
+Eg–CO2 par 100g
+22g
+Pommes de terre
+Eg–CO2 par 100g
+35g
+Pommes de terre
+Eg–CO2 par 100g
+35g
+K
+K
+Lentilles
+Eg–CO2 par 100g
+64g
+Lentilles
+Eg–CO2 par 100g
+64g
+Q
+Q
+Yaourt
+Eg–CO2 par 100g
+122g
+Yaourt
+Eg–CO2 par 100g
+122g
+J
+J
+Noix
+Eg–CO2 par 100g
+210g
+Noix
+Eg–CO2 par 100g
+210g
+10
+10
+Poulet
+Eg–CO2 par 100g
+347g
+Poulet
+Eg–CO2 par 100g
+347g
+9
+9
+8
+8 Fromage à pâte dure
+Eg–CO2 par 100g
+850g
+Fromage à pâte dure
+Eg–CO2 par 100g
+850g
+7
+7
+Beurre
+Eg–CO2 par 100g
+2380g
+Beurre
+Eg–CO2 par 100g
+2380g
+Pommes – S. Teschke, CC BY-SA 2.0 
+Pommes de terre – 3268zauber, CC BY-
+SA 3.0
+Lentilles – AZAdam, CC BY-SA 2.0
+Yaourt – Gustav H, CC BY 2.0
+Poulet – quinn.anya, CC BY-SA 2.0
+Noix – Invmsy, CC BY 2.0
+Fromage – afeistenauer, CC BY-SA 2.0
+Beurre – David Masters, CC BY 2.0
+6DXILQGLFDWLRQFRQWUDLUHFHWRXYUDJHHWVRQFRQWHQX¿JXUHQWVRXV
+la licence suisse CC BY-SA 3.0.
+A
+A
+Tomates
+Eg–CO2 par 100g
+20g
+Tomates
+Eg–CO2 par 100g
+20g
+K
+K
+Carottes
+Eg–CO2 par 100g
+29g
+Carottes 
+Eg–CO2 par 100g
+29g
+Q
+Q
+Asperges de saison
+Eg–CO2 par 100g
+89g
+Asperges de saison
+Eg–CO2 par 100g
+89g
+J
+J
+Tofu
+Eg–CO2 par 100g
+170g
+Tofu
+Eg–CO2 par 100g
+170g
+10
+10
+Fromage frais
+Eg–CO2 par 100g
+190g
+Fromage frais
+Eg–CO2 par 100g
+190g
+9
+9
++XLOHG·ROLYH
+Eg–CO2 par 100g
+460g
++XLOHG·ROLYH
+Eg–CO2 par 100g
+460g
+8
+8
+&UHYHWWHV
+Eg–CO2 par 100g
+970g
+&UHYHWWHV
+Eg–CO2 par 100g
+970g
+7
+7 7UDQVSRUWG·DVSHUJHVSDUDYLRQ
+Eg–CO2 par 100g
+1249g
+7UDQVSRUWG·DVSHUJHVSDUDYLRQ
+Eg–CO2 par 100g
+1249g
+Tomates – Alex Anlicker, CC BY-SA 3.0
+Carottes – Tracy O, CC BY-SA 2.0
+Asperges de saison – Muffet, CC BY 2.0
+Tofu – qnsagetyrtle, CC BY-SA 2.0
+Fromage frais – anemoneprojectors, 
+CC BY 2.0
+Huile d’olive – letorrivacation, CC BY 2.0
+Crevettes – Håkan Dahlström, CC BY 2.0
+Asperges avion – Simon_sees, CC BY 2.0
+6DXILQGLFDWLRQFRQWUDLUHFHWRXYUDJHHWVRQFRQWHQX¿JXUHQWVRXV
+la licence suisse CC BY-SA 3.0.
+A
+A
+Choux rouges
+Eg–CO2 par 100g
+25g
+Choux rouges
+Eg–CO2 par 100g
+25g
+K
+K
+Oranges
+Eg–CO2 par 100g
+41g
+Oranges
+Eg–CO2 par 100g
+41g
+Q
+Q
+Pain
+Eg–CO2 par 100g
+76g
+Pain
+Eg–CO2 par 100g
+76g
+J
+J
+Cacahuètes 
+Eg–CO2 par 100g
+140g
+Cacahuètes 
+Eg–CO2 par 100g
+140g
+10
+10
+Œufs
+Eg–CO2 par 100g
+192g
+Œufs
+Eg–CO2 par 100g
+192g
+9
+9
+Jambon
+Eg–CO2 par 100g
+467g
+Jambon
+Eg–CO2 par 100g
+567g
+8
+8
+Salami
+Eg–CO2 par 100g
+790g
+Salami
+Eg–CO2 par 100g
+790g
+7
+7
+Bœuf
+Eg–CO2 par 100g
+1550g
+Bœuf
+Eg–CO2 par 100g
+1550g
+Choux rouges – dertargi, CC BY-SA 2.0
+Oranges – lilli2de, CC BY-SA 2.0
+Pain – Benediktv, CC BY 2.0
+Cacahuètes – ruurmo, CC BY-SA 2.0
+Œufs – MattHurst, CC BY 2.0
+Jambon – Josef Türk, CC BY-SA 2.0
+Salami – André Karwath, CC BY-SA 2.5
+Bœuf – Mikelo, CC BY-SA 2.0
+6DXILQGLFDWLRQFRQWUDLUHFHWRXYUDJHHWVRQFRQWHQX¿JXUHQWVRXV
+la licence suisse CC BY-SA 3.0.
+A
+A
+Fraises
+Eg–CO2 par 100g
+14g
+Fraises
+Eg–CO2 par 100g
+14g
+K
+K
+Concombres de saison
+Eg–CO2 par 100g
+26g
+Concombres de saison
+Eg–CO2 par 100g
+26g
+Q
+Q
+Pâtes
+Eg–CO2 par 100g
+91g
+Pâtes
+Eg–CO2 par 100g
+91g
+J
+J
+Champignons
+Eg–CO2 par 100g
+160g
+Champignons
+Eg–CO2 par 100g
+160g
+Concombres de serre
+Eg–CO2 par 100g
+206g
+10
+10
+Concombres de serre
+Eg–CO2 par 100g
+206g
+Risotto – Riz
+Eg–CO2 par 100g
+290g
+9
+9
+Risotto – Riz
+Eg–CO2 par 100g
+290g
+8
+8
+Crème
+Eg–CO2 par 100g
+760g
+Crème
+Eg–CO2 par 100g
+760g
+7
+7
+Agneau
+Eg–CO2 par 100g
+1540g
+Agneau
+Eg–CO2 par 100g
+1540g
+Fraises – Shizhao, CC BY-SA 1.0
+Concombres – La Grande Farmers’ Market, 
+CC BY 2.0
+Pâtes – moonlightbulb, CC BY 2.0
+Champignons – Mario Spann, CC BY-SA 2.0 
+Concombres de serre – lilli2de, CC BY 2.0
+Riz – jlastras, CC BY 2.0
+Crème – stu_spivack, CC BY-SA 2.0
+Agneau – Yndra, CC BY 2.0
+6DXILQGLFDWLRQFRQWUDLUHFHWRXYUDJHHWVRQFRQWHQX¿JXUHQWVRXV
+la licence suisse CC BY-SA 3.0.
+===== FIN DE LA FICHE =====

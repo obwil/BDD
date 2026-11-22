@@ -1,0 +1,10 @@
+ID: 906
+NOM: Trouver une branche guitée
+FICHIER: C:\Users\moina\Dropbox\Animation\Activités v2\Trouver une branche guitée\_DESC_Trouver une branche guitée.png (0 page(s), 0 caractères extraits)
+SCAN_A_LIRE_VISUELLEMENT: OUI
+DESCRIPTION_BASE (tronquée, à ne pas utiliser pour classer): L'activité invite à relever un défi : trouver une branche « guitée », c'est-à-dire une branche morte qui a autrefois porté du gui. Ces branches se caractérisent par la présence de multiples trous, laissés par les suçoirs du gui. L'objectif est de localiser une telle branche et d'envoyer une photo po
+ANCIEN (comparaison seulement): lieu=Extérieur ; mois=1,2,3,11,12 ; cycles=C1,C2,C3
+AUTRES FICHIERS DU DOSSIER: 
+===== TEXTE INTÉGRAL DE LA FICHE =====
+
+===== FIN DE LA FICHE =====

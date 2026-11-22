@@ -1,0 +1,14 @@
+ID: 69
+NOM: Découvrir une espèce
+FICHIER: C:\Users\moina\Dropbox\Animation\Activités v2\Découvrir une espèce\_DESC_Découvrir une espèce.txt (1 page(s), 225 caractères extraits)
+SCAN_A_LIRE_VISUELLEMENT: non
+DESCRIPTION_BASE (tronquée, à ne pas utiliser pour classer): Cette activité invite les participants à identifier et à observer une espèce particulière en utilisant des outils d'observation. L'objectif est de découvrir les caractéristiques insolites de cette espèce et ce qu'elle peut révéler sur son environnement, le tout agrémenté de petits jeux.
+ANCIEN (comparaison seulement): lieu=Extérieur ; mois=1,2,3,4,5,6,7,8,9,10,11,12 ; cycles=C1,C2,C3
+AUTRES FICHIERS DU DOSSIER: 
+===== TEXTE INTÉGRAL DE LA FICHE =====
+- apprendre à identifier l'espèce
+- observer l'espèce avec des outils d'observation
+- découvrir ce que l'espèce nous apprend sur le milieu
+- faire des petits jeux avec l'espèce
+- découvrir des caractères insolites de l'espèce
+===== FIN DE LA FICHE =====

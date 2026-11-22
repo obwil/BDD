@@ -1,0 +1,677 @@
+ID: 1533
+NOM: Decouverte des sons et plan d'action contre le bruit
+FICHIER: C:\Users\moina\Dropbox\Animation\Activités v2\Decouverte des sons et plan d'action contre le bruit\_DESC_Decouverte des sons et plan d'action contre le bruit.pdf (5 page(s), 22125 caractères extraits)
+SCAN_A_LIRE_VISUELLEMENT: non
+DESCRIPTION_BASE (tronquée, à ne pas utiliser pour classer): Séquence en quatre parties : écoute active des yeux fermés et dessin des sons entendus (maternelle) ; cartographie sonore personnelle où chaque élève note la position et la distance des sons autour de lui ; mesure du niveau de bruit en décibels en deux endroits (abrité vs à découvert) pour démontrer
+ANCIEN (comparaison seulement): lieu=None ; mois=1,2,3,4,5,6,7,8,9,10,11,12 ; cycles=C1,C2,C3
+AUTRES FICHIERS DU DOSSIER: 
+===== TEXTE INTÉGRAL DE LA FICHE =====
+Levels
+Part A: Grades PreK-K 
+Part B: Grades 1-6
+Part C: Grades 6-8 
+Part D: Grades 3-8
+Subjects
+Science, Language Arts, Social 
+Studies, Math
+Concepts
+n Biodiversity results from 
+the interaction of living and 
+nonliving environmental 
+components such as air, 
+water, climate, and geologi­
+cal features. (1.1)
+n Resource management and 
+tech­nological systems help 
+societies to meet, within 
+limits, the needs of a grow-
+ing human population. (3.6)
+Skills
+Classifying and Categorizing, 
+Organizing Information, 
+Identifying Relationships and 
+Patterns, Problem Solving
+Key Vocabulary, 
+Curricular/Personal Connections, 
+Prior Knowledge Links, 
+Nonlinguistic Representations, 
+Higher Order Thinking, 
+Oral/Reading/Writing Skills
+Internet Resources, 
+Graphic Organizer Software
+Materials
+Copies of student page, 
+paper, crayons or markers, 
+clip­boards (or cardboard and 
+paper clips or notebooks), and 
+a noise meter or tape recorder 
+Time Considerations
+Preparation: One hour and 
+30-minutes 
+Activity: Three 50-minute 
+periods
+Related Activities
+Get in Touch with Trees, The 
+Shape of Things, Peppermint 
+Beetle, Poet-Tree, Plant a Tree
+BACKGROUND
+Sound is a form of energy that travels 
+in waves. Sound waves can be trans­
+mitted only when molecules (like air or 
+water) are present. Sound energy causes 
+molecules to vibrate and bump into 
+each other, creating a wave that travels 
+through the “sea of molecules.” If mol-
+ecules are not present, as in outer space, 
+sound waves cannot exist. That’s why 
+space explorers must use radio transmit-
+ters to talk with each other when taking a 
+space walk.
+When sound waves reach our ears, they 
+are funneled down the ear canal to 
+the eardrum (see diagram below). The 
+eardrum is a circular membrane that 
+is stretched across the ear canal and 
+vibrates when sound waves strike it. It 
+separates the outer ear from the middle 
+ear. The middle ear contains three tiny 
+bones, the first of which is attached to 
+the eardrum. Vibrations of the eardrum 
+pass through these three bones. The 
+third bone rests on the cochlea (KAHK-
+lee-uh), a structure in the inner ear. 
+The cochlea is a fluid­-filled tube that 
+contains hair like recep­tors for sound. 
+Sound vibrations are carried through 
+this fluid causing the hair-like structures 
+to bend. These receptors send impulses 
+to the audi­tory nerve that connects the 
+inner ear to the brain. Impulses from the 
+cochlea are interpreted in the hearing 
+center in the brain’s cerebrum.
+Activity
+ 4
+Sounds Around
+Our ears are constantly being bombarded with sound—so much so that we automatically 
+“tune out” a lot of it. Some sounds are “music to our ears,” while others can annoy us and 
+even damage the delicate structures in our ears. This activity helps students “tune in” to 
+the sounds in their environment and helps them identify and lessen local noise problems. 
+They also learn how different sounds in nature have inspired cultural stories.
+OBJECTIVES
+n Students will identify sounds and map their 
+location in the environ­ment.
+n Students will explain how noise can be a prob-
+lem in the community.
+n Students will create and carry out a plan to 
+lessen a local noise problem.
+n Students will study a Greek myth about sounds 
+in nature.
+ASSESSMENT OPPORTUNITIES
+n Have students describe how their sense of hear-
+ing is important to them. What kinds of infor-
+mation do they receive through hearing?
+n For Part C, assess the technique and accu­racy 
+of the students’ recordings and measurements. 
+Examine the accuracy of converting the data to a 
+bar graph. Evaluate the students’ understanding 
+of noise pollution through their identification of 
+noise problems in their community and the fea-
+sibility of their plan for mitigating one or more 
+of these problems.
+Outer Ear
+Cochlea
+Eardrum
+Ear Canal
+Small Bones
+Auditory Nerve 
+to Brain
+Project Learning Tree • PreK–8 Activity Guide
+© Sustainable Forestry Initiative Inc.
+26
+Audiogram Chart
+Frequency in cycles per second
+Having two ears helps humans and 
+other animals determine which 
+direction a sound is coming from. 
+The sound of a birdcall, for example, 
+reaches the nearest ear microsec-
+onds earlier and a little louder than 
+the other ear. The brain is able to 
+detect these minute differences in 
+the received signals and calculate the 
+direction and approximate distance of 
+the sound source. 
+Sounds vary not only in their loudness 
+or softness—which is measured in 
+decibels (dB)—but also in their pitch. 
+Sounds with slower vibrations (or lower 
+frequency) have a lower pitch, while 
+those with faster vibrations (or higher 
+frequency) have a higher pitch. The 
+audiogram chart below shows the deci-
+bels and frequencies of some sample 
+sounds. It is laid out with low to high 
+frequencies (low to high pitches) going 
+from left to right, and with soft to loud 
+sounds going from top to bottom. 
+Loud sounds can be harmful to ears, 
+and even moderate sounds can cause 
+hearing loss over time. In residential 
+areas, the recommended ambient 
+noise level is 55 dB or less. 
+Sound helps animals in a number of 
+different ways. Animals that hunt by 
+sound use their remarkable hearing 
+to listen for the movement of prey. 
+Many bats and whales find their way 
+around by listening to echoes bounce 
+off objects. Other animals listen for 
+sounds from their own species to find 
+one another or to be alert to danger. 
+Still other animals produce sounds to 
+scare away predators.
+Sounds can be explored scientifically, 
+but there are other ways to experience 
+sound. In many cultures throughout 
+human history, people have used leg-
+ends and myths to explain sounds in 
+nature in a more lyrical or symbolic 
+way. In Part D of the activity, students 
+will read a Greek myth that tells the 
+story behind the soft murmur we hear 
+in rushing water.
+GETTING READY
+For Part C, find an area in your com­
+munity where noise (traffic or other 
+sources) can be a problem. Within the 
+area that you choose you’ll need sever-
+al locations—some that are in the open 
+and very noisy, and others where the 
+sound is muted by trees, shrubs, grass, 
+buildings, walls, win­dows, parked cars, 
+etc. The students will measure noise 
+levels in several locations. 
+The best way to measure noise is to 
+use a sound meter—an instrument 
+specially designed to mea­sure the 
+sound level in decibels. Try borrowing a 
+sound meter from your state or city 
+department of transporta­tion, public 
+works, or environmental protection. If 
+you are unable to obtain one, a regular 
+tape recorder will enable you to record 
+sounds at each location and compare 
+the loudness of the recordings. 
+Remember to use the same recording 
+level at each location. Some tape 
+recorders and MP3 recorders also have 
+a signal level meter (or VU meter) that 
+indicates differences in sound levels.
+27
+Sounds Around
+© Sustainable Forestry Initiative Inc.
+125
+250
+500
+1000
+2000
+4000
+0
+10
+20
+30
+40
+50
+60
+70
+80
+90
+100
+110
+120
+hearing in decibels
+DOING THE ACTIVITY
+PART A—Little Kids 
+Listen Up!
+1. Ask the students about their experi-
+ences listening in the dark.
+2. Have the students sit quietly in a 
+circle (either in the classroom or out-
+side) with their eyes closed to listen for 
+sounds. 
+3. After a brief interval, ask them what 
+they are hear­ing and what they think 
+is making each sound. You can have 
+them point in the direction each sound 
+is coming from. 
+4. You can also have them imitate 
+the sounds.
+5. Have them create a journal and 
+draw pictures of what they think made 
+the sounds.
+6. Afterwards lead them in a discus-
+sion. What was their favorite sound? 
+Which sound was the loudest? Which 
+sound was the softest?
+PART B—Listen Up!
+1. Ask the students if they’ve ever tried 
+to move around in a place so dark 
+that they couldn’t see. How did they 
+get around without seeing? Did they 
+rely on other senses? Did they notice 
+sounds around them more than they 
+might have otherwise? 
+Ask for students to name some 
+examples of animals that are active 
+at night. Do they have special adapta-
+tions for see­ing or for hearing? (Owls 
+have large conical discs around their 
+eyes that funnel sound to their ears, 
+and foxes have large ears for picking 
+up sounds.)
+Explain that having ears on oppo­site 
+sides of our head enables us (and other 
+animals) to judge the location a sound 
+comes from. (See Background.)
+Use Internet resources to enhance 
+your introduction. You can show 
+pictures of the inner-workings of the 
+ear and also interactive demonstra-
+tions of sound waves. See the PLT web-
+site, www.plt.org, for resources. 
+2. Pass out paper, crayons or markers, 
+and a clipboard for each student to 
+create a journal. Have students find a 
+place (indoors or out­doors) where they 
+can sit comfortably, away from others. 
+Then have them close their eyes and lis-
+ten quietly to the sounds around them 
+for several minutes. Tell them to try to 
+remember all of the sounds they hear.
+3. After they’ve listened for a few 
+min­utes, have students make a 
+“sound map” inside their journals. They 
+should put an X in the middle of a page 
+to represent them­selves, and then use 
+pictures or words to show the location 
+of the sounds around them. (They can 
+use lines to show directions and approx-
+imate distances.) Students can create 
+multiple maps from different locations 
+for comparison.
+Students can make their “sound 
+maps” using graphic organizer 
+software. You might have the students 
+estimate the distance for each sound, 
+record their estimates, and then mea-
+sure actual distances. See an example 
+on the PLT website, www.plt.org.
+4. Afterwards, lead the students in a 
+dis­cussion of their experiences. What 
+were the sources of the sounds they 
+heard? Were they plants, animals, peo-
+ple, or machines? Which sounds did the 
+students like? Which did they dislike? 
+Call on students to present and explain 
+their sound maps. Ask them to record 
+their observations in their journals.
+PART C—Noise Busters
+1. Ask the students what a sound is 
+and what a noise is and discuss the 
+differences between the two. Ask 
+them if they have ever heard the term 
+“noise pollution” and have them give 
+examples. Discussion should reveal 
+that there is no clear definition of noise 
+pollution; rather, it is “in the ear of 
+the beholder.” Share with the class the 
+decibel level of various noises and the 
+possible damage they can cause. (See 
+the chart on previous page.)
+2. When visiting your selected site, 
+ask teams of students to measure the 
+noise level at two locations: one that 
+is sheltered (by trees, walls, or objects) 
+and one that is out in the open. If pos-
+sible, both places should be about the 
+same distance away from the main 
+source of noise (i.e., traffic or construc-
+tion). Students will want to determine 
+if the buffer (shelter) helps to reduce 
+noise pollution. Ask the students to 
+consider what variables need to be con-
+trolled (recording equipment, time of 
+day, wind) and what techniques should 
+be used to measure the noise in both 
+locations (number of measurements, 
+distance from ground). Students may 
+want to visit the site on additional days 
+to gather more data.
+3. Discuss the results with the stu­dents. 
+If visits were made on different days 
+and there were notable variations in 
+the noise level at a particular loca­tion, 
+discuss possible reasons for this. (A 
+change in wind direction? An increased 
+or decreased flow of traffic?)
+4. If they used a sound level meter 
+or a tape recorder with a signal level 
+indicator, have the students create bar 
+graphs com­paring noise levels at dif-
+ferent sites and on different days.
+5. Using the results of their experi­
+ment, ask the students if it would be 
+desirable or practical to reduce noise 
+in locations where high levels were 
+recorded, and if so, how this reduc­
+tion could be accomplished. Help the 
+students plan and carry out a service-
+learning project. They might start 
+by identifying a location in the com-
+munity where it would be feasible to 
+implement a noise reduction strategy. 
+Trees are highly effective noise reduc-
+ers. Tree barriers can reduce noise by 
+over 50%–meaning that the noise level 
+of a heavily trav­eled highway could be 
+reduced to that of a suburban street in 
+Project Learning Tree • PreK–8 Activity Guide
+© Sustainable Forestry Initiative Inc.
+28
+For Teachers To Read
+On the Pulse of Morning 
+Maya Angelou
+Across the wall of the world,
+A River sings a beautiful song,
+It says, come, rest here by my side.
+Each of you a bordered country,
+Delicate and strangely made, 
+proud,
+Yet thrusting perpetually under 
+siege.
+Your armed struggles for profit 
+Have left collars of waste upon
+My shore, currents of debris upon 
+my breast.
+Yet, today I call you to my riverside,
+If you will study war no more.
+Come, 
+Clad in peace and I will sing the 
+songs
+The Creator gave to me when I and 
+the Tree and the Rock were one.
+Before cynicism was a bloody sear 
+across your 
+Brow and when you yet knew you 
+still 
+Knew nothing.
+The River sang and sings on.
+Excerpt from Maya Angelou’s
+On the Pulse of Morning, as deliv-
+ered at the 1993 Presidential 
+Inauguration of Bill Clinton
+the quiet evening. Have them consider 
+options such as planting a vegetation 
+screen of trees, or shrubs to buffer 
+noise. They could contact appropriate 
+city officials to find out if such a project 
+is possible and then contact foresters 
+in their municipal, county, or state 
+offices to find out what plantings are 
+practical. If students work with local 
+authorities and citizens’ groups, such a 
+project can be accomplished.
+PART D—Voices in the 
+Water
+1. For younger students, read aloud the 
+story on the student page. For older 
+students, have them read on their own.
+2. After reading the tale, discuss the 
+story with your students using the fol-
+lowing questions.
+n What sound in nature inspired 
+the creation of this myth? (The 
+sound of a river.)
+n What is special about the Marsyas 
+River? (The spirit of Marsyas 
+dwells in it.)
+n When does the river sound like the 
+music of Marsyas’ flute? (When it 
+flows peacefully.)
+n When does the river “roar with 
+wild threats?” (When it remem-
+bers Apollo’s cruel revenge.)
+n What other sounds might a peace­
+ful or raging river remind you of? 
+(Chimes, harp, cymbals, thunder.)
+3. Guide students in making up 
+their own myths to explain why 
+things in nature sound the way they 
+do. Have them begin with a particular 
+sound (for example, why do trees 
+groan, leaves rustle, the wind howl, or 
+eagles scream?) and then ask students 
+to complete their journals by develop-
+ing a story to explain that sound.
+Enrichment
+n 
+Have students search for 
+recordings of animal sounds 
+on the Internet. Listen to the 
+sounds and compare their fre-
+quencies (high or low pitch) and 
+loudness. Discuss how these 
+sounds help the animals survive 
+(e.g. for protection or predation).
+n Have students investigate how 
+unpleasant sounds, like traffic 
+noise, industrial noises, or loud 
+music, are controlled in the com-
+munity. Have students find out 
+whether your local community has 
+a noise level ordinance and if so, 
+discuss whether it is adequate.
+n Read a story from another culture 
+about natural sounds and com-
+pare and contrast it to the 
+Marsyas myth. 
+n Read to your students the excerpt 
+from Maya Angelou’s poem (box, 
+right). In her poem, what is the 
+message of the River’s song?
+READING CONNECTIONS
+Baylor, Byrd and Peter Parnall. The Other Way 
+to Listen. Aladdin. 1978. An old man teaches 
+a child the art of listening to nature. Where 
+most would hear only silence, the child 
+learns to hear the thousand rich noises of 
+the desert. Grades PreK-2. 
+ISBN: 0689810539.
+Becker, Bonny. The Quiet Way Home. Henry 
+Holt & Company. 1995. A little girl and 
+her grandfather take the “quiet” way 
+home from school, walking along a path. 
+They hear all kinds of noises, taking time 
+to enjoy the sounds of the honeybee 
+“buzzing,” the black bird “scolding,” and 
+the grasshopper “whirring.” Grades PreK-K. 
+ISBN: 0805035303.
+Cornell, Joseph. Listening to Nature: How 
+to Deepen Your Awareness of Nature. 
+Dawn Publications. 1987. For each day of 
+the month, the reader is treated to an 
+inspirational quotation from the likes 
+of Muir and Thoreau. All Grades. ISBN: 
+0916124355.
+Owen, Roy. My Night Forest. Simon & 
+Schuster. 1994. This story takes children on 
+a nighttime journey deep into the forest 
+and into the lives of five animals: an owl, 
+wolf, bear, deer, and mouse. The story 
+explores what these night creatures hear, 
+see, smell, taste and touch in the middle of 
+the night in the forest. Grades PreK-K. ISBN: 
+0027690059. 
+Ryder, Joanne. When the Woods Hum. Morrow 
+Jr. Books. 1991. An intergenerational family 
+story serves as a vehicle to describe the 
+periodical cicada, an insect that lives 
+underground for 17 years and then emerges 
+to mate. When the cicadas appear, they fill 
+the woods with humming. Grades PreK-2. 
+ISBN: 0688070574.
+Yolen, Jane. Owl Moon. Philomel Books. 1987. 
+On a winter’s night under a full moon, a 
+father and daughter trek into the woods to 
+see the Great Horned Owl. Grades PreK-2. 
+ISBN: 0399214577.
+Sounds Around
+© Sustainable Forestry Initiative Inc.
+29
+Student Page
+The Story of Marsyas (MAHR-see-uhs)
+ Activity 4 • Sounds Around
+30
+Project Learning Tree • PreK–8 Activity Guide
+© Sustainable Forestry Initiative Inc.
+One day, the goddess Athena found 
+the beautiful, long thighbone of a 
+deer. It was a pleasing object, and 
+she wanted to make something both 
+attractive and useful from it. She 
+soon decided what she would make 
+and began to work on the bone with 
+great care and art. She cut off both 
+ends, cleaned it out well inside, and 
+then drilled holes down its length. 
+Finally, she fashioned a handsome 
+mouthpiece at the top. When she 
+had finished, she placed the mouth-
+piece between her lips and began 
+to blow, plac­ing her fingers up and 
+down on the holes. Lovely sounds 
+came from the instrument she had 
+created. It was the world’s first flute.
+The goddess was enchanted with 
+her new creation and never tired of 
+playing it. On one occa­sion, how-
+ever, when she was playing for the 
+other gods of Olympus, she noticed 
+that Hera and Aphrodite were star­
+ing at her and exchanging secret 
+giggles.
+“If only you could see your face 
+when you blow into that thing, 
+you’d understand why we’re laugh-
+ing,” replied the two goddesses.
+“They must be jealous of me,” mut-
+tered Athena, and she went off to 
+play her flute by the banks of a river 
+where she could see her own reflec-
+tion as she blew. When she saw how 
+her cheeks puffed out and her lovely 
+face became distorted by the effort 
+of blowing, she realized that Hera 
+and Aphrodite could not be blamed 
+for laughing behind their hands. In 
+a sudden burst of anger, she hurled 
+the flute away, shouting, “Miserable 
+toy! Because of you I am insulted. A 
+curse on anyone who picks you up 
+and puts you to his lips.”
+The flute that Athena had thrown 
+away was found by Marsyas. 
+Suspecting nothing of the curse, he 
+picked the flute up, liked the look of 
+it, and decided to keep it. In time, he 
+grew fond of the flute and learned 
+to play it so well that whoever 
+heard him said that not even Apollo 
+could play so beau­tifully. How was 
+unlucky Marsyas to know that the 
+curse of Athena hung over him? He 
+had never been one to boast, but 
+now he began to tell everyone that 
+he could make music even better 
+than golden-haired Apollo.
+It was not long before the great 
+god of music appeared before the 
+unlucky satyr. Apollo was magnifi-
+cently attired, and under his arm 
+he carried his golden lyre. The nine 
+Muses accompanied the shining 
+god. “How dare you call yourself 
+a better player than I?” Apollo 
+demanded. “Can there be any­one in 
+the world, god or mortal, whose skill 
+in music is a match for mine?”
+“All we need to do is put it to the 
+test,” replied Marsyas coolly. “Let 
+your nine sisters judge which of us 
+plays better. But whoever wins may 
+impose any punishment he wishes 
+upon the loser.”
+“Foolish Marsyas, what rash words 
+were these? Did you imag­ine that a 
+mere satyr could pit his poor skills 
+against a mighty god? And did you 
+not know that immortals are not 
+to be insulted and are cruel beyond 
+belief when they wish to exact 
+punish­ment?” Apollo’s answer was 
+swift and terrible. “I shall defeat 
+you and skin you alive for your inso­
+lence!” he screamed, as his face 
+flushed with rage. But Marsyas 
+seemed quite unconcerned and, 
+putting the flute to his lips, began 
+to play. The muses stood listening 
+in awe. Even Apollo thought his ears 
+were deceiving him. For the music 
+that flowed from Marsyas’s flute 
+was so per­fect that neither god nor 
+man could better it. Next, it was 
+Apollo’s turn. Though his music was 
+as good as Marsyass’ in every way, 
+it was not better. And so the Muses 
+were unable to declare either of 
+them the winner.
+By now Apollo was boiling with 
+rage. He was determined to be 
+revenged on the satyr who had belit-
+tled him—by means fair or foul.
+“Very well,” he snarled, “now we 
+shall play with our instru­ments 
+upside down!”
+And holding his lyre the other way 
+up, he played it as superbly as 
+before. But a flute, alas, cannot be 
+played with its mouthpiece point-
+ing down­ward, and poor Marsyas 
+could not coax a single note from 
+his instrument.
+And so the Muses declared Apollo 
+the winner.
+The god’s revenge came down on 
+Marsyas like a thunder­bolt, and the 
+poor satyr died in hideous agony 
+because he had dared to challenge 
+an immortal.
+The wood nymphs wept for Marsyas 
+and buried him by a river. The 
+muses felt sorry for the unlucky 
+satyr and begged Zeus to take pity 
+on him. The ruler of gods and men 
+listened to their pleas, so Marsyas 
+did not descend to the dark depths 
+of Hades. Instead, his spirit was 
+released into the waters of the 
+river that flowed as musically as 
+if the river were indeed playing a 
+flute, and people listen to its song 
+with pleasure. But when the river 
+remembers Apollo’s cruel revenge, 
+its waters swell with wrath and roar 
+wild threats, spreading fears and 
+sorrow in their paths.
+===== FIN DE LA FICHE =====

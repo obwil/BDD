@@ -1,0 +1,34 @@
+ID: 683
+NOM: Conte - écureuil et son arbre
+FICHIER: C:\Users\moina\Dropbox\Animation\Activités v2\Conte - écureuil et son arbre\_DESC_It's MY Tree - Olivier Tallec.txt (1 page(s), 1931 caractères extraits)
+SCAN_A_LIRE_VISUELLEMENT: non
+DESCRIPTION_BASE (tronquée, à ne pas utiliser pour classer): Un conte qui suit un écureuil considérant un arbre et ses pommes de pin comme sa propriété exclusive. Il explore les pensées de l'écureuil qui envisage de construire des barrières pour protéger son territoire, puis se questionne sur ce qui pourrait se cacher au-delà de ces murs imaginaires.
+ANCIEN (comparaison seulement): lieu=Intérieur/Extérieur ; mois=1,2,3,4,5,6,7,8,9,10,11,12 ; cycles=C1,C2,C3
+AUTRES FICHIERS DU DOSSIER: 1.jpg; 10.jpg; 11.jpg; 12.jpg; 13.jpg; 14.jpg; 15.jpg; 16.jpg; 17.jpg; 18.jpg; 19.jpg; 2.jpg; 20.jpg; 21.jpg; 22.jpg
+===== TEXTE INTÉGRAL DE LA FICHE =====
+1 - J'adore les arbres. J'adore cet arbre. C'est MON arbre.
+2 - J'adore manger MES pommes de pin à l'ombre de MON arbre.
+3 - C'est MON arbre et ce sont MES pommes de pin.
+4 - Mais et si un jour quelqu’un décidait que MON arbre n’est pas MON arbre mais bien LEUR arbre ?
+5 - Et si quelqu'un voulait manger MES pommes de pin à l'ombre de SON arbre ou LEURS pommes de pin à l'ombre de MON arbre ?
+6 - Bien sûr, on pourrait affirmer qu’il y a beaucoup de pommes de pin pour tout le monde et même suffisamment d’ombre pour deux.
+7 - Mais nous savons tous où mène ce genre de réflexion : alors l’arbre serait l’arbre de tout le monde, les pommes de pin les pommes de pin de tout le monde et l’ombre l’ombre de tout le monde.
+8 - J'ai besoin que tout le monde sache que ce sont MES pommes de pin et que ceci est MON arbre.
+9 - Peut-être que je devrais installer une porte. Un portail, c'est bien. Cela marque votre territoire.
+10 - Ou une clôture, pour la paix et la tranquillité.
+11 - Ou même un mur.
+12 - Il faudrait que ce soit un mur solide pour qu’il ne puisse pas être renversé. 
+13 - Et suffisamment haut pour qu’on ne puisse pas l’escalader.
+14 - Et suffisamment long pour que vous ne puissiez pas en faire le tour.
+15 - Il faudrait un très long mur pour protéger MON arbre et MES pommes de pin.
+16 - Un mur qui se termine par un autre mur…
+17 - .
+18 - Mais je ne peux m’empêcher de me demander ce qui se cache derrière cet immense mur.
+19 - Peut-être rien.
+20 - Ou pourrait-il y avoir une pomme de pin derrière ce mur ?
+21 - Une pomme de pin plus grosse que MES pommes de pin ?
+22 - Pourrait-il y avoir un autre arbre derrière ce mur ? Un arbre plus grand et plus beau que MON arbre.
+23 - Un magnifique arbre rempli de pommes de pin !
+24 - Peut-être qu’il y a toute une forêt d’arbres remplis de pommes de pin derrière ce mur.
+25 - Une forêt qui pourrait être MA forêt, et des pommes de pin qui pourraient être MES pommes de pin.
+===== FIN DE LA FICHE =====

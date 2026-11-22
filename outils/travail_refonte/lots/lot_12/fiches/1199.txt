@@ -1,0 +1,55 @@
+ID: 1199
+NOM: Fabriquer une harpe éolienne
+FICHIER: C:\Users\moina\Dropbox\Animation\Activités v2\Fabriquer une harpe éolienne\_DESC_Fabriquer une harpe éolienne.txt (1 page(s), 4571 caractères extraits)
+SCAN_A_LIRE_VISUELLEMENT: non
+DESCRIPTION_BASE (tronquée, à ne pas utiliser pour classer): Les participants assemblent une harpe éolienne en tendant une ou plusieurs cordes sur un cadre en baguette de bois, maintenues par des ponts en caoutchouc. Posée en plein vent, la friction de l’air sur les cordes provoque leur vibration et produit des sons mélodieux.
+ANCIEN (comparaison seulement): lieu=Extérieur ; mois=1,2,3,4,5,6,7,8,9,10,11,12 ; cycles=C2,C3
+AUTRES FICHIERS DU DOSSIER: y2mate.com - Fabriquer une harpe éolienne_360p.mp4
+===== TEXTE INTÉGRAL DE LA FICHE =====
+Voici la description de l'activité pédagogique "Fabriquer une harpe éolienne" :
+---
+**Description de l'activité**
+Cette activité propose de fabriquer une harpe éolienne simple à partir de matériaux recyclés et naturels. Elle combine l'assemblage manuel avec l'exploration des phénomènes sonores et de la matérialité de l'air. Elle permet de créer un instrument unique qui produit des sons lorsque le vent fait vibrer sa corde.
+**Déroulement étape par étape**
+1. **Préparation du matériel :**
+ * Découper une baguette de bois droite, sans nœuds (environ 1 mètre de long).
+ * Poncer les arêtes de la baguette pour assurer la sécurité.
+ * Découper une longueur de fil (type ficelle à cerf-volant ou ruban plastique résistant) égale à la longueur de la baguette plus 20 cm (10 cm de chaque côté pour les fixations).
+ * Préparer des morceaux de ruban adhésif sur un support facile à décoller (papier sulfurisé).
+ * Découper deux petits morceaux de tube en caoutchouc ou de chambre à air (environ 2-3 cm chacun).
+2. **Montage de la première extrémité :**
+ * Positionner l'une des extrémités du fil le long de la baguette.
+ * Fixer solidement le fil à la baguette en l'enroulant avec du ruban adhésif sur environ 10 cm, en s'assurant qu'il ne glisse pas.
+ * Enfiler un morceau de tube en caoutchouc par-dessus le ruban adhésif pour consolider et sécuriser l'extrémité.
+3. **Montage de la deuxième extrémité et mise en tension :**
+ * Tendre fermement le fil le long de la baguette jusqu'à l'autre extrémité. L'animateur peut aider à maintenir la tension.
+ * Fixer le fil à cette deuxième extrémité de la baguette avec du ruban adhésif, comme pour la première, en maintenant la tension.
+ * Enfiler le deuxième morceau de tube en caoutchouc par-dessus le ruban adhésif pour consolider et sécuriser.
+4. **Décoration de la harpe :**
+ * Utiliser des marqueurs pour décorer la baguette en bois. L'animateur peut proposer une thématique pour guider la créativité, comme des symboles géométriques (carré, cercle, triangle, losange) ou mathématiques (plus, moins, division, chiffres).
+5. **Réglage de la vibration :**
+ * Placer les deux anneaux de chambre à air (découpés au préalable) entre la baguette en bois et le fil tendu, un à chaque extrémité. Ces anneaux créeront un petit espace permettant au fil de vibrer sans toucher directement le bois.
+ * Ajuster la position des anneaux et la tension du fil pour obtenir le meilleur son.
+**Matériel nécessaire**
+* Baguette de bois droite (environ 1m)
+* Fil ou ruban adhésif résistant (type ficelle à cerf-volant)
+* Ciseaux
+* Ruban adhésif (type scotch, idéalement coloré pour la décoration)
+* Petits morceaux de tube en caoutchouc ou de chambre à air (pour les embouts de sécurité et les écarteurs de corde)
+* Papier sulfurisé (facultatif, pour préparer les bandes adhésives)
+* Ponceuse ou papier de verre (pour arrondir les arêtes de la baguette)
+* Marqueurs de différentes couleurs (pour la décoration)
+* Petit marteau (facultatif, pour aider à insérer les tubes en caoutchouc si nécessaire)
+**Lieu conseillé**
+L'atelier de fabrication (découpe, ponçage, assemblage, décoration) peut se dérouler en **intérieur** (salle de classe, atelier).
+L'expérimentation et l'écoute des sons de la harpe éolienne se font idéalement en **extérieur**, dans un espace ouvert et venté (cour, parc, forêt ouverte).
+**Durée estimée**
+Environ 1h30 à 2h (incluant la fabrication et l'expérimentation). Cette activité peut être intégrée dans une demi-journée pédagogique.
+**Prolongements et variantes**
+* **Exploration sonore :** Expérimenter avec différentes épaisseurs de fil, différentes tensions ou longueurs de la baguette pour observer les variations de hauteur de son.
+* **Expérimentation du vent :** Utiliser un ventilateur en intérieur pour simuler le vent et observer les vibrations. En extérieur, explorer différents endroits (près d'un bâtiment, dans un espace dégagé) pour comprendre les effets du vent et des courants d'air sur l'instrument (effet Venturi).
+* **Créativité :** Encourager la décoration libre ou proposer des thématiques variées (nature, mythologie, animaux). Utiliser des peintures naturelles ou des tissus pour décorer la baguette.
+* **Approche scientifique :** Discuter des concepts de vibration, de son (comment il se propage), et des forces du vent.
+* **Sensibilisation écologique :** Aborder l'importance de la récupération et du réemploi des matériaux (bois de récupération, chambre à air).
+* **Atelier collectif :** Créer plusieurs harpes pour former un orchestre éolien ou une installation artistique réagissant au vent.
+===== FIN DE LA FICHE =====

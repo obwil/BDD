@@ -1,0 +1,10 @@
+ID: 385
+NOM: Fabriquer une carte à gratter
+FICHIER: C:\Users\moina\Dropbox\Animation\Activités v2\Fabriquer une carte à gratter\_DESC_Fabriquer une carte à gratter.png (0 page(s), 0 caractères extraits)
+SCAN_A_LIRE_VISUELLEMENT: OUI
+DESCRIPTION_BASE (tronquée, à ne pas utiliser pour classer): Cette activité propose de fabriquer des cartes à gratter artisanales. Les participants sont invités à chercher une épine de Prunellier dans la nature pour l'utiliser comme outil de gravure. Après avoir coloré une carte avec des pastels et l'avoir recouverte d'un mélange de peinture noire et de liqui
+ANCIEN (comparaison seulement): lieu=Intérieur ; mois=1,2,3,4,5,6,7,8,9,10,11,12 ; cycles=C1,C2,C3
+AUTRES FICHIERS DU DOSSIER: 
+===== TEXTE INTÉGRAL DE LA FICHE =====
+
+===== FIN DE LA FICHE =====

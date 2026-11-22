@@ -1,0 +1,10 @@
+ID: 342
+NOM: Fabriquer un moped en papier
+FICHIER: C:\Users\moina\Dropbox\Animation\Activités v2\Fabriquer un moped en papier\_DESC_Fabriquer un moped en papier.pdf (2 page(s), 0 caractères extraits)
+SCAN_A_LIRE_VISUELLEMENT: OUI
+DESCRIPTION_BASE (tronquée, à ne pas utiliser pour classer): Cette activité consiste à fabriquer un instrument de musique simple, appelé « moped », à partir d'une feuille de papier et de ruban adhésif. En roulant le papier autour d'une tige pour former un tube et en coupant ses extrémités pour créer des anches vibrantes, les participants pourront souffler ded
+ANCIEN (comparaison seulement): lieu=Intérieur ; mois=1,2,3,4,5,6,7,8,9,10,11,12 ; cycles=C2,C3
+AUTRES FICHIERS DU DOSSIER: 
+===== TEXTE INTÉGRAL DE LA FICHE =====
+
+===== FIN DE LA FICHE =====

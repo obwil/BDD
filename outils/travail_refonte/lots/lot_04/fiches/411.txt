@@ -1,0 +1,10 @@
+ID: 411
+NOM: Equilibre de pierres (stone art)
+FICHIER: C:\Users\moina\Dropbox\Animation\Activités v2\Equilibre de pierres (stone art)\_DESC_Equilibre de pierres.png (0 page(s), 0 caractères extraits)
+SCAN_A_LIRE_VISUELLEMENT: OUI
+DESCRIPTION_BASE (tronquée, à ne pas utiliser pour classer): Cette activité propose de créer des empilements de pierres, appelés cairns ou inukshuks. Au-delà de leur usage ancestral pour le repérage, ces constructions éphémères sont aujourd'hui une forme d'art poétique dans la nature, favorisant la relaxation et l'équilibre corps-esprit.
+ANCIEN (comparaison seulement): lieu=Extérieur ; mois=1,2,3,4,5,6,7,8,9,10,11,12 ; cycles=C2,C3
+AUTRES FICHIERS DU DOSSIER: desktop.ini
+===== TEXTE INTÉGRAL DE LA FICHE =====
+
+===== FIN DE LA FICHE =====

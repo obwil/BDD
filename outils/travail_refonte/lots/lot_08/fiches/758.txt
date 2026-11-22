@@ -1,0 +1,40 @@
+ID: 758
+NOM: Loup garou nature
+FICHIER: C:\Users\moina\Dropbox\Animation\Activités v2\Loup garou nature\_DESC_Loup garou nature.txt (1 page(s), 2971 caractères extraits)
+SCAN_A_LIRE_VISUELLEMENT: non
+DESCRIPTION_BASE (tronquée, à ne pas utiliser pour classer): Version naturaliste du jeu des loups-garous : les participants incarnent des rôles inspirés de la forêt (loup, louve, louveteaux, braconnier, herboriste, naturaliste, randonneur). La nuit, les personnages agissent en secret ; le jour, les villageois délibèrent et votent pour éliminer un suspect.
+ANCIEN (comparaison seulement): lieu=Intérieur/Extérieur ; mois=1,2,3,4,5,6,7,8,9,10,11,12 ; cycles=C2,C3
+AUTRES FICHIERS DU DOSSIER: Fantômes.docx; Loup garou nature (castor garou).png; Loup garou nature.png; fantômes.pdf
+===== TEXTE INTÉGRAL DE LA FICHE =====
+Loup garou nature
+Version naturaliste revisitée du célèbre jeu "Les loups-garous de Thiercelieux". Les participants incarnent des rôles inspirés de la nature et du milieu forestier : loup, louve, louveteaux, braconnier, herboriste, naturaliste, randonneur. Un meneur de jeu guide les tours de nuit et de jour. Les loups cherchent à éliminer les braconniers ; les braconniers cherchent à éliminer tous les loups.
+Déroulement :
+Le meneur distribue les cartes-rôles en secret selon le nombre de joueurs (voir tableau). La nuit, les différents personnages agissent dans un ordre précis : braconniers, puis loups, puis herboriste, puis naturaliste. Le jour, les villageois délibèrent et votent pour éliminer un suspect. La partie se répète jusqu'à la victoire d'un camp.
+Rôles principaux :
+- Loup et Louve : couple reproducteur, se reconnaissent en début de partie. Si l'un meurt, l'autre meurt aussi.
+- Louveteaux : descendants du couple, pas de pouvoir spécifique.
+- Braconnier : élimine un loup chaque nuit ; gagne si tous les loups sont éliminés.
+- Herboriste : peut sauver ou empoisonner un joueur une seule fois dans la partie.
+- Naturaliste : peut regarder la carte d'un joueur chaque nuit.
+- Randonneur : villageois ordinaire, pas de pouvoir.
+Répartition des cartes selon le nombre de joueurs :
+8 joueurs : 1 loup, 1 louve, 2 louveteaux, 2 braconniers, 1 herboriste, 1 naturaliste
+10 joueurs : 1 loup, 1 louve, 3 louveteaux, 2 braconniers, 1 herboriste, 1 naturaliste, 1 randonneur
+12 joueurs : 1 loup, 1 louve, 3 louveteaux, 3 braconniers, 1 herboriste, 1 naturaliste, 2 randonneurs
+16 joueurs : 1 loup, 1 louve, 5 louveteaux, 3 braconniers, 1 herboriste, 1 naturaliste, 4 randonneurs
+Conditions de victoire :
+- Les loups/louveteaux gagnent quand le dernier braconnier est éliminé.
+- Les braconniers gagnent quand le dernier loup/louveteau est éliminé.
+Variantes :
+- Version "proie" (à partir de 16 joueurs) : ajout de cartes "proie" — les loups gagnent aussi s'ils éliminent toutes les proies.
+- Version bougies : chaque joueur reçoit une bougie allumée ; on souffle celle des éliminés, l'ambiance devient progressivement plus sombre.
+- Version "Castor Garou" : variante créée par des enfants, avec des rôles supplémentaires (Assurancetourix, Le Moustique, Ombre Noire, Le Nain, Le Tronc d'Arbre, L'Inventeur, Cupidon, Voyante, Voleur, Chasseur, Sorcière, Petite Fille). Nécessite un animateur ayant déjà bien maîtrisé le jeu de base.
+Lieu : intérieur (salle) ou extérieur (ambiance nocturne ou pénombre appréciée)
+Matériel : jeu de cartes fourni en annexe (à imprimer et découper), éventuellement bougies chauffe-plat
+Durée : 20 à 40 minutes selon le nombre de joueurs
+Nombre de participants : 8 à 24 joueurs + 1 meneur
+Pour aller plus loin :
+- MOOC grands prédateurs (gratuit) : https://mooc-large-carnivores.org/
+- Dossier loup du WWF : https://wwf.be/fr/ecoles/le-loup-est-de-retour-0
+- Réseau loup wallon : http://biodiversite.wallonie.be/fr/le-reseau-loup.html
+===== FIN DE LA FICHE =====

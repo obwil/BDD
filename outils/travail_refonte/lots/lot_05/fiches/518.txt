@@ -1,0 +1,14 @@
+ID: 518
+NOM: Créer une maquette des abris des animaux
+FICHIER: C:\Users\moina\Dropbox\Animation\Activités v2\Créer une maquette des abris des animaux\_DESC_Créer une maquette des abris des animaux.txt (1 page(s), 1051 caractères extraits)
+SCAN_A_LIRE_VISUELLEMENT: non
+DESCRIPTION_BASE (tronquée, à ne pas utiliser pour classer): Les participants construisent une maquette en coupe représentant les différents abris des animaux dans la nature : terriers souterrains (renard, blaireau, fourmis), cavités dans les arbres (écureuil, chouette), abris sous pierres ou feuilles. La maquette est construite dans un bac avec terre, mousse
+ANCIEN (comparaison seulement): lieu=Intérieur/Extérieur ; mois=1,2,3,4,5,6,7,8,9,10,11,12 ; cycles=C1,C2,C3
+AUTRES FICHIERS DU DOSSIER: coupe abris arbre souterrain.jpg; maquette des abris des animaux.jpg
+===== TEXTE INTÉGRAL DE LA FICHE =====
+Créer une maquette des abris des animaux
+Les participants créent une maquette en coupe représentant les différents abris que les animaux utilisent dans la nature : terriers souterrains (renard, blaireau, taupe, fourmis), cavités dans les arbres (écureuil, chouette), abris sous les feuilles ou les pierres, etc. La maquette est construite dans une boîte ou un bac avec de la terre, de la mousse, des brindilles et des éléments naturels, en y plaçant des figurines animales à leur emplacement réel. L'activité peut être précédée d'une phase de découverte des différents types d'abris animaux.
+Objectif : Découvrir la diversité des habitats et des modes de vie des animaux, comprendre les liens entre un animal et son environnement, développer la représentation spatiale et la créativité.
+Matériel : Boîte ou bac peu profond, terre, mousse, brindilles, pierres, feuilles, figurines animales ou dessins découpés, colle.
+Conditions : Activité réalisable toutes saisons, en intérieur ou extérieur. Adaptée à tous les âges, particulièrement au cycle 1 et 2.
+===== FIN DE LA FICHE =====

@@ -1,0 +1,46 @@
+ID: 1160
+NOM: Expérience d'identification des COV ménagers
+FICHIER: C:\Users\moina\Dropbox\Animation\Activités v2\Expérience d'identification des COV ménagers\_DESC_Expérience d'identification des COV ménagers.pdf (2 page(s), 2513 caractères extraits)
+SCAN_A_LIRE_VISUELLEMENT: non
+DESCRIPTION_BASE (tronquée, à ne pas utiliser pour classer): Cette activité propose une expérience d'identification des Composés Organiques Volatils (COV) dans les produits ménagers courants. Les participants sont invités à formuler une hypothèse sur la pièce de leur maison qui en contient le plus, puis à explorer différentes pièces pour recenser les produits
+ANCIEN (comparaison seulement): lieu=Intérieur ; mois=1,2,3,4,5,6,7,8,9,10,11,12 ; cycles=C3
+AUTRES FICHIERS DU DOSSIER: 
+===== TEXTE INTÉGRAL DE LA FICHE =====
+Composé  organique  volatil  (COV) :  un  type  de  substance  chimique  qui  peut  être
+Vous  avez  appris  que  les  CFC,  des  substances  chimiques,  entraient  autrefois  dans  la  composition  d'appareils  
+électroménagers  et  d'aérosols.  C'était  avant  que  l'on  découvre  leurs  effets  nocifs  sur  l'atmosphère  terrestre.
+Les  CFC  sont  un  type  de  composés  organiques  volatils  (COV).  On  trouve  couramment  d'autres  types  de  
+COV  dans  des  produits  ménagers,  comme  la  peinture  et  le  diluant  à  peinture,  le  produit  d'entretien  
+pour  meubles,  l'alcool  à  friction,  le  vernis  à  ongles,  la  laque  pour  cheveux,  le  parfum,  les  vêtements  nettoyés  
+à  sec,  la  colle,  les  boules  antimites  et  les  pesticides.  Dans  cette  expérience,  vous  allez  rechercher  des  
+produits  contenant  des  COV  dans  votre  maison.  REMARQUE :  Si  vous  utilisez  Internet,  demandez  à  un  
+adulte  de  vous  superviser.
+C'EST  L'HEURE  DE  L'ACTIVITÉ !
+cahier  de  sciences
+Si  vous  répétiez  cette  expérience  avec  de  l'eau  distillée,  qui  ne  contient  pas  de  
+dioxyde  de  carbone,  que  se  passerait­il  si  la  plante  d'élodée  était  placée  directement  
+à  côté  d'une  source  de  lumière  artificielle,  comme  une  lampe ?  Cela  augmenterait­
+il  le  taux  de  photosynthèse ?  Pourquoi ?
+crayon
+EXPÉRIENCE  SUR  LES  COV
+MOTS  À  CONNAÎTRE
+FOURNITURES
+Machine Translated by Google
+2  Divisez  votre  feuille  en  colonnes,  une  pour  chaque  pièce  où  vous  allez
+1  Avant  de  commencer,  commencez  une  fiche  d'exercices  sur  la  méthode  scientifique  dans  votre  cahier  de  sciences
+3.  Lorsque  vous  aurez  visité  toutes  les  pièces,  créez  un  graphique  à  barres  avec  vos
+Résultats.  Pour  obtenir  de  l'aide,  rendez­vous  sur  nces.ed.gov/nceskids/createagraph.
+nocif  pour  les  humains  et  l'environnement.
+Examinez  chaque  pièce  et  notez  les  produits  que  vous  trouvez  dans  la  colonne  
+appropriée.
+Prenez  un  cahier  et  formulez  une  hypothèse.  Celle­ci  devra  indiquer  quelle  pièce,  
+selon  vous,  contiendra  le  plus  de  produits  à  base  de  COV  et  expliquer  pourquoi.
+À  méditer :  Vos  résultats  sont­ils  conformes  à  votre  hypothèse  initiale ?  Quelle  
+pièce  contenait  le  plus  de  COV ?  À  votre  avis,  pourquoi ?  Par  quels  produits  
+respectueux  de  l’air  pourriez­vous  remplacer  les  COV ?
+CHAMBRE  2
+CHAMBRE  1
+CHAMBRE  3
+CHAMBRE  4
+Machine Translated by Google
+===== FIN DE LA FICHE =====

@@ -1,0 +1,179 @@
+ID: 770
+NOM: Epervier nature
+FICHIER: C:\Users\moina\Dropbox\Animation\Activités v2\Epervier nature\_DESC_01 - Livret péda LPO (1).pdf (3 page(s), 5234 caractères extraits)
+SCAN_A_LIRE_VISUELLEMENT: non
+DESCRIPTION_BASE (tronquée, à ne pas utiliser pour classer): Cette activité est un jeu de rôle où les participants simulent une chaîne alimentaire. Des pinsons (proies) se nourrissent de graines (représentées par des pinces à linge) saines ou contaminées par des pesticides. Des éperviers (prédateurs) capturent ensuite les pinsons, absorbant la contamination. 
+ANCIEN (comparaison seulement): lieu=Extérieur ; mois=1,2,3,4,5,6,7,8,9,10,11,12 ; cycles=C2,C3
+AUTRES FICHIERS DU DOSSIER: A3 - Jeu de l'epervier_masques
+===== TEXTE INTÉGRAL DE LA FICHE =====
+A3 - Jeu de l'épervier
+Objectif :
+Découvrir le lien entre l’utilisation de produits chimiques et
+l’empoisonnement des animaux sauvages.
+Matériel :
+> Masques des personnages
+> Prévoir : pinces à linge rouges et pinces à linge vertes
+Règle du jeu :
+Niveau 1 :
+> L'animateur constitue deux équipes par tirage au sort : une équipe
+d’éperviers et une équipe de pinsons, en prévoyant plus de pinsons que d'éperviers.
+> On pose au sol des pinces à linge de deux couleurs différentes qui représentent la
+nourriture des pinsons . Les pinces à linge vertes représentent la nourriture neutre et les
+rouges la nourriture contaminée par des pesticides, mais ceci ne doit pas être connu des
+participants. Puis, on représente au sol un camp pour les éperviers et un camp pour les
+pinsons.
+> On démarre le jeu par une histoire introductive que les participants doivent mimer :
+> Lorsqu'un épervier attrape une proie, il l'emmène dans son camp et attache sur son
+propre vêtement les pinces à linge du pinson capturé. Lorsqu’il n’y a plus de proies, on
+compte les différentes pinces à linge de chaque épervier.
+> On donne à ce moment la signification des couleurs :
+- Rouge : les proies sont contaminées par des insecticides. Les pinsons vont donc
+transmettre la contamination aux éperviers qui les ont mangés. S'il y a une majorité
+de pinces rouges, l’épervier meurt. On peut aussi évoquer la variation des
+conséquences sur la vie de l’animal : à 1 00% de rouge, l’animal meurt ; à 80%,
+l’animal est malade et ne se reproduit pas ; à 50%, l’animal n’est pas en bonne santé
+et se reproduit moins bien...
+- Verte : la proie est en bonne santé. L’épervier n'est pas contaminé.
+L'histoire
+En lisière de forêt, des pinsons se nourrissent en groupe
+au sol, ils mangent des graines (les participants ramassent
+les pinces à linge). Au-dessus d’eux, arrivent en silence des
+éperviers en formation serrée. Tout à coup, les éperviers
+plongent sur les pinsons et les capturent avant qu'ils ne
+rejoignent leur camp.
+13
+20min
+Niveau 2 :
+> L'animateur constitue trois équipes par tirage au sort : une équipe d’éperviers adultes,
+une équipe de jeunes éperviers et une équipe de pinsons.
+> Lorsque les éperviers attrapent une proie, ils l'emmènent dans leur camp et la donnent à
+manger à leurs petits. Ils attachent sur leur propre vêtement une partie des pinces à linge
+des pinsons et l’autre partie sur le vêtement de leurs petits. Lorsqu’il n’y a plus de proies,
+on compte les pinces à linge attachées sur les éperviers adultes et sur les jeunes.
+> Variante : on peut réaliser ce jeu avec d’autres espèces pour ajouter un niveau dans la
+chaine alimentaire (éperviers / mésanges / chenilles).
+> Variante : bioaccumulation dans les chaines alimentaires
+Variante pour comprendre le phénomène de bioaccumulation
+dans une chaîne alimentaire.
+Matériel :
+> Prévoir : pinces à linge rouges et pinces à linge vertes,
+> Cartes correspondant aux espèces dans clé USB (cf.
+tableau page suivante)
+Règle du jeu :
+Le but du jeu est que chaque prédateur attrape le maximum de proies.
+L'animateur choisit son jeu en fonction du milieu ou du projet.
+Au début du jeu, l’animateur détermine une zone “camp des herbivores”, où ceux-ci ne pourront
+rester plus de 30 secondes, puis il distribue les cartes en fonction du nombre d’élèves
+(cf. tableau page suivante). Les élèves accrochent les cartes avec une pince à linge verte sur le
+devant de leur vêtement. Les herbivores ont en plus une pince à linge rouge au bas de leur
+vêtement.
+> Le prédateur de 1 er rang mange l’herbivore (il récupère sa carte et accroche sa pince à
+linge rouge au bas de son vêtement)
+14
+Nb d'éperviers
+adultes
+Nb de jeunes
+éperviers
+Nb de pinsons
+Pinces
+rouges
+Pinces
+vertes
+35 élèves
+8
+4
+23
+46
+46
+Nb d'éperviers
+Nb de
+mésanges
+Nb de chenilles
+Pinces
+rouges
+Pinces
+vertes
+35 élèves
+3
+9
+23
+46
+46
+15
+> Le prédateur de 2ème rang mange le prédateur de 1 er rang (il récupère sa carte et
+accroche sa ou ses pince(s) à linge rouge(s) au bas de son vêtement)
+> Le super prédateur (3ème rang) mange le prédateur de 2ème rang (il récupère sa carte et
+accroche sa ou ses pince(s) à linge rouge(s) au bas de son vêtement)
+Quand un animal est mangé, l’animateur donne au joueur une nouvelle carte et, si c’est un
+herbivore, une autre pince à linge rouge.
+Le jeu dure jusqu’à épuisement des pinces à linge rouges (5 à 1 0 mn).
+A la fin du jeu, le super-prédateur a récolté un grand nombre de pinces à linge, les prédateurs de
+1 er et 2ème rangs beaucoup moins.
+Conséquences :
+Plus de 1 0 pinces rouges : l’animal meurt
+de 6 à 9 : l’animal est malade et ne se reproduit pas
+de 3 à 5 : l’animal n’est pas en bonne santé et se reproduit moins bien
+de 0 à 2 : il n'y a pas de conséquences pour l'animal
+Super-
+prédateurs
+Prédateurs
+de 2ème rang
+Prédateurs
+de 1 er rang
+Herbivores
+En forêt
+Milan noir
+Geai des chênes Mésange bleue
+Chenille
+En plaine
+Faucon
+crécerelle
+Alouette des
+champs
+Mille-pattes
+Larve de
+hanneton
+A la rivière
+Héron
+Brochet
+Goujon
+Gammare
+A la mare
+Couleuvre
+Grenouille
+Larve de
+libellule
+Têtard
+Dans le parc
+Épervier
+d'Europe
+Mésange
+charbonnière
+Chrysope
+Puceron
+Classe de
+30 élèves
+1
+5
+1 0
+1 4
+Classe de
+25 élèves
+1
+4
+8
+1 2
+Classe de
+20 élèves
+1
+3
+6
+1 0
+Classe de
+1 5 élèves
+1
+2
+4
+8
+Cartes à distribuer
+===== FIN DE LA FICHE =====

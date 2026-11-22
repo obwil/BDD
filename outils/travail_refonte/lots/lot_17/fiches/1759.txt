@@ -1,0 +1,16 @@
+ID: 1759
+NOM: jeu de s'accrocher à un bras libre pour échapper au chat
+FICHIER: C:\Users\moina\Dropbox\Animation\Activités v2\jeu de s'accrocher à un bras libre pour échapper au chat\_DESC_jeu de s'accrocher à un bras libre pour échapper au chat.txt (1 page(s), 488 caractères extraits)
+SCAN_A_LIRE_VISUELLEMENT: non
+DESCRIPTION_BASE (tronquée, à ne pas utiliser pour classer): Jeu dynamique collectif où une souris s'échappe d'un chat en s'accrochant aux bras libres de couples formés en cercle. Quand la souris s'accroche au bras libre d'un couple, l'autre membre doit partir et devient nouvelle souris. Le jeu alterne entre poursuite et changement de rôle.
+ANCIEN (comparaison seulement): lieu=Extérieur ; mois=1,2,3,4,5,6,7,8,9,10,11,12 ; cycles=C1,C2,C3
+AUTRES FICHIERS DU DOSSIER: 
+===== TEXTE INTÉGRAL DE LA FICHE =====
+NOM : Accroche-décroche
+CATÉGORIE : Jeux dynamiques
+ÂGE : Tout âge
+LIEU : Extérieur
+PARTICIPANTS : 10 à 15 (nombre pair)
+DÉROULEMENT :
+Il faut être un nombre pair de joueurs. En cercle, des couples se forment et se tiennent par le bras, le bras libre posé sur la hanche. On désigne un chat et une souris. Le chat doit toucher la souris, mais celle-ci peut se protéger en s'accrochant à un bras libre d'un couple. Le membre du couple qui n'a pas été accroché doit partir et devient souris.
+===== FIN DE LA FICHE =====

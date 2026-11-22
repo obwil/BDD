@@ -1,0 +1,10 @@
+ID: 828
+NOM: Trompe de frêne
+FICHIER: C:\Users\moina\Dropbox\Animation\Activités v2\Trompe de frêne\_DESC_Trompe de frêne.png (0 page(s), 0 caractères extraits)
+SCAN_A_LIRE_VISUELLEMENT: OUI
+DESCRIPTION_BASE (tronquée, à ne pas utiliser pour classer): Cette activité propose la fabrication d'un instrument de musique traditionnel, une sorte de corne d'appel ou hautbois d'écorce, connu sous divers noms comme "pibole" ou "tuntarde". Elle consiste à décoller l'écorce en spirale d'une branche de frêne (ou autre essence), à l'enrouler en cornet pour for
+ANCIEN (comparaison seulement): lieu=Extérieur ; mois=5,6,7 ; cycles=C3
+AUTRES FICHIERS DU DOSSIER: 
+===== TEXTE INTÉGRAL DE LA FICHE =====
+
+===== FIN DE LA FICHE =====

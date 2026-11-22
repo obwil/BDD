@@ -1,0 +1,10 @@
+ID: 479
+NOM: Vérifier si on aime le beurre avec la ficaire
+FICHIER: C:\Users\moina\Dropbox\Animation\Activités v2\Vérifier si on aime le beurre avec la ficaire\_DESC_Vérifier si on aime le beurre avec la ficaire.png (0 page(s), 0 caractères extraits)
+SCAN_A_LIRE_VISUELLEMENT: OUI
+DESCRIPTION_BASE (tronquée, à ne pas utiliser pour classer): Cette activité propose aux participants de jouer au jeu ancestral consistant à placer une fleur sous le menton pour « vérifier si on aime le beurre », mais en utilisant une ficaire à la place d'un bouton d'or. L'activité explique ensuite le mécanisme scientifique de la réflexion de la lumière jaune 
+ANCIEN (comparaison seulement): lieu=Extérieur ; mois=3,4,5 ; cycles=C1,C2,C3
+AUTRES FICHIERS DU DOSSIER: 
+===== TEXTE INTÉGRAL DE LA FICHE =====
+
+===== FIN DE LA FICHE =====

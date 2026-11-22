@@ -1,0 +1,48 @@
+ID: 918
+NOM: Affiche pour chercher dans une image nocturne
+FICHIER: C:\Users\moina\Dropbox\Animation\Activités v2\Affiche pour chercher dans une image nocturne\_DESC_Affiche pour chercher dans une image nocturne.txt (1 page(s), 3566 caractères extraits)
+SCAN_A_LIRE_VISUELLEMENT: non
+DESCRIPTION_BASE (tronquée, à ne pas utiliser pour classer): Les enfants fabriquent une affiche interactive simulant une scène nocturne : ils dessinent au feutre indélébile sur une pochette plastique transparente posée sur fond noir, puis créent une « lampe torche » en papier qu’ils glissent dans la pochette pour révéler progressivement les animaux nocturnes 
+ANCIEN (comparaison seulement): lieu=Intérieur ; mois=1,2,3,4,5,6,7,8,9,10,11,12 ; cycles=C1,C2
+AUTRES FICHIERS DU DOSSIER: Affiche pour chercher dans une image nocturne.mp4
+===== TEXTE INTÉGRAL DE LA FICHE =====
+Voici une description de l'activité pédagogique "Affiche pour chercher dans une image nocturne" :
+Cette activité propose de créer un tableau interactif simulant la découverte d'éléments cachés dans l'obscurité à l'aide d'une "lampe torche magique" en papier. Elle permet de développer l'observation, le langage et la curiosité sur des thèmes naturels variés.
+**Déroulement étape par étape :**
+1. **Préparation de la "lampe torche" :**
+ * Dessiner sur une feuille de papier épais (type bristol ou cartuline) la forme d'une lampe torche.
+ * Ajouter un faisceau lumineux blanc, en forme de triangle ou de cône évasé, partant de l'ampoule de la lampe. C'est la partie qui permettra de révéler l'image.
+ * Colorier la lampe torche selon l'inspiration.
+ * Découper la forme de la lampe torche avec son faisceau blanc.
+2. **Création de la scène à découvrir :**
+ * Prendre une pochette plastique transparente et refermable (type sachet congélation avec fermeture à glissière).
+ * À l'aide d'un feutre indélébile noir, dessiner sur la surface de la pochette le contour d'une scène, par exemple un paysage (ferme, forêt, fond marin, savane, etc.).
+ * Dessiner ensuite les différents éléments ou créatures que l'on souhaite "découvrir" dans la scène (animaux, plantes, objets naturels, etc.). Pour une ambiance nocturne, privilégier des éléments associés à la nuit (hibou, animaux nocturnes) ou des objets se trouvant à l'intérieur d'un abri (grange).
+ * Colorier ces éléments et le décor avec des feutres indélébiles de couleur.
+3. **Mise en place de l'obscurité :**
+ * Insérer une feuille de papier noir opaque à l'intérieur de la pochette plastique, derrière le dessin. Le dessin est alors obscurci par le papier noir.
+ * Refermer la pochette.
+4. **Découverte et interaction :**
+ * Insérer la "lampe torche" en papier dans la pochette, entre la surface transparente dessinée et la feuille de papier noir.
+ * Glisser la lampe torche sur l'image pour que son faisceau blanc révèle progressivement les éléments colorés cachés.
+ * Encourager la discussion : "Que vois-tu là ?", "Quel animal est-ce ?", "Quel bruit fait-il ?", "Où vit-il ?", "Trouve tous les...".
+**Matériel nécessaire :**
+* Feuille de papier épais (cartuline ou bristol)
+* Crayons de couleur ou feutres pour colorier
+* Ciseaux
+* Pochette plastique transparente et refermable (type sachet congélation)
+* Feutres indélébiles noirs
+* Feutres indélébiles de couleur
+* Feuille de papier noir
+**Lieu conseillé :**
+Principalement en intérieur pour la préparation, mais peut être utilisé en intérieur ou extérieur pour le jeu.
+**Durée estimée :**
+* Préparation (dessin et découpe) : 30 à 60 minutes, selon la complexité et le nombre d'éléments.
+* Activité de jeu : variable, à partir de 15 minutes.
+**Prolongements ou variantes :**
+* **Thèmes variés :** Adapter les dessins à d'autres milieux naturels (océan, jungle, montagne) ou à des saisons spécifiques.
+* **Recherche spécifique :** Demander de trouver des éléments précis (par exemple : "Trouve l'animal qui vole", "Trouve l'animal qui est dans l'eau").
+* **Questionnement :** Poser des questions sur les caractéristiques des éléments découverts (couleur, taille, habitat, alimentation, cris d'animaux, etc.).
+* **Création collective :** Réaliser une grande scène murale sur une feuille transparente et utiliser plusieurs "lampes torches" pour une découverte collective.
+* **Lien avec l'extérieur :** Après l'activité, organiser une petite sortie nocturne ou au crépuscule (en toute sécurité) pour observer des signes de vie nocturne avec de vraies lampes torches.
+===== FIN DE LA FICHE =====

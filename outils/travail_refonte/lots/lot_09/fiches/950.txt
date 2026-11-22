@@ -1,0 +1,10 @@
+ID: 950
+NOM: Fabriquer un appeau à oiseau
+FICHIER: C:\Users\moina\Dropbox\Animation\Activités v2\Fabriquer un appeau à oiseau\_DESC_Capture d'écran 2026-02-08 185746.png (0 page(s), 0 caractères extraits)
+SCAN_A_LIRE_VISUELLEMENT: OUI
+DESCRIPTION_BASE (tronquée, à ne pas utiliser pour classer): Cette activité propose de fabriquer un sifflet ou un appeau à partir de matériaux naturels. Les participants apprendront à utiliser des tiges de plantes comme le fragon ou des feuilles de dactyle, ainsi que du bois ou de l'écorce, pour créer des sons. L'objectif est de reproduire des cris d'oiseaux 
+ANCIEN (comparaison seulement): lieu=Extérieur ; mois=1,2,3,4,5,6,7,8,9,10,11,12 ; cycles=C3
+AUTRES FICHIERS DU DOSSIER: Fabriquer un appeau à Buse.mp4
+===== TEXTE INTÉGRAL DE LA FICHE =====
+
+===== FIN DE LA FICHE =====

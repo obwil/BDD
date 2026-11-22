@@ -1,0 +1,53 @@
+ID: 1200
+NOM: Fabriquer une toupie buissonière
+FICHIER: C:\Users\moina\Dropbox\Animation\Activités v2\Fabriquer une toupie buissonière\_DESC_Fabriquer une toupie buissonière.txt (1 page(s), 3392 caractères extraits)
+SCAN_A_LIRE_VISUELLEMENT: non
+DESCRIPTION_BASE (tronquée, à ne pas utiliser pour classer): Les participants percent une noix de part en part, la vident, et y insèrent un bâtonnet écorcé et lissé. Une ficelle enroulée autour du bâton et tirée brusquement lance la toupie en rotation.
+ANCIEN (comparaison seulement): lieu=Intérieur/Extérieur ; mois=1,2,3,4,5,6,7,8,9,10,11,12 ; cycles=C1,C2,C3
+AUTRES FICHIERS DU DOSSIER: Fabriquer une toupie buissonière.mp4
+===== TEXTE INTÉGRAL DE LA FICHE =====
+Voici la description de l'activité pédagogique :
+### Fabriquer une toupie buissonnière
+Cette activité propose la fabrication d'une toupie traditionnelle à partir d'éléments naturels glanés. Elle permet d'explorer des techniques d'artisanat simples, de développer la dextérité et d'expérimenter les principes de base du mouvement rotatif.
+**Déroulement étape par étape :**
+1. **Préparation de la noix :**
+ * À l'aide d'un poinçon fin, percer un trou traversant la noix de part en part.
+ * Élargir progressivement ce trou avec des poinçons de tailles croissantes pour éviter de fendre la noix.
+ * Vider l'intérieur de la noix à travers ce trou.
+ * Percer un deuxième petit trou sur le côté de la noix, perpendiculaire au premier.
+2. **Préparation du bâtonnet :**
+ * Choisir une branche droite et résistante.
+ * Écorcer la branche et la lisser avec un couteau pour qu'elle puisse tourner librement.
+ * Percer un petit trou à une extrémité du bâtonnet.
+3. **Assemblage du fil et du bâtonnet :**
+ * Passer une extrémité du fil à travers le petit trou latéral de la noix.
+ * Passer l'autre extrémité du fil dans le petit trou percé à l'extrémité du bâtonnet et y faire un nœud solide pour le fixer.
+4. **Montage de la toupie :**
+ * Percer un trou traversant un épi de maïs séché (ou un autre élément du même type).
+ * Insérer l'extrémité du bâtonnet (celle qui n'est pas attachée au fil) dans le trou de l'épi de maïs. Cet épi servira de "manche" ou de "corps" de la toupie.
+ * Introduire le bâtonnet (avec le fil et la noix déjà attachés) dans le trou principal de la noix. Le bâtonnet doit pouvoir tourner librement dans la noix et être centré.
+5. **Finitions et poignée :**
+ * À l'extrémité libre du fil, faire un nœud solide en y attachant un petit morceau de bois, de canne ou de bambou qui servira de poignée pour tirer le fil.
+ * Couper l'excédent de fil.
+6. **Test de la toupie :**
+ * Enrouler le fil autour du bâtonnet.
+ * Tirer sur la poignée du fil pour faire tourner la toupie.
+**Matériel nécessaire :**
+* Une noix entière (sèche)
+* Un bâtonnet droit et résistant
+* Un épi de maïs séché (ou une pomme de pin, une petite courge, une graine de taille similaire...)
+* Du fil résistant
+* Des poinçons de différentes tailles (ou une perceuse à main fine)
+* Un couteau ou un canif
+* Des ciseaux
+* Un petit morceau de bois ou de canne pour la poignée du fil
+**Lieu conseillé :**
+L'activité peut se pratiquer en intérieur pour les étapes de fabrication fines, et en extérieur pour la collecte des matériaux ainsi que pour le jeu et l'expérimentation des toupies.
+**Durée estimée :**
+Environ 1 heure à 1 heure 30, en fonction de la préparation des matériaux et de l'habileté des participants.
+**Prolongements et variantes :**
+* **Matériaux :** Expérimenter avec différentes formes et poids de noix ou d'autres éléments naturels pour le corps de la toupie (coquillages robustes, petites courges séchées, pommes de pin de tailles variées).
+* **Décoration :** Décorer le bâtonnet ou le corps de la toupie avec des motifs naturels, de la peinture végétale ou de la gravure.
+* **Défis :** Organiser des défis pour voir quelle toupie tourne le plus longtemps, parcourt la plus grande distance, ou réussit le plus de figures.
+* **Exploration scientifique :** Aborder des notions simples de physique comme la force centrifuge, l'inertie et l'équilibre en observant les différentes rotations des toupies.
+===== FIN DE LA FICHE =====

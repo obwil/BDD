@@ -1,0 +1,14 @@
+ID: 863
+NOM: Le glucose comme antigel
+FICHIER: C:\Users\moina\Dropbox\Animation\Activités v2\Le glucose comme antigel\_DESC_Le glucose comme antigel.txt (1 page(s), 1645 caractères extraits)
+SCAN_A_LIRE_VISUELLEMENT: non
+DESCRIPTION_BASE (tronquée, à ne pas utiliser pour classer): Cette activité permet d'explorer comment le glucose agit comme un antigel biologique pour protéger les organismes vivants du gel. À travers une expérience simple comparant la congélation d'eau pure et d'eau sucrée, les participants simulent le mécanisme de survie des grenouilles et des insectes qui 
+ANCIEN (comparaison seulement): lieu=Intérieur ; mois=1,2,3,4,5,6,7,8,9,10,11,12 ; cycles=C3
+AUTRES FICHIERS DU DOSSIER: 
+===== TEXTE INTÉGRAL DE LA FICHE =====
+Gelé, mais vivant !
+• Vous apprendrez : Comment le glucose protège les grenouilles en hibernation.
+• Il vous faudra : Une bassine, un thermomètre, deux petits verres, des glaçons, de l'eau, du sel, un sachet de sucre, un marqueur.
+• Contexte : Le glucose, comme l'antigel du moteur de votre voiture, abaisse le point de congélation de l'eau. Dans cette activité, considérez le sucre comme une forme de glucose. L'abaissement du point de congélation du liquide dans une cellule la protège du gel et de l'arrachement (rappelez-vous que le liquide se dilate lorsqu'il gèle). Chez les espèces qui hivernent congelées dans la litière de feuilles, les « grenouilles », le foie de la grenouille convertit le glycogène en glucose, ce qui empêche la formation de cristaux de glace dans les cellules et la mort de la grenouille. Toute eau en dehors des cellules gèle, mais ne cause aucun dommage.
+• Procédure : Remplissez un bassin avec environ 0,5 pt. (250 ml) de glace et d'eau et attendez que le mélange atteigne 32°F (0°C). Utilisez un thermomètre pour vérifier. Ajoutez ¼ c. (60 g) de sel, ce qui abaissera encore davantage la température de l'eau. Ajoutez 2 c. (10 ml) d'eau froide du robinet dans deux petits verres étiquetés A et B. Ajoutez du sucre dans B. Placez les deux verres dans la bassine contenant l'eau glacée salée. Attendez une dizaine de minutes et comparez les deux verres. L’eau du verre A aurait dû geler, tandis que le mélange eau-sucre du verre B serait resté liquide. Pourquoi pensez-vous que c'était le cas ? Qu’est-ce que cela nous apprend sur la façon dont les grenouilles (et presque tous les insectes) survivent à l’hiver ?
+===== FIN DE LA FICHE =====

@@ -1,0 +1,85 @@
+ID: 169
+NOM: Poubelle ou compost
+FICHIER: C:\Users\moina\Dropbox\Animation\Activités v2\Poubelle ou compost\_DESC_Poubelle ou compost.pdf (1 page(s), 2754 caractères extraits)
+SCAN_A_LIRE_VISUELLEMENT: non
+DESCRIPTION_BASE (tronquée, à ne pas utiliser pour classer): Cette activité invite les participants à comparer le cycle de vie d'une pomme jetée à la poubelle et d'une pomme compostée. En reconstituant ces deux parcours et en identifiant les consommations d'énergie, d'eau et d'essence associées, l'activité met en lumière les impacts environnementaux de la con
+ANCIEN (comparaison seulement): lieu=Intérieur ; mois=1,2,3,4,5,6,7,8,9,10,11,12 ; cycles=C2,C3
+AUTRES FICHIERS DU DOSSIER: Poubelle ou compost2.pdf; Poubelle ou compost3.pdf
+===== TEXTE INTÉGRAL DE LA FICHE =====
+Licence Creative Commons - pas d’utilisation commerciale - citation de l’auteur
+Cognitif
+« Course au 
+compost »
+30 min-1h
+Préparation 
+Imprimer et plastifier les 
+cartes. 
+Matériel
+et Annexe
+Annexe 1 : 2 jeux de cartes 
+des cycles de la pomme. 
+Annexe 2 : 10 étiquettes 
+énergie, eau, essence. 
+Déroulement
+Etape 1 : représentations initiales 
+Demandez aux participants quelle est la différence entre 
+une pomme achetée en magasin puis jetée à la poubelle et 
+une pomme cueillie sur un arbre puis jetée au compost ? 
+Vous pouvez noter les hypothèses. 
+Etape 2 : compost ou poubelle ? 
+Constituez 
+des 
+petits 
+groupes, 
+demandez-leur 
+de 
+reconstituer les deux cycles de la pomme. Corrigez tous 
+ensemble, puis donnez-leur les étiquettes « énergie, eau et 
+essence ». 
+Les participants doivent les replacer aux étapes qui 
+demandent l’un ou plusieurs de ces éléments. 
+De quoi s’aperçoivent-ils ? La pomme qui finit au compost 
+ne consomme aucune énergie et fournit de la bonne terre 
+que l’on peut mettre au jardin. Elle a, en quelque sorte, une 
+deuxième vie.
+Et pour la deuxième pomme ? 
+Elle est d’abord transportée à l’usine de traitement pour 
+être nettoyée : essence et eau.
+Puis, un camion la récupère et la transporte jusqu’au 
+magasin : essence et énergie.
+Elle est ensuite achetée et rapportée dans un foyer qui va la 
+relaver avant de la consommer : (essence), énergie et eau.
+Puis, le trognon est jeté à la poubelle qui sera emmenée à 
+l’usine d’incinération pour être brûlée : énergie et essence.
+De quoi s’aperçoivent-ils ? La pomme achetée puis jetée 
+nécessite beaucoup d’énergie, d’eau et d’essence et, à la 
+fin de son cycle, la pomme disparaît complètement. 
+Trucs et astuces 
+de l’animateur
+Partez des représentations 
+et des questionnements des 
+enfants. Demandez-leur s’ils 
+ont un compost ou un jardin 
+à la maison et ce qu’ils en 
+font.
+Compost ou Poubelle ? 
+Compost ou Poubelle ? 
+Quelle est la différence entre une pomme achetée en magasin puis une fois mangée, jetée à la 
+poubelle et une pomme cueillie sur l’arbre puis jetée au compost ? La première est envoyée en 
+usine d’incinération, elle se retrouve sous terre dans un site d’enfouissement, privée d’oxygène. 
+Sa dégradation dans le sol entraîne alors des émanations de méthane, un gaz à effet de serre lié 
+aux changements climatiques. Lorsque cette pomme est jetée au compost, elle se transforme en 
+fertilisant qui améliore la qualité des sols et donc la croissance des plantes.
+Résumé 
+Une activité pour 
+comparer le cycle d’une 
+pomme compostée 
+avec celui d’une pomme 
+commercialisée.
+Objectifs 
+- Découvrir le cycle d’une pomme selon où l’endroit elle 
+jetée,
+- Comprendre l’utilité de composter,
+- Identifier les impacts d’une pomme achetée en grande 
+surface.
+===== FIN DE LA FICHE =====

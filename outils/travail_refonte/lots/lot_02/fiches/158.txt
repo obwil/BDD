@@ -1,0 +1,22 @@
+ID: 158
+NOM: Faire un test de personnalité nature
+FICHIER: C:\Users\moina\Dropbox\Animation\Activités v2\Faire un test de personnalité nature\_DESC_Faire un test de personnalite nature.txt (1 page(s), 1509 caractères extraits)
+SCAN_A_LIRE_VISUELLEMENT: non
+DESCRIPTION_BASE (tronquée, à ne pas utiliser pour classer): Les participants répondent à un questionnaire à choix multiples pour découvrir leur profil nature parmi six types : Aventurier de la Forêt, Artiste de la Nature, Naturaliste, Protecteur des Animaux, Jardinier en Herbe, Cueilleur. Des cartes et illustrations imprimables complètent l’activité.
+ANCIEN (comparaison seulement): lieu=Intérieur/Extérieur ; mois=1,2,3,4,5,6,7,8,9,10,11,12 ; cycles=C1,C2,C3
+AUTRES FICHIERS DU DOSSIER: test 0; test 1; test 2; test 3
+===== TEXTE INTÉGRAL DE LA FICHE =====
+Faire un test de personnalité nature
+Les participants répondent à un questionnaire à choix multiples pour découvrir leur "profil nature". Chaque réponse correspond à un type de relation à la nature. À la fin, on comptabilise les réponses majoritaires pour révéler le profil dominant du participant.
+Profils possibles :
+- L'Aventurier de la Forêt : aime l'aventure, grimper, courir, camper, faire du feu, maîtriser les nœuds, installer des camps et fabriquer des cabanes ou radeaux
+- L'Artiste de la Nature : inspiré par la nature, créatif, aime dessiner, peindre, photographier, faire de la musique verte, du land art ou de l'artisanat (vannerie, modelage d'argile)
+- Le Naturaliste : connaît les animaux, les plantes, leurs relations, le chant des oiseaux, les traces et indices
+- Le Protecteur des Animaux : prend soin des êtres vivants, beaucoup d'empathie, sait les soigner et créer des abris
+- Le Jardinier en Herbe : patient et attentif, aime récolter, étudier et cultiver les plantes
+- Le Cueilleur : connaît les usages des plantes (toxique, médicinale, comestible)
+Le dossier contient plusieurs versions du test (test 0 à test 3), dont une version imprimable (PDF/DOCX), une version HTML interactive, un tableau de suivi animateur et un tableau élèves pour la collecte des résultats. La version la plus aboutie (test 3) inclut également des illustrations et cartes de personnalités imprimables.
+Lieu : intérieur ou extérieur
+Matériel : questionnaire imprimé (ou projeté), crayons
+Durée : 20-30 minutes
+===== FIN DE LA FICHE =====

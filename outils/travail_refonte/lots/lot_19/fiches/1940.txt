@@ -1,0 +1,21 @@
+ID: 1940
+NOM: Faire un herbier
+FICHIER: C:\Users\moina\Dropbox\Animation\Activités v2\Faire un herbier\_DESC_Faire un herbier.txt (1 page(s), 1766 caractères extraits)
+SCAN_A_LIRE_VISUELLEMENT: non
+DESCRIPTION_BASE (tronquée, à ne pas utiliser pour classer): Les enfants récoltent respectueusement des plantes sauvages lors d'une sortie nature, les identifient avec une application, puis les pressent et les conservent dans des herbiers individuels et collectifs. L'activité combine la découverte botanique, l'identification d'espèces et l'apprentissage des t
+ANCIEN (comparaison seulement): lieu=Intérieur/Extérieur ; mois=3,4,5,6,7,8,9,10 ; cycles=C2,C3
+AUTRES FICHIERS DU DOSSIER: Déroulé.docx
+===== TEXTE INTÉGRAL DE LA FICHE =====
+Faire un herbier
+Objectifs
+• Apprendre à repérer et identifier des plantes sauvages lors d'une sortie.
+• Découvrir les techniques de prélèvement respectueux, de pressage et de conservation des végétaux.
+• Constituer un herbier collectif et des herbiers individuels pour chaque enfant.
+Déroulé
+Préparation du matériel : découper des feuilles de papier Canson A3 en format A5 pour les herbiers individuels, prévoir du ruban adhésif transparent (distribué par l'animateur au fur et à mesure) et un grand cahier pour stocker temporairement les récoltes collectives pendant la marche.
+Cueillette : l'activité repose sur un principe de « récompense » et de respect de la nature. Les enfants doivent d'abord trouver une espèce pour l'herbier collectif. Seul l'animateur récolte l'échantillon complet (fleur, feuille et, si possible, racine). Une fois l'espèce trouvée, l'enfant peut cueillir son propre échantillon, avec une tige assez longue pour pouvoir le fixer, pour son herbier personnel.
+Identification : les plantes sont identifiées immédiatement avec l'application PlantNet, pour ne pas perdre le fil. Une petite étiquette est placée à côté de chaque plante dans le presse-fleurs, et la liste des espèces déjà récoltées est tenue à jour.
+Pressage et conservation : l'herbier collectif est placé dès le retour dans le grand presse-fleurs ; les herbiers des enfants sont rangés dans un presse-fleurs plus petit, avec une feuille Canson vierge entre chaque herbier. Pressage pendant 24 h avant de libérer la place pour le groupe suivant. Changer le papier journal une fois par semaine pour absorber l'humidité et éviter les moisissures.
+Points de vigilance
+Certaines fleurs d'arbres (cornouiller, frêne) sont éphémères et leur résistance au pressage reste à confirmer.
+===== FIN DE LA FICHE =====

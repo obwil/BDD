@@ -1,0 +1,108 @@
+ID: 113
+NOM: Infiltration de l'eau
+FICHIER: C:\Users\moina\Dropbox\Animation\Activités v2\Infiltration de l'eau\_DESC_Infiltration de l'eau.pdf (2 page(s), 3109 caractères extraits)
+SCAN_A_LIRE_VISUELLEMENT: non
+DESCRIPTION_BASE (tronquée, à ne pas utiliser pour classer): Cette activité propose aux participants de comprendre le processus d'infiltration de l'eau dans le sol. À l'aide de bouteilles coupées et de différents matériaux (sable, gravier, terre glaise), ils observent et comparent la vitesse d'écoulement de l'eau, simulant ainsi la formation des nappes phréat
+ANCIEN (comparaison seulement): lieu=Intérieur ; mois=1,2,3,4,5,6,7,8,9,10,11,12 ; cycles=C2,C3
+AUTRES FICHIERS DU DOSSIER: 
+===== TEXTE INTÉGRAL DE LA FICHE =====
+04
+LA NAPPE
+PHRÉATIQUE
+LE CYCLE
+DE L’EAU
+LA NAPPE 
+PHRÉATIQUE
+FICHE NO
+04
+01. MATÉRIEL
+02. PRÉPARATION
+Dans la malle
+• Cutter
+À prévoir
+• Sable
+• Terre glaise ou plasticine
+• Gravier
+• 3 bouteilles en plastique
+ vides avec leur bouchon
+• Eau
+• Compas
+• 3 petites bouteilles en 
+ plastique ou 3 récipients 
+ de même contenance
+• Découpez les 3 grandes bouteilles (1,5l) 
+environ aux 2/3 de leur hauteur.
+- - - - - - - - - - - - - - - - - - - - - - - - - - 
+• Trouez les bouchons des bouteilles (4 à 5 
+trous) avec la pointe du compas.
+- - - - - - - - - - - - - - - - - - - - - - - - - - 
+• Revissez les bouchons sur les goulots.
+ - - - - - - - - - - - - - - - - - - - - - - - - - 
+• Disposez la partie supérieure de chaque 
+bouteille sur sa partie inférieure à la façon d’un 
+entonnoir.
+- - - - - - - - - - - - - - - - - - - - - - - - - - 
+• Remplissez chaque bouteille (partie entonnoir) 
+avec un matériau (sable, gravier, plasticine ou 
+terre glaise).
+- - - - - - - - - - - - - - - - - - - - - - - - - - 
+• Remplissez les trois petites bouteilles d’eau.
+- - - - - - - - - - - - - - - - - - - - - - - - - - 
+• Versez simultanément le contenu des petites 
+bouteilles, de préférence à la même vitesse, 
+dans les trois entonnoirs.
+- - - - - - - - - - - - - - - - - - - - - - - - - - 
+• À quelle vitesse l’eau va-t-elle s’écouler à 
+travers les différents matériaux ?
+- - - - - - - - - - - - - - - - - - - - - - - - - - 
+• Observez.
+Fonds européen agricole pour le développement 
+durable : l’Europe investit dans les zones rurales
+Avec 
+le soutien de la
+04
+LA NAPPE
+PHRÉATIQUE
+• L’entonnoir contenant le 
+gravier laisse passer toute 
+l’eau très rapidement.
+03. OBSERVATIONS
+AS-TU BIEN COMPRIS?
+En réalisant cette expérience, nous constatons que l’eau s’écoule diff éremment 
+selon le matériau qu’elle traverse. Certains laissent l’eau s’écouler très facilement, 
+à l’image du gravier, mais d’autres la retiennent en partie, voire complètement. 
+Les matériaux qui laissent passer l’eau sont dits perméables (comme le calcaire), 
+ceux qui la retiennent sont dits imperméables (comme l’argile ou le schiste). Ce 
+phénomène se produit dans la nature : lorsqu’il pleut, l’eau s’inﬁ ltre dans le sol 
+et traverse les diff érentes couches qui le composent. 
+Lorsque l’eau rencontre une couche imperméable, elle s’accumule et donne 
+naissance aux grands réservoirs d’eau souterrains que nous appelons les nappes 
+phréatiques. C’est en partie dans ces nappes phréatiques que nous allons puiser 
+l’eau qui se retrouvera dans notre robinet. 
+• L’eau s’accumule dans 
+l’entonnoir 
+contenant 
+le 
+sable, avant de s’écouler 
+doucement.
+• La plasticine retient l’eau 
+dans l’entonnoir. Elle ne 
+s’écoule pas du tout dans le 
+récipient.
+Vous pouvez renouveler l’expérience avec d’autres 
+matériaux (terre, cailloux, sable sec, sable humide, etc.)
+Que pouvez-vous en conclure ? 
+Ce phénomène se produit dans la nature. 
+De quoi s’agit-il ? 
+Infiltration
+Couche 
+imperméable
+Nappe
+phréatique
+Couches
+perméables
+Fonds européen agricole pour le développement 
+durable : l’Europe investit dans les zones rurales
+Avec 
+le soutien de la
+===== FIN DE LA FICHE =====

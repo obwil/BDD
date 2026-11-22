@@ -1,0 +1,30 @@
+ID: 1776
+NOM: jeu des chasseurs qui tirent au ballon sur des lapins en rythme
+FICHIER: C:\Users\moina\Dropbox\Animation\Activités v2\jeu des chasseurs qui tirent au ballon sur des lapins en rythme\_DESC_jeu des chasseurs qui tirent au ballon sur des lapins en rythme.txt (1 page(s), 2294 caractères extraits)
+SCAN_A_LIRE_VISUELLEMENT: non
+DESCRIPTION_BASE (tronquée, à ne pas utiliser pour classer): Jeu de poursuite dynamique où des « chasseurs » équipés de ballons tentent de toucher des « lapins » qui se déplacent librement. Les deux groupes évoluent en suivant le rythme d'une musique. À l'arrêt de la musique, les chasseurs essaient de toucher les lapins avec leur ballon ; les lapins touchés s
+ANCIEN (comparaison seulement): lieu=Intérieur ; mois=1,2,3,4,5,6,7,8,9,10,11,12 ; cycles=C2,C3
+AUTRES FICHIERS DU DOSSIER: 
+===== TEXTE INTÉGRAL DE LA FICHE =====
+Nom : Les chasseurs
+Catégorie : Jeu de déplacement / poursuite / expression corporelle / rythme
+Âge : CE-CM (environ 8-12 ans)
+Lieu : Gymnase, salle, cour
+Nombre de participants : Grand groupe (classe entière, 5 ou 6 chasseurs)
+Matériel : Musique « Age Tendre » de Francis Lai, ballons (un par chasseur)
+DÉROULEMENT :
+Les « chasseurs » (pour cinq ou six joueurs) sont équipés de ballons en guise de fusils. Les autres joueurs, les « lapins », se déplacent librement en suivant au choix le tempo ou le rythme de la musique. Les chasseurs se déplacent eux aussi, en dribblant ou en jonglant avec leur ballon. C'est la trêve !
+À l'arrêt de la musique, les chasseurs essaient de toucher les lapins avec le ballon. Les lapins pris s'immobilisent. À la reprise de la musique, les lapins touchés dansent sur place au lieu de se déplacer et les chasseurs reprennent leurs évolutions avec leur ballon, mais ne peuvent plus toucher les autres lapins.
+OBJECTIFS PÉDAGOGIQUES :
+- Accorder ses déplacements à la musique
+- Être attentif aux changements de situation : passer d'une attitude décontractée à une attitude vigilante
+- Pour les chasseurs : lancer le ballon avec précision quand les hostilités sont ouvertes
+- Pour tous les joueurs : maîtrise des déplacements — ceux-ci doivent être variés et rapides pour être efficaces
+OBSERVATIONS :
+Laisser une plage musicale suffisamment longue pour éviter d'emblée des comportements d'esquive, puis alterner les moments longs et courts.
+Le jeu de poursuite est très motivant et souvent, à la reprise de la musique, les enfants ont du mal à retrouver leur attitude première : se déplacer en rythme.
+VARIANTE / TÂCHE 1 :
+Les lapins touchés dessinent avec leurs bras la « bulle », c'est-à-dire l'espace proche qui leur est accessible, la « maison » qu'ils habitent (mais sans déplacer les pieds) à la reprise de la musique.
+Objectifs de la variante : Localisation de l'espace proche, accessible dans toutes les directions : haut, bas, avant, arrière, obliques, à droite, à gauche…
+Observations de la variante : Les enfants ont tendance à se cantonner à l'espace visuellement accessible, devant eux. Le maître peut alors rajouter la consigne d'exploitation de l'espace arrière et faire noter la possibilité qu'ont les genoux de se fléchir, le buste de se tourner.
+===== FIN DE LA FICHE =====

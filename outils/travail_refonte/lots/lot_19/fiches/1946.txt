@@ -1,0 +1,21 @@
+ID: 1946
+NOM: Label arbres remarquables
+FICHIER: C:\Users\moina\Dropbox\Animation\Activités v2\Label arbres remarquables\_DESC_Label arbres remarquables.txt (1 page(s), 1462 caractères extraits)
+SCAN_A_LIRE_VISUELLEMENT: non
+DESCRIPTION_BASE (tronquée, à ne pas utiliser pour classer): Activité pédagogique de terrain pour identifier et évaluer les arbres remarquables selon des critères spécifiques : âge, dimensions physiques, historique et esthétique. Les participants apprennent à estimer l'âge, mesurer la hauteur et la circonférence d'un arbre, et découvrir le label officiel de p
+ANCIEN (comparaison seulement): lieu=Extérieur ; mois=1,2,3,4,5,6,7,8,9,10,11,12 ; cycles=C3
+AUTRES FICHIERS DU DOSSIER: Identifier arbres remarquables pour label.pdf; Label arbres remarquables.pdf
+===== TEXTE INTÉGRAL DE LA FICHE =====
+Label arbres remarquables
+Objectifs
+• Savoir identifier un arbre remarquable à partir de critères : âge, dimensions, histoire et croyances, esthétique.
+• Apprendre à estimer l'âge et à mesurer la hauteur et la circonférence d'un arbre.
+• Découvrir le label « arbre remarquable » et ce qu'il implique pour la protection de l'arbre.
+Description
+Comment identifier un arbre remarquable ?
+• Âge : un âge avancé est important, mais dépend de l'essence (un if de 500 ans n'est pas exceptionnel, un hêtre de 500 ans l'est). On l'estime avec des archives (cartes postales, gravures), la localisation et des témoignages, sans abîmer l'arbre. Signes de vieillesse : faible vigueur, aspect irrégulier du tronc et des branches (bourrelets, tronc creux, contreforts importants).
+• Critères physiques : la hauteur se mesure avec une croix de bûcheron, facile à fabriquer ; la circonférence se mesure à 1,30 m du sol, dans un plan perpendiculaire à l'axe du tronc. Les seuils dépendent de l'essence (un châtaignier de 4 m de circonférence n'est pas exceptionnel, un érable de Montpellier de plus de 3 m l'est).
+• Historique et croyances : arbre associé à un personnage ou à un événement historique, à une légende ou une croyance.
+• Critères esthétiques : morphologie et port de l'arbre.
+Exemples cités : l'olivier millénaire de Roquebrune-Cap-Martin, le châtaignier de Zonza (14 m de circonférence), le platane de Cézy (42 m de haut), le chêne-chapelle d'Allouville-Bellefosse.
+===== FIN DE LA FICHE =====

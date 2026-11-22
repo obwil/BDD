@@ -1,0 +1,73 @@
+R=[]
+def r(id,th,thj,ty,ty2,tyj,fa,faj,mi,mij,mois,moisj,lieu,lieuj,cyc,cycj,ver):
+    R.append(dict(id=id,th=th,thj=thj,ty=ty,ty2=ty2,tyj=tyj,fa=fa,faj=faj,mi=mi,mij=mij,mois=mois,moisj=moisj,lieu=lieu,lieuj=lieuj,cyc=cyc,cycj=cycj,ver=ver))
+r(222,"T046","L'objectif est de découvrir les « trésors » (insectes, champignons, indices d'animaux) que renferme le bois mort, donc la biodiversité d'un écosystème forestier.",
+  "TY10","TY01","Les groupes partent chercher et rapporter des échantillons (bois, écorce, insectes) pour les présenter puis les exposer ; la recherche sur le terrain est le second temps fort.",
+  "FA2","La fiche vise à comprendre la valeur des espèces du bois mort et pourquoi il faut protéger ces formes de vie : on peut poser des questions de contrôle.",
+  "MI01","Les « espèces vivant en forêt » et le bois mort sont le sujet de la fiche : l'activité est construite autour du bois mort forestier.",
+  "","Besoin : bois mort, écorce, insectes ou larves, champignons vieux, indices d'animaux, présents en toutes saisons (larves et bois mort persistent l'hiver) ; aucune saison n'est écrite : toute l'année.",
+  "","L'ancien lieu Extérieur est cohérent : les missions se font dans un espace d'observation délimité en forêt.",
+  "","Public « enfants » en classe avec enseignant, cohérent avec C1 à C3.","")
+r(223,"T082","La fiche « Sapin ou pas sapin ? » apprend à reconnaître les principaux conifères (pin, mélèze, épicéa, Douglas) avec une clé de détermination.",
+  "TY01","TY09","L'activité consiste à identifier des conifères à l'aide d'une clé ; l'identification se fait les yeux bandés par le toucher et l'odorat (second temps fort).",
+  "FA2","Le but est de connaître et reconnaître des espèces de résineux : une question de contrôle est possible (quel conifère ?).",
+  "MI00","Aucun milieu n'est imposé : les rameaux et cônes sont apportés, la forêt n'est citée que dans le sous-titre.",
+  "","Besoin : rameaux et cônes frais de conifères, persistants et disponibles toute l'année ; la clé prévoit même le cas « rameau sans aiguilles (hiver) » du mélèze : toute l'année.",
+  "Intérieur/Extérieur","Les enfants sont assis sur des chaises avec des échantillons apportés : l'activité se fait dedans comme dehors (l'ancien lieu Extérieur est trop restrictif).",
+  "","La fiche précise « bonne maîtrise de la lecture » (clé écrite) : cohérent avec C2,C3.","")
+r(225,"T076","La fiche veut faire découvrir l'arc-en-ciel de couleurs cachées dans un terrain vert et la variété de plantes qui l'explique : la diversité végétale.",
+  "TY01","","Les jeunes cherchent en binôme dans le terrain une couleur correspondant à chaque pastille : observation directe.",
+  "FA1","Le but premier est de « voir la nature de façon différente » ; l'enfant atteindrait ce but même sans retenir de fait précis.",
+  "MI00","Champ, prairie ou forêt ne sont cités qu'en exemples de terrain ; la fiche propose aussi le parc ou la cour d'école.",
+  "","Besoin : des couleurs variées dans un terrain naturel, trouvables à toute saison (feuilles, écorce, mousses, baies) ; la fiche ne fixe aucune saison : toute l'année.",
+  "","Extérieur cohérent : on parcourt un terrain naturel ou planté (parc, jardin).",
+  "","Les « plus petits » sont mentionnés et une classe est évoquée : cohérent avec C1 à C3.","")
+r(226,"-:Expression orale et récit (jeu de vérité ou mensonge)","Le jeu consiste à raconter une anecdote vraie ou inventée et à voter : aucun lien avec la nature.",
+  "TY07","","Le cœur de l'activité est de raconter une histoire à voix haute devant le groupe.",
+  "FA5","Aucune famille ne correspond ; FA5 est la moins mauvaise car on invente et raconte une histoire.",
+  "MI00","Le lieu proposé est Intérieur/Extérieur et aucun milieu n'est cité : valeur par défaut.",
+  "","Jeu de récit et de vote sans élément naturel : pas de restriction.",
+  "","La fiche écrit « Lieu : Intérieur / Extérieur », identique à l'ancien lieu.",
+  "C2,C3","La fiche indique « Niveau : CE - CM », soit cycles 2 et 3 ; le C1 de l'ancien n'est pas cohérent.","Activité hors nature (expression orale et cohésion de groupe) ; étiquette proposée : expression orale. Cycle C1 de l'ancien retiré (à confirmer).")
+r(227,"T093,T012","Le jeu porte sur les usages de l'eau sur un site (puits, eau potable, eaux usées, récupération de pluie, mare) : l'eau et son usage comme ressource.",
+  "TY03","TY01","C'est un jeu de piste par équipes avec missions à lieux numérotés (rallye) ; on observe chaque lieu pour répondre.",
+  "FA2","La fiche a pour but de sensibiliser aux usages de l'eau avec une correction des 8 questions : on peut contrôler les acquis.",
+  "MI00","Le parcours est propre au site de l'Écolothèque (puits, mare, serre, aire météo) ; aucun milieu générique n'est requis.",
+  "","Besoin : les 8 lieux du site, accessibles à toute saison ; la serre chauffée en hiver est même citée : toute l'année.",
+  "","Extérieur cohérent : parcours entre 8 lieux du parc.",
+  "","Public « 7 ans et + », dans C2 et C3 comme dans l'ancien.","Jeu de piste conçu pour le site précis de l'Écolothèque (plan, photos, réponses locales) : peu réutilisable ailleurs sans adaptation.")
+r(228,"T072,T058","On compare des images d'oiseaux et on décrit leurs différences avec le vocabulaire des parties du corps de l'oiseau.",
+  "TY04","TY01","Le support est un jeu de 15 cartes présentées par paires ; l'observation attentive en est l'exercice.",
+  "FA2","Les objectifs sont d'exercer l'observation et d'apprendre le vocabulaire des parties de l'oiseau : on peut poser une question de contrôle.",
+  "MI00","Les icônes de la fiche indiquent arbre et maison (dehors ou dedans) et aucun milieu n'est cité.",
+  "","Jeu sur cartes sans matériau naturel : pas de restriction.",
+  "","Les pictogrammes arbre et maison confirment Intérieur/Extérieur.",
+  "","Aucun public n'est précisé dans la fiche ; l'ancien C2,C3 reste plausible.","")
+r(229,"T051,T077","On lit sur les rides de l'écorce l'âge d'une branche et la croissance annuelle liée aux bourgeons terminaux et latéraux.",
+  "TY01","","On observe des rameaux (frêne, hêtre) pour y repérer les marques de croissance de chaque année.",
+  "FA2","La fiche apprend comment lire l'âge et la croissance d'une branche : on peut poser une question de contrôle.",
+  "MI00","Aucun milieu n'est cité : les rameaux de feuillus se trouvent partout.",
+  "","Besoin : rameaux de feuillus avec rides et bourgeons, visibles toute l'année ; « Les arbres en hiver » n'est que le titre du dossier, la fiche ne l'impose pas : pas de restriction.",
+  "","Les rameaux peuvent être observés dehors ou rapportés dedans : Intérieur/Extérieur cohérent.",
+  "","Aucun public précis ; l'ancien C2,C3 reste plausible.","")
+r(231,"T083","Le but est d'apprendre à valoriser d'autres points de vue en partageant ce que chacun voit d'un même objet naturel ; aucune thématique nature précise ne convient.",
+  "TY01","TY11","Chaque participant observe un même objet naturel pendant la promenade, puis on partage les descriptions.",
+  "FA1","Le but est l'attention à ce que l'on voit et l'ouverture aux autres perspectives, sans fait à retenir.",
+  "MI00","L'objet est choisi lors d'une promenade (souche, trou, panorama) sans milieu imposé.",
+  "","Besoin : un objet naturel quelconque, toujours disponible : pas de restriction.",
+  "","Extérieur cohérent : l'observation se fait « lors d'une promenade ».",
+  "","Public non précisé ; C1 à C3 reste plausible.","Thématique de repli (Cohésion sociale) : l'objectif porte sur les points de vue, pas sur un sujet nature précis.")
+r(233,"T020","Les participants observent le ciel nocturne, repèrent des étoiles et tracent des constellations.",
+  "TY06","TY01","On dessine au stylo phosphorescent les étoiles « volées » et on encadre un cadre étoilé ; on observe le ciel pour cela.",
+  "FA5","L'enfant repart avec un dessin encadré, un « cadre étoilé qui brillera dans la nuit ».",
+  "MI00","Aucun milieu n'est cité : il faut seulement un lieu avec le ciel visible.",
+  "","Besoin : ciel nocturne avec étoiles, visible toute l'année ; la fiche ne cite aucune saison : pas de restriction.",
+  "","Extérieur cohérent : le dessin se fait en regardant les étoiles à travers le cadre, bras tendus.",
+  "","Public non précisé ; l'ancien C2,C3 reste plausible.","")
+r(234,"T066","L'activité fait découvrir les soies du lombric, un annélide, qui lui permettent de s'accrocher et d'avancer.",
+  "TY02","TY09","On teste le crissement sur de l'aluminium et la sensation des soies selon le sens : manipulation qui explique la reptation ; l'écoute et le toucher sont le second temps fort.",
+  "FA2","L'expérience explique comment le ver avance grâce à ses soies : on peut poser une question de contrôle.",
+  "MI00","Aucun milieu n'est cité (seulement un ver de terre et une feuille d'aluminium).",
+  "","Besoin : un lombric ; la fiche ne donne aucune saison : pas de restriction.",
+  "Intérieur/Extérieur","Il suffit d'un ver de terre, d'une feuille d'aluminium et du silence : l'activité se fait dedans comme dehors (l'ancien Extérieur est trop restrictif).",
+  "","Public non précisé ; l'ancien C1 à C3 reste plausible pour une expérience simple.","")

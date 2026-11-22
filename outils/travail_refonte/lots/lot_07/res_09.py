@@ -1,0 +1,123 @@
+R=[]
+def r(id,th,thj,ty,ty2,tyj,fa,faj,mi,mij,mois,moisj,lieu,lieuj,cyc,cycj,ver):
+    R.append(dict(id=id,th=th,thj=thj,ty=ty,ty2=ty2,tyj=tyj,fa=fa,faj=faj,mi=mi,mij=mij,mois=mois,moisj=moisj,lieu=lieu,lieuj=lieuj,cyc=cyc,cycj=cycj,ver=ver))
+
+r(740,"T013,T008",
+  "La fiche vise les connaissances sur l'éco-mobilité : réchauffement climatique, pollutions, gaz à effet de serre, avec choix de modes de transport.",
+  "TY04","TY11",
+  "Jeu de plateau par équipes avec cartes « profil », « question » et « trajet » et pions ; chaque proposition de trajet est discutée par tous.",
+  "FA2",
+  "Les questions du meneur de jeu servent à reparler des notions (gaz à effet de serre, conséquences du réchauffement) : une question de contrôle est possible.",
+  "","Jeu de table sur plateau, activité en intérieur : aucun milieu.",
+  "","Jeu de plateau et de cartes sans matériau saisonnier : pas de restriction.",
+  "","Jeu de plateau autour d'une table : Intérieur de l'ancienne base conservé.",
+  "C3,C4","La fiche annonce « Cycle 3 (8-11 ans), Collège, Lycée » : C4 ajouté en plus du C3 existant.",
+  "Public annoncé jusqu'au lycée : C4 proposé, le lycée n'est pas couvert par les cycles.")
+
+r(742,"T065,T003",
+  "Le jeu simule la vie annuelle d'un crapaud (reproduction, hibernation, dangers) et propose des gestes pour aider les amphibiens.",
+  "TY04","TY05",
+  "Plateau de jeu circulaire à cartes, dés et pions ; la fiche détaille aussi sa fabrication en carton plume (environ un tiers du document).",
+  "FA2",
+  "Les cases questions (respiration, stades de développement, pontes, hibernation) permettent une question de contrôle sur les amphibiens.",
+  "","Jeu de plateau fabriqué et joué en intérieur : aucun milieu.",
+  "","Les saisons ne sont que les cases du plateau : le jeu peut se jouer toute l'année.",
+  "","Jeu de plateau à manipuler sur table : Intérieur de l'ancienne base conservé.",
+  "","La fiche n'indique aucun public : les cycles de la base (C2,C3) ne sont pas contredits.",
+  "")
+
+r(743,"T065,T051",
+  "Le jeu fait ordonner les étapes du cycle de vie de la grenouille (œufs, embryons, têtards, jeune grenouille, adulte).",
+  "TY04","",
+  "Piste de jeu avec dé, pions, feuille de route et cartes à collecter dans l'ordre du cycle de vie.",
+  "FA2",
+  "Le but est de mémoriser l'ordre des événements du cycle de vie : une question de contrôle est possible.",
+  "","Jeu de table en classe : aucun milieu.",
+  "","Le jeu se joue après la découverte du cycle avec des figurines : aucun besoin saisonnier.",
+  "","Jeu sur table avec feuille de route et pions : Intérieur de l'ancienne base conservé.",
+  "","Proposé aux élèves de grande section : C1 déjà présent dans l'ancienne valeur C1,C2.",
+  "")
+
+r(744,"T080",
+  "La fiche explique les vecteurs de dispersion des graines (vent, eau, animaux, humains) et les adaptations des fruits et graines.",
+  "TY04","",
+  "Le dossier comprend un plateau de jeu et des cartes numérotées ; la fiche lue est l'affiche explicative qui accompagne le jeu.",
+  "FA2",
+  "L'affiche transmet des notions sur les vecteurs et les adaptations des graines, vérifiables par question de contrôle.",
+  "MI00","Aucun milieu n'est imposé : l'affiche ne cite le parking, le mur ou l'île que comme exemples de colonisation.",
+  "","La dispersion des graines est décrite comme principe général, sans saison imposée ; le jeu ne dépend pas d'un matériau saisonnier.",
+  "","Jeu jouable dedans ou dehors : Intérieur/Extérieur de l'ancienne base conservé.",
+  "","Aucun public écrit dans la fiche : C2,C3 de la base non contredits.",
+  "Le texte lu est une affiche ; les règles du jeu sont dans des fichiers annexes (plateau, cartes, dossier pédagogique) : type de jeu déduit du nom et des fichiers.")
+
+r(745,"-:jeu de société médiéval",
+  "Jeu de casse-tête à dé (remplir sa planche de pièces) sans aucun lien avec la nature.",
+  "TY04","",
+  "Planche quadrillée, pièces et dé : jeu dont le support principal est un matériel de jeu.",
+  "FA1",
+  "Famille choisie par défaut : le jeu est un simple moment ludique entre deux joueurs sans visée d'apprentissage.",
+  "MI00","Jeu jouable partout, sans milieu cité (lieu actuel Intérieur/Extérieur).",
+  "","Jeu de société sans matériau saisonnier : pas de restriction.",
+  "","Jeu à deux sur table, jouable aussi dehors : Intérieur/Extérieur conservé.",
+  "","Aucun public écrit (deux joueurs, difficulté moyenne) : C2,C3 de la base non contredits.",
+  "Activité hors nature (jeu de société médiéval) : thématique à décider.")
+
+r(746,"T044,T005",
+  "Le jeu fait comprendre les corridors écologiques et l'effet des aménagements humains sur les déplacements de la faune et de la flore.",
+  "TY04","TY11",
+  "Plateau, jetons « faune et flore » et pièces « aménagements » ; chaque phase se termine par une discussion sur les problèmes et solutions.",
+  "FA2",
+  "Les objectifs sont d'identifier des barrières et de connaître des exemples de corridors : une question de contrôle est possible.",
+  "","Jeu de plateau en classe entière : aucun milieu.",
+  "","L'évolution du paysage sur 50 ans n'est liée à aucune saison.",
+  "","Jeu sur plateau en classe, avec recherche internet en version longue : Intérieur de l'ancienne base conservé.",
+  "","La fiche indique « Cycle 3, 6e-5e » : C3 de la base cohérent.",
+  "")
+
+r(747,"T008,T007",
+  "Le kit fait repérer les perturbateurs endocriniens dans un logement, comprendre leurs sources et choisir des gestes de consommation pour réduire l'exposition.",
+  "TY04","TY11",
+  "Cartes à jouer « objet », « polluant » et « solution » à associer sur le dessin du logement ; échanges et mise en commun des représentations.",
+  "FA2",
+  "L'animation fait comprendre les sources de polluants et les solutions : une question de contrôle est possible, même si un engagement final est proposé.",
+  "","Animation sur dessin de logement et cartes, en salle : aucun milieu.",
+  "","Les objets du quotidien et les polluants ne dépendent d'aucune saison.",
+  "","Animation en salle autour d'un poster et de cartes : Intérieur de l'ancienne base conservé.",
+  "","Aucun âge écrit : le guide parle de participants, femmes enceintes, enfants et adolescents ; C3 de la base non vérifiable.",
+  "Public non précisé (outil belge plutôt tout public adulte) : cycle C3 non vérifiable ; sujet de santé que le guide juge potentiellement anxiogène.")
+
+r(748,"T046,T003",
+  "Les joueurs peuplent un plateau d'espèces (amphibiens, reptiles, oiseaux, mammifères, invertébrés) selon leurs habitats et subissent des événements qui les menacent ou les éteignent.",
+  "TY04","",
+  "Jeu coopératif avec plateau de 9 cartes, jetons espèces, cartes événement et cartes personnage à objectifs secrets.",
+  "FA2",
+  "Le jeu fait comprendre le lien entre habitats, espèces et menaces (TGV, prédateurs, extinction) : une question de contrôle est possible.",
+  "MI00","Aucun milieu précis n'est imposé : les cases habitat sont celles du plateau, jouable dedans comme dehors.",
+  "","Les cartes saisons ne sont que des événements de jeu : aucune restriction réelle.",
+  "","Jeu de cartes jouable sur table dedans ou dehors : Intérieur/Extérieur de l'ancienne base conservé.",
+  "","La fiche indique « à partir de 8/10 ans » : C2,C3 de la base cohérent.",
+  "")
+
+r(749,"T069,T003",
+  "Le jeu fait découvrir les caractéristiques, le mode de vie, les menaces et la protection des chauves-souris, mammifères ciblés par l'objectif.",
+  "TY04","TY03",
+  "Plateau central avec mots à placer ; les tours alternent mime, QCM et dessin par équipes, avec une mascotte à nourrir.",
+  "FA2",
+  "L'objectif annoncé est de découvrir les chauves-souris et les mots trouvés sont vérifiés par QCM : une question de contrôle est possible.",
+  "","Animation dans une salle obscure avec lampes torches : aucun milieu.",
+  "","Le plateau couvre les quatre saisons du cycle de vie de la chauve-souris sans exiger une période de l'année.",
+  "","La fiche demande une salle obscure (« dans le noir ») : Intérieur de l'ancienne base conservé.",
+  "","La fiche indique « dès 8 ans » : C2,C3 de la base cohérent.",
+  "")
+
+r(750,"T006",
+  "Le jeu compare une agriculture intensive de plaine céréalière à une agriculture plus respectueuse de l'environnement et en mesure les liens avec la biodiversité.",
+  "TY04","TY11",
+  "Plateaux d'équipe, cartes événement, jetons et carte des saisons ; chaque proposition de mode de production est discutée par tous.",
+  "FA2",
+  "Les objectifs sont de comprendre les modes de production et les liens agriculture-environnement : une question de contrôle est possible.",
+  "","Jeu de plateau en classe : aucun milieu.",
+  "","Les saisons des cartes événement sont des règles de jeu, sans besoin saisonnier réel.",
+  "","Jeu de plateau et de cartes à table : Intérieur de l'ancienne base conservé.",
+  "C4","La fiche annonce « Collège (11-14 ans), Lycée » : C3 de la base ne correspond pas ; C4 proposé.",
+  "Public collège et lycée : C4 proposé, le lycée n'est pas couvert par les cycles.")

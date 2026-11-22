@@ -1,0 +1,14 @@
+ID: 757
+NOM: Mémory oiseaux
+FICHIER: C:\Users\moina\Dropbox\Animation\Activités v2\Mémory oiseaux\_DESC_Mémory oiseaux.txt (1 page(s), 953 caractères extraits)
+SCAN_A_LIRE_VISUELLEMENT: non
+DESCRIPTION_BASE (tronquée, à ne pas utiliser pour classer): Jeu de mémory avec des cartes représentant des oiseaux communs : chaque paire associe le nom de l’oiseau à son illustration. Deux versions de difficulté sont disponibles (avec ou sans noms). Les participants retournent les cartes face cachée et cherchent les paires.
+ANCIEN (comparaison seulement): lieu=Intérieur ; mois=1,2,3,4,5,6,7,8,9,10,11,12 ; cycles=C1,C2,C3
+AUTRES FICHIERS DU DOSSIER: Memory - oiseaux noms BD.pdf; Memory - oiseaux sans noms BD.pdf; Memory - oiseaux sans noms.pdf; birdlab_memory1.pdf
+===== TEXTE INTÉGRAL DE LA FICHE =====
+Mémory oiseaux
+Jeu de mémory avec des cartes représentant des oiseaux communs. Chaque paire est composée d'une carte avec le nom de l'oiseau et une carte avec son illustration. Une version avec noms et une version sans noms sont disponibles, permettant d'adapter la difficulté. Une version haute définition (BD) est également incluse pour l'impression. Les participants retournent les cartes face cachée et tentent de trouver les paires en mémorisant les positions. Peut être utilisé pour introduire ou réviser la reconnaissance des espèces.
+Objectif : Apprendre à reconnaître les oiseaux communs et leurs noms, développer la mémoire visuelle et la concentration, rendre ludique l'apprentissage de la biodiversité locale.
+Matériel : Cartes mémory imprimées et plastifiées (fichiers fournis dans le dossier : version avec et sans noms, version HD).
+Conditions : Activité réalisable toutes saisons, en intérieur. Adaptée à tous les âges. De 2 à 6 joueurs.
+===== FIN DE LA FICHE =====

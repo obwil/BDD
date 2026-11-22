@@ -1,0 +1,17 @@
+ID: 1738
+NOM: jeu de programmer deux robots humains qui avancent en ligne droite
+FICHIER: C:\Users\moina\Dropbox\Animation\Activités v2\jeu de programmer deux robots humains qui avancent en ligne droite\_DESC_jeu de programmer deux robots humains qui avancent en ligne droite.txt (1 page(s), 592 caractères extraits)
+SCAN_A_LIRE_VISUELLEMENT: non
+DESCRIPTION_BASE (tronquée, à ne pas utiliser pour classer): Activité de jeu coopératif où un programmateur pousse deux robots humains qui avancent en ligne droite jusqu'à rencontrer un obstacle. Les enfants jouent le rôle de robots et conviennent ensemble des sons ou mouvements à effectuer lors des collisions. Le programmateur change de direction en naviguan
+ANCIEN (comparaison seulement): lieu=Intérieur/Extérieur ; mois=1,2,3,4,5,6,7,8,9,10,11,12 ; cycles=C1,C2,C3
+AUTRES FICHIERS DU DOSSIER: 
+===== TEXTE INTÉGRAL DE LA FICHE =====
+NOM : Robots
+CATÉGORIE : Jeux calmes
+ÂGE : Tout âge
+LIEU : Intérieur / Extérieur
+PARTICIPANTS : Groupes de 3
+DÉROULEMENT :
+Faire des groupes de 3. Dans chaque groupe, il y a un programmateur et deux robots. Chaque groupe se met d'accord sur le son ou le mouvement que feront les robots s'ils rencontrent un obstacle.
+Le programmateur pousse les robots, qui marchent en trajectoire droite, jusqu'à ce qu'ils soient arrêtés par un obstacle ou la limite du terrain. Ils émettent alors leurs sons de robots. Le programmateur navigue d'un robot à l'autre pour les pousser dans une autre direction.
+===== FIN DE LA FICHE =====

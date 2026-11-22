@@ -1,0 +1,109 @@
+ID: 911
+NOM: Comparer les différents modes de transports
+FICHIER: C:\Users\moina\Dropbox\Animation\Activités v2\Comparer les différents modes de transports\_DESC_Comparer les différents modes de transports.pdf (3 page(s), 3973 caractères extraits)
+SCAN_A_LIRE_VISUELLEMENT: non
+DESCRIPTION_BASE (tronquée, à ne pas utiliser pour classer): L'activité propose des calculs mathématiques pour comparer différents modes de transports selon des critères tels que les émissions de CO2, la consommation d'énergie et le coût. Une discussion initiale permet d'évaluer les moyens de transport les plus et les moins écologiques, et de comprendre la no
+ANCIEN (comparaison seulement): lieu=Intérieur ; mois=1,2,3,4,5,6,7,8,9,10,11,12 ; cycles=C3
+AUTRES FICHIERS DU DOSSIER: Comparer les différents modes de transports3.pdf; Comparer les différents modes de transports4.pdf
+===== TEXTE INTÉGRAL DE LA FICHE =====
+Les journées de l’ERE 2010 « la mobilité durable » - Guide pédagogique 
+Conception : Alterre Bourgogne / Pirouette Cacahuète 
+Fiche 5 – l’Eco-mobilité, une affaire de choix ! 
+Pour chacun de nos déplacements, il faudrait choisir le moyen de transport adéquat en fonction des conditions 
+du déplacement (seul ou en nombre, avec de la marchandise à transporter, pour une courte ou longue 
+distance…), mais il faudrait aussi prendre en compte les émissions en CO2, la consommation d’énergie et le 
+coût, bien sûr. De plus en plus de villes travaillent sur l’inter-modalité, afin de coordonner différents modes de 
+transport. 
+Niveau : 
+Cycle 3 
+( 8 - 11 ans) 
+Collège 
+Lycée 
+Résumé : 
+Petits calculs mathématiques pour comparer les différents modes 
+de transports. 
+Temps d’activité : 
+1 séance de 2 h 
+Objectifs : 
+- Prendre 
+conscience 
+qu’en 
+fonction 
+des 
+conditions 
+du 
+déplacement à effectuer, le choix du moyen de transport ne sera 
+pas forcément le même. 
+- Comprendre la notion d’intermodalité. 
+- Mettre en avant les avantages des solutions alternatives à la 
+voiture. 
+Matériel : 
+- 
+Annexe 1 
+- 
+Accès Internet 
+Préparation : 
+- Imprimer les annexes 
+Déroulement : 
+Petite discussion : On demande aux participants quel est, à leur avis, le moyen de transport le plus écologique, et 
+quel est le moins écologique. On les questionne également sur ce qui motive leur choix lorsqu’eux ou leurs 
+parents choisissent tel ou tel mode de transport, notamment pour se rendre à l’école. 
+On peut discuter ainsi des conditions du déplacement qui peuvent influencer notre choix : s’agit-il d’un 
+déplacement effectué seul, doit-on transporter un colis, notre rendez-vous est-il situé près de la gare, doit-on se 
+rendre dans une ville où il est difficile de stationner ?… 
+Petits calculs mathématiques : 
+On distribue l’annexe 1 à chaque élève ou petit groupe d’élèves. On leur demande ensuite de remplir les 
+différents tableaux grâce aux chiffres donnés sur les sites cités au fur et à mesure. 
+Nouvelle discussion : 
+Les participants sont-ils étonnés de leur découverte. Qu’en pensent-t-ils ? 
+Prolongements : 
+- Fiche 20 : Jeu des transports 
+Ressources : 
+- Plaquette « Se déplacer malin » de l’Ademe - http://www.ademe.fr/particuliers/Fiches/se-deplacer-malin/ 
+Les journées de l’ERE 2010 « la mobilité durable » - Guide pédagogique 
+Conception : Alterre Bourgogne / Pirouette Cacahuète 
+Fiche 5 – Annexe 1 : Calculs mathématiques 
+1 – Calculez, pour une distance maison-travail de 30 km (soit 60 km par jour de travail), les données suivantes : 
+Coût en € par an 
+Emissions de CO2 par an
+(équivalent kg de CO2) 
+Consommation énergie par an
+(équivalent pétrole) 
+Train 
+Bus 
+Covoiturage 
+2 roues motorisées 
+Voiture 
+Comparer ces chiffres au tableau 1 donné en annexe 2 de la fiche 4. 
+2 – Calculez, pour UN trajet Paris-Lyon, les données suivantes : 
+Emissions de CO2 par trajet
+(équivalent kg CO2) 
+Consommation énergie par trajet
+(équivalent pétrole) 
+TGV 
+Train Grandes Lignes 
+Autocar 
+Moto 
+Avion 
+Voiture 
+Comparer ces chiffres à ceux donnés dans le tableau 2 en annexe 2 de la fiche 4 
+3 – Comparez les différents moyens, leur émission de CO2 et leur coût pour aller de Saint-Thibault (à l’ouest de 
+Vitteaux - 21) au lycée Marey de Beaune (21). Pour cela, il vous faudra peut-être commencer par calculer les 
+distances. 
+Moyens de transports utilisés 
+Coût en € par an 
+Emission de CO2 par an
+(équivalent kg CO2 ) 
+Consommation énergie par an
+(équivalent pétrole) 
+Ensuite, choisissez le mode de transport que vous prendriez en fonction de différents critères : écologiques, 
+pratiques, financiers… 
+Pour vous aider, voici quelques adresses de sites Internet : 
+http://www2.ademe.fr/calculette-eco-deplacements/ 
+http://www2.ademe.fr/eco-deplacements/ 
+http://www.ratp.fr/ 
+http://www.viamichelin.fr/ 
+Les journées de l’ERE 2010 « la mobilité durable » - Guide pédagogique 
+Conception : Alterre Bourgogne / Pirouette Cacahuète 
+http://www.mobigo-bourgogne.fr
+===== FIN DE LA FICHE =====

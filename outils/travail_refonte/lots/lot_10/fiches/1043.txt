@@ -1,0 +1,102 @@
+ID: 1043
+NOM: Expérimenter la force de Coriolis
+FICHIER: C:\Users\moina\Dropbox\Animation\Activités v2\Expérimenter la force de Coriolis\_DESC_Experience40_Coriolis.pdf (4 page(s), 3964 caractères extraits)
+SCAN_A_LIRE_VISUELLEMENT: non
+DESCRIPTION_BASE (tronquée, à ne pas utiliser pour classer): Cette activité propose d'expérimenter la force de Coriolis en utilisant une bouteille d'eau percée. Les participant·es doivent faire tourner la bouteille à bout de bras pour observer la déviation du jet d'eau, phénomène dû à la rotation terrestre. Elle permet de visualiser et comprendre un principe 
+ANCIEN (comparaison seulement): lieu=Extérieur ; mois=1,2,3,4,5,6,7,8,9,10,11,12 ; cycles=C3
+AUTRES FICHIERS DU DOSSIER: 
+===== TEXTE INTÉGRAL DE LA FICHE =====
+Coriolis
+Photo © Mathieu Rod
+force, mouvement, eau
+force, mouvement, eau
+Document extrait de Petite collection d'expériences qui font PSCHITT ! – www.pschitt.ch 
+Ce livre est publié sous une licence Creative Commons Attribution CC BY-NC-ND 4.0
+Pour vérifier certains phénomènes, comme 
+ici la force de Coriolis, les scientifiques 
+doivent parfois se mouiller…
+Place le bouchon sur la 
+planche à découper puis 
+munis-toi du poinçon. 
+En faisant bien attention, 
+perce un trou dans le bouchon. 
+Ensuite, remplis la bouteille 
+d’eau et revisse le bouchon.
+Pour voir ce qu’est la force 
+de Coriolis, commence par 
+rassembler tout le matériel dont 
+tu auras besoin. Il te faudra une 
+bouteille en PET, un poinçon, une 
+planche à découper et de l'eau.
+1
+2
+force, mouvement, eau
+Document extrait de Petite collection d'expériences qui font PSCHITT ! – www.pschitt.ch 
+Ce livre est publié sous une licence Creative Commons Attribution CC BY-NC-ND 4.0
+Matériel : 1 bouteille en PET remplie d'eau, 1 poinçon et 1 planche à découper
+Il est temps de prendre l’air, 
+d’aller dans la cour ou le jardin. 
+En effet, cette expérience se fait 
+uniquement à l'extérieur ! 
+Tiens ta bouteille à bout de bras, 
+le bouchon face à toi.
+Tourne sur toi-même comme 
+une toupie, tout en pressant 
+la bouteille pour faire sortir 
+de l’eau. Observe le jet. Où se 
+dirige-t-il ? Tu verras, la réponse 
+a de quoi donner le tournis.
+3
+4
+force, mouvement, eau
+Document extrait de Petite collection d'expériences qui font PSCHITT ! – www.pschitt.ch 
+Ce livre est publié sous une licence Creative Commons Attribution CC BY-NC-ND 4.0
+La force de Coriolis tient son nom d’un ingénieur 
+et mathématicien français qui a décrit cette 
+loi de la physique au XIXe  siècle. Cette force 
+résulte de l’accélération de Coriolis : elle se 
+ma­ni­feste dans le mou­vement d’un objet qui 
+se déplace dans un carrousel. On doit ainsi la 
+prendre en compte par exemple si on marche 
+dans un manège qui tourne, en météorologie 
+pour comprendre les mouvements de masses 
+d’air à l’échelle du globe, ou en océanographie 
+pour l’étude des courants marins.
+La force de Coriolis permet ainsi notamment de 
+comprendre pourquoi, dans l’hémisphère nord, 
+les anticyclones tournent dans le sens des 
+aiguilles d’une montre alors que les dépressions 
+tournent dans le sens contraire. L’influence 
+de cette force varie en fonction de la latitude. 
+C’est d’ailleurs pour cela que les cyclones ne 
+peuvent pas se former à l’équateur, parce que 
+la force de Coriolis y est nulle.
+Quant au sens du tourbillon dans une baignoire 
+qui se vide, on pourrait penser se trouver 
+devant un phénomène identique à celui 
+des mouvements de masses d’air et que le 
+tourbillon change de sens selon l'hémisphère 
+dans lequel on se trouve. Il y a toutefois 
+une différence d’importance entre les deux 
+situations : leur échelle ! Dans la baignoire, la 
+force de Coriolis est tout à fait négligeable et 
+le sens du tourbillon dépend essentiellement 
+du fait que l’eau n’est jamais totalement au 
+repos, mais a un sens de rotation privilégié qui 
+sera amplifié par le tourbillon. Si on considérait 
+en revanche un très grand récipient, avec de 
+l’eau initialement parfaitement au repos, il 
+serait alors possible de mettre en évidence 
+l’existence d’un sens de rotation privilégié 
+suivant l’hémisphère.
+Dans notre expérience, on s’attend à ce que le jet d’eau se dirige vers nous et 
+donc à finir mouillés, ce qui n’est pas le cas. C’est dû à ce que les physicien·nes 
+appellent la force de Coriolis (c’est elle qui dévie un objet lorsqu’il se déplace 
+dans un « carrousel »). Ce drôle d’effet s’observe aussi en météo : le carrousel, 
+c’est la Terre qui tourne et dévie les vents dans des sens différents selon 
+l’hémisphère où l’on se trouve. En revanche, et contrairement à une idée fort 
+répandue, cette force n’a rien à voir avec le sens de rotation de l’eau dans la 
+baignoire qui se vide.
+Que se passe-t-il ?
+Pour aller un peu plus loin...
+===== FIN DE LA FICHE =====
