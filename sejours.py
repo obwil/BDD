@@ -120,6 +120,15 @@ def ensure_schema():
         )
     """)
     conn.execute(RET.SCHEMA)
+    conn.execute("""
+        CREATE TABLE IF NOT EXISTS edt_matin_activite (
+            semaine     TEXT NOT NULL,
+            unite       TEXT NOT NULL,
+            activite_id INTEGER NOT NULL REFERENCES activite(id) ON DELETE CASCADE,
+            ordre       INTEGER DEFAULT 0,
+            PRIMARY KEY (semaine, unite, activite_id)
+        )
+    """)
     conn.commit()
     conn.close()
 
@@ -504,6 +513,85 @@ def retirer_slot(sejour_id: int, jour: str, moment: str, activite_id: int):
     return res
 
 
+class DeplacerIn(BaseModel):
+    activite_id: int
+    de_jour: str
+    de_moment: str
+    vers_jour: str
+    vers_moment: str
+    position: int         # rang voulu dans le créneau d'arrivée (0 = en haut)
+
+
+def _ids_du_creneau(conn, seq_id: int) -> list:
+    return [r[0] for r in conn.execute(
+        "SELECT activite_id FROM sequence_activite WHERE sequence_id=? ORDER BY ordre, rowid", (seq_id,))]
+
+
+def _renumeroter(conn, seq_id: int, ids: list):
+    conn.executemany("UPDATE sequence_activite SET ordre=? WHERE sequence_id=? AND activite_id=?",
+                     [(i, seq_id, aid) for i, aid in enumerate(ids)])
+
+
+@router.post("/sejours/{sejour_id}/deplacer")
+def deplacer_activite(sejour_id: int, d: DeplacerIn):
+    """Déplace une activité dans son créneau (ordre) ou vers un autre créneau.
+    Les attendus scolaires choisis et le retour d'expérience suivent l'activité."""
+    _check_slot(d.de_jour, d.de_moment)
+    _check_slot(d.vers_jour, d.vers_moment)
+    ensure_schema()
+    conn = get_db()
+    try:
+        src = conn.execute("SELECT id FROM sequence WHERE sejour_id=? AND date=? AND moment=?",
+                           (sejour_id, d.de_jour, d.de_moment)).fetchone()
+        ligne = src and conn.execute("SELECT * FROM sequence_activite WHERE sequence_id=? AND activite_id=?",
+                                     (src["id"], d.activite_id)).fetchone()
+        if not ligne:
+            raise HTTPException(404, "Activité introuvable dans ce créneau")
+
+        if (d.de_jour, d.de_moment) == (d.vers_jour, d.vers_moment):
+            ids = [a for a in _ids_du_creneau(conn, src["id"]) if a != d.activite_id]
+            ids.insert(max(0, min(d.position, len(ids))), d.activite_id)
+            _renumeroter(conn, src["id"], ids)
+        else:
+            dst = conn.execute("SELECT id FROM sequence WHERE sejour_id=? AND date=? AND moment=?",
+                               (sejour_id, d.vers_jour, d.vers_moment)).fetchone()
+            if dst:
+                dst_id = dst["id"]
+                if conn.execute("SELECT 1 FROM sequence_activite WHERE sequence_id=? AND activite_id=?",
+                                (dst_id, d.activite_id)).fetchone():
+                    raise HTTPException(409, "Cette activité est déjà dans ce créneau")
+            else:
+                dst_id = conn.execute(
+                    "INSERT INTO sequence (sejour_id, nom, date, moment, ordre) VALUES (?,?,?,?,?)",
+                    (sejour_id, f"{d.vers_jour.capitalize()} {d.vers_moment}", d.vers_jour, d.vers_moment,
+                     JOURS.index(d.vers_jour) * 2 + MOMENTS.index(d.vers_moment))).lastrowid
+            attendus = [r[0] for r in conn.execute(
+                "SELECT attendu_id FROM sequence_activite_attendu WHERE sequence_id=? AND activite_id=?",
+                (src["id"], d.activite_id))]
+            # La suppression emporte les attendus (ON DELETE CASCADE) : on les recrée à l'arrivée
+            conn.execute("DELETE FROM sequence_activite WHERE sequence_id=? AND activite_id=?",
+                         (src["id"], d.activite_id))
+            _renumeroter(conn, src["id"], _ids_du_creneau(conn, src["id"]))
+            conn.execute("INSERT INTO sequence_activite (sequence_id, activite_id, ordre, duree_prevue, notes) "
+                         "VALUES (?,?,?,?,?)", (dst_id, d.activite_id, 0, ligne["duree_prevue"], ligne["notes"]))
+            conn.executemany("INSERT OR IGNORE INTO sequence_activite_attendu (sequence_id, activite_id, attendu_id) "
+                             "VALUES (?,?,?)", [(dst_id, d.activite_id, a) for a in attendus])
+            ids = [a for a in _ids_du_creneau(conn, dst_id) if a != d.activite_id]
+            ids.insert(max(0, min(d.position, len(ids))), d.activite_id)
+            _renumeroter(conn, dst_id, ids)
+            conn.execute("UPDATE OR IGNORE retour_activite SET creneau=? WHERE sejour_id=? AND activite_id=? AND creneau=?",
+                         (f"{d.vers_jour}|{d.vers_moment}", sejour_id, d.activite_id, f"{d.de_jour}|{d.de_moment}"))
+        conn.commit()
+        res = _charger_sejour(conn, sejour_id)
+        res["doc2"] = _maj_doc2(conn, sejour_id)
+        return res
+    except Exception:
+        conn.rollback()
+        raise
+    finally:
+        conn.close()
+
+
 # ----------------------------------------------------------------------------
 # Ressources en autonomie (jeux, supports… tirés de la base)
 # ----------------------------------------------------------------------------
@@ -770,3 +858,92 @@ def rediger_mail(sejour_id: int, m: MailIn):
     return {"destinataires": a, "non_trouves": non_trouves, "approches": approches, "erreur_contacts": erreur_contacts,
             "objet": objet, "corps": corps, "fichier": fichier,
             "a_preciser": MAILS.A_PRECISER in corps}
+
+
+# ----------------------------------------------------------------------------
+# Pôle biodiversité — matinées
+# ----------------------------------------------------------------------------
+
+def _pole_semaines(conn) -> list:
+    """Semaines où l'on est médiateur du matin, avec les activités associées par unité."""
+    roulement = D.lire_roulement()
+    referentiel = D.lire_referentiel()
+    out = []
+    for n in (1, 2, 3):
+        doc = D.lire_doc3(n)
+        if doc["fichier"] is None:
+            continue
+        for sem in D4.semaines_matin(doc["lignes"]):
+            rows = D4.lignes_semaine(sem, roulement, referentiel)
+            if not rows:
+                continue
+            semaine_key = sem["date_debut"]
+            slots = []
+            for row in rows:
+                unite_key = D.norm(row["Unité"])
+                acts = [{"id": r["id"], "nom": r["nom"]} for r in conn.execute(
+                    """SELECT a.id, a.nom FROM edt_matin_activite e
+                       JOIN activite a ON a.id = e.activite_id
+                       WHERE e.semaine=? AND e.unite=?
+                       ORDER BY e.ordre""",
+                    (semaine_key, unite_key)
+                )]
+                slots.append({
+                    "unite": row["Unité"],
+                    "unite_key": unite_key,
+                    "jour": row.get("Jour", ""),
+                    "ecole": row.get("Ecole", ""),
+                    "niveau": row.get("Niveau", ""),
+                    "activites": acts,
+                })
+            out.append({
+                "semaine": semaine_key,
+                "date_fin": sem["date_fin"],
+                "trimestre": n,
+                "label": rows[0]["Date"],
+                "slots": slots,
+            })
+    return out
+
+
+@router.get("/pole/semaines")
+def pole_semaines_get():
+    ensure_schema()
+    conn = get_db()
+    res = _pole_semaines(conn)
+    conn.close()
+    return res
+
+
+class PoleActiviteBody(BaseModel):
+    activite_id: int
+
+
+@router.put("/pole/semaines/{semaine}/{unite}")
+def pole_ajouter(semaine: str, unite: str, body: PoleActiviteBody):
+    ensure_schema()
+    conn = get_db()
+    if not conn.execute("SELECT 1 FROM activite WHERE id=?", (body.activite_id,)).fetchone():
+        conn.close()
+        raise HTTPException(404, "Activité introuvable")
+    row = conn.execute("SELECT MAX(ordre) FROM edt_matin_activite WHERE semaine=? AND unite=?",
+                       (semaine, unite)).fetchone()
+    ordre = (row[0] or 0) + 1
+    conn.execute("INSERT OR IGNORE INTO edt_matin_activite (semaine, unite, activite_id, ordre) VALUES (?,?,?,?)",
+                 (semaine, unite, body.activite_id, ordre))
+    conn.commit()
+    res = _pole_semaines(conn)
+    conn.close()
+    return res
+
+
+@router.delete("/pole/semaines/{semaine}/{unite}/{aid}")
+def pole_retirer(semaine: str, unite: str, aid: int):
+    ensure_schema()
+    conn = get_db()
+    conn.execute("DELETE FROM edt_matin_activite WHERE semaine=? AND unite=? AND activite_id=?",
+                 (semaine, unite, aid))
+    conn.commit()
+    res = _pole_semaines(conn)
+    conn.close()
+    return res

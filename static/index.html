@@ -254,6 +254,13 @@
     .sp-act button { background: none; border: none; cursor: pointer; color: var(--text-muted); font-size: .9rem; }
     .sp-act button:hover { color: var(--excl); }
     .sp-act .sp-ret-btn { opacity: .4; }
+    .sp-slot { display: flex; flex-direction: column; gap: 6px; min-height: 26px; border-radius: 6px; padding: 2px; margin: -2px; }
+    .sp-slot.sp-cible { outline: 2px dashed var(--accent); outline-offset: 1px; }
+    .sp-slot.sp-refus { outline: 2px dashed var(--excl); outline-offset: 1px; }
+    .sp-act[draggable="true"] { cursor: grab; }
+    .sp-act.sp-drag { opacity: .4; }
+    .sp-act .sp-poignee { color: var(--text-muted); cursor: grab; user-select: none; font-size: .85rem; }
+    .sp-repere { height: 3px; border-radius: 2px; background: var(--accent); margin: -2px 0; }
     .sp-act .sp-ret-btn.on { opacity: 1; }
     .sp-act .sp-ret-btn:hover { color: inherit; opacity: 1; }
     .sp-retour { display: flex; flex-direction: column; gap: 4px; border-left: 3px solid var(--accent); padding: 2px 0 4px 8px; margin: -2px 0 2px; }
@@ -267,6 +274,17 @@
     .sp-msg { font-size: .76rem; color: var(--text-muted); word-break: break-word; white-space: pre-line; }
     .sp-ta { width: 100%; padding: 7px 9px; border: 1px solid var(--border); border-radius: var(--radius); font: inherit; font-size: .82rem; background: var(--surface); color: var(--text); resize: vertical; }
 
+
+    /* PANNEAU PÔLE BIODIVERSITÉ */
+    .pole-panel { width: 360px; min-width: 300px; background: var(--surface); border-left: 1px solid var(--border); overflow-y: auto; padding: 14px; display: none; flex-direction: column; gap: 10px; }
+    .pole-panel.open { display: flex; }
+    .pb-semaine { border: 1px solid var(--border); border-radius: var(--radius); padding: 8px 10px; display: flex; flex-direction: column; gap: 6px; }
+    .pb-semaine h4 { font-size: .8rem; text-transform: uppercase; letter-spacing: .6px; color: var(--accent-text); }
+    .pb-slot { display: flex; flex-direction: column; gap: 4px; }
+    .pb-slot-head { display: flex; align-items: center; gap: 6px; }
+    .pb-slot-jour { font-size: .68rem; font-weight: 700; text-transform: uppercase; color: var(--text-muted); min-width: 70px; }
+    .pb-slot-info { font-size: .72rem; color: var(--text-muted); flex: 1; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+    .pb-acts { display: flex; flex-direction: column; gap: 4px; padding-left: 76px; }
 
     /* MODE NUIT (par défaut) */
     html[data-theme="dark"] {
@@ -304,31 +322,11 @@
   <a class="btn btn-ghost" href="/static/dashboard_bdd.html" target="_blank" rel="noopener" style="color:white;border-color:rgba(255,255,255,.5);padding:4px 10px;text-decoration:none" title="Tableau de bord analytique (s'ouvre dans un nouvel onglet)">📊 Dashboard</a>
   <a class="btn btn-ghost" href="/static/suivi.html" style="color:white;border-color:rgba(255,255,255,.5);padding:4px 10px;text-decoration:none" title="Avancement de tous les séjours">📋 Suivi</a>
   <button class="btn btn-ghost" id="btn-sejours" style="color:white;border-color:rgba(255,255,255,.5);padding:4px 10px" onclick="toggleSejourPanel()">📅 Séjours</button>
+  <button class="btn btn-ghost" id="btn-pole" style="color:white;border-color:rgba(255,255,255,.5);padding:4px 10px" onclick="togglePolePanel()">🌿 Pôle bio</button>
 </header>
 
 <div class="app">
   <aside class="sidebar">
-
-    <div class="sidebar-section">
-      <div class="sidebar-label">Lieu</div>
-      <select id="f-lieu">
-        <option value="">Tous</option>
-        <option value="Intérieur">Intérieur</option>
-        <option value="Extérieur">Extérieur</option>
-        <option value="Intérieur/Extérieur">Intérieur / Extérieur</option>
-      </select>
-    </div>
-
-    <div class="sidebar-section">
-      <div class="sidebar-label">Météo</div>
-      <div class="check-group">
-        <label class="check-item"><input type="checkbox" name="meteo" value="nuage"> ☁️ Nuageux</label>
-        <label class="check-item"><input type="checkbox" name="meteo" value="soleil"> ☀️ Soleil</label>
-        <label class="check-item"><input type="checkbox" name="meteo" value="pluie"> 🌧️ Pluie</label>
-        <label class="check-item"><input type="checkbox" name="meteo" value="vent"> 💨 Vent</label>
-        <label class="check-item"><input type="checkbox" name="meteo" value="nuit"> 🌙 Nuit</label>
-      </div>
-    </div>
 
     <div class="sidebar-section">
       <div class="sidebar-label">Mois</div>
@@ -350,65 +348,9 @@
     </div>
 
     <div class="sidebar-section">
-      <div class="sidebar-label">À vérifier</div>
-      <div class="check-group">
-        <label class="check-item"><input type="checkbox" id="f-averifier"> ⚠ Seulement les fiches à vérifier</label>
-      </div>
-    </div>
-
-    <div class="sidebar-section">
-      <div class="sidebar-label">Déjà animé</div>
-      <div class="check-group">
-        <label class="check-item"><input type="radio" name="anime" value=""> Toutes</label>
-        <label class="check-item"><input type="radio" name="anime" value="1"> Déjà animées</label>
-        <label class="check-item"><input type="radio" name="anime" value="0"> Pas encore animées</label>
-      </div>
-    </div>
-
-    <div class="sidebar-section">
-      <div class="sidebar-label">
-        Thématique
-        <span class="op-badge or" id="them-op-badge" title="Cliquer pour basculer ET/OU" onclick="toggleOp('them')">OU</span>
-      </div>
-      <div class="legend-hint">1 clic = inclure · 2 clics = exclure · 3 clics = désélectionner</div>
-      <button class="btn btn-ghost" style="font-size:.8rem;padding:5px 10px" onclick="openTreeModal('them')">
-        🌿 Choisir des thématiques…
-      </button>
-      <div id="them-selected-summary" style="font-size:.75rem;color:var(--text-muted);min-height:16px"></div>
-    </div>
-
-    <div class="sidebar-section">
-      <div class="sidebar-label">
-        Objectif
-        <span class="op-badge or" id="obj-op-badge" title="Cliquer pour basculer ET/OU" onclick="toggleOp('obj')">OU</span>
-      </div>
-      <div class="legend-hint">1 clic = inclure · 2 clics = exclure · 3 clics = désélectionner</div>
-      <button class="btn btn-ghost" style="font-size:.8rem;padding:5px 10px" onclick="openTreeModal('obj')">
-        🎯 Choisir des objectifs…
-      </button>
-      <div id="obj-selected-summary" style="font-size:.75rem;color:var(--text-muted);min-height:16px"></div>
-    </div>
-
-    <div class="sidebar-section">
       <div class="sidebar-label">Cycle</div>
       <div class="legend-hint">1 clic = inclure · 2 clics = exclure · 3 clics = désélectionner</div>
       <div class="check-group" id="f-cycles"></div>
-    </div>
-
-    <div class="sidebar-section">
-      <div class="sidebar-label">Type d'activité</div>
-      <div class="legend-hint">1 clic = inclure · 2 clics = exclure · 3 clics = désélectionner</div>
-      <div class="check-group" id="f-ref-type"></div>
-    </div>
-    <div class="sidebar-section">
-      <div class="sidebar-label">Famille</div>
-      <div class="legend-hint">1 clic = inclure · 2 clics = exclure · 3 clics = désélectionner</div>
-      <div class="check-group" id="f-ref-famille"></div>
-    </div>
-    <div class="sidebar-section">
-      <div class="sidebar-label">Milieu naturel</div>
-      <div class="legend-hint">1 clic = inclure · 2 clics = exclure · 3 clics = désélectionner</div>
-      <div class="check-group" id="f-ref-milieu"></div>
     </div>
 
     <div class="sidebar-section" id="section-attendus-edd" style="display:none">
@@ -427,6 +369,55 @@
       <div id="f-attendus-disc"></div>
     </div>
 
+    <div class="sidebar-section">
+      <div class="sidebar-label">Lieu</div>
+      <select id="f-lieu">
+        <option value="">Tous</option>
+        <option value="Intérieur">Intérieur</option>
+        <option value="Extérieur">Extérieur</option>
+        <option value="Intérieur/Extérieur">Intérieur / Extérieur</option>
+      </select>
+    </div>
+
+    <div class="sidebar-section">
+      <div class="sidebar-label">Milieu naturel</div>
+      <div class="legend-hint">1 clic = inclure · 2 clics = exclure · 3 clics = désélectionner</div>
+      <div class="check-group" id="f-ref-milieu"></div>
+    </div>
+
+    <div class="sidebar-section">
+      <div class="sidebar-label">Météo</div>
+      <div class="check-group">
+        <label class="check-item"><input type="checkbox" name="meteo" value="nuage"> ☁️ Nuageux</label>
+        <label class="check-item"><input type="checkbox" name="meteo" value="soleil"> ☀️ Soleil</label>
+        <label class="check-item"><input type="checkbox" name="meteo" value="pluie"> 🌧️ Pluie</label>
+        <label class="check-item"><input type="checkbox" name="meteo" value="vent"> 💨 Vent</label>
+        <label class="check-item"><input type="checkbox" name="meteo" value="nuit"> 🌙 Nuit</label>
+      </div>
+    </div>
+
+    <div class="sidebar-section">
+      <div class="sidebar-label">
+        Thématique
+        <span class="op-badge or" id="them-op-badge" title="Cliquer pour basculer ET/OU" onclick="toggleOp('them')">OU</span>
+      </div>
+      <div class="legend-hint">1 clic = inclure · 2 clics = exclure · 3 clics = désélectionner</div>
+      <button class="btn btn-ghost" style="font-size:.8rem;padding:5px 10px" onclick="openTreeModal('them')">
+        🌿 Choisir des thématiques…
+      </button>
+      <div id="them-selected-summary" style="font-size:.75rem;color:var(--text-muted);min-height:16px"></div>
+    </div>
+
+    <div class="sidebar-section">
+      <div class="sidebar-label">Famille</div>
+      <div class="legend-hint">1 clic = inclure · 2 clics = exclure · 3 clics = désélectionner</div>
+      <div class="check-group" id="f-ref-famille"></div>
+    </div>
+    <div class="sidebar-section">
+      <div class="sidebar-label">Type d'activité</div>
+      <div class="legend-hint">1 clic = inclure · 2 clics = exclure · 3 clics = désélectionner</div>
+      <div class="check-group" id="f-ref-type"></div>
+    </div>
     <div class="sidebar-section" id="section-tags" style="display:none">
       <div class="sidebar-label">
         Tags
@@ -435,6 +426,24 @@
       <div class="legend-hint">1 clic = inclure · 2 clics = exclure · 3 clics = désélectionner</div>
       <div class="tags-wrap" id="f-tags"></div>
     </div>
+
+
+    <div class="sidebar-section">
+      <div class="sidebar-label">À vérifier</div>
+      <div class="check-group">
+        <label class="check-item"><input type="checkbox" id="f-averifier"> ⚠ Seulement les fiches à vérifier</label>
+      </div>
+    </div>
+
+    <div class="sidebar-section">
+      <div class="sidebar-label">Déjà animé</div>
+      <div class="check-group">
+        <label class="check-item"><input type="radio" name="anime" value=""> Toutes</label>
+        <label class="check-item"><input type="radio" name="anime" value="1"> Déjà animées</label>
+        <label class="check-item"><input type="radio" name="anime" value="0"> Pas encore animées</label>
+      </div>
+    </div>
+
 
     <button class="btn btn-ghost" id="btn-reset">✕ Réinitialiser</button>
   </aside>
@@ -483,6 +492,15 @@
     <div id="sp-suivi"></div>
     <div id="sp-body"></div>
     <div id="sp-mails"></div>
+  </aside>
+
+  <aside class="pole-panel" id="pole-panel">
+    <div class="sp-head">🌿 Pôle biodiversité
+      <button class="btn btn-ghost" onclick="pbCharger()" title="Recharger les semaines depuis les Projets enseignants">🔄 Actualiser</button>
+    </div>
+    <div class="sp-msg" id="pb-msg"></div>
+    <select id="pb-select" onchange="pbChoisir(this.value)"><option value="">— choisir une semaine —</option></select>
+    <div id="pb-body"></div>
   </aside>
 </div>
 
@@ -1325,7 +1343,6 @@ function buildDrawer(a) {
   if(a.objectif_texte) h+=`<div class="drawer-section"><h3>Visée pédagogique</h3><p style="font-size:.87rem;line-height:1.6">${a.objectif_texte}</p></div>`;
 
   h+=`<div class="drawer-section"><h3>Thématiques</h3><div class="badges-wrap">${badges(a.thematiques)}</div></div>`;
-  h+=`<div class="drawer-section"><h3>Objectifs</h3><div class="badges-wrap">${badges(a.objectifs)}</div></div>`;
 
   function fmtAttendus(items){
     if(!items||!items.length) return '<span style="color:var(--text-muted);font-size:.82rem">—</span>';
@@ -1384,6 +1401,7 @@ function buildDrawer(a) {
   h+=`<div class="drawer-section" id="drawer-retours" style="display:none"></div>`;
 
   h+=buildSejourSection(a);
+  h+=buildPoleSection(a);
 
   if(a.chemin_dossier){
     h+=`<div class="drawer-section"><h3>Fichiers</h3>
@@ -1539,9 +1557,8 @@ document.getElementById('tree-modal').addEventListener('click', e => {
 let currentActivite = null;
 
 async function toggleEdit(id) {
-  const [themes, objectifs, cycles] = await Promise.all([
+  const [themes, cycles] = await Promise.all([
     api('/api/thematiques/arbre'),
-    api('/api/objectifs/arbre'),
     api('/api/cycles')
   ]);
   const allAttendus = [];
@@ -1554,9 +1571,7 @@ async function toggleEdit(id) {
 
   const flat = (nodes, acc=[]) => { nodes.forEach(n => { acc.push(n); if(n.children) flat(n.children, acc); }); return acc; };
   const allThemes = flat(themes);
-  const allObjectifs = flat(objectifs);
   const selThemIds = new Set((a.thematiques||[]).map(x=>x.id));
-  const selObjIds  = new Set((a.objectifs||[]).map(x=>x.id));
   const selAtIds   = new Set((a.attendus||[]).map(x=>x.id));
   const MOIS_LIST  = ['jan','fev','mar','avr','mai','jun','jul','aou','sep','oct','nov','dec'];
   const MOIS_FR    = ['Jan','Fév','Mar','Avr','Mai','Jun','Jul','Aoû','Sep','Oct','Nov','Déc'];
@@ -1630,8 +1645,6 @@ async function toggleEdit(id) {
     <div class="edit-check-grid">${moisHtml}</div>
     <div class="edit-section-title">Thématiques</div>
     <div class="edit-tree-wrap">${makeCheckboxes(allThemes, selThemIds, 'edit-them', x => x.nom)}</div>
-    <div class="edit-section-title">Objectifs pédagogiques</div>
-    <div class="edit-tree-wrap">${makeCheckboxes(allObjectifs, selObjIds, 'edit-obj', x => x.nom)}</div>
     <div class="edit-section-title">Attendus scolaires</div>
     <div class="edit-tree-wrap" style="max-height:300px">${attHtml}</div>
     <div class="edit-section-title">Tags</div>
@@ -1682,7 +1695,6 @@ async function saveEdit(id) {
     meteo_nuage:  document.getElementById('edit-nuage').checked ? 1 : 0,
     meteo_nuit:   document.getElementById('edit-nuit').checked ? 1 : 0,
     thematique_ids: getChecked('edit-them'),
-    objectif_ids: getChecked('edit-obj'),
     attendu_ids: getChecked('edit-attendu'),
     tag_ids: editTagIds,
     ...getMoisChecked()
@@ -2006,12 +2018,16 @@ function spRendre() {
     SP_MOMENTS.forEach(([m,lab])=>{
       h+=`<div class="sp-slot-label">${lab}</div>`;
       const acts=d.planning[j][m];
+      h+=`<div class="sp-slot" data-j="${j}" data-m="${m}" ondragover="spDragOver(event,this)" ondragleave="spDragLeave(event,this)" ondrop="spDrop(event,this)">`;
       if (!acts.length) h+='<div class="sp-empty">—</div>';
       acts.forEach(a=>{
-        h+=`<div class="sp-act"><span class="nm" onclick="openDrawer(${a.id})">${spEsc(a.nom)}</span>
+        h+=`<div class="sp-act" draggable="true" data-aid="${a.id}" ondragstart="spDragStart(event,'${j}','${m}',${a.id})" ondragend="spDragEnd()">
+          <span class="sp-poignee" title="Glisser pour déplacer (dans ce créneau ou vers un autre)">⠿</span>
+          <span class="nm" onclick="openDrawer(${a.id})">${spEsc(a.nom)}</span>
           ${spBoutonRetour(a.id, j+'|'+m)}
           <button title="Retirer" onclick="spRetirer('${j}','${m}',${a.id})">✕</button></div>`+spPanneauRetour(a.id, j+'|'+m);
       });
+      h+='</div>';
     });
     h+='</div>';
   });
@@ -2035,6 +2051,73 @@ function spRendre() {
   h+=`<div class="sp-msg">Ces ressources sont écrites dans « déroulé et objectifs », rubrique « Ressources en autonomie ». Tu peux y ajouter les tiennes à la suite.</div></div>`;
   h+=`<button class="btn btn-ghost" onclick="spDoc2()" title="Écrit dans « déroulé et objectifs » les infos du séjour, les matinées et les activités choisies. Ce que tu as retouché à la main est conservé.">📝 Mettre à jour « déroulé et objectifs »</button>`;
   b.innerHTML=h;
+}
+
+// --- Glisser-déposer des activités entre créneaux ---
+let spDrag=null;
+function spDragStart(ev, j, m, aid) {
+  spDrag={j, m, aid};
+  ev.dataTransfer.effectAllowed='move';
+  try { ev.dataTransfer.setData('text/plain', String(aid)); } catch(e) {}
+  const el=ev.currentTarget; setTimeout(()=>el.classList.add('sp-drag'), 0);
+}
+function spDragEnd() {
+  spDrag=null;
+  document.querySelectorAll('.sp-drag').forEach(e=>e.classList.remove('sp-drag'));
+  document.querySelectorAll('.sp-slot').forEach(s=>spEffacerRepere(s));
+}
+function spEffacerRepere(slot) {
+  slot.classList.remove('sp-cible','sp-refus');
+  slot.querySelectorAll('.sp-repere').forEach(e=>e.remove());
+}
+// Rang d'insertion d'après la hauteur de la souris, l'activité déplacée n'étant pas comptée
+function spRangDepot(slot, y) {
+  const items=[...slot.querySelectorAll('.sp-act[data-aid]')].filter(e=>!e.classList.contains('sp-drag'));
+  let i=0;
+  for (const e of items) { const r=e.getBoundingClientRect(); if (y > r.top + r.height/2) i++; else break; }
+  return {rang:i, items};
+}
+function spDragOver(ev, slot) {
+  if (!spDrag) return;
+  const autre=(slot.dataset.j!==spDrag.j || slot.dataset.m!==spDrag.m);
+  const deja=autre && SP.data.planning[slot.dataset.j][slot.dataset.m].some(a=>a.id===spDrag.aid);
+  document.querySelectorAll('.sp-slot').forEach(s=>{ if (s!==slot) spEffacerRepere(s); });
+  ev.preventDefault();
+  if (deja) { ev.dataTransfer.dropEffect='none'; slot.classList.add('sp-refus'); slot.querySelectorAll('.sp-repere').forEach(e=>e.remove()); return; }
+  ev.dataTransfer.dropEffect='move';
+  slot.classList.add('sp-cible');
+  const {rang, items}=spRangDepot(slot, ev.clientY);
+  let rep=slot.querySelector('.sp-repere');
+  if (!rep) { rep=document.createElement('div'); rep.className='sp-repere'; }
+  const ref=items[rang];
+  if (ref) slot.insertBefore(rep, ref); else slot.appendChild(rep);
+}
+function spDragLeave(ev, slot) {
+  if (!slot.contains(ev.relatedTarget)) spEffacerRepere(slot);
+}
+async function spDrop(ev, slot) {
+  ev.preventDefault();
+  if (!spDrag) return;
+  const src=spDrag, j=slot.dataset.j, m=slot.dataset.m;
+  const {rang}=spRangDepot(slot, ev.clientY);
+  spDragEnd();
+  const autre=(j!==src.j || m!==src.m);
+  if (autre && SP.data.planning[j][m].some(a=>a.id===src.aid)) { spMsg('Cette activité est déjà dans ce créneau.', true); return; }
+  if (!autre && SP.data.planning[j][m].findIndex(a=>a.id===src.aid)===rang) return;  // rien ne bouge
+  const kAvant=spRetourK(src.aid, src.j+'|'+src.m);
+  if (autre && spRetourTimers[kAvant]) {   // retour en cours de saisie : l'enregistrer avant de déplacer
+    const t=spRetourTimers[kAvant]; clearTimeout(t.timer); delete spRetourTimers[kAvant];
+    try { await spJson(`/api/planning/sejours/${t.id}/retour`, {method:'PUT', headers:{'Content-Type':'application/json'}, body:JSON.stringify({activite_id:t.aid, creneau:t.cr, bien:t.bien, ameliorer:t.ameliorer})}); } catch(e) {}
+  }
+  try {
+    SP.data = await spJson(`/api/planning/sejours/${SP.current}/deplacer`, {method:'POST', headers:{'Content-Type':'application/json'},
+      body:JSON.stringify({activite_id:src.aid, de_jour:src.j, de_moment:src.m, vers_jour:j, vers_moment:m, position:rang})});
+    // Un panneau de retour ouvert suit l'activité dans son nouveau créneau
+    if (autre && spRetourOuverts.has(kAvant)) { spRetourOuverts.delete(kAvant); spRetourOuverts.add(spRetourK(src.aid, j+'|'+m)); }
+    spRendre(); spPrefill();
+    spMsg((autre?`Activité déplacée (${j}, ${m})`:'Ordre modifié')+spStatutDoc2(SP.data.doc2), SP.data.doc2 && !SP.data.doc2.ok);
+    spChargerSuivi();
+  } catch(e) { spMsg('Erreur : '+e.message, true); }
 }
 
 async function spRetirer(jour, moment, aid) {
@@ -2283,7 +2366,7 @@ function buildSejourSection(a) {
   </div>`;
 }
 
-function initSejourSection(a) { if (document.getElementById('sp-section')) { spPrefill(); spRefreshRessBtn(); } }
+function initSejourSection(a) { if (document.getElementById('sp-section')) { spPrefill(); spRefreshRessBtn(); } if (document.getElementById('pb-section')) { pbMajBouton(a.id); } }
 
 // Grise le bouton si l'activité est déjà dans le créneau choisi
 function spPrefill() {
@@ -2311,6 +2394,143 @@ async function spAjouter(aid) {
 }
 
 init().then(() => { applyURLActivite(); try{ const q=new URLSearchParams(location.search).get('sejour'); if(q) localStorage.setItem('sp_current', q); if(localStorage.getItem('sp_current')) toggleSejourPanel(); }catch(e){} });
+
+// ============================================================================
+// PÔLE BIODIVERSITÉ — panneau latéral
+// ============================================================================
+const PB = { semaines: [], current: null, loaded: false };
+
+function pbMsg(t, err) { const e=document.getElementById('pb-msg'); e.textContent=t||''; e.style.color=err?'var(--excl)':''; }
+
+async function togglePolePanel() {
+  const p = document.getElementById('pole-panel');
+  const opening = !p.classList.contains('open');
+  p.classList.toggle('open');
+  if (opening && !PB.loaded) await pbCharger();
+}
+
+async function pbCharger() {
+  pbMsg('Chargement…');
+  try {
+    PB.semaines = await spJson('/api/planning/pole/semaines');
+    PB.loaded = true;
+    pbMsg('');
+    pbRemplirSelect();
+    const last = (() => { try { return localStorage.getItem('pb_current'); } catch(e) { return null; } })();
+    if (last && PB.semaines.some(s=>s.semaine===last)) pbChoisir(last);
+    else pbRendre();
+  } catch(e) { pbMsg('Erreur : '+e.message, true); }
+}
+
+function pbRemplirSelect() {
+  const sel = document.getElementById('pb-select'); if (!sel) return;
+  const trims = [...new Set(PB.semaines.map(s=>s.trimestre))].sort();
+  const nbActs = s => s.slots.reduce((n,sl)=>n+sl.activites.length, 0);
+  sel.innerHTML = '<option value="">— choisir une semaine —</option>' +
+    trims.map(t => `<optgroup label="Trimestre ${t}">${
+      PB.semaines.filter(s=>s.trimestre===t).map(s=>{
+        const n = nbActs(s);
+        return `<option value="${s.semaine}">${spEsc(s.label)}${n?' — '+n+' act.':''}`;
+      }).join('')
+    }</optgroup>`).join('');
+  if (PB.current) sel.value = PB.current;
+}
+
+function pbChoisir(semaine) {
+  PB.current = semaine || null;
+  try { localStorage.setItem('pb_current', semaine||''); } catch(e) {}
+  const sel = document.getElementById('pb-select'); if (sel) sel.value = semaine||'';
+  pbRendre();
+}
+
+function pbRendre() {
+  const b = document.getElementById('pb-body');
+  const sem = PB.semaines.find(s=>s.semaine===PB.current);
+  if (!sem) {
+    b.innerHTML = '<div class="sp-empty">Choisis une semaine, puis ouvre une activité pour l\'ajouter à un créneau.</div>';
+    return;
+  }
+  let h = `<div style="font-size:.78rem;color:var(--text-muted);margin-bottom:4px">Trimestre ${sem.trimestre}</div>`;
+  for (const sl of sem.slots) {
+    const pasDePole = sl.jour.startsWith('—');
+    h += `<div class="pb-semaine">
+      <div class="pb-slot-head">
+        <span class="pb-slot-jour">${spEsc(sl.jour)}</span>
+        <span class="pb-slot-info" title="${spEsc([sl.ecole,sl.niveau].filter(Boolean).join(' · '))}">${spEsc(sl.unite)}${sl.ecole?` · ${spEsc(sl.ecole)}`:''}${sl.niveau?` · ${spEsc(sl.niveau)}`:''}</span>
+      </div>`;
+    if (pasDePole) {
+      h += `<div class="sp-empty" style="font-size:.74rem;padding-left:76px">Pas de pôle biodiversité</div>`;
+    } else {
+      h += `<div class="pb-acts">`;
+      if (!sl.activites.length) h += `<div class="sp-empty">— aucune activité</div>`;
+      sl.activites.forEach(a => {
+        h += `<div class="sp-act"><span class="nm" onclick="openDrawer(${a.id})">${spEsc(a.nom)}</span>
+          <button title="Retirer" onclick="pbRetirer('${sem.semaine}','${sl.unite_key}',${a.id})">✕</button></div>`;
+      });
+      h += `</div>`;
+    }
+    h += `</div>`;
+  }
+  b.innerHTML = h;
+}
+
+async function pbRetirer(semaine, unite, aid) {
+  try {
+    PB.semaines = await spJson(`/api/planning/pole/semaines/${encodeURIComponent(semaine)}/${encodeURIComponent(unite)}/${aid}`, {method:'DELETE'});
+    pbRemplirSelect(); pbRendre(); pbRefreshDrawer();
+  } catch(e) { pbMsg('Erreur : '+e.message, true); }
+}
+
+async function pbAjouter(aid) {
+  const uniteEl = document.getElementById('pb-sel-unite');
+  const msgEl = document.getElementById('pb-add-msg');
+  if (!PB.current) { if(msgEl) { msgEl.textContent='Choisis une semaine dans le panneau Pôle bio.'; msgEl.style.color='var(--excl)'; } return; }
+  const unite = uniteEl ? uniteEl.value : '';
+  if (!unite) { if(msgEl) { msgEl.textContent='Choisis une unité.'; msgEl.style.color='var(--excl)'; } return; }
+  try {
+    PB.semaines = await spJson(`/api/planning/pole/semaines/${encodeURIComponent(PB.current)}/${encodeURIComponent(unite)}`, {method:'PUT', headers:{'Content-Type':'application/json'}, body:JSON.stringify({activite_id:aid})});
+    pbRemplirSelect(); pbRendre(); pbRefreshDrawer();
+    if(msgEl) { msgEl.textContent='✓ Ajouté'; msgEl.style.color=''; }
+  } catch(e) { if(msgEl) { msgEl.textContent='Erreur : '+e.message; msgEl.style.color='var(--excl)'; } }
+}
+
+function pbRefreshDrawer() {
+  const sec = document.getElementById('pb-section'); if (!sec) return;
+  const aid = +sec.dataset.aid;
+  pbMajBouton(aid);
+}
+
+function pbMajBouton(aid) {
+  const uniteEl = document.getElementById('pb-sel-unite'); if (!uniteEl) return;
+  const b = document.getElementById('pb-add'); if (!b) return;
+  const sem = PB.semaines.find(s=>s.semaine===PB.current);
+  const slot = sem && sem.slots.find(sl=>sl.unite_key===uniteEl.value);
+  const deja = slot && slot.activites.some(a=>a.id===aid);
+  b.disabled = deja; b.textContent = deja ? '✓ Déjà dans ce créneau' : '＋ Ajouter au pôle bio';
+}
+
+// --- Section dans la fiche activité ---
+function buildPoleSection(a) {
+  if (!document.getElementById('pole-panel').classList.contains('open') || !PB.loaded) {
+    return `<div class="drawer-section"><h3>Pôle biodiversité</h3><p class="sp-empty">Ouvre le panneau « 🌿 Pôle bio » et choisis une semaine pour y ajouter cette activité.</p></div>`;
+  }
+  if (!PB.semaines.length) {
+    return `<div class="drawer-section"><h3>Pôle biodiversité</h3><p class="sp-empty">Aucune semaine disponible.</p></div>`;
+  }
+  if (!PB.current) {
+    return `<div class="drawer-section"><h3>Pôle biodiversité</h3><p class="sp-empty">Choisis une semaine dans le panneau « 🌿 Pôle bio ».</p></div>`;
+  }
+  const sem = PB.semaines.find(s=>s.semaine===PB.current);
+  if (!sem) return '';
+  const slots = sem.slots.filter(sl=>!sl.jour.startsWith('—'));
+  const uniteOpts = slots.map(sl=>`<option value="${sl.unite_key}">${spEsc(sl.jour)}</option>`).join('');
+  return `<div class="drawer-section" id="pb-section" data-aid="${a.id}"><h3>Pôle biodiversité</h3>
+    <div class="sp-msg" style="margin-bottom:2px">${spEsc(sem.label)}</div>
+    <select id="pb-sel-unite" onchange="pbMajBouton(${a.id})">${uniteOpts}</select>
+    <button class="btn btn-primary" id="pb-add" onclick="pbAjouter(${a.id})">＋ Ajouter au pôle bio</button>
+    <div class="sp-msg" id="pb-add-msg"></div>
+  </div>`;
+}
 </script>
 </body>
 </html>
