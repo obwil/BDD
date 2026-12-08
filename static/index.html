@@ -2024,7 +2024,6 @@ function spRendre() {
         h+=`<div class="sp-act" draggable="true" data-aid="${a.id}" ondragstart="spDragStart(event,'${j}','${m}',${a.id})" ondragend="spDragEnd()">
           <span class="sp-poignee" title="Glisser pour déplacer (dans ce créneau ou vers un autre)">⠿</span>
           <span class="nm" onclick="openDrawer(${a.id})">${spEsc(a.nom)}</span>
-          ${spBoutonRetour(a.id, j+'|'+m)}
           <button title="Retirer" onclick="spRetirer('${j}','${m}',${a.id})">✕</button></div>`+spPanneauRetour(a.id, j+'|'+m);
       });
       h+='</div>';
@@ -2037,7 +2036,6 @@ function spRendre() {
   if (!pluie.length) h+=`<div class="sp-empty">À choisir : ouvre une activité d'intérieur et clique « Ajouter comme activité si pluie ».</div>`;
   pluie.forEach(a=>{
     h+=`<div class="sp-act"><span class="nm" onclick="openDrawer(${a.id})">${spEsc(a.nom)}</span>
-      ${spBoutonRetour(a.id, 'pluie')}
       <button title="Retirer" onclick="spRetirerPluie(${a.id})">✕</button></div>`+spPanneauRetour(a.id, 'pluie');
   });
   h+='</div>';
