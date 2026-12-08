@@ -69,6 +69,35 @@ def _ecrire(cell, texte: str):
         p.add_run(texte)
 
 
+PUCE = "• "
+
+
+def _lignes_activites(noms: List[str]) -> List[str]:
+    """Une activité : son nom seul. Plusieurs : une ligne par activité, précédée d'une puce."""
+    if len(noms) <= 1:
+        return list(noms)
+    return [PUCE + n for n in noms]
+
+
+def _ecrire_lignes(cell, lignes: List[str], style_de=None):
+    """Écrit une ligne par paragraphe dans la cellule, chaque paragraphe gardant la mise en forme du premier
+    (et celle de la case modèle si style_de est donné)."""
+    import copy
+    for p in cell.paragraphs[1:]:
+        p._p.getparent().remove(p._p)
+    p0 = cell.paragraphs[0]
+    _ecrire_paragraphe(p0, lignes[0] if lignes else "")
+    if style_de is not None:
+        _style_comme(cell, style_de)
+    precedent = p0._p
+    for texte in lignes[1:]:
+        nouveau = copy.deepcopy(p0._p)
+        precedent.addnext(nouveau)
+        precedent = nouveau
+    for p, texte in zip(cell.paragraphs[1:], lignes[1:]):
+        _ecrire_paragraphe(p, texte)
+
+
 def _style_comme(cible, modele):
     """Applique à la cellule le style de texte d'une cellule déjà rédigée (plus de gris italique du modèle)."""
     import copy
@@ -384,9 +413,10 @@ def remplir_doc2(chemin: Path, s: dict, planning: Optional[dict] = None, ecrits:
                 for jour in JOURS_ACTIVITES:
                     if jour not in entetes:
                         continue
-                    acts = planning[jour][moment]
-                    poser(ligne.cells[entetes.index(jour)], " + ".join(a["nom"] for a in acts) or "…",
-                          f"edt:{jour}:{moment}", f"{moment.capitalize()} du {jour}", modele_style)
+                    lignes_acts = _lignes_activites([a["nom"] for a in planning[jour][moment]]) or ["…"]
+                    poser(ligne.cells[entetes.index(jour)], "\n".join(lignes_acts),
+                          f"edt:{jour}:{moment}", f"{moment.capitalize()} du {jour}", modele_style,
+                          ecrire=lambda c, l=lignes_acts: _ecrire_lignes(c, l, modele_style))
 
         if planning is not None and pluie is not None:
             n = len(edt.rows)
@@ -394,9 +424,16 @@ def remplir_doc2(chemin: Path, s: dict, planning: Optional[dict] = None, ecrits:
             if len(edt.rows) > n:
                 remplis.append("Ligne « Si pluie » de l'emploi du temps")
             if ligne is not None:
-                noms = " + ".join(a["nom"] for a in pluie)
-                poser(ligne.cells[entetes.index(JOURS_ACTIVITES[0])],
-                      f"{noms} ({MENTION_PLUIE})" if noms else "…", "edt:pluie", "Activité si pluie", modele_style)
+                noms = [a["nom"] for a in pluie]
+                if not noms:
+                    lignes_pluie = ["…"]
+                elif len(noms) == 1:
+                    lignes_pluie = [f"{noms[0]} ({MENTION_PLUIE})"]
+                else:
+                    lignes_pluie = _lignes_activites(noms) + [f"({MENTION_PLUIE})"]
+                poser(ligne.cells[entetes.index(JOURS_ACTIVITES[0])], "\n".join(lignes_pluie),
+                      "edt:pluie", "Activité si pluie", modele_style,
+                      ecrire=lambda c, l=lignes_pluie: _ecrire_lignes(c, l, modele_style))
 
     # 4. Détail des activités (troisième tableau)
     if planning is not None and len(doc.tables) > 2:

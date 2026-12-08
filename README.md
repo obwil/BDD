@@ -1,266 +1,88 @@
 # BDD Activités — Documentation
 
-Application web locale pour naviguer, rechercher et planifier des activités pédagogiques nature.
+Mise à jour le 3 décembre 2026, d'après la lecture du code (outil non exécuté pour cette rédaction).
+Ancienne version : `_archives/scripts_ia_2026-12-03/README_ancien.md`.
 
----
+Application web locale : bibliothèque d'activités nature, préparation des séjours, pôle biodiversité et suivi du travail.
 
-## Contexte
+## Lancement
 
-Bibliothèque de ~1426 activités stockées dans :
-```
-C:\Users\moina\Dropbox\Animation\Activités v2\
-```
-Chaque sous-dossier est une activité. Les fichiers descriptifs sont préfixés `_DESC_` (`.pdf`, `.docx`, `.txt`, `.jpg`, `.png`).
+`dist\BDD Demarrage.exe` (source : `demarrage_start.py`, compilé avec `compiler_launcher.bat`) :
+1. démarre `serveur_app.bat` si le port 8000 ne répond pas (installe `requirements.txt`) ;
+2. ouvre la bibliothèque (`http://localhost:8000/`) et l'avancement (`/static/taches.html`).
 
-Suivi dans : `Activités v2 ajouts.xlsx`
+Fermer la fenêtre « Serveur BDD » arrête l'application.
+Autres lanceurs : `demarrer_app.bat`, `demarrer_taches.bat`, `demarrer_favoris.bat`. « BDD Launcher » est abandonné ; `launcher_start.py` reste nécessaire à « BDD Demarrage ».
 
----
+## Emplacements
 
-## Architecture
+- Activités : `Dropbox\Animation\Activités v2\` (un dossier par activité, fiche préfixée `_DESC_`).
+- Documents de l'année : `Dropbox\CPAC\Documents projets\2026-2027` (défini dans `chemins.py`).
+- Base : `activites.db` (partagée par Dropbox entre les postes ; surveiller les copies en conflit).
+- `chemins.py` traduit à la lecture les chemins enregistrés sur un autre poste.
 
-```
-_OUTIL/
-├── main.py                      # Backend FastAPI + endpoints API
-├── activites.db                 # Base SQLite (générée, non versionnée)
-├── config.json                  # Chemin vers l'Excel (non versionné)
-├── static/
-│   └── index.html               # Frontend HTML/JS pur
-│
-├── create_schema.py             # Étape 1 — crée le schéma SQLite
-├── migrate_excel.py             # Étape 2 — importe les activités depuis l'Excel
-├── import_classification.py     # Étape 3 — thématiques et objectifs
-├── import_pedagogies.py         # Étape 4 — pédagogies, théories, cycles
-├── import_attendus.py           # Étape 5 — attendus scolaires EDD
-├── migration_ajout_cycle.py     # Étape 6 — ajoute la table activite_cycle
-├── analyser_activites.py        # Étape 7 — analyse IA des fichiers _DESC_
-│
-├── export_activites.py          # Outil : export Excel pour analyse des tags
-│
-├── reinitialiser_bdd.bat        # Lance les étapes 1 à 6 en séquence
-├── demarrer_app.bat             # Lance le serveur FastAPI
-└── *.bat                        # Un .bat par script Python
-```
+## Modules
 
-**Stack :**
-- Backend : FastAPI + SQLite
-- Frontend : HTML/JS pur (aucune dépendance externe)
-- IA : Google Gemini 2.5 Flash (analyse des fiches) — Anthropic Claude en option
+| Fichier | Rôle |
+|---|---|
+| `main.py` | serveur FastAPI : activités, référentiels, tags, favoris, tableaux de bord |
+| `sejours.py` (`/api/planning`) | synchronisation des séjours, dossiers, emploi du temps, pluie, ressources, retours, suivi, mails, pôle biodiversité |
+| `taches.py` (`/api/taches`) | tâches par catégorie, statut, priorité, échéance |
+| `calendrier.py` (`/api/calendrier`) | journées et nuits nature |
+| `doc2.py` | remplit « Déroulé et objectifs » (ne remplace pas un texte retouché) |
+| `doc3.py` | lit les projets enseignants, le roulement des matinées, le référentiel écoles ; crée les dossiers de séjour |
+| `doc4.py` | emploi du temps trimestriel du pôle biodiversité |
+| `mails.py` | mails à l'enseignant (invitation, récapitulatif, relance) |
+| `suivi.py` | étapes d'avancement d'un séjour, dont l'envoi à la direction et l'ajout au Drive (limite : 7 jours avant le séjour) |
+| `retours.py` | retours d'expérience (base, recopiés dans `retours.md`) |
+| `typo.py` | typographie du document « Déroulé et objectifs » |
 
----
+Pages (`static/`) : `index.html`, `taches.html`, `suivi.html`, `dashboard_bdd.html`, `favoris.html`.
 
-## Prérequis
+Excel **utilisés** : plannings des séjours, projets enseignants, roulement des matinées, référentiel écoles, EDT du pôle biodiversité.
+Excel **abandonné** : `Activités v2 ajouts.xlsx`.
 
-### Python
-```
-pip install fastapi uvicorn openpyxl pandas google-generativeai python-docx pillow
-```
+## Base de données (au 3 décembre 2026)
 
-### Variables d'environnement Windows
-```
-setx GEMINI_API_KEY "votre-clé-gemini"
-setx ANTHROPIC_API_KEY "votre-clé-claude"   # optionnel
-```
+1 997 activités, 100 thématiques, 12 types, 5 familles, 10 milieux, 12 tags, 4 cycles, 348 attendus.
+Les tables des objectifs sont vides (abandonnées).
 
-### config.json
-Fichier à créer manuellement dans le dossier `_OUTIL\` :
-```json
-{
-  "excel_output": "C:\\Users\\moina\\Dropbox\\Animation\\Activités v2\\Activités v2 ajouts.xlsx"
-}
-```
+## Aucune API d'IA
 
----
+L'analyse est faite par Claude, directement sur les dossiers. Les anciens scripts à API sont dans `_archives/scripts_ia_2026-12-03/`.
 
-## Mise en place — première installation
+## Ajouter une activité (procédure pour Claude)
 
-Lancer dans l'ordre, ou via `reinitialiser_bdd.bat` (étapes 1 à 6) :
+La référence de classement est `outils/travail_refonte/MANUEL_ANALYSE.md` : la suivre pour les thématiques, type, famille, milieux, mois, lieu, cycles et doutes.
 
-### Étape 1 — Créer le schéma
-```
-create_schema.bat
-```
-Crée `activites.db` avec toutes les tables. Idempotent (peut être relancé sans détruire les données).
+1. Repérer les dossiers de `Activités v2` absents de la table `activite` (comparaison sur `nom` ; ignorer les dossiers commençant par `_`). Vérifier les doublons.
+2. Lire intégralement la fiche `_DESC_`. Si elle est en anglais, créer à côté une version `_DESC_FR_`.
+3. Proposer à Romain le classement, avec une justification par champ. Ne rien écrire avant son accord.
+4. Sauvegarder la base : `activites.db.bak-avant-<motif>`. Vérifier qu'aucune copie en conflit n'est apparue.
+5. Écrire :
+   - `activite` : `nom`, `chemin_dossier` (même format que les lignes existantes), `description` (2 à 4 phrases), `objectif_texte` (1 à 2 phrases), `lieu`, `mois_*`, `meteo_*`, `type_principal_id`, `type_secondaire_id`, `famille_id`, `a_verifier`, `date_creation` ;
+   - `activite_thematique`, `activite_milieu`, `activite_tag` ;
+   - `activite_cycle`, `activite_cycle_analysee` (statut `ok` ou `inadapte`), `activite_attendu`.
+6. Relire les lignes écrites et contrôler la fiche dans l'application.
 
-**Tables créées :**
-- `activite` — table principale (nom, lieu, météo, mois, description, etc.)
-- `thematique`, `objectif` — hiérarchies auto-référentielles
-- `pedagogie`, `theorie_apprentissage`, `cycle`, `attendu_scolaire`, `competence`, `tag`
-- Tables de liaison : `activite_thematique`, `activite_objectif`, `activite_attendu`, `activite_cycle`, `activite_tag`, etc.
-- Tables de planification : `sejour`, `sequence`, `sequence_activite`
+Règles reprises des anciens scripts :
+- **Météo** : cocher seulement si l'activité est impossible sans cette condition.
+- **Cycle 1** : exclu si lecture ou écriture autonome. Respecter l'âge indiqué par la fiche.
+- **Attendus** : très sélectif, uniquement ceux directement travaillés, 10 au maximum par cycle.
 
-### Étape 2 — Importer les activités depuis l'Excel
-```
-migrate_excel.bat
-```
-Importe depuis `Activités v2 ajouts.xlsx` :
-- Nom de l'activité, chemin du dossier, si animée ou non
-- Lieu (Intérieur / Extérieur / Intérieur/Extérieur)
-- Mois de pratique (colonnes J→D)
+## Autres scripts
 
-⚠️ La **météo n'est pas importée** depuis l'Excel — elle sera déterminée par l'analyse IA.
-⚠️ Utilise `INSERT OR IGNORE` : relancer n'écrase pas les données existantes.
+- Contrôles : `verifier_dossiers`, `checker_desc_mixtes`, `scanner_desc_types`, `renommer_videos_desc`.
+- `outils/` : export, tags, thématiques.
+- Installation et imports d'origine : `create_schema`, `import_classification`, `import_pedagogies`, `import_attendus_v2`.
 
-> En cas d'erreur, utiliser `debug_migrate.bat` qui redirige la sortie vers `migration_log.txt`.
+## Dangers
 
-### Étape 3 — Importer la classification
-```
-import_classification.bat
-```
-Importe en base :
-- **298 thématiques** organisées en arbre hiérarchique (Biosphère, Lithosphère, Atmosphère, Biologie, Astronomie, etc.)
-- **19 objectifs** en arbre (Connexion à la nature, Connaître, Agir, Se mouvoir, Créer)
+- `outils/importer_anime` dépend d'un ancien import Excel : à vérifier avant usage.
+- `config.json` : lu aussi par les modules de séjours ; ne pas le supprimer sans vérification.
 
-Données hardcodées dans `import_classification.py`. Idempotent.
+## Archives
 
-### Étape 4 — Importer les pédagogies
-```
-import_pedagogies.bat
-```
-Importe en base :
-- **19 pédagogies** (apprentissage expérientiel, pédagogie de l'imaginaire, classe inversée, etc.)
-- **9 théories d'apprentissage** (Vygotsky, Piaget, Bruner, etc.)
-- **4 cycles scolaires** (C1 maternelle, C2 CP-CE2, C3 CM1-6e, C4 5e-3e)
-
-Données hardcodées avec résumés et liens Notion. Idempotent.
-
-### Étape 5 — Importer les attendus scolaires
-```
-import_attendus.bat
-```
-Importe **72 attendus EDD** (Éducation au Développement Durable) en base, répartis sur 4 cycles × 6 thèmes × 3 sous-thèmes. Source : `Attendus_scolaires.txt`. Idempotent.
-
-### Étape 6 — Migration table cycles
-```
-migration_ajout_cycle.bat
-```
-Crée la table `activite_cycle` si elle est absente (`CREATE TABLE IF NOT EXISTS`). Nécessaire sur une base existante avant l'analyse IA.
-
-### Étape 7 — Analyser les activités avec l'IA
-```
-analyser_activites.bat
-```
-Pour chaque dossier d'activité avec un fichier `_DESC_`, envoie le contenu à l'API Gemini (ou Claude) et enregistre en base :
-- `description`, `objectif_texte`, `format_groupe`, `duree_min`
-- Météo requise : `meteo_soleil`, `meteo_pluie`, `meteo_vent`, `meteo_nuage`, `meteo_nuit`
-- `thematique_ids`, `objectif_ids`, `attendu_ids`
-- `cycle_ids` — dérivés automatiquement depuis les attendus sélectionnés
-
-**Variables de configuration** (en haut de `analyser_activites.py`) :
-```python
-API_PROVIDER = "gemini"       # "gemini" ou "claude"
-GEMINI_MODEL = "gemini-2.5-flash"
-CLAUDE_MODEL = "claude-haiku-4-5-20251001"
-LIMITE = None                 # None = tout analyser | entier = mode test
-FORCER_REANALYSE = False      # True = retraiter les activités déjà analysées
-ANALYSER_PEDAGOGIES = False   # désactivé (réduit la taille du prompt)
-ANALYSER_THEORIES = False     # désactivé
-DELAI_ENTRE_APPELS = 15       # secondes entre deux appels API
-```
-
-**Comportement :**
-- Activités sans fichier `_DESC_` ignorées (~125 activités)
-- Retry automatique sur rate limit (jusqu'à 5 tentatives, délai croissant)
-- Post-traitement : suppression automatique des thématiques parents redondants
-- Cycles dérivés depuis les attendus, pas assignés directement par l'IA
-
-**Formats supportés pour `_DESC_` :** `.pdf`, `.docx`, `.txt`, `.jpg`, `.jpeg`, `.png`
-
----
-
-## Réinitialisation complète
-```
-reinitialiser_bdd.bat
-```
-Supprime `activites.db`, puis relance les étapes 1 à 6 dans l'ordre.
-⚠️ Ne relance **pas** l'étape 7 (analyse IA) — à lancer séparément.
-
----
-
-## Lancer l'application
-```
-demarrer_app.bat
-```
-- Vérifie la présence de `activites.db`
-- Installe FastAPI/uvicorn si absent
-- Ouvre `http://localhost:8000` dans le navigateur
-- Lance uvicorn en mode `--reload`
-
----
-
-## API — Endpoints disponibles
-
-| Méthode | Route | Description |
-|---------|-------|-------------|
-| GET | `/api/activites` | Liste avec filtres combinés |
-| GET | `/api/activites/{id}` | Détail complet avec toutes les relations |
-| PUT | `/api/activites/{id}` | Modifier une activité |
-| GET | `/api/activites/{id}/ouvrir-dossier` | Ouvre le dossier dans l'explorateur Windows |
-| GET | `/api/thematiques` | Liste par niveau |
-| GET | `/api/thematiques/arbre` | Arbre complet imbriqué |
-| GET | `/api/objectifs` | Liste par niveau |
-| GET | `/api/objectifs/arbre` | Arbre complet imbriqué |
-| GET | `/api/cycles` | Liste des cycles |
-| GET | `/api/cycles/{id}/attendus` | Attendus d'un cycle |
-| GET | `/api/tags` | Liste des tags |
-| POST | `/api/tags` | Créer un tag |
-| PUT | `/api/tags/{id}` | Renommer un tag |
-| DELETE | `/api/tags/{id}` | Supprimer un tag |
-| GET | `/api/stats` | Statistiques générales |
-
-**Paramètres de filtre sur `/api/activites` :**
-
-| Paramètre | Valeurs possibles |
-|-----------|-------------------|
-| `q` | texte libre (nom, description, objectif) |
-| `lieu` | Intérieur / Extérieur / Intérieur/Extérieur |
-| `meteo` | nuage / soleil / pluie / vent / nuit |
-| `mois` | jan / fev / mar / avr / mai / jun / jul / aou / sep / oct / nov / dec |
-| `competence` | individuel / binôme / petit groupe / grand groupe |
-| `thematique_id` | ID — inclut récursivement les sous-thématiques |
-| `objectif_id` | ID — inclut récursivement les sous-objectifs |
-| `cycle_ids` | IDs séparés par virgules |
-| `attendu_ids` | IDs séparés par virgules |
-| `tag_ids` | IDs séparés par virgules |
-| `limit` / `offset` | pagination (max 200) |
-
----
-
-## Fonctionnalités de l'interface
-
-- Recherche full-text + filtres combinés dans la sidebar
-- Sélection thématique/objectif via arbre modal avec recherche et déplier/replier
-- Filtre mois par boutons toggle
-- Filtre cycles + attendus en cascade (sélectionner un cycle affiche ses attendus)
-- Filtre tags
-- Fiche détail : météo, mois, description, visée pédagogique, thématiques, objectifs, attendus groupés par cycle, tags, bouton "ouvrir le dossier"
-- Mode édition complet depuis la fiche (tous les champs + relations)
-- Création de tags depuis le mode édition
-- Pagination (40 résultats par page)
-
----
-
-## Outils complémentaires
-
-### export_activites.py / export_activites.bat
-Exporte toutes les activités (nom + description + thématiques) vers `export_tags.xlsx`, avec une colonne vide "Tags suggérés" pour annotation manuelle. Utilité : analyser les données pour identifier des regroupements pertinents par tags.
-
----
-
-## Conventions
-
-- Préfixe `_` sur les **dossiers contenants** (groupes), pas sur les dossiers d'activités
-- `chemin_dossier` en base = chemin Windows complet vers le dossier de l'activité
-- `activites.db` et `config.json` sont dans `.gitignore`
-
----
-
-## État du projet
-
-- [x] Schéma BDD créé
-- [x] 1426 activités importées depuis l'Excel
-- [x] Classification (298 thématiques, 19 objectifs), pédagogies, attendus importés
-- [x] Analyse IA terminée — 1301 activités traitées (125 sans _DESC_ ignorées)
-- [x] Interface web complète (filtres, fiche détail, mode édition, tags)
-- [ ] Création des tags (à faire dans l'interface web)
-- [ ] Traitement des 125 activités sans fichier _DESC_
-- [ ] Planification de séjours (structure BDD prête, interface à développer)
+- `_archives/scripts_ia_2026-12-03/` : scripts à API d'IA.
+- `_archives/obsoletes_2026-12-03/` : `reinitialiser_bdd`, `migrate_excel`, `debug_migrate` et originaux des fichiers modifiés.
+- `_archives/bdd_launcher_2026-12-03/` : BDD Launcher et scripts de réinitialisation des attendus et associations.

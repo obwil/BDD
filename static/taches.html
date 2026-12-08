@@ -206,11 +206,19 @@ async function charger() {
   rendre();
 }
 
+// Échéances à signaler pour un séjour : dossier, puis envoi à la direction et ajout au Drive
+function echeances(s) {
+  return [['Délai dossier', s.delai, s.delai_statut], ['Envoi direction + Drive', s.envoi_limite, s.envoi_statut]]
+    .filter(([, , st]) => st === 'depasse' || st === 'proche');
+}
+// Les dépassés d'abord, puis la date la plus proche
+const cleRappel = s => echeances(s).map(([, d, st]) => (st === 'depasse' ? '0' : '1') + d).sort()[0];
+
 async function chargerRappels() {
   try {
     const liste = await api('/api/planning/suivi');
-    RAPPELS = liste.filter(s => s.delai_statut === 'depasse' || s.delai_statut === 'proche')
-      .sort((a, b) => (a.delai_statut === 'depasse' ? 0 : 1) - (b.delai_statut === 'depasse' ? 0 : 1) || a.delai.localeCompare(b.delai));
+    RAPPELS = liste.filter(s => echeances(s).length)
+      .sort((a, b) => cleRappel(a).localeCompare(cleRappel(b)));
   } catch (e) { ERR_RAPPELS = e.message; RAPPELS = []; }
   rendre();
 }
@@ -251,7 +259,7 @@ function blocRappels() {
   return `<div class="rappels"><h3>⏰ ${RAPPELS.length} séjour${RAPPELS.length > 1 ? 's' : ''} à relancer ${lien}</h3><ul>` +
     RAPPELS.map(s => `<li><a href="/?sejour=${s.id}" title="Ouvrir le séjour">${esc(s.enseignant || s.nom)}</a>
       <span class="r-meta">· ${esc(s.ecole || '')} · séjour du ${jm(s.date_debut)}</span><br>
-      <span class="${s.delai_statut}">délai ${s.delai_statut === 'depasse' ? 'dépassé' : 'proche'} : ${jm(s.delai)}</span>
+      ${echeances(s).map(([nom, d, st]) => `<span class="${st}">${nom} ${st === 'depasse' ? 'dépassé' : 'proche'} : ${jm(d)}</span>`).join('<br>')}
       ${s.prochaine ? `<span class="r-meta">· à faire : ${esc(s.prochaine)}</span>` : ''}</li>`).join('') + '</ul></div>';
 }
 

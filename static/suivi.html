@@ -126,8 +126,9 @@ function rendre() {
   const liste = DATA.filter(s => (!FILTRE || s.trimestre === FILTRE) && !(masquer && s.date_fin < auj));
   const retard = liste.filter(s => s.delai_statut === 'depasse').length;
   const proche = liste.filter(s => s.delai_statut === 'proche').length;
+  const envois = liste.filter(s => s.envoi_statut === 'depasse' || s.envoi_statut === 'proche').length;
   document.getElementById('sum').textContent =
-    `${liste.length} séjour(s)` + (retard ? ` · ${retard} délai(s) dépassé(s)` : '') + (proche ? ` · ${proche} délai(s) proche(s)` : '');
+    `${liste.length} séjour(s)` + (retard ? ` · ${retard} délai(s) dépassé(s)` : '') + (proche ? ` · ${proche} délai(s) proche(s)` : '') + (envois ? ` · ${envois} envoi(s) direction à faire` : '');
 
   const t = document.getElementById('tbl');
   if (!liste.length) { t.innerHTML = '<tr><td class="empty">Aucun séjour à afficher.</td></tr>'; return; }
@@ -139,7 +140,7 @@ function rendre() {
   liste.forEach(s => {
     if (s.trimestre !== dernier) { dernier = s.trimestre; h += `<tr class="trim"><td colspan="${cles.length + 3}">Trimestre ${esc(s.trimestre)}</td></tr>`; }
     h += `<tr><td class="sej"><a href="/?sejour=${s.id}" title="Ouvrir dans la bibliothèque">${jm(s.date_debut)} → ${jm(s.date_fin)}</a>
-      <small>${esc(s.enseignant)} · ${esc(s.ecole)}${s.classes ? ' · ' + esc(s.classes) : ''}</small>${s.commentaire ? `<small class="com">💬 ${esc(s.commentaire)}</small>` : ''}</td>
+      <small>${esc(s.enseignant)} · ${esc(s.ecole)}${s.classes ? ' · ' + esc(s.classes) : ''}</small>${s.commentaire ? `<small class="com">💬 ${esc(s.commentaire)}</small>` : ''}${s.envoi_limite ? `<small><span class="delai ${s.envoi_statut || 'ok'}">Envoi direction ${s.envoi_fait ? 'fait ✔' : (s.envoi_statut === 'depasse' ? 'dépassé · ' : 'avant le ') + jmy(s.envoi_limite)}</span></small>` : ''}</td>
       <td>${s.delai ? `<span class="delai ${s.delai_statut || 'ok'}">${s.delai_statut === 'depasse' ? 'dépassé · ' : ''}${jmy(s.delai)}</span>` : '<span class="next">—</span>'}</td>`;
     s.etapes.forEach(e => {
       const tip = esc(e.detail || (e.auto ? 'détecté automatiquement' : ''));

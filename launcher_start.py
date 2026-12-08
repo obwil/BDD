@@ -1,11 +1,9 @@
-# launcher_start.py — source de « BDD Launcher.exe » (compilé avec compiler_launcher.bat).
-# Retrouve le dossier _OUTIL sur l'ordinateur où il est lancé, puis exécute lancer_launcher.bat.
-# La fonction trouver_outil() sert aussi à « BDD Demarrage.exe » (demarrage_start.py).
+# launcher_start.py — fonctions utilisées par « BDD Demarrage.exe » (demarrage_start.py) :
+# retrouver le dossier _OUTIL sur ce poste et afficher une alerte. Ne pas supprimer.
 
 import ctypes
 import json
 import os
-import subprocess
 import sys
 from pathlib import Path
 from typing import Optional
@@ -45,11 +43,3 @@ def alerte(message: str, titre: str):
 def message_introuvable() -> str:
     return ("Impossible de trouver le dossier « Dropbox\\Outils\\BDD activités\\_OUTIL » "
             f"sur cet ordinateur ({os.environ.get('COMPUTERNAME', '?')}).")
-
-
-if __name__ == "__main__":
-    dossier = trouver_outil("lancer_launcher.bat")
-    if dossier:
-        subprocess.Popen(["cmd", "/c", str(dossier / "lancer_launcher.bat")], cwd=str(dossier))
-    else:
-        alerte(message_introuvable(), "BDD Launcher")

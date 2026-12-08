@@ -765,12 +765,16 @@ def _suivi_sejour(conn, sejour_id: int, manuels: Optional[dict] = None) -> dict:
         fait, detail = auto[cle] if est_auto else (manuels.get(cle, False), None)
         etapes.append({"cle": cle, "label": libelle, "auto": est_auto, "fait": fait, "detail": detail})
     valide = manuels.get("valide", False)
+    envoi_fait = manuels.get("direction", False) and manuels.get("drive", False)
+    limite = SU.limite_envoi(s["date_debut"])
     suivante = next((e["label"] for e in etapes if not e["fait"]), None)
     return {
         "id": s["id"], "nom": s["nom"], "trimestre": s["trimestre"], "date_debut": s["date_debut"],
         "date_fin": s["date_fin"], "ecole": s["ecole"], "classes": s["niveau1"], "enseignant": s["enseignant"],
         "commentaire": s.get("commentaire"),
         "delai": s["delai"], "delai_statut": SU.statut_delai(s["delai"], valide, s["date_fin"]),
+        "envoi_limite": limite, "envoi_fait": envoi_fait,
+        "envoi_statut": SU.statut_delai(limite, envoi_fait, s["date_fin"]),
         "etapes": etapes, "faites": sum(1 for e in etapes if e["fait"]), "total": len(etapes),
         "prochaine": suivante,
     }

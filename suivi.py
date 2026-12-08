@@ -6,7 +6,7 @@
 # Remplace la colonne « Avancement » de l'ancien Excel.
 # =============================================================================
 
-from datetime import date
+from datetime import date, timedelta
 from pathlib import Path
 from typing import Optional, Tuple
 
@@ -18,10 +18,20 @@ ETAPES = [
     ("planning", "Emploi du temps rempli", True),
     ("envoye", "Document envoyé", False),
     ("valide", "Validé par l'enseignant", False),
+    ("direction", "Envoyé à la direction", False),
+    ("drive", "Ajouté dans l'emploi du temps du Drive", False),
     ("retours", "Retours d'activités rédigés", True),
 ]
 MANUELLES = {cle for cle, _, auto in ETAPES if not auto}
 JOURS_DELAI_PROCHE = 14
+JOURS_AVANT_ENVOI = 7     # envoi direction et ajout au Drive : au plus tard 7 jours avant le séjour
+
+
+def limite_envoi(date_debut: Optional[str]) -> Optional[str]:
+    """Dernier jour pour envoyer l'emploi du temps à la direction et l'ajouter au Drive."""
+    if not date_debut:
+        return None
+    return (date.fromisoformat(date_debut) - timedelta(days=JOURS_AVANT_ENVOI)).isoformat()
 
 
 def notes_appel(dossier: Path) -> Optional[Tuple[int, int]]:

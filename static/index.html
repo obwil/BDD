@@ -2296,6 +2296,7 @@ function spRendreSuivi() {
       ? `<div class="sp-act"><span${e.fait?'':' style="opacity:.45"'}>${e.fait?'✅':'○'}</span><span class="nm" style="cursor:default">${spEsc(e.label)}${e.detail?` <span class="nb">${spEsc(e.detail)}</span>`:''}</span></div>`
       : `<label class="sp-act" style="cursor:pointer"><input type="checkbox" ${e.fait?'checked':''} onchange="spCocher('${e.cle}',this.checked)"><span class="nm" style="cursor:pointer">${spEsc(e.label)}</span></label>`).join('')+
     (d.delai?`<div class="sp-msg"${alerte?' style="color:var(--excl)"':''}>Délai du dossier : ${spEsc(d.delai.split('-').reverse().join('/'))}${alerte?' · '+alerte:''}</div>`:'')+
+    (d.envoi_limite?`<div class="sp-msg"${!d.envoi_fait&&d.envoi_statut==='depasse'?' style="color:var(--excl)"':''}>Envoi direction + Drive : ${d.envoi_fait?'fait ✔':'avant le '+spEsc(d.envoi_limite.split('-').reverse().join('/'))+({depasse:' · ⚠ dépassé',proche:' · ⏳ proche'}[d.envoi_statut]||'')}</div>`:'')+
     `</div>`;
 }
 
