@@ -694,7 +694,7 @@ def supprimer_activite(activite_id: int):
         chemin = localiser(chemin)
         path = Path(chemin)
         if path.exists():
-            corbeille = path.parent.parent / "_CORBEILLE"
+            corbeille = path.parent / "_CORBEILLE"  # Activités v2\_CORBEILLE
             corbeille.mkdir(exist_ok=True)
             dest = corbeille / path.name
             # Eviter les conflits de nom
